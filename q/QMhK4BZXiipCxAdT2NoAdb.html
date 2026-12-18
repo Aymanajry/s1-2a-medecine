@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style><script>(function(){try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){var m={};var S={getItem:function(k){return k in m?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null},get length(){return Object.keys(m).length}};try{Object.defineProperty(window,'localStorage',{value:S})}catch(_){}}
+var P=window.__PATHS={};function fx(el){if(el&&el.tagName==='IMG'){var s=el.getAttribute('src');if(s&&P[s])el.setAttribute('src',P[s]);}}
+var t;function rh(){clearTimeout(t);t=setTimeout(function(){try{parent.postMessage({qh:document.documentElement.scrollHeight},'*')}catch(e){}},60)}
+new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='attributes')fx(m.target);else m.addedNodes.forEach(function(n){if(n.nodeType===1){fx(n);n.querySelectorAll&&n.querySelectorAll('img').forEach(fx)}})});rh()}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','class','style','open']});
+addEventListener('load',rh);addEventListener('resize',rh);addEventListener('click',function(){rh();setTimeout(rh,400)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&/^https?:/.test(a.getAttribute('href'))){a.target='_blank';a.rel='noopener'}},true);
+})()</script><script>window.__PATHS&&Object.assign(window.__PATHS,{"duck": "../img/3b374a70263a5cf798d3768ecad815e4.png", "duck.png": "../img/3b374a70263a5cf798d3768ecad815e4.png", "img/duck.png": "../img/3b374a70263a5cf798d3768ecad815e4.png", "img/duck": "../img/3b374a70263a5cf798d3768ecad815e4.png", "front": "../img/cbdbfd173f3a826ce52a3ca52de5e15a.jpg", "front.jpg": "../img/cbdbfd173f3a826ce52a3ca52de5e15a.jpg", "img/front.jpg": "../img/cbdbfd173f3a826ce52a3ca52de5e15a.jpg", "img/front": "../img/cbdbfd173f3a826ce52a3ca52de5e15a.jpg", "galien": "../img/5e4013628c789f2927c0a3e0a2017802.png", "galien.png": "../img/5e4013628c789f2927c0a3e0a2017802.png", "img/galien.png": "../img/5e4013628c789f2927c0a3e0a2017802.png", "img/galien": "../img/5e4013628c789f2927c0a3e0a2017802.png", "harvey": "../img/86fc15ab53dbf82e97e6fc2eed0bb995.jpg", "harvey.jpg": "../img/86fc15ab53dbf82e97e6fc2eed0bb995.jpg", "img/harvey.jpg": "../img/86fc15ab53dbf82e97e6fc2eed0bb995.jpg", "img/harvey": "../img/86fc15ab53dbf82e97e6fc2eed0bb995.jpg", "lecon": "../img/830d4bb997424d8348999a0bbcd78c43.jpg", "lecon.jpg": "../img/830d4bb997424d8348999a0bbcd78c43.jpg", "img/lecon.jpg": "../img/830d4bb997424d8348999a0bbcd78c43.jpg", "img/lecon": "../img/830d4bb997424d8348999a0bbcd78c43.jpg"})</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histoire de la médecine — 25 QCM, 15 QROC et 1 dossier</title>
+<meta name="claude:search" content="Page d’entraînement en français sur l’histoire de la médecine : Alexandrie, Galien, Vésale, Harvey et la circulation du sang, Popper, Kuhn, le sida. On coche des QCM corrigés item par item avec note EDN, on rédige des QROC et on suit un dossier progressif. Thème sombre indigo. Autres noms : quiz, QCM SSH, révision.">
+<style>
+:root{color-scheme:dark;--bg:#14121f;--card:#1e1b30;--card2:#25223b;--ink:#e8e6f3;--mute:#a9a6c6;--line:#34305a;--indigo:#3d3a8c;--indigo2:#5a56b8;--lav:#2a2750;--lavtx:#d8d5f5;--green:#1d7a52;--greenbg:#16302a;--greentx:#7fd8a8;--rose:#c2416b;--rosebg:#3a1d28;--rosetx:#f29ab4;--gold:#d4a73a;--creambg:#2e2716;--creamtx:#f3dfae;--yellow:#ffd166}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"DejaVu Sans",Verdana,system-ui,sans-serif;line-height:1.55;font-size:15.5px}
+h1,h2,h3,.qtitle{font-family:"DejaVu Serif",Georgia,serif}
+header{padding:26px 16px 18px;max-width:860px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:1.55rem;font-weight:700;color:#c9c6f5}
+header .sub{color:var(--mute);font-size:.92rem}
+.box{border-radius:10px;padding:12px 14px;margin:12px 0;font-size:.93rem}
+.box.train{background:var(--indigo);color:#fff}
+.box.train b{color:var(--yellow)}
+.box.train a{color:var(--yellow);font-weight:700}
+.box.fil{background:var(--greenbg);border-left:5px solid var(--green);color:#d6efe2}
+.box.fil b{color:var(--greentx)}
+.box.bar{background:var(--creambg);border-left:5px solid var(--gold);color:var(--creamtx)}
+.box.bar b{color:var(--gold)}
+nav{position:sticky;top:0;z-index:9;background:rgba(20,18,31,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px 12px;overflow-x:auto}
+nav a{white-space:nowrap;text-decoration:none;color:var(--yellow);font-weight:600;font-size:.85rem;padding:5px 10px;border-radius:8px;background:var(--lav)}
+main{max-width:860px;margin:0 auto;padding:6px 14px 60px}
+h2.band{background:var(--indigo);color:#fff;padding:9px 14px;border-radius:8px;font-size:1.12rem;margin:30px 0 12px;font-weight:700}
+h2.band .n{display:inline-block;background:#fff;color:var(--indigo);border-radius:6px;padding:0 8px;margin-right:8px;font-family:"DejaVu Sans",sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 10px;margin:14px 0}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--lavtx);background:var(--lav);border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.qtitle{font-weight:700;margin:2px 0 10px;font-size:1.02rem;color:#f0eefc}
+.qtitle .num{color:var(--yellow)}
+figure{margin:8px 0 12px;background:#0f0e18;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+figure img,figure svg{max-width:100%;height:auto;border-radius:6px}
+figure img{background:#fff}
+figcaption{font-size:.82rem;color:var(--mute);margin-top:6px;text-align:left}
+figcaption b{color:var(--lavtx)}
+figcaption .cr{display:block;font-size:.74rem;opacity:.75;margin-top:4px}
+.item{display:block;border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;cursor:pointer;background:var(--card2);transition:background .15s}
+.item:hover{background:#2c2846}
+.item input{margin-right:8px;transform:scale(1.2);accent-color:#8f8ae0}
+.item .L{color:var(--yellow);font-weight:700;margin-right:4px}
+.corr{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed #4a4573;font-size:.9rem}
+.done .corr{display:block}
+.done .item.V{background:var(--greenbg);border-color:#2f6b52}
+.done .item.F{background:var(--rosebg);border-color:#6b2f42}
+.done .item.err{outline:2px solid var(--yellow);outline-offset:1px}
+.pill{display:inline-block;font-weight:800;font-size:.75rem;border-radius:5px;padding:1px 7px;margin-right:6px;letter-spacing:.03em}
+.V .pill{background:var(--green);color:#fff}.F .pill{background:var(--rose);color:#fff}
+.you{font-size:.75rem;color:var(--yellow);margin-left:4px}
+.cours{margin-top:7px;background:var(--lav);border-left:4px solid #8f8ae0;border-radius:6px;padding:6px 9px;color:var(--lavtx);font-size:.86rem}
+.cours::before{content:"📖 Cours — ";font-weight:700;color:#c9c6f5}
+.hc{margin-top:7px;background:var(--creambg);border-left:4px solid var(--gold);border-radius:6px;padding:6px 9px;color:var(--creamtx);font-size:.86rem}
+.hc::before{content:"Hors cours — ";font-weight:700;color:var(--gold)}
+.btns{display:flex;gap:8px;margin:10px 0 4px;flex-wrap:wrap;align-items:center}
+button{border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:.88rem;font-family:inherit}
+.check{background:var(--indigo2);color:#fff}.reset{background:#34305a;color:var(--ink)}
+.score{font-size:.86rem;color:var(--mute)}
+.score.p{color:var(--greentx)}
+.score b{color:var(--yellow)}
+#total{position:sticky;bottom:0;background:rgba(30,27,48,.97);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:16px;font-weight:700;color:#c9c6f5;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;color:#f0eefc}
+textarea{width:100%;min-height:64px;margin-top:9px;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;background:var(--card2);color:var(--ink)}
+.ans{margin-top:10px;padding:10px;background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;font-size:.92rem}
+.hint{font-size:.86rem;color:var(--mute)}
+table.t{border-collapse:collapse;margin:6px auto;font-size:.85rem}
+table.t th{background:var(--lav);color:var(--lavtx);padding:4px 9px;border:1px solid var(--line)}
+table.t td{padding:4px 9px;border:1px solid var(--line);text-align:center}
+.dos{background:var(--card);border:1px solid var(--line);border-left:5px solid #c39be0;border-radius:12px;padding:14px;margin:16px 0}
+.dos h3{margin:0 0 8px;color:#e0c8f5;font-size:1.05rem}
+.dos .intro{background:#251f3a;border-radius:8px;padding:10px 12px;font-size:.93rem;margin-bottom:6px}
+.step{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}
+.step.locked{display:none}
+.step .ctx{background:#1a1729;border-radius:8px;padding:8px 10px;font-size:.92rem;margin-bottom:8px}
+.step .sn{font-size:.75rem;font-weight:700;color:#c39be0}
+.figs{display:flex;gap:8px;flex-wrap:wrap}.figs figure{flex:1 1 240px}
+.kw{margin-top:8px}.kw span{display:inline-block;background:#1d4a3a;color:#c9f2dd;border-radius:6px;padding:2px 8px;margin:3px 4px 0 0;font-size:.82rem}
+button,nav a{min-height:40px}nav a{display:inline-flex;align-items:center}textarea{font-size:16px}:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}html{scroll-padding-top:64px}figure img{max-height:560px;width:auto}
+.oans{display:none}.done .oans{display:block}
+.defs{background:var(--lav);color:var(--lavtx);border-radius:8px;padding:8px 11px;margin:0 0 10px;font-size:.86rem;line-height:1.5}
+footer{max-width:860px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+<h1>Histoire de la médecine — page d’entraînement</h1>
+<div class="sub">SSH · Pr Devinant · de l’anatomie antique à la circulation du sang, puis au sida · <b>25 QCM</b>, <b>15 QROC</b> et <b>1 dossier progressif</b></div>
+<div class="box train"><b>S’entraîner.</b> Coche les items que tu juges <b>vrais</b>, puis « Corriger ». La correction s’affiche sous <b>chaque</b> item, vrai ou faux, avec le passage du cours. Un item mal évalué est entouré en jaune.</div>
+<div class="box bar"><b>Barème EDN.</b> Tout concordant = <b>1</b> · 1 discordance = <b>0,5</b> · 2 discordances = <b>0,2</b> · 3 ou plus = <b>0</b>. <b>À l’examen</b> (d’après la ronéo n° 1) : 10 QROC + 1 QR. Travaille donc surtout les QROC, en rédigeant avant de regarder la réponse.</div>
+<div class="box fil"><b>Fil conducteur.</b> Comment une connaissance médicale change-t-elle ? Galien bâtit un système si cohérent qu’il fait <b>obstacle</b>. Harvey voit autrement les mêmes faits. Popper et Kuhn aident à penser ce changement, et le sida montre que les maladies aussi ont une histoire.</div>
+</header>
+<nav id="nav"></nav>
+<main>
+<div id="qlist"></div>
+<div id="total"><span id="tt">Note : corrigez des questions pour voir votre note.</span><button class="check" id="all">Tout corriger</button><button class="reset" id="rall">Tout effacer</button></div>
+<div id="extra"></div>
+</main>
+<footer><p>Histoire de la médecine · page d’entraînement · SSH · DFGSM2</p></footer>
+<script>
+const V=1,F=0;
+const CREDITS={lecon:"National Library of Medicine, via Wikimedia Commons, domaine public.",front:"Frontispice de la Fabrica, Wikimedia Commons, domaine public.",harvey:"De motu cordis, 1628, Wikimedia Commons, domaine public.",galien:"Schéma projeté en cours, repris de la ronéo n° 2.",duck:"D’après Jastrow, 1899, Wikimedia Commons, domaine public.",sant:"Library of Congress, via Wikimedia Commons, domaine public."};
+const P1="Introduction et Antiquité",P2="Galien",P3="Moyen Âge et Renaissance",P4="Harvey",P5="Popper et Kuhn",P6="Le sida";
+const Q=[
+{part:P1,tag:"Canguilhem",q:"D’après Georges Canguilhem, l’histoire des sciences du vivant :",i:[
+["comporte surtout des ruptures partielles ou successives.",V,"C’est sa thèse : un même auteur peut innover sur un point et hériter sur un autre.","Un même auteur connaît des ruptures successives ou partielles, des « demi-ruptures »."],
+["doit être racontée comme une suite d’inventions dues à des génies isolés.",F,"C’est précisément ce qu’il reproche au « chercheur de ruptures », le mauvais historien.","Première erreur du mauvais historien : croire qu’un savoir commence par une rupture unique et géniale."],
+["montre que les révolutions de Copernic et de Galilée ont effacé tout héritage.",F,"Même ces révolutions, les plus célèbres, ont conservé une part du savoir antérieur.","Même Copernic et Galilée ont conservé une part d’héritage."],
+["est plus nette que celle de la physique.",F,"C’est l’inverse : en médecine, il est difficile de trouver une rupture instantanée et complète.","En médecine, l’évolution est un processus plutôt qu’une cassure nette."],
+["invite à parler de refonte du savoir plutôt que de découverte.",V,"Le mot « refonte » traduit l’idée d’une matière ancienne retravaillée.","Plutôt que de « découverte », on peut parler de refonte du savoir."]]},
+{part:P1,tag:"Autopsie",def:[["Autopsie","au sens propre, « voir par soi-même »"]],q:"À propos de l’ouverture du corps comme moyen de connaissance :",i:[
+["L’autopsie est une tendance naturelle de toute connaissance scientifique.",F,"Elle nous paraît évidente après coup, mais elle s’est construite au cours de l’histoire.","Ce n’est pas une tendance naturelle de la connaissance : la méthode s’est construite au cours de l’histoire."],
+["Les médecins ont toujours voulu ouvrir les corps, mais la société le leur interdisait.",F,"C’est le récit naïf que le cours écarte. Le plus souvent, ils n’en voyaient pas la nécessité.","Pendant longtemps, les médecins ne pensaient pas qu’il fallait accéder à l’intérieur du corps pour soigner."],
+["Le corpus hippocratique ne mentionne aucune dissection humaine.",V,"La connaissance détaillée des organes n’était pas nécessaire à une médecine fondée sur le régime.","Aucune dissection humaine n’est mentionnée dans le corpus hippocratique."],
+["Dans l’Antiquité classique, l’intérieur du corps est imaginé par analogie avec l’animal.",V,"On transpose à l’homme ce que l’on voit en découpant un mouton.","On se représente l’intérieur du corps par analogie, sur le modèle de la boucherie."],
+["La théorie de l’utérus errant découle de dissections de femmes à Alexandrie.",F,"Elle relève au contraire d’un corps imaginé, conçu comme un espace creux, sans dissection.","Le corps féminin est imaginé comme un espace creux où l’utérus se déplace."]]},
+{part:P1,tag:"Antiquité classique",q:"Associations exactes concernant l’Antiquité avant Alexandrie :",i:[
+["Corpus hippocratique : le cœur est un organe respiratoire.",V,"Le lien entre cœur et souffle domine alors ; l’idée de pompe est absente.","Dans ce corpus, le cœur est un organe respiratoire."],
+["Aristote : le cœur est une source de chaleur, refroidie par la respiration.",V,"Il est le premier à donner au cœur un rôle central.","Il en fait une source de chaleur, que la respiration vient refroidir."],
+["Dioclès de Caryste : premières dissections humaines destinées à soigner.",F,"Dioclès dissèque des animaux, pour connaître et classer. L’anatomie humaine pour soigner vient avec les Alexandrins.","Dioclès est le premier à consacrer un vrai travail à la dissection, sur des animaux."],
+["Corpus hippocratique : classement clair des vaisseaux en artères et veines.",F,"On remarque des différences, sans en faire un classement.","On remarque des différences entre vaisseaux, sans les classer en artères et veines."],
+["Corpus hippocratique : le sang est une nourriture pour les organes.",V,"Cette idée sera reprise et développée par Galien, avec le sang veineux nourricier.","Le sang est une nourriture dans laquelle baignent les organes."]]},
+{part:P1,tag:"Alexandrie",q:"La révolution alexandrine (vers −280) :",i:[
+["est favorisée par la politique culturelle et scientifique des Ptolémées.",V,"Le savoir sert leur prestige, leur « soft power ».","Politique savante des Ptolémées : les sciences et la culture servent leur prestige."],
+["est l’œuvre de deux médecins égyptiens, héritiers des embaumeurs.",F,"Hérophile et Érasistrate sont grecs. L’embaumement est un contexte favorable, pas leur métier.","L’anatomie humaine naît à Alexandrie avec deux médecins grecs."],
+["permet de distinguer nerfs sensitifs et nerfs moteurs.",V,"Auparavant, nerfs et tendons étaient confondus.","Lien entre cerveau, moelle spinale et nerfs ; distinction des nerfs sensitifs et moteurs."],
+["nous est connue par les traités d’Hérophile, conservés intégralement.",F,"Leurs écrits sont perdus ; on les connaît par d’autres auteurs, dont Galien.","Leurs écrits sont perdus. On ne les connaît qu’à travers d’autres auteurs."],
+["transforme rapidement les traitements.",F,"Même dans les écoles d’Hérophile et d’Érasistrate, on soigne selon la médecine humorale.","Ces connaissances, justes et fines, sont inefficaces en pratique."]]},
+{part:P1,tag:"Arrêt de la dissection",def:[["Vivisection","ouverture d’un être vivant"],["Dissection","ouverture d’un corps mort"]],q:"Pourquoi la dissection humaine décline-t-elle après Érasistrate ?",i:[
+["Parce que l’Église chrétienne l’interdit.",F,"Anachronisme : nous sommes au IIIᵉ siècle avant l’ère commune. Et, plus tard, l’Église ne l’interdira pas.","L’Église n’a pas interdit la dissection."],
+["Parce que l’on doute qu’un cadavre renseigne sur le vivant.",V,"C’est un argument théorique, interne à la médecine.","Un doute théorique naît : peut-on raisonner sur le vivant à partir d’un cadavre ?"],
+["Parce que les adversaires des rationalistes jugent que la vivisection, elle, renseignerait parfaitement.",F,"Ils rejettent aussi la vivisection : ouvrir un vivant modifie ce que l’on veut observer.","L’ouverture change elle-même ce que l’on veut observer."],
+["Parce que la chirurgie, sans asepsie ni instruments adaptés, ne peut pas en tirer parti.",V,"Le savoir existe, mais aucun moyen thérapeutique ne permet de l’utiliser.","Sans asepsie ni instruments adaptés, la chirurgie ne peut pas suivre."],
+["Parce que le contexte sociopolitique évolue.",V,"C’est la première des trois raisons du cours.","Trois raisons : contexte sociopolitique, doute théorique, médecins qui veulent soigner."]]},
+
+{part:P2,tag:"L’homme et son projet",q:"Concernant Galien :",i:[
+["Il exerce pour l’essentiel à Rome.",V,"Né à Pergame, il y fait carrière et soigne Commode.","Médecin grec, il fait l’essentiel de sa carrière à Rome."],
+["Il se réclame surtout d’Hippocrate, tout en devant beaucoup aux Alexandrins.",V,"L’autorité d’Hippocrate est plus grande : la présentation est trompeuse.","Il doit beaucoup aux Alexandrins, mais se réclame surtout d’Hippocrate."],
+["Pour lui, l’anatomie est un savoir provisoire, à réviser sans cesse.",F,"C’est l’inverse : ce que les sens ont montré ne peut être récusé.","L’anatomie est un savoir fixe et évident."],
+["L’anatomie a pour lui un rôle social.",V,"Les démonstrations publiques prouvent son adresse et attirent les patients.","Des démonstrations publiques sur l’animal vivant prouvent son adresse et attirent la patientèle."],
+["Son influence est plus forte sur la médecine médiévale que sur la médecine antique.",V,"Ses nombreux écrits structurent l’enseignement pendant plus de mille ans.","Son nom compte davantage pour la médecine médiévale que pour celle de l’Antiquité."]]},
+{part:P2,tag:"Expérimentation",q:"Galien comprime les ventricules cérébraux d’un singe : l’animal perd conscience, puis la retrouve à l’arrêt de la compression. Cette démarche :",i:[
+["repose sur une perturbation volontaire d’un système qui fonctionne.",V,"C’est la définition même de son expérimentation.","Le principe : perturber volontairement un système qui fonctionne, puis observer ce qui change."],
+["est de même logique que les sections étagées de la moelle épinière.",V,"Dans les deux cas, on supprime une partie et l’on observe la fonction perdue.","Sectionner la moelle à différents étages : le niveau de paralysie varie."],
+["montre que Galien se contentait de décrire les organes.",F,"Son anatomie est fonctionnelle : il cherche à quoi sert chaque structure.","On ne dissèque pas seulement pour décrire, mais pour savoir à quoi cela sert."],
+["conduit à situer les fonctions psychiques dans le cœur.",F,"Elle les rattache au cerveau.","Conclusion : le cerveau porte les fonctions psychiques supérieures."],
+["prouve que l’expérimentation n’est apparue qu’avec Harvey.",F,"Galien expérimente déjà. Chez Harvey, c’est le rôle donné à l’expérience qui change.","Galien pratique la vivisection animale et de véritables expérimentations."]]},
+{part:P2,tag:"Erreurs",q:"Les pores invisibles du septum interventriculaire :",def:[["Septum interventriculaire","cloison musculaire entre les deux ventricules"]],i:[
+["ont été vus par Galien chez le porc.",F,"Personne ne les a vus, pas même lui : ils sont « invisibles » et déduits.","Il suppose ce dont sa théorie a besoin."],
+["sont supposés parce que les valves sont à sens unique et qu’il y a du sang des deux côtés.",V,"Il faut alors expliquer le passage de droite à gauche.","Les valves sont à sens unique, il y a du sang des deux côtés, il faut bien un passage."],
+["sont, chez Galien lui-même, le seul passage entre cœur droit et cœur gauche.",F,"Galien admet deux voies. C’est le galénisme ultérieur qui efface la voie pulmonaire.","Chez Galien, le sang passe par deux voies : le septum et les poumons."],
+["relèvent de la même erreur que le rete mirabile : l’analogie avec l’animal.",F,"Le rete mirabile vient de l’analogie animale ; les pores viennent d’un raisonnement par la fonction.","Deux origines : analogie animale (rete mirabile) ; raisonnement par la fonction (pores)."],
+["correspondent à une malformation possible, la communication interventriculaire, où le sang va surtout de gauche à droite.",V,"La pression est plus forte dans le ventricule gauche. C’est l’inverse du sens supposé par Galien.","Les pores n’existent pas : chez l’adulte sain, le septum est étanche.","Le jet produit un souffle holosystolique ; si l’orifice est large, l’excès de débit pulmonaire essouffle le nourrisson."]]},
+{part:P2,tag:"Système physiologique",img:"../img/5e4013628c789f2927c0a3e0a2017802.png",cap:"Les chiffres rouges 1 à 4 suivent le trajet du sang.",q:"D’après ce schéma et le cours, dans le système de Galien :",i:[
+["le chiffre 1 désigne l’organe où le sang est fabriqué.",V,"1 = foie, qui transforme la matière venue de l’estomac.","Le foie fabrique le sang à partir de la matière reçue de l’estomac."],
+["entre 3 et 4, une partie du sang traverse le septum.",V,"3 = ventricule droit, 4 = ventricule gauche.","Une partie du sang traverse le septum pour passer du ventricule droit au gauche."],
+["le sang arrivé aux organes revient au cœur.",F,"Il est consommé. Le retour est l’apport de Harvey.","Le sang est produit en continu, distribué, puis consommé : rien ne revient."],
+["le rete mirabile prépare le pneuma psychique.",V,"Ce réseau existe chez le mouton, pas chez l’homme.","Le cerveau reçoit par le rete mirabile une part de ce sang et en tire le pneuma psychique."],
+["les veines naissent du cœur.",F,"Dans ce système, les veines partent du foie ; les artères partent du cœur.","Réseau veineux : organe source, le foie."]]},
+{part:P2,tag:"Vocabulaire",q:"« Veine artérieuse » et « artère veineuse » :",i:[
+["La veine artérieuse correspond à notre artère pulmonaire.",V,"Elle contient du sang veineux, mais a la paroi d’une artère.","Veine artérieuse → artère pulmonaire."],
+["L’artère veineuse correspond à notre aorte.",F,"Elle correspond aux veines pulmonaires.","Artère veineuse → veines pulmonaires."],
+["Galien distingue artères et veines selon le sens du sang.",F,"C’est le critère moderne. Lui se fonde sur le contenu.","Galien les distingue par leur contenu."],
+["Ces noms mixtes disparaissent dès la fin de l’Antiquité.",F,"Ils sont utilisés jusqu’à l’époque moderne.","Des noms mixtes, conservés jusqu’à l’époque moderne."],
+["Galien ignorait la différence de paroi entre artères et veines.",F,"Il l’avait bien repérée : c’est elle qui donne l’adjectif du nom.","Il avait vu leur différence de structure : l’artère a une tunique épaisse qui pulse."]]},
+
+{part:P3,tag:"Moyen Âge",q:"Au Moyen Âge :",i:[
+["le galénisme se simplifie et insiste sur les pores du septum.",V,"Il se radicalise en effaçant la voie pulmonaire, que Galien admettait.","Ses successeurs insistent sur les pores et effacent le passage pulmonaire."],
+["Ibn an-Nafis affirme que le sang passe du cœur droit au cœur gauche par les poumons.",V,"Il s’oppose ouvertement à Galien au XIIIᵉ siècle.","Le seul trajet possible passe par les poumons."],
+["Ibn an-Nafis convainc aussitôt les universités occidentales.",F,"Son texte reste isolé, pour des raisons sociopolitiques.","Son texte reste sans effet sur la médecine occidentale."],
+["l’Église interdit toute dissection humaine.",F,"C’est un mythe : Sixte IV l’autorise, et elle est pratiquée dans les institutions.","Le pape Sixte IV l’autorise et la juge utile à la médecine."],
+["les expertises médico-légales favorisent la dissection.",V,"L’essor du droit pousse à rechercher la cause de la mort.","Avec l’essor du droit, on cherche la cause de la mort."]]},
+{part:P3,tag:"Analyse d’image",img:"../img/830d4bb997424d8348999a0bbcd78c43.jpg",cap:"Leçon d’anatomie, Fasciculus medicinae, Venise, fin du XVᵉ siècle.",q:"Cette gravure illustre :",i:[
+["un professeur qui dissèque lui-même.",F,"Il est en chaire, en hauteur ; c’est un subalterne qui ouvre le corps.","Le professeur lit en chaire, un subalterne ouvre le corps et montre."],
+["une anatomie qui sert à illustrer la théorie de Galien.",V,"Le texte prime sur le corps : on montre ce que dit le livre.","L’anatomie illustre la théorie de Galien ; elle ne la met pas à l’épreuve."],
+["une leçon que l’on donne de préférence en hiver.",V,"Le froid ralentit la décomposition.","On les donne en hiver pour ralentir la décomposition."],
+["une dissection qui commence par les membres.",F,"On commence par l’abdomen, dont le contenu se décompose le plus vite.","On commence par l’abdomen et on finit par les membres."],
+["une pratique secrète et clandestine.",F,"Les leçons sont publiques, comme le montre l’assistance.","Les leçons sont publiques et de plus en plus fréquentes."]]},
+{part:P3,tag:"Obstacle épistémologique",q:"L’obstacle épistémologique, au sens de Bachelard :",i:[
+["est une ignorance que de nouvelles données suffisent à combler.",F,"C’est un savoir, pas un manque ; les données nouvelles sont justement réinterprétées à travers lui.","Ce n’est pas une ignorance, c’est un savoir préalable qui fait écran."],
+["est interne à la connaissance.",V,"Il s’oppose aux obstacles externes (instruments, corps disponibles).","L’obstacle principal est interne : la force explicative du système de Galien."],
+["est illustré par la rareté des corps à disséquer.",F,"C’est un obstacle réel, mais externe.","Obstacles externes : peu d’expérimentation, instruments, quantification, peu de corps."],
+["est illustré par Acquapendente, qui voit dans les valvules des écluses.",V,"Le fait gênant est absorbé par le modèle de l’irrigation.","Il invente une hypothèse qui sauve le système."],
+["tient surtout au respect dû à Galien.",F,"Le cours insiste : c’est d’abord parce que le système fonctionne bien.","Ce n’est pas d’abord une question de respect."]]},
+{part:P3,tag:"Vésale",img:"../img/cbdbfd173f3a826ce52a3ca52de5e15a.jpg",cap:"Frontispice du De humani corporis fabrica, 1543.",q:"Vésale et la Fabrica :",i:[
+["Comme l’indique le frontispice, l’anatomiste dissèque désormais lui-même.",V,"C’est l’autopsie au sens propre, à l’opposé de la leçon médiévale.","On s’écarte du livre pour regarder soi-même."],
+["Vésale découvre la circulation du sang.",F,"Il corrige la morphologie, pas la physiologie.","Une meilleure morphologie, sans révision du fonctionnement."],
+["Il relève environ 300 erreurs chez Galien.",V,"Il confronte systématiquement le texte à ce qu’il voit.","Il relève environ 300 erreurs chez Galien."],
+["Les pores du septum sont rejetés dès l’édition de 1543.",F,"Ils figurent encore dans la première édition ; c’est la seconde (1555) qui les écarte.","L’édition de 1543 garde les pores ; celle de 1555 ne les admet plus."],
+["Les planches n’ont qu’un rôle décoratif.",F,"L’image devient centrale et porte le savoir.","L’anatomie devient une discipline visuelle."]]},
+
+{part:P4,tag:"Avant Harvey",q:"Parmi les prédécesseurs de Harvey :",i:[
+["Servet remarque que les poumons reçoivent plus de sang qu’il n’en faut pour les nourrir.",V,"Il note aussi le calibre excessif de la veine artérieuse.","Les poumons reçoivent trop de sang pour leur seule nutrition."],
+["Colombo décrit correctement la valve mitrale.",V,"Il nie aussi l’existence des pores.","Pas de pores : le sang passe par les poumons. Décrit correctement la valve mitrale."],
+["Colombo abandonne l’idée que le foie produit le sang.",F,"Il reste conservateur sur ce point.","Le foie reste la source du sang."],
+["Acquapendente comprend que les valvules obligent le sang à revenir au cœur.",F,"Il y voit des écluses qui ralentissent le sang. Harvey, son élève, en donnera le sens.","Il y voit des écluses qui ralentissent et répartissent le sang."],
+["Fallope et Acquapendente généralisent les idées de Colombo.",F,"Ils reviennent au système ancien.","Ses successeurs (Fallope, Acquapendente) reviennent au système ancien."]]},
+{part:P4,tag:"Expérience du bras",img:"../img/86fc15ab53dbf82e97e6fc2eed0bb995.jpg",cap:"Planche du De motu cordis. A : garrot. O : valvule. H : doigt qui presse la veine.",q:"À propos de cette expérience :",i:[
+["Le garrot fait gonfler les veines du côté de la main.",V,"Le sang qui remonte vers le cœur est arrêté et s’accumule avant l’obstacle.","Quand on ligature le bras, la veine gonfle en amont, jusqu’aux valvules."],
+["Le segment entre O et H reste vide car la valvule empêche le sang de redescendre.",V,"Le doigt bloque l’arrivée par le bas, la valvule bloque le retour par le haut.","Si l’on chasse le sang d’un segment avec le doigt, il ne redescend pas."],
+["Elle exige d’ouvrir la veine.",F,"C’est son intérêt : elle se fait sans dissection.","Cela se voit sans dissection."],
+["Elle reprend un geste courant, le garrot de la saignée.",V,"Tous les médecins l’avaient sous les yeux sans en tirer la conséquence.","Un geste banal depuis le Moyen Âge, la pose du garrot pour la saignée."],
+["Elle montre que le sang veineux va vers le cœur.",V,"C’est l’argument du sens unique.","Le sang veineux va donc vers le cœur.","Quand ces valvules deviennent insuffisantes, le sang reflue et les veines superficielles se dilatent : ce sont les varices."]]},
+{part:P4,tag:"Calcul",q:"On suppose, comme Harvey, 72 battements par minute et 2 onces (environ 58 mL) éjectées à chaque systole. Le volume de sang d’un adulte est d’environ 5 L.",i:[
+["Le cœur éjecte environ 250 L en une heure.",V,"72 × 60 = 4 320 battements ; 4 320 × 0,058 ≈ 250 L.","Harvey ramène la quantité à l’heure : environ 250 litres."],
+["Avec 30 cl par systole, on obtiendrait aussi 250 L par heure.",F,"0,30 × 4 320 ≈ 1 296 L. Les deux chiffres de la ronéo sont incompatibles.","30 cl donneraient environ 1 300 L/h."],
+["Le volume sanguin total passe environ 50 fois par heure dans le ventricule gauche.",V,"250 / 5 = 50.","Il repasse une cinquantaine de fois par heure."],
+["Ce calcul réfute à lui seul, et pour tous, le modèle de Galien.",F,"Le même type de calcul existait chez Galien. Il faut aussi changer de cadre.","Le même calcul, dans un autre cadre, mène à une autre interprétation."],
+["Ce résultat est incompatible avec un sang fabriqué et consommé en continu.",V,"Aucun organisme ne peut produire ni consommer 250 L par heure.","C’est donc le même sang qui revient."]]},
+{part:P4,tag:"Portée",q:"Après la publication du De motu cordis (1628) :",i:[
+["L’Université de Paris condamne la thèse de Harvey.",V,"Le roi, lui, le soutient, et Descartes lui écrit en privé.","L’Université de Paris le condamne, alors que le roi le soutient."],
+["Harvey cesse de pratiquer la saignée, devenue illogique.",F,"Il continue à la défendre : il reste galéniste en thérapeutique.","Il prescrit comme ses confrères et défend la saignée."],
+["Toutes les objections étaient infondées.",F,"Le passage des artères aux veines n’était pas démontré : l’objection était juste.","Les objections sont souvent justes."],
+["Malpighi apporte le maillon manquant en observant les capillaires.",V,"En 1661, au microscope.","Les capillaires ne seront vus qu’avec Malpighi."],
+["P. Ch. A. Louis remet en cause la saignée en comparant des résultats à grande échelle.",V,"C’est la preuve sur des groupes, et non la physiologie, qui change la pratique.","En comparant les résultats à grande échelle, il montre qu’il vaut mieux ne pas saigner."]]},
+
+{part:P5,tag:"Popper",def:[["Démarcation","critère qui distingue science et non-science"]],q:"Selon Karl Popper :",i:[
+["une théorie est scientifique si l’on peut dire ce qui la rendrait fausse.",V,"C’est la falsifiabilité, réponse au problème de la démarcation.","Ce qui fait la qualité d’une théorie, c’est qu’elle s’expose à être réfutée."],
+["une hypothèse qui résiste à mille tests devient une vérité démontrée.",F,"Aucune observation conforme ne prouve une hypothèse ; l’idée n’est pas statistique.","Confirmer est faible : aucune observation conforme ne prouve qu’une hypothèse est vraie."],
+["la psychanalyse est une pseudo-science parce qu’aucun indice ne la soutient.",F,"Le motif est inverse : elle est trop facile à confirmer et ne dit pas ce qui la contredirait.","Elle est même trop facile à confirmer."],
+["une seule observation contraire suffit à réfuter une hypothèse.",V,"C’est l’asymétrie entre confirmation et invalidation.","Invalider est fort : une seule observation contraire suffit."],
+["le chercheur doit surtout accumuler les preuves en faveur de son hypothèse.",F,"Il doit au contraire chercher à la mettre en défaut.","Le bon chercheur essaie de réfuter ses propres hypothèses."]]},
+{part:P5,tag:"Eddington",q:"En 1919, Eddington observe, lors d’une éclipse totale, la déviation de la lumière prévue par la relativité générale. Pour Popper :",i:[
+["cette observation prouve définitivement la relativité générale.",F,"Elle la laisse debout, sans la prouver.","Cela ne prouve pas que la théorie est vraie."],
+["l’absence de déviation aurait réfuté la théorie.",V,"C’est le risque pris par une prédiction précise.","S’il n’avait rien vu, elle aurait été réfutée."],
+["la théorie est scientifique parce qu’elle formule une prédiction risquée.",V,"Elle dit d’avance ce qui la mettrait en défaut.","C’est ce risque qui la rend scientifique."],
+["l’éclipse était nécessaire pour rendre l’observation possible.",V,"En temps normal, la lumière du Soleil empêche de voir les étoiles proches de lui.","Elle prédit que le Soleil dévie la lumière des étoiles, ce qui s’observe lors d’une éclipse totale."],
+["la théorie était scientifique seulement après 1919.",F,"Elle l’était dès qu’elle était réfutable, avant même le test.","Falsifiabilité : propriété d’une théorie qui indique ce qui la rendrait fausse."]]},
+{part:P5,tag:"Kuhn",def:[["Paradigme","ensemble des croyances et des techniques partagées par les scientifiques d’une discipline"]],q:"Selon Thomas Kuhn :",i:[
+["la science normale remet chaque jour en question son paradigme.",F,"Elle est conservatrice et ne discute pas son cadre.","C’est le travail quotidien des laboratoires, très conservateur."],
+["une anomalie isolée suffit à renverser un paradigme.",F,"On la met de côté en supposant qu’on l’expliquera. C’est leur accumulation qui ouvre la crise.","Ce n’est pas grave en soi : on suppose qu’on l’expliquera plus tard."],
+["les révolutions scientifiques sont rares.",V,"On fait tout pour protéger l’ancien paradigme.","C’est extrêmement rare, car on fait tout pour protéger l’ancien."],
+["le progrès n’existe nulle part en science.",F,"Il existe à l’intérieur d’un paradigme.","Progrès à l’intérieur d’un paradigme, mais pas d’un paradigme à l’autre."],
+["un paradigme comprend aussi des instruments et des techniques.",V,"Il ne se réduit pas aux théories.","Une discipline repose sur des théories, mais aussi sur des instruments et des techniques."]]},
+{part:P5,tag:"Analyse d’image",img:"../img/3b374a70263a5cf798d3768ecad815e4.png",cap:"Le lapin-canard, dessin ambigu utilisé par la théorie de la Gestalt.",q:"Kuhn utilise cette image pour montrer que :",i:[
+["changer de paradigme revient à changer de regard sur le même objet.",V,"Le dessin reste identique, seule l’interprétation bascule.","Le dessin n’a pas changé, le regard si."],
+["deux paradigmes peuvent être adoptés en même temps.",F,"On voit le lapin ou le canard, jamais les deux à la fois.","On voit l’un ou l’autre, jamais les deux à la fois."],
+["le passage au nouveau paradigme se déduit des règles de l’ancien.",F,"La science normale ne fournit pas le moyen de ce passage.","La science ne fournit pas elle-même le moyen de passer de l’un à l’autre."],
+["l’astronomie de Kepler est simplement meilleure que celle de Ptolémée.",F,"Elle est différente : les deux sont incommensurables.","L’astronomie de Kepler n’est pas « meilleure » : elle est différente."],
+["Harvey a pu voir un circuit là où d’autres voyaient une irrigation.",V,"Les mêmes valvules prennent un sens nouveau.","Harvey voit un circuit là où les autres voyaient une irrigation."]]},
+
+{part:P6,tag:"Chronicisation",q:"L’histoire du traitement du sida :",i:[
+["L’AZT (1987) apporte une efficacité durable.",F,"L’efficacité est brève et les effets secondaires lourds.","Espoir, puis déception : effets secondaires lourds, efficacité brève."],
+["En 1996, les multithérapies neutralisent le virus sans l’éliminer.",V,"Combiner les molécules empêche l’apparition de résistances.","Le virus est neutralisé, pas éliminé.","Le virus persiste sous forme d’ADN intégré dans des lymphocytes T CD4 au repos."],
+["L’effet Lazare désigne le retour à une vie presque normale de malades au stade terminal.",V,"Leurs défenses immunitaires se reconstituent.","Des malades « morts-vivants » retrouvent des défenses et une vie presque normale."],
+["La PrEP est destinée aux personnes séropositives.",F,"Elle protège des personnes séronégatives exposées.","La prophylaxie pré-exposition est prise par une personne séronégative exposée."],
+["Un patient séropositif sans symptôme peut éprouver une détresse réelle.",V,"L’expérience du risque rejoint celle de la maladie.","Il peut n’avoir aucun symptôme et vivre pourtant une détresse réelle."]]},
+{part:P6,tag:"Place du malade",def:[["Savoir profane","savoir non professionnel, issu de l’expérience personnelle de la maladie"]],q:"Savoir profane, associations et démocratie sanitaire :",i:[
+["Le savoir profane est un ensemble d’idées fausses que le médecin doit corriger.",F,"Il est complémentaire du savoir médical et garde son intérêt même quand il est inexact.","Ce ne sont pas des idées fausses à corriger."],
+["Les ligues du début du XXᵉ siècle étaient dirigées par des malades.",F,"Elles réunissaient des notables.","Des notables : hauts fonctionnaires, politiques, médecins, femmes du monde."],
+["Le malade expert réunit son vécu et des connaissances biomédicales acquises.",V,"C’est la double expertise décrite par Steven Epstein.","Malade doté d’une double expertise."],
+["L’affaire du sang contaminé renforce la légitimité des usagers.",V,"Elle ouvre une crise de confiance envers les institutions.","1991 : scandale, crise de confiance, puis entrée des usagers dans les instances."],
+["Depuis 2002, les usagers dominent les instances hospitalières.",F,"Lascoumes le dit : ils sont au « centre », mais les professionnels sont au « milieu ».","En pratique, les professionnels dominent encore."]]},
+{part:P6,tag:"Grmek et Hacking",def:[["Contingent","qui existe, mais aurait pu ne pas exister ou être autre"],["Pathocénose","équilibre entre les maladies présentes dans une population"]],q:"Le sida comme maladie « nouvelle » et comme construction sociale :",i:[
+["Pour Grmek, le sida est entièrement nouveau dans les années 1980.",F,"C’est le seul des cinq sens qui ne s’applique pas : le virus circulait dès les années 1920.","Sens 5, entièrement nouvelle : non."],
+["Le recul de la tuberculose a contribué à rendre le sida visible.",V,"Elle faisait écran et tuait les personnes infectées. C’est une rupture de la pathocénose.","Au début du XXᵉ siècle, la tuberculose faisait écran au sida."],
+["Selon Hacking, il faut que X soit jugé mauvais pour être une construction sociale.",F,"Cette condition (2) est facultative.","Les conditions (2) et (3) ne définissent pas une construction sociale."],
+["Selon Hacking, X doit paraître inévitable et être en réalité contingent.",V,"Ce sont les conditions (0) et (1), seules nécessaires.","(0) et (1) : nécessaires."],
+["Parler de construction sociale revient à nier l’existence du VIH.",F,"Le virus est réel. C’est la forme prise par la maladie qui dépend de conditions sociales.","Cela ne veut pas dire que le virus n’existe pas."]]}
+];
+
+</script>
+<script>
+// [question, réponse attendue, mots-clés, passage du cours]
+const R=[
+["Pourquoi la notion de « grande découverte » pose-t-elle problème en histoire de la médecine ?","Elle suppose une rupture unique, géniale et globale, due à un seul homme. Or, selon Canguilhem, les ruptures sont partielles ou successives et conservent une part d’héritage. Harvey en est l’exemple : des idées neuves (pompe, circuit fermé) dans une tradition ancienne. Mieux vaut parler de processus ou de refonte du savoir.",["rupture partielle","Canguilhem","héritage","processus / refonte"],"Dans une théorie, certains fils sont neufs, d’autres viennent d’étoffes anciennes."],
+["Citez quatre facteurs qui expliquent l’essor de l’anatomie humaine à Alexandrie au IIIᵉ siècle avant l’ère commune.","1) La politique culturelle et scientifique des Ptolémées. 2) Le statut de savants étrangers, moins tenus par les usages de leur société. 3) La tradition égyptienne d’embaumement, qui habituait à ouvrir les corps. 4) L’absence d’opposition populaire.",["Ptolémées","savants étrangers","embaumement","pas d’opposition"],"L’anatomie humaine naît hors de Grèce, à Alexandrie."],
+["Donnez les trois raisons de l’arrêt de la dissection humaine après Érasistrate.","1) L’évolution du contexte sociopolitique. 2) Un doute théorique : un corps mort ne renseigne pas sur le vivant, et ouvrir un vivant modifie ce qu’on observe. 3) L’absence d’utilité thérapeutique : sans asepsie ni instruments, on continue à soigner selon les humeurs.",["contexte","doute théorique","inefficacité pratique"],"Ces connaissances, justes et fines, sont inefficaces en pratique."],
+["Définissez l’anatomie fonctionnelle de Galien et donnez un exemple.","C’est l’étude des structures à partir de la fonction qu’elles remplissent : la nature est bien faite, donc chaque structure a un rôle. Exemple : la taille de la trompe de l’éléphant ne s’explique que si l’on sait qu’elle sert aussi à saisir. (On peut citer aussi la compression des ventricules cérébraux ou la section de la moelle.)",["structure → fonction","nature bien faite","exemple"],"Chaque structure existe pour une fonction."],
+["Expliquez, avec un exemple pour chacune, les deux origines des erreurs anatomiques de Galien.","1) L’analogie avec l’animal : il dissèque surtout des porcs et des singes et attribue à l’homme le rete mirabile, propre à certains mammifères. 2) Le raisonnement par la fonction : il suppose ce dont sa théorie a besoin, comme les pores invisibles du septum, pour expliquer le passage du sang entre les ventricules.",["analogie animale","rete mirabile","raisonnement par la fonction","pores du septum"],"Deux origines : analogie animale, raisonnement par la fonction."],
+["Pour chacun des trois réseaux de Galien, donnez l’organe source et la fonction.","Foie et veines : nutrition. Cœur et artères : fonctions vitales, chaleur. Cerveau et nerfs : fonctions psychiques, sensitives et motrices.",["foie / nutrition","cœur / vital","cerveau / psychique"],"Trois grands réseaux, chacun dominé par un organe source."],
+["Que désignaient la « veine artérieuse » et l’« artère veineuse » ? Pourquoi ces noms ?","Veine artérieuse = artère pulmonaire : elle contient du sang veineux mais a la paroi d’une artère. Artère veineuse = veines pulmonaires : censées contenir de l’air, avec la paroi d’une veine. Ces noms viennent de ce que les Anciens classaient les vaisseaux par leur contenu et leur structure, et non par le sens du sang.",["artère pulmonaire","veines pulmonaires","contenu et structure","pas le sens"],"Au poumon, les deux critères se contredisent, d’où des noms mixtes."],
+["Définissez l’obstacle épistémologique et appliquez-le au galénisme.","Pour Bachelard, c’est une connaissance déjà acquise et trop familière, qui empêche elle-même la connaissance d’avancer. Ce n’est pas une ignorance. Le système de Galien explique et prédit si bien qu’on ne le remet pas en cause : Acquapendente interprète les valvules veineuses comme des écluses, pour le sauver.",["Bachelard","connaissance préalable","pas une ignorance","exemple"],"Ce n’est pas une ignorance, c’est un savoir préalable qui fait écran."],
+["« L’Église médiévale interdisait la dissection. » Discutez.","C’est faux. Il n’y a pas eu d’interdit religieux général : Sixte IV l’autorise et la juge utile. Elle est pratiquée institutionnellement (Salerne, puis Bologne avec Mondino), poussée par les expertises médico-légales et la chirurgie. Si elle ne change pas le savoir, c’est qu’elle sert à illustrer Galien.",["pas d’interdit","Sixte IV","médico-légal","illustration de Galien"],"L’Église n’a pas interdit la dissection."],
+["En quoi Vésale transforme-t-il l’anatomie, et quelle est sa limite ?","Il change surtout la manière de pratiquer : regard personnel direct (autopsie), place centrale des images, nomenclature unifiée, environ 300 erreurs relevées chez Galien (Fabrica, 1543). Sa limite : il n’en tire pas de conclusion physiologique et veut améliorer Galien, non le renverser.",["autopsie","images","300 erreurs / 1543","pas de révision physiologique"],"Une meilleure morphologie, sans révision du fonctionnement."],
+["Présentez les arguments qui conduisent Harvey à la circulation en circuit fermé.","1) Le cœur est une pompe active en systole, et non un soufflet. 2) Les artères se dilatent passivement sous la pression. 3) Les valvules imposent un sens unique vers le cœur (expérience du garrot). 4) La quantité : environ 250 L par heure, impossibles à produire ou à consommer. Le même sang doit donc revenir.",["pompe / systole","valvules, sens unique","250 L/h","retour du sang"],"Aucun organisme ne peut fabriquer ni consommer 250 L de sang par heure."],
+["Quelle objection majeure Harvey ne pouvait-il pas lever ? Qui y répond ?","Il ne pouvait pas montrer par où le sang passe des artères aux veines dans les organes. Malpighi observe les capillaires en 1661. Comme Galien avec ses pores, Harvey suppose donc une structure que personne n’a vue.",["passage artères → veines","capillaires","Malpighi"],"Sa théorie suppose, comme les pores de Galien, une structure que personne n’a observée."],
+["Qu’est-ce que la falsifiabilité ? À quel problème répond-elle ?","C’est la propriété d’une théorie qui dit ce qui la rendrait fausse. Elle répond au problème de la démarcation entre science et non-science. La relativité générale est scientifique car elle prend un risque (éclipse de 1919) ; la psychanalyse, trop facile à confirmer, ne l’est pas selon Popper.",["réfutable","démarcation","Popper","exemple"],"Est scientifique ce qui peut être réfuté."],
+["Décrivez les étapes du changement scientifique selon Kuhn et définissez l’incommensurabilité.","Paradigme → science normale → anomalies → accumulation et crise → révolution → nouveau paradigme. L’incommensurabilité est l’impossibilité de comparer deux paradigmes avec une mesure commune : il y a progrès à l’intérieur d’un paradigme, non de l’un à l’autre.",["paradigme","science normale","anomalies / crise","révolution","pas de mesure commune"],"Deux paradigmes ne se comparent pas sur une échelle commune."],
+["En quel sens le sida est-il une construction sociale selon les critères de Hacking ?","Il faut que X paraisse acquis et inévitable (0) et qu’il soit en réalité contingent (1). Le sida remplit ces conditions : Grmek montre que son émergence dépend de transformations sociales (chemins de fer, urbanisation, seringues réutilisées, recul de la tuberculose). Le virus reste bien réel. Les conditions (2) et (3), mauvais et à transformer, sont facultatives.",["tenu pour acquis","contingent","transformations sociales","virus réel"],"Sans un ensemble de conditions sociales, il n’existerait pas sous la forme que nous connaissons."]
+];
+const DOS=[{titre:"Dossier progressif : trois siècles de saignée, ou comment une pratique change",intro:"Ce dossier suit une même pratique, la saignée, de la médecine des humeurs à l’évaluation chiffrée. Les personnages des étapes 1 à 5 sont fictifs ; les textes, les expériences et les chiffres sont historiques.",steps:[
+{ctx:"<b>Padoue, 1610.</b> Un médecin formé à la tradition de Galien est appelé auprès d’un homme de 35 ans, rouge, brûlant de fièvre. Il pose un garrot au bras et pratique une saignée.",q:"Dans le cadre de pensée de ce médecin, quelles propositions sont exactes ?",items:[
+["La saignée vise à rétablir un équilibre entre les humeurs.",V,"Le malade est jugé « en excès » de sang, humeur chaude et humide.","Médecine humorale : la santé est un équilibre des humeurs."],
+["Le sang retiré sera remplacé, car le foie en fabrique sans cesse.",V,"Dans un système de production continue, retirer du sang paraît peu risqué.","Le foie fabrique le sang à partir de la matière reçue de l’estomac."],
+["Le garrot lui montre que le sang revient au cœur.",F,"Il voit la veine gonfler, mais son cadre l’empêche d’en tirer cette conclusion.","Chacun l’avait sous les yeux, mais le système empêchait de le voir."],
+["Le principe général est de soigner par les contraires.",V,"Le froid par le chaud, le sec par l’humide.","Le froid par le chaud, le sec par l’humide."],
+["Son raisonnement repose sur une comparaison chiffrée de groupes de malades.",F,"Cette méthode n’apparaît qu’avec Louis, au XIXᵉ siècle.","C’est la preuve chiffrée sur des groupes de patients qui fera changer la pratique."]]},
+{ctx:"Le médecin remarque des renflements le long de la veine, sous le garrot. Son ancien maître, Acquapendente, les a décrits : ce sont des valvules.",q:"Comment Acquapendente interprète-t-il ces valvules ? Quel concept de Bachelard cela illustre-t-il ?",r:"Il y voit des <b>écluses</b>, qui ralentissent et répartissent le sang dans un réseau d’irrigation. Il ajoute que les artères n’en ont pas besoin puisqu’elles pulsent. Un fait gênant est ainsi absorbé par le système : c’est un <b>obstacle épistémologique</b>, c’est-à-dire une connaissance préalable qui empêche la connaissance d’avancer. En termes de Kuhn, c’est une anomalie traitée à l’intérieur du paradigme.<div class='cours'>Il invente une hypothèse qui sauve le système.</div>"},
+{ctx:"<b>1628.</b> Le médecin reçoit le livre de Harvey et refait l’expérience sur son propre bras.",img:"../img/86fc15ab53dbf82e97e6fc2eed0bb995.jpg",cap:"A : garrot. B, C, D : renflements. O et H : repères de la seconde expérience.",q:"Analyse la planche. Quelles propositions sont exactes ?",items:[
+["B, C et D correspondent à des valvules.",V,"Elles font saillie quand la veine est pleine.","Les valvules font saillie quand la veine gonfle derrière le garrot."],
+["Le sang s’accumule entre le garrot et l’épaule.",F,"Il s’accumule du côté de la main, car il vient de la périphérie.","La veine gonfle en amont, jusqu’aux valvules."],
+["Si l’on relâche le doigt en H, le segment O-H se remplit depuis le bas.",V,"Le sang arrive de la main vers le cœur : l’obstacle levé, il remonte.","Le sang veineux va vers le cœur."],
+["La valvule en O laisse passer le sang vers la main.",F,"Elle se ferme au reflux, et le segment reste vide.","Elle se ferme si le sang tente de refluer."],
+["L’expérience suffit à prouver l’existence des capillaires.",F,"Elle montre le sens du sang dans les veines, pas la jonction avec les artères.","Les capillaires ne seront vus qu’avec Malpighi."]]},
+{ctx:"Il lit ensuite l’argument quantitatif : 2 onces (environ 58 mL) par battement, 72 battements par minute.",q:"Calcule le volume éjecté en 30 minutes. Compare-le aux 5 L de sang d’un adulte et conclus. Pourquoi ce calcul rend-il la saignée plus inquiétante ?",r:"72 × 30 = 2 160 battements ; 2 160 × 0,058 ≈ <b>125 L</b> en 30 minutes (250 L par heure), soit environ <b>25 fois</b> le volume sanguin. Ce sang ne peut être ni fabriqué ni consommé à ce rythme : c’est le <b>même sang qui repasse</b>, en circuit fermé.<br>Pour la saignée : si la quantité de sang est <b>limitée</b> et recircule, le sang retiré est prélevé sur un petit volume total, et non sur une production continue. Retirer 500 mL, c’est enlever environ 10 % de la masse sanguine.<div class='cours'>Dans un circuit fermé, on enlève à chaque fois une part bien plus importante du sang total.</div><div class='hc'>Une perte aiguë de plus de 15 % environ (750 mL) entraîne une tachycardie : les barorécepteurs détectent la baisse de pression et stimulent le système sympathique pour maintenir le débit cardiaque. Au-delà de 30 % environ, la tension chute.</div>"},
+{ctx:"L’Université de Paris condamne Harvey. Un professeur objecte : « Si le sang circule, montrez-moi par où il passe des artères aux veines dans un doigt. »",q:"Comment analyser cette controverse ?",items:[
+["L’objection du professeur est recevable.",V,"Harvey n’a pas observé ce passage.","Les objections sont souvent justes."],
+["Harvey, comme Galien avec ses pores, suppose une structure non observée.",V,"Le parallèle est fait en cours, pour éviter de juger Galien avec nos yeux.","Sa théorie suppose, comme les pores de Galien, une structure que personne n’a observée."],
+["Pour Kuhn, la résistance de l’Université prouve qu’elle ne fait plus de science.",F,"Elle illustre au contraire la science normale, qui protège son paradigme.","C’est la science normale qui défend son cadre."],
+["Pour Popper, l’hypothèse d’une jonction entre artères et veines est réfutable en principe.",V,"On peut imaginer des observations qui la contredisent ; elle prend donc un risque.","Est scientifique ce qui peut être réfuté."],
+["Harvey renonce à la saignée pour rester cohérent.",F,"Il continue à la défendre : sa pratique reste galéniste.","En thérapeutique, Harvey reste galéniste."]]},
+{ctx:"<b>Paris, 1835.</b> P. Ch. A. Louis publie ses résultats chez des malades atteints de pneumonie : parmi 41 patients saignés tôt, 18 sont morts ; parmi 36 patients saignés plus tard, 9 sont morts.",q:"Quelles propositions sont exactes ?",items:[
+["La mortalité est d’environ 44 % chez les patients saignés tôt.",V,"18 / 41 = 0,439.","","Environ 44 % de décès chez les patients saignés tôt, contre 25 % chez les autres (James Lind Library)."],
+["Le risque relatif de décès associé à la saignée précoce est d’environ 1,8.",V,"0,439 / 0,25 ≈ 1,76.","","Risque relatif = risque chez les exposés / risque chez les non-exposés (ici, « moins précocement exposés »)."],
+["Louis a tiré au sort les patients.",F,"Il compare des groupes constitués par les circonstances.","En comparant les résultats à grande échelle, il montre qu’il vaut mieux ne pas saigner.","C’est un ancêtre de l’essai comparatif, mais sans tirage au sort."],
+["Un biais de confusion peut expliquer une partie de la différence.",V,"Les plus graves ont pu être saignés plus tôt, par exemple.","","Les groupes pouvaient différer (âge, gravité) : sans tirage au sort, on ne peut pas l’exclure."],
+["Ce travail compare des patients saignés à des patients jamais saignés.",F,"Il compare saignée précoce et saignée tardive.","","Les deux groupes ont été saignés, à des moments différents de la maladie."]]},
+{ctx:"<b>Washington, 1988.</b> Un siècle et demi plus tard, l’essai contre placebo est devenu la référence. Des militants d’Act Up manifestent devant la FDA.",q:"Que demandent-ils ? En quoi cela met-il en tension la méthode et l’urgence ? Quelle figure nouvelle du patient apparaît ?",r:"Ils demandent des <b>procédures accélérées</b> et l’<b>usage compassionnel</b> (accès à des molécules dont les tests ne sont pas terminés), et contestent le <b>placebo</b>. <b>Tension :</b> la preuve exige du temps et un groupe témoin, alors que les malades meurent en attendant. Céder entièrement ferait perdre la preuve ; l’ignorer serait intenable.<br><b>Figure nouvelle :</b> le <b>malade expert</b> (Epstein), qui ajoute au savoir profane des connaissances biomédicales. Cette mobilisation, puis l’affaire du sang contaminé, conduisent en France à la <b>démocratie sanitaire</b> (loi du 4 mars 2002).<div class='cours'>L’urgence contre la longueur de la preuve.</div>"},
+{ctx:"Tu disposes maintenant des trois moments : Harvey (1628), Louis (1835), Act Up (1988).",q:"Question rédigée : « Une connaissance vraie suffit-elle à changer la pratique médicale ? » Propose un plan court et argumenté.",r:"<b>Thèse : non.</b><br><b>1) Savoir n’est pas soigner.</b> L’anatomie alexandrine, juste, ne change aucun traitement. Harvey découvre la circulation et défend encore la saignée.<br><b>2) Une pratique change quand le cadre change.</b> Le galénisme fait obstacle (Bachelard) ; la science normale protège son paradigme (Kuhn). Il faut un nouveau regard, porté par une époque.<br><b>3) Il faut aussi une preuve adaptée et des acteurs.</b> Louis apporte la comparaison chiffrée ; les malades du sida imposent leurs questions et leur légitimité.<br><b>Conclusion :</b> la médecine avance par la rencontre d’un savoir, d’une méthode de preuve et d’un contexte social. C’est un processus, non un éclair de génie (Canguilhem).<div class='cours'>Une découverte n’est ni un instant, ni un homme. Savoir n’est pas soigner.</div>"}
+]}];
+
+</script>
+<script>
+const L='ABCDE',res={},nav=document.getElementById('nav'),ql=document.getElementById('qlist');
+function edn(d){return d===0?1:d===1?0.5:d===2?0.2:0}
+function fr(x){return (Math.round(x*100)/100).toString().replace('.',',')}
+let parts=[],cur=null;
+Q.forEach(o=>{if(o.part&&o.part!==cur){cur=o.part;parts.push(cur)}o._part=cur});
+let pi=0;cur=null;
+function cr(p){const k=(p||'').replace(/^img\//,'').replace(/\.(jpg|png)$/,'');const c=(typeof CREDITS!=='undefined')?CREDITS[k]:null;return c?`<span class="cr">${c}</span>`:''}
+function sx(p){return (typeof IMG!=='undefined'&&IMG[p])?IMG[p]:p}
+function figsH(o){let h='';
+ if(o.img)h+=`<figure><img src="${sx(o.img)}" alt="Illustration de la question" loading="lazy"><figcaption>${o.cap||''}${cr(o.img)}</figcaption></figure>`;
+ if(o.figs)h+=`<div class="figs">${o.figs.map(f=>`<figure><img src="${sx(f[0])}" alt="Illustration de la question" loading="lazy"><figcaption>${f[1]||''}${cr(f[0])}</figcaption></figure>`).join('')}</div>`;
+ if(o.svg)h+=`<figure>${o.svg}${o.cap?`<figcaption>${o.cap}</figcaption>`:''}</figure>`;return h}
+Q.forEach((o,k)=>{
+ if(o._part!==cur){cur=o._part;pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>${cur}`;ql.appendChild(h);
+  const a=document.createElement('a');a.href='#p'+pi;a.textContent=pi+'. '+cur.replace(/^[IVX]+\.\s*/,'').slice(0,26);nav.appendChild(a)}
+ const d=document.createElement('div');d.className='card';d.id='q'+k;
+ let h=(o.tag?`<span class="tag">${o.tag}</span>`:'')+`<div class="qtitle"><span class="num">Q${k+1}.</span> ${o.q}</div>`;
+ h+=figsH(o);
+ if(o.def)h+='<div class="defs">'+o.def.map(x=>'<b>'+x[0]+'</b> — '+x[1]).join('<br>')+'</div>';
+ if(o.html)h+=`<figure>${o.html}${o.cap?`<figcaption>${o.cap}</figcaption>`:''}</figure>`;
+ o.i.forEach((it,j)=>{h+=`<label class="item ${it[1]?'V':'F'}"><input type="checkbox"><span class="L">${L[j]}.</span>${it[0]}<div class="corr"><span class="pill">${it[1]?'VRAI':'FAUX'}</span><span class="you"></span> ${it[2]}${it[3]?`<div class="cours">${it[3]}</div>`:''}${it[4]?`<div class="hc">${it[4]}</div>`:''}</div></label>`});
+ h+=`<div class="btns"><button class="check">Corriger</button><button class="reset">Recommencer</button><span class="score"></span></div>`;
+ d.innerHTML=h;ql.appendChild(d);
+ d.querySelector('.check').onclick=()=>corr(d,o,k);
+ d.querySelector('.reset').onclick=()=>reset(d,k);
+});
+function corr(d,o,k){let ok=0;const n=o.i.length;
+ d.querySelectorAll('.item').forEach((el,j)=>{const c=el.querySelector('input').checked,g=c===!!o.i[j][1];
+  el.classList.toggle('err',!g);el.querySelector('.you').textContent=g?'✓ bien évalué':'✗ tu as '+(c?'coché':'laissé');if(g)ok++});
+ d.classList.add('done');const dis=n-ok,note=edn(dis),s=d.querySelector('.score');
+ s.innerHTML=ok+'/'+n+' items bien évalués · '+dis+' discordance'+(dis>1?'s':'')+' → note EDN : <b>'+fr(note)+'</b>'+(dis===0?' — sans faute ✓':'');
+ s.classList.toggle('p',dis===0);res[k]=note;tot()}
+function reset(d,k){d.classList.remove('done');d.querySelectorAll('.item').forEach(el=>{el.classList.remove('err');el.querySelector('input').checked=false});d.querySelector('.score').textContent='';delete res[k];tot()}
+function tot(){const n=Object.keys(res).length,t=document.getElementById('tt');
+ if(!n){t.textContent='Note : corrigez des questions pour voir votre note.';return}
+ const s=Object.values(res).reduce((a,b)=>a+b,0),pf=Object.values(res).filter(x=>x===1).length;
+ t.innerHTML=`Note EDN : <b>${fr(s)} / ${n}</b> (moyenne ${fr(s/n)}) · ${pf}/${n} sans faute · ${n}/${Q.length} corrigées`}
+document.getElementById('all').onclick=()=>Q.forEach((o,k)=>corr(document.getElementById('q'+k),o,k));
+document.getElementById('rall').onclick=()=>Q.forEach((o,k)=>reset(document.getElementById('q'+k),k));
+const ex=document.getElementById('extra');
+function keep(t,k){try{t.value=localStorage.getItem(k)||''}catch(e){}t.addEventListener('input',()=>{try{localStorage.setItem(k,t.value)}catch(e){}})}
+function blk(title,arr,lab,pre){if(!arr||!arr.length)return;pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>${title}`;ex.appendChild(h);const a=document.createElement('a');a.href='#p'+pi;a.textContent=title;nav.appendChild(a);
+arr.forEach((r,k)=>{const d=document.createElement('div');d.className='card';d.innerHTML=`<div class="qtitle"><span class="num">${lab} ${k+1}.</span> ${r[0]}</div><textarea id="hm-qroc-${k}" aria-label="Ta réponse" placeholder="Rédige ta réponse…"></textarea><div class="btns"><button class="check" aria-expanded="false">Voir la réponse</button></div><div class="ans oans"><b>${pre}</b> ${r[1]}${r[2]?`<div class="kw"><b>Mots-clés à placer :</b> ${r[2].map(x=>`<span>${x}</span>`).join('')}</div>`:''}${r[3]?`<div class="cours">${r[3]}</div>`:''}</div>`;
+ const b=d.querySelector('button');b.onclick=()=>{const o=d.classList.toggle('done');b.textContent=o?'Masquer la réponse':'Voir la réponse';b.setAttribute('aria-expanded',o)};
+ keep(d.querySelector('textarea'),'hm-qroc-'+k);ex.appendChild(d)})}
+blk('QROC',typeof R!=='undefined'?R:[],'QROC','Réponse attendue :');
+if(typeof DOS!=='undefined'&&DOS.length){pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>Dossier progressif`;ex.appendChild(h);const a=document.createElement('a');a.href='#p'+pi;a.textContent='Dossier progressif';nav.appendChild(a);
+const no=document.createElement('p');no.className='hint';no.textContent='Chaque étape se débloque après correction de la précédente. 8 questions, mêlant QROC et QCM.';ex.appendChild(no);
+DOS.forEach((D,k)=>{const c=document.createElement('div');c.className='dos';c.innerHTML=`<h3>${D.titre.match(/^Dossier/)?D.titre:'Dossier '+(k+1)+' — '+D.titre}</h3><div class="intro">${D.intro}</div>`;
+ D.steps.forEach((s,j)=>{const st=document.createElement('div');st.className='step'+(j?' locked':'');
+  let h=`<div class="sn">Étape ${j+1} / ${D.steps.length}${s.items?' · QCM':' · QROC'}</div>${s.ctx?`<div class="ctx">${s.ctx}</div>`:''}<div class="qtitle">${s.q}</div>${figsH(s)}`;
+  if(s.items){s.items.forEach((it,m)=>{h+=`<label class="item ${it[1]?'V':'F'}"><input type="checkbox"><span class="L">${L[m]}.</span>${it[0]}<div class="corr"><span class="pill">${it[1]?'VRAI':'FAUX'}</span><span class="you"></span> ${it[2]}${it[3]?`<div class="cours">${it[3]}</div>`:''}${it[4]?`<div class="hc">${it[4]}</div>`:''}</div></label>`});h+=`<div class="btns"><button class="check">Corriger et continuer</button><span class="score"></span></div>`}
+  else h+=`<textarea placeholder="Ta réponse…"></textarea><div class="btns"><button class="check">Afficher la réponse et continuer</button></div><div class="ans oans"><b>Réponse attendue :</b> ${s.r}</div>`;
+  st.innerHTML=h;const b=st.querySelector('.check');b.onclick=()=>{if(s.items){let ok=0;const n=s.items.length;
+    st.querySelectorAll('.item').forEach((el,m)=>{const ch=el.querySelector('input').checked,g=ch===!!s.items[m][1];el.classList.toggle('err',!g);el.querySelector('.you').textContent=g?'✓ bien évalué':'✗ tu as '+(ch?'coché':'laissé');if(g)ok++});
+    const dis=n-ok;st.querySelector('.score').innerHTML=ok+'/'+n+' items bien évalués · note EDN : <b>'+fr(edn(dis))+'</b>'}
+   st.classList.add('done');const nx=st.nextElementSibling;if(nx&&nx.classList.contains('step'))nx.classList.remove('locked')};
+  c.appendChild(st)});ex.appendChild(c)})}
+blk('Questions de réflexion',typeof RF!=='undefined'?RF:[],'Réflexion','Pistes :');
+</script>
+</body>
+</html>

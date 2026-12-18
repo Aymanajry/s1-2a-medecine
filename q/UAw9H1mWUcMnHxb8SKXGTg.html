@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style><script>(function(){try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){var m={};var S={getItem:function(k){return k in m?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null},get length(){return Object.keys(m).length}};try{Object.defineProperty(window,'localStorage',{value:S})}catch(_){}}
+var P=window.__PATHS={};function fx(el){if(el&&el.tagName==='IMG'){var s=el.getAttribute('src');if(s&&P[s])el.setAttribute('src',P[s]);}}
+var t;function rh(){clearTimeout(t);t=setTimeout(function(){try{parent.postMessage({qh:document.documentElement.scrollHeight},'*')}catch(e){}},60)}
+new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='attributes')fx(m.target);else m.addedNodes.forEach(function(n){if(n.nodeType===1){fx(n);n.querySelectorAll&&n.querySelectorAll('img').forEach(fx)}})});rh()}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','class','style','open']});
+addEventListener('load',rh);addEventListener('resize',rh);addEventListener('click',function(){rh();setTimeout(rh,400)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&/^https?:/.test(a.getAttribute('href'))){a.target='_blank';a.rel='noopener'}},true);
+})()</script><script>window.__PATHS&&Object.assign(window.__PATHS,{})</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droits des malades — 25 QCM et 10 QROC</title>
+<style>
+:root{color-scheme:dark;--bg:#14121f;--card:#1e1b30;--card2:#25223b;--ink:#e8e6f3;--mute:#a9a6c6;--line:#34305a;--indigo:#3d3a8c;--indigo2:#5a56b8;--lav:#2a2750;--lavtx:#d8d5f5;--green:#1d7a52;--greenbg:#16302a;--greentx:#7fd8a8;--rose:#c2416b;--rosebg:#3a1d28;--rosetx:#f29ab4;--gold:#d4a73a;--creambg:#2e2716;--creamtx:#f3dfae;--yellow:#ffd166}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"DejaVu Sans",Verdana,system-ui,sans-serif;line-height:1.55;font-size:15.5px}
+h1,h2,h3,.qtitle{font-family:"DejaVu Serif",Georgia,serif}
+header{padding:26px 16px 18px;max-width:860px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:1.55rem;font-weight:700;color:#c9c6f5}
+header .sub{color:var(--mute);font-size:.92rem}
+.box{border-radius:10px;padding:12px 14px;margin:12px 0;font-size:.93rem}
+.box.train{background:var(--indigo);color:#fff}
+.box.train b{color:var(--yellow)}
+.box.train a{color:var(--yellow);font-weight:700}
+.box.fil{background:var(--greenbg);border-left:5px solid var(--green);color:#d6efe2}
+.box.fil b{color:var(--greentx)}
+.box.bar{background:var(--creambg);border-left:5px solid var(--gold);color:var(--creamtx)}
+.box.bar b{color:var(--gold)}
+nav{position:sticky;top:0;z-index:9;background:rgba(20,18,31,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px 12px;overflow-x:auto}
+nav a{white-space:nowrap;text-decoration:none;color:var(--yellow);font-weight:600;font-size:.85rem;padding:5px 10px;border-radius:8px;background:var(--lav)}
+main{max-width:860px;margin:0 auto;padding:6px 14px 60px}
+h2.band{background:var(--indigo);color:#fff;padding:9px 14px;border-radius:8px;font-size:1.12rem;margin:30px 0 12px;font-weight:700}
+h2.band .n{display:inline-block;background:#fff;color:var(--indigo);border-radius:6px;padding:0 8px;margin-right:8px;font-family:"DejaVu Sans",sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 10px;margin:14px 0}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--lavtx);background:var(--lav);border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.qtitle{font-weight:700;margin:2px 0 10px;font-size:1.02rem;color:#f0eefc}
+.qtitle .num{color:var(--yellow)}
+figure{margin:8px 0 12px;background:#0f0e18;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+figure img,figure svg{max-width:100%;height:auto;border-radius:6px}
+figure img{background:#fff}
+figcaption{font-size:.82rem;color:var(--mute);margin-top:6px;text-align:left}
+figcaption b{color:var(--lavtx)}
+figcaption .cr{display:block;font-size:.74rem;opacity:.75;margin-top:4px}
+.item{display:block;border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;cursor:pointer;background:var(--card2);transition:background .15s}
+.item:hover{background:#2c2846}
+.item input{margin-right:8px;transform:scale(1.2);accent-color:#8f8ae0}
+.item .L{color:var(--yellow);font-weight:700;margin-right:4px}
+.corr{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed #4a4573;font-size:.9rem}
+.done .corr{display:block}
+.done .item.V{background:var(--greenbg);border-color:#2f6b52}
+.done .item.F{background:var(--rosebg);border-color:#6b2f42}
+.done .item.err{outline:2px solid var(--yellow);outline-offset:1px}
+.pill{display:inline-block;font-weight:800;font-size:.75rem;border-radius:5px;padding:1px 7px;margin-right:6px;letter-spacing:.03em}
+.V .pill{background:var(--green);color:#fff}.F .pill{background:var(--rose);color:#fff}
+.you{font-size:.75rem;color:var(--yellow);margin-left:4px}
+.cours{margin-top:7px;background:var(--lav);border-left:4px solid #8f8ae0;border-radius:6px;padding:6px 9px;color:var(--lavtx);font-size:.86rem}
+.cours::before{content:"📖 Cours — ";font-weight:700;color:#c9c6f5}
+.hc{margin-top:7px;background:var(--creambg);border-left:4px solid var(--gold);border-radius:6px;padding:6px 9px;color:var(--creamtx);font-size:.86rem}
+.hc::before{content:"Hors cours — ";font-weight:700;color:var(--gold)}
+.btns{display:flex;gap:8px;margin:10px 0 4px;flex-wrap:wrap;align-items:center}
+button{border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:.88rem;font-family:inherit}
+.check{background:var(--indigo2);color:#fff}.reset{background:#34305a;color:var(--ink)}
+.score{font-size:.86rem;color:var(--mute)}
+.score.p{color:var(--greentx)}
+.score b{color:var(--yellow)}
+#total{position:sticky;bottom:0;background:rgba(30,27,48,.97);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:16px;font-weight:700;color:#c9c6f5;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;color:#f0eefc}
+textarea{width:100%;min-height:64px;margin-top:9px;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;background:var(--card2);color:var(--ink)}
+.ans{margin-top:10px;padding:10px;background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;font-size:.92rem}
+.hint{font-size:.86rem;color:var(--mute)}
+table.t{border-collapse:collapse;margin:6px auto;font-size:.85rem}
+table.t th{background:var(--lav);color:var(--lavtx);padding:4px 9px;border:1px solid var(--line)}
+table.t td{padding:4px 9px;border:1px solid var(--line);text-align:center}
+.dos{background:var(--card);border:1px solid var(--line);border-left:5px solid #c39be0;border-radius:12px;padding:14px;margin:16px 0}
+.dos h3{margin:0 0 8px;color:#e0c8f5;font-size:1.05rem}
+.dos .intro{background:#251f3a;border-radius:8px;padding:10px 12px;font-size:.93rem;margin-bottom:6px}
+.step{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}
+.step.locked{display:none}
+.step .ctx{background:#1a1729;border-radius:8px;padding:8px 10px;font-size:.92rem;margin-bottom:8px}
+.step .sn{font-size:.75rem;font-weight:700;color:#c39be0}
+.figs{display:flex;gap:8px;flex-wrap:wrap}.figs figure{flex:1 1 240px}
+.oans{display:none}.done .oans{display:block}
+.defs{background:var(--lav);color:var(--lavtx);border-radius:8px;padding:8px 11px;margin:0 0 10px;font-size:.86rem;line-height:1.5}
+footer{max-width:860px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+<h1>Droits des malades — page d’entraînement</h1>
+<div class="sub">Sciences humaines et sociales · information, consentement, personne de confiance, directives anticipées, accès au dossier · <b>25 QCM</b> corrigés item par item et <b>10 QROC</b></div>
+<div class="box train"><b>S'entraîner.</b> Cochez les items que vous jugez <b>vrais</b>, puis « Corriger ». La correction s'affiche sous <b>chaque</b> item, vrai ou faux, avec le passage du cours qui la justifie. Un item mal évalué est entouré en jaune.</div>
+<div class="box bar"><b>Barème EDN.</b> Tout concordant = <b>1</b> · 1 discordance = <b>0,5</b> · 2 discordances = <b>0,2</b> · 3 discordances ou plus = <b>0</b>. La note de chaque question et la moyenne générale sont affichées automatiquement.</div>
+<div class="box fil"><b>Fil conducteur.</b> La loi du 4 mars 2002 déplace le centre de gravité de la décision : le patient n’est plus seulement protégé, il <b>décide</b>. Tous les dispositifs du cours — information loyale, consentement libre et éclairé, personne de confiance, directives anticipées, accès direct au dossier — ne sont que les outils de ce déplacement.</div>
+</header>
+<nav id="nav"></nav>
+<main>
+<div id="qlist"></div>
+<div id="total"><span id="tt">Note : corrigez des questions pour voir votre note.</span><button class="check" id="all">Tout corriger</button><button class="reset" id="rall">Tout effacer</button></div>
+<div id="extra"></div>
+</main>
+<footer><p>Droits des malades · page d’entraînement · SSH · DFGSM2</p></footer>
+<script>
+const IMG={
+dossier:`<div class="fig"><svg viewBox="0 0 640 150" role="img" aria-label="Frise des délais d'accès au dossier médical">
+<line x1="30" y1="70" x2="610" y2="70" stroke="#c2416b" stroke-width="3"/>
+<g font-family="Source Sans 3,sans-serif" font-size="14" fill="#e9e8f7">
+<circle cx="40" cy="70" r="9" fill="#c2416b"/><text x="40" y="45" text-anchor="middle" font-weight="700">J0</text><text x="40" y="100" text-anchor="middle">Réception</text><text x="40" y="117" text-anchor="middle">de la demande</text>
+<circle cx="200" cy="70" r="9" fill="#ffd166"/><text x="200" y="45" text-anchor="middle" font-weight="700">+ 48 h</text><text x="200" y="100" text-anchor="middle">Fin du délai</text><text x="200" y="117" text-anchor="middle">de réflexion (minimum)</text>
+<circle cx="400" cy="70" r="9" fill="#2fbf7f"/><text x="400" y="45" text-anchor="middle" font-weight="700">J8</text><text x="400" y="100" text-anchor="middle">Délai maximal</text><text x="400" y="117" text-anchor="middle">(informations &lt; 5 ans)</text>
+<circle cx="590" cy="70" r="9" fill="#5b57c9"/><text x="580" y="45" text-anchor="middle" font-weight="700">2 mois</text><text x="575" y="100" text-anchor="middle">Si informations</text><text x="575" y="117" text-anchor="middle">&gt; 5 ans</text>
+</g></svg><div class="cap">Schéma annoté – délais légaux de communication du dossier médical (accès direct depuis la loi du 4 mars 2002).</div></div>`,
+protege:`<div class="fig"><svg viewBox="0 0 640 110" role="img" aria-label="Gradation des mesures de protection juridique">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fcecf1"/><stop offset="1" stop-color="#c2416b"/></linearGradient></defs>
+<rect x="20" y="40" width="600" height="22" rx="11" fill="url(#g)"/>
+<g font-family="Source Sans 3,sans-serif" font-size="14" fill="#e9e8f7">
+<text x="20" y="28" font-weight="700">Protection sans représentation (assistance)</text>
+<text x="620" y="28" text-anchor="end" font-weight="700">Protection avec représentation</text>
+<text x="20" y="85">« le moins » : autonomie maximale</text><text x="620" y="85" text-anchor="end">« le plus » : protection maximale</text>
+<text x="320" y="104" text-anchor="middle" fill="#ffd166">+ aptitude à exprimer sa volonté, appréciée à chaque décision</text>
+</g></svg><div class="cap">Schéma annoté – gradation des mesures de protection juridique (anciennement sauvegarde de justice, curatelle, tutelle ; ordonnance du 11 mars 2020).</div></div>`
+};
+</script>
+<script>
+const V=1,F=0;
+const Q=[
+
+/* ============ I. DROITS DES MALADES : PRINCIPES ET TEXTES ============ */
+{part:"I. Droits des malades : principes et textes",q:"À propos de l'origine des droits des patients, quelle(s) proposition(s) est/sont exacte(s) ?",def:[["Définition","<b>Démocratie sanitaire</b> : ambition de la loi de 2002 de faire du patient un acteur titulaire de droits."]],i:[
+["Les droits des patients sont apparus pour la première fois avec la loi du 4 mars 2002.",F,"Ils sont « très anciens » : ils existaient déjà en creux dans le <b>code de déontologie médicale</b> (l'obligation d'informer du médecin = droit d'être informé du patient), puis dans des lois ponctuelles et la jurisprudence. 2002 les a <b>rassemblés</b>."],
+["La loi du 4 mars 2002 a pour ambition de rassembler dans un même texte l'ensemble des droits des patients.",V,"Loi Kouchner « relative aux droits des malades et à la qualité du système de santé » : réunir les droits jusque-là « pièces éparpillées d'un puzzle incomplet » et instaurer la démocratie sanitaire."],
+["Les droits issus de la loi du 4 mars 2002 sont codifiés dans le code de la santé publique.",V,"« Ces droits des patients sont désormais tous codifiés dans le code de la santé publique. »"],
+["Une fois votée, la loi de 2002 n'a nécessité aucune interprétation par le juge.",F,"Comme tout texte législatif, elle « nécessite d'être interprétée pour être appliquée » : la jurisprudence en a précisé les droits."],
+["La loi du 22 avril 2005 est connue sous le nom de loi Claeys-Leonetti.",F,"Piège. La loi du 22 avril 2005 = <b>loi Leonetti</b>. La loi Claeys-Leonetti est celle du <b>2 février 2016</b>."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant le droit au respect de la dignité, quelle(s) proposition(s) est/sont exacte(s) ?",def:[["Définition","<b>Dignité</b> : valeur intrinsèque de toute personne humaine, socle de tous les droits du patient."]],i:[
+["Le droit positif en retient une conception objective : « caractère intrinsèque de toute personne ».",V,"(CCNE, avis du 27 janvier 2000, repris sur la diapo)."],
+["La dignité fait l'objet d'une définition juridique précise et unique dans le code civil.",F,"La dignité est « imperméable à toute définition » ; on dit seulement qu'elle garantit l'appartenance de l'homme à l'humanité. L'art. 16 C. civ. interdit l'atteinte à la dignité sans la définir."],
+["La Cour de cassation s'est référée à la sauvegarde de la dignité pour affirmer le droit à l'information des patients.",V,"Exemple donné pour montrer que la dignité est le « soubassement » de tous les autres droits."],
+["Le Conseil constitutionnel (1994) affirme que tout être humain possède des droits inaliénables et sacrés.",V,"« sans distinction de race, de religion ni de croyance » → protection constitutionnelle."],
+["La professeure attend que vous sachiez citer précisément la décision du Conseil constitutionnel de 1994.",F,"« vous n'êtes pas des juristes, on n'attend pas de vous que vous citiez les décisions » ; elle donne les fondements pour comprendre."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant la prise en charge de la douleur et de la souffrance :",def:[["Définition","<b>Souffrance</b> (sens juridique depuis 2016) : notion englobant la douleur physique et la souffrance psychique."]],i:[
+["La loi du 4 mars 2002 visait déjà expressément la « souffrance » psychique.",F,"La loi de 2002 a consacré la prise en charge de la <b>douleur</b> (art. 3 : « Toute personne a le droit de recevoir des soins visant à soulager sa douleur ») ; la « souffrance » n'apparaît qu'en 2016."],
+["Le terme « souffrance » a été substitué au terme « douleur » par la loi du 22 avril 2005.",F,"Piège de date. C'est la loi du <b>2 février 2016</b> qui a substitué « souffrance » à « douleur »."],
+["La notion de souffrance permet d'intégrer la souffrance psychique.",V,"La douleur était assimilée à la douleur physique ; la souffrance renvoie aussi à la souffrance psychique → vision globale."],
+["Selon l'art. L. 1110-5-3 CSP, la souffrance doit être en toutes circonstances prévenue, prise en compte, évaluée et traitée.",V,"Les 4 verbes, disposition « très, très importante dans vos pratiques »."],
+["Ce droit est moins exigeant au domicile qu'en établissement, compte tenu des moyens disponibles.",F,"« Le droit n'est pas variable en fonction des lieux de prise en charge » : il est affirmé pour tous, sur l'ensemble du territoire, établissement ou domicile."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant l'obstination déraisonnable, quelle(s) proposition(s) est/sont exacte(s) ?",def:[["Définition","<b>Obstination déraisonnable</b> : poursuite d'actes inutiles, disproportionnés ou n'ayant d'autre effet que le seul maintien artificiel de la vie."]],i:[
+["Elle a été interdite pour la première fois par la loi Leonetti de 2005.",F,"Elle « a toujours été interdite », déjà par le <b>code de déontologie médicale</b> (« acharnement thérapeutique »). La loi de 2005 l'a reprise."],
+["Elle concerne des actes qui apparaissent inutiles, disproportionnés ou sans autre effet que le seul maintien artificiel de la vie.",V,"Les 3 critères (déontologie, décret du 6 février 2006 ; art. L. 1110-5-1 CSP)."],
+["Ces actes peuvent être suspendus ou ne pas être entrepris.",V,"Art. L. 1110-5-1 CSP."],
+["Le droit fixe pour chaque pathologie le moment précis à partir duquel il y a obstination déraisonnable.",F,"« ça s'apprécie au cas par cas », a priori en collégialité ; des livrets d'aide existent mais pas de réponse automatique."],
+["Ce sont souvent les infirmiers et aides-soignants qui font remonter qu'une situation devient déraisonnable.",V,"Ils sont « en contact beaucoup plus longtemps avec les patients »."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant la décision de limitation ou d'arrêt des traitements (LAT) :",def:[["Définition","<b>Procédure collégiale</b> : concertation de l'équipe de soins avant une décision grave, sur des éléments médicaux et non médicaux."]],i:[
+["Lorsqu'elle fait suite au refus du patient, ce n'est plus une décision médicale.",F,"Piège. « Que ce soit à la demande du patient ou à l'initiative du médecin, ça reste une décision médicale. »"],
+["Elle est prise à la suite d'une procédure collégiale.",V,""],
+["La procédure collégiale ne prend en compte que des éléments médicaux.",F,"Éléments médicaux <b>ET</b> non médicaux (volonté, personne de confiance, proches, consensus, bienfaisance)."],
+["La période d'observation suffisamment longue fait partie des éléments médicaux.",V,"Avec l'état actuel, l'évolution, la souffrance et le pronostic."],
+["Le juge parle d'un « souci de la plus grande bienfaisance ».",V,"C'est le terme repris par le juge parmi les éléments non médicaux."]]},
+{part:"I. Droits des malades : principes et textes",q:"Un homme de 45 ans, inconscient après un AVC grave, sans directives anticipées. Pour rechercher sa volonté avant une LAT, le médecin :",i:[
+["Peut se dispenser de rechercher sa volonté puisqu'il n'a pas rédigé de directives anticipées.",F,"Les DA sont rares ; à défaut on interroge la personne de confiance, la famille et les proches."],
+["Recueille l'avis de la personne de confiance si elle a été désignée.",V,"(élément non médical de la procédure collégiale)."],
+["Recueille l'avis des membres de la famille ou des proches.",V,""],
+["Doit accorder une importance particulière à la volonté antérieurement exprimée, quels qu'en soient la forme et le sens.",V,"CE, Ass., 24 juin 2014, affaire Lambert."],
+["Doit obligatoirement saisir le juge avant toute décision.",F,"Le juge n'intervient qu'en cas de conflit (affaire Lambert = conflit familial majeur)."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant la sédation profonde et continue maintenue jusqu'au décès :",def:[["Définition","<b>Sédation profonde et continue</b> : altération totale et continue de la conscience jusqu'au décès, associée à l'antalgie et à l'arrêt des traitements de maintien en vie."]],i:[
+["Avant 2016, elle constituait déjà un droit du patient.",F,"Avant 2016, simple <b>faculté</b> du médecin, et la sédation n'était pas forcément profonde (phases de réveil)."],
+["Depuis la loi du 2 février 2016, c'est un droit ouvert au patient atteint d'une affection grave et incurable.",V,"Art. L. 1110-5-2 CSP."],
+["Elle prévoit des phases de réveil programmées pour permettre au patient de communiquer avec ses proches.",F,"C'était possible avec la sédation d'avant 2016 ; la sédation « profonde et continue » <b>exclut le réveil</b> et implique une altération <b>totale</b> de la conscience jusqu'au décès."],
+["Elle peut être mise en œuvre sans procédure collégiale si le patient la demande.",F,"« pas de décision de sédation profonde et continue […] s'il n'y a pas eu procédure collégiale »."],
+["Selon les recommandations HAS, le « court terme » correspondait à quelques semaines.",F,"<b>quelques heures à quelques jours</b>, ce qui limitait considérablement ce droit."]]},
+{part:"I. Droits des malades : principes et textes",q:"Une patiente atteinte d'un cancer métastatique, avec pronostic vital engagé à court terme, présente une dyspnée asphyxique réfractaire à tous les traitements. Elle demande à « dormir jusqu'à la fin ». Quelle(s) proposition(s) est/sont exacte(s) ?",i:[
+["Elle relève de la 1<sup>re</sup> hypothèse de sédation profonde et continue.",V,"Pronostic vital engagé à court terme ET souffrance réfractaire au traitement."],
+["Sa demande ne peut être satisfaite car elle n'a pas décidé d'arrêter un traitement.",F,"L'arrêt de traitement est la condition de la <b>2<sup>de</sup></b> hypothèse, pas de la 1<sup>re</sup>."],
+["Une procédure collégiale doit précéder la décision.",V,""],
+["L'intention de la sédation est de provoquer le décès.",F,"L'intention est de <b>soulager</b> la souffrance ; c'est ce qui la distingue de l'aide à mourir."],
+["La sédation remplace le traitement antalgique, qui doit être arrêté.",F,"(hors cours, référentiel) : l'antalgie est <b>maintenue</b>, la sédation ne traite pas la douleur."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant les soins palliatifs :",i:[
+["La formule « tout ce qu'il reste à faire quand il n'y a plus rien à faire » est de Cicely Saunders.",V,"Fondatrice du St Christopher's Hospice de Londres."],
+["Selon l'art. L. 1110-10 CSP, ce sont des soins actifs et continus pratiqués par une équipe interdisciplinaire.",V,"En institution ou à domicile."],
+["Ils ne peuvent être pratiqués qu'en établissement de santé.",F,"« en institution <b>ou à domicile</b> »."],
+["Ils visent aussi à soutenir l'entourage du malade.",V,"Soulager la douleur, apaiser la souffrance psychique, sauvegarder la dignité, soutenir l'entourage."],
+["Seuls les médecins ayant choisi la spécialité de soins palliatifs y seront confrontés.",F,"« ce n'est pas parce que vous ne choisissez pas la spécialité […] que vous n'aurez pas à envisager une démarche palliative » — c'est « l'affaire de tous »."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant la loi du 26 mai 2026 :",i:[
+["Elle vise à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs.",V,"(loi n° 2026-404)."],
+["Les soins palliatifs y sont réservés aux personnes approchant de la fin de leur vie.",F,"Personnes de <b>tout âge</b> atteintes de maladies graves, « <b>en particulier</b> » (et non exclusivement) celles approchant de la fin de vie."],
+["Ils deviennent un accompagnement précoce, actif et continu tout au long du parcours de soins.",V,"« et pas seulement comme une prise en charge des derniers jours »."],
+["La prise en charge globale exclut les besoins sociaux, qui relèvent des seuls services sociaux.",F,"Prise en charge globale = douleur et symptômes, souffrance psychique, besoins <b>sociaux</b> et <b>spirituels</b> (au sens large)."],
+["Toutes ses mesures sont pleinement effectives depuis sa promulgation.",F,"Point de vigilance, plusieurs mesures attendent des <b>textes d'application</b>, des financements et un déploiement territorial."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant le plan personnalisé d'accompagnement (PPA) :",i:[
+["Il a été introduit notamment parce que les directives anticipées sont rarement remplies.",V,""],
+["Il remplace et supprime les directives anticipées.",F,"« les directives anticipées ça existe encore bien évidemment, mais à côté on a introduit » le PPA."],
+["Il est proposé à la suite de l'annonce d'une affection grave.",V,"(1er des 3 moments clés)."],
+["Il est proposé uniquement lorsque le patient entre en phase terminale.",F,"Les 3 moments sont l'annonce d'une affection grave, l'aggravation d'une pathologie chronique et le début d'une perte d'autonomie — c'est une démarche <b>anticipée</b>."],
+["Il associe, avec l'accord du patient, les personnes de son choix.",V,""]]},
+{part:"I. Droits des malades : principes et textes",q:"M. D., 76 ans, atteint d'une SLA évoluée, de nationalité française, demande l'aide à mourir. Quelle(s) condition(s) de l'art. L. 1111-12-2 CSP est/sont exigée(s) ?",def:[["Définition","<b>Droit à l'aide à mourir</b> : droit d'être autorisé à recourir à une substance létale pour se l'administrer ou, si on ne le peut physiquement, se la faire administrer par un médecin ou un infirmier."]],i:[
+["Être âgé d'au moins 18 ans.",V,"(1°)."],
+["Être atteint d'une affection grave et incurable engageant le pronostic vital, en phase avancée ou terminale.",V,"(3°)."],
+["Avoir rédigé des directives anticipées demandant l'aide à mourir.",F,"Condition inexistante. Au contraire, la personne doit être <b>apte à manifester sa volonté de façon libre et éclairée jusqu'au dernier moment</b> (5°)."],
+["Présenter une souffrance réfractaire aux traitements ou insupportable selon la personne.",V,"(4°)."],
+["Être atteint d'une affection dont le pronostic vital est engagé à quelques heures ou quelques jours.",F,"Piège : c'est l'interprétation du « court terme » de la <b>sédation</b> (HAS). L'aide à mourir exige une phase <b>avancée ou terminale</b>."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant la procédure de l'aide à mourir :",i:[
+["La demande est adressée à un médecin en activité, hospitalier ou libéral.",V,""],
+["La demande peut être faite par courrier, sans rencontre avec le médecin.",F,"Elle est faite <b>en présence</b> du professionnel, sur son lieu d'exercice ou au domicile."],
+["Elle peut être formulée par tout mode d'expression adapté aux capacités de la personne.",V,"Amendement pour tenir compte des situations de handicap."],
+["Le médecin doit informer de la possibilité d'accéder à un accompagnement palliatif et à un suivi psychologique.",V,"« en s'assurant que cet accès soit effectif »."],
+["Une fois la demande validée, la personne ne peut plus y renoncer.",F,"Elle peut y renoncer <b>à tout moment</b>."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant la clause de conscience et la clause d'établissement :",def:[["Définition","<b>Clause de conscience</b> : droit personnel d'un professionnel de refuser de pratiquer un acte, avec obligation de réorientation sans délai."]],i:[
+["La clause de conscience existe aussi pour l'IVG et la stérilisation à visée contraceptive.",V,""],
+["Le professionnel qui l'invoque doit informer sans délai et communiquer le nom de professionnels disposés à participer.",V,"Obligation de réorienter."],
+["Le Conseil constitutionnel a étendu la clause de conscience au pharmacien.",V,"(décision n° 2026-910 DC du 14 août 2026)."],
+["La clause d'établissement permet à tout hôpital public de refuser l'aide à mourir.",F,"Elle concerne les <b>établissements privés</b>, si l'acte est manifestement contraire à leurs missions statutaires ou projet, et sous réserve d'autres établissements répondant aux besoins locaux."],
+["Selon la professeure, la clause d'établissement est juridiquement incontestable.",F,"Elle la critique (la conscience est personnelle ; la chambre est juridiquement le domicile du patient) et pense qu'elle « ne tiendra pas sur le long terme »."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant les caractéristiques de l'information médicale :",i:[
+["Elle doit être loyale, claire et appropriée.",V,""],
+["Elle doit être continue, c'est-à-dire s'étendre aux risques apparaissant postérieurement.",V,""],
+["Elle porte sur les risques fréquents ou graves normalement prévisibles, y compris les effets secondaires bénins.",V,"Et les juges l'ont étendue aux risques de complications de faible gravité. Piège fréquent : ce n'est <b>pas</b> « uniquement les risques graves »."],
+["Elle porte aussi sur les conséquences d'un refus.",V,"Ainsi que sur l'utilité et l'urgence des actes."],
+["Elle vise à instaurer un climat de confiance favorisant l'adhésion au traitement.",V,"« ce n'est pas pour se débarrasser de son obligation qu'on va informer […] c'est pour obtenir la confiance de son patient, qui se traduit par l'adhésion au traitement » ; « le tout, c'est de ne pas faire peur »."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant les modalités de l'information :",i:[
+["La remise d'un document écrit détaillé suffit à satisfaire l'obligation d'information.",F,"Piège classique : « la remise d'un écrit sans explication orale ne permet pas de satisfaire l'obligation d'informer »."],
+["Elle est délivrée lors d'un entretien individuel.",V,"L'oralité compte."],
+["La preuve de l'information incombe au patient.",F,"C'est au <b>professionnel</b> de prouver qu'il a informé."],
+["La preuve peut être apportée par tout moyen, notamment un dossier médical tenu à jour.",V,"« tracer »."],
+["Un médecin libéral doit informer des dépassements d'honoraires avant l'acte.",V,"Coût des actes et conditions de remboursement avant exécution."]]},
+{part:"I. Droits des malades : principes et textes",q:"Une patiente demande à son médecin généraliste la communication de son dossier médical (informations de 2023). Quelle(s) proposition(s) est/sont exacte(s) ?",img:"dossier",i:[
+["Elle doit obligatoirement passer par un médecin intermédiaire.",F,"Depuis 2002, l'intermédiaire est <b>facultatif</b> ; accès direct."],
+["Elle peut demander l'accès par l'intermédiaire d'un médecin qu'elle désigne.",V,"Accès direct <b>ou</b> par un médecin qu'elle désigne ; le destinataire vérifie alors la qualité de médecin de l'intermédiaire. (NB : elle n'a pas à motiver sa demande.)"],
+["Le médecin vérifie son identité.",V,"Jamais d'information à une personne dont on ne connaît pas l'identité."],
+["Le médecin dispose de 8 jours pour communiquer le dossier, après un délai de réflexion de 48 h.",V,"(informations de moins de 5 ans)."],
+["Le délai serait de 2 mois si les informations dataient de plus de 5 ans.",V,""]]},
+{part:"I. Droits des malades : principes et textes",q:"Les ayants droit d'un patient décédé peuvent accéder au dossier médical pour :",i:[
+["Connaître les causes du décès.",V,"(motif 1)."],
+["Défendre la mémoire du défunt.",V,"(motif 2)."],
+["Faire valoir leurs droits.",V,"(motif 3 : contentieux, assurance…)."],
+["Satisfaire leur curiosité sur ses antécédents sans motif particulier.",F,"Accès limité aux 3 hypothèses, à invoquer."],
+["Sans aucune condition, puisque le secret médical s'éteint au décès.",F,"Le secret survit au décès ; accès encadré par les 3 motifs."]]},
+{part:"I. Droits des malades : principes et textes",q:"Concernant le consentement aux soins :",def:[["Définition","<b>Consentement libre et éclairé</b> : sans contrainte et précédé d'une information complète ; révocable à tout moment."]],i:[
+["Aucun acte médical ni traitement ne peut être pratiqué sans le consentement libre et éclairé de la personne.",V,"(art. L. 1111-4 CSP)."],
+["Une fois donné, le consentement ne peut plus être retiré.",F,"Il peut être retiré à tout moment."],
+["Si le refus met la vie en danger, le patient doit réitérer sa décision dans un délai raisonnable.",V,""],
+["Depuis 2016, le médecin doit tout mettre en œuvre pour convaincre le patient d'accepter les soins.",F,"Piège : c'était la loi de <b>2005</b> ; la mention « convaincre » a <b>disparu</b> en 2016."],
+["En cas de refus, le médecin prodigue des soins palliatifs.",V,"Soulager la douleur, apaiser la souffrance psychique, sauvegarder la dignité."]]},
+
+/* ============ II. MISE EN SITUATION ============ */
+{part:"II. Mise en situation",q:"Concernant l'évolution historique de la relation de soins :",i:[
+["Avant 1936, le patient devait obéir au médecin « comme un serf à son seigneur ».",V,"Paternalisme médical, consentement ni libre ni éclairé."],
+["L'arrêt Mercier de 1936 a qualifié la relation de soins (secteur privé) de contractuelle.",V,"Le consentement devient un accord de volonté."],
+["La loi du 4 mars 2002 a renforcé la qualification contractuelle de la relation de soins.",F,"Elle a mis en place un régime <b>légal uniforme</b>, indifférent à toute qualification contractuelle."],
+["Aujourd'hui domine le modèle de la décision médicale partagée.",V,"(art. L. 1111-4 al. 1 CSP)."],
+["Dans la décision partagée, le patient décide seul sans conseil du médecin.",F,"Il décide « mais il ne le fait pas seul » : informé, conseillé, guidé."]]},
+{part:"II. Mise en situation",q:"Concernant le don d'organes après le décès :",def:[["Définition","<b>Consentement présumé</b> : toute personne est considérée comme donneur potentiel après son décès, sauf opposition exprimée de son vivant."]],i:[
+["Il repose sur le consentement présumé, la gratuité et l'anonymat.",V,"Les 3 principes des lois de bioéthique."],
+["Le prélèvement exige le consentement écrit de la famille.",F,"On ne recueille pas le consentement des proches mais l'éventuelle <b>opposition du défunt</b>."],
+["L'opposition peut s'exprimer par inscription au registre national des refus.",V,""],
+["L'opposition ne peut être qu'écrite.",F,"« par tout moyen » : écrit, oral auprès des proches, dossier, DMP, personne de confiance…"],
+["Le refus peut ne porter que sur certains organes.",V,"Refus partiel possible."]]},
+{part:"II. Mise en situation",q:"Mme L., 58 ans, fait l'objet d'une mesure de protection juridique avec représentation relative à la personne. Elle est actuellement confuse et inapte à exprimer sa volonté. Une coloscopie est indiquée. Quelle(s) proposition(s) est/sont exacte(s) ?",img:"protege",def:[["Définition","<b>Majeur protégé</b> : majeur bénéficiant d'une mesure de protection avec assistance (« le moins ») ou représentation (« le plus »)."]],i:[
+["Elle doit néanmoins recevoir une information adaptée à ses facultés.",V,"Les majeurs protégés sont toujours informés (renforcement de l'autonomie)."],
+["C'est la personne chargée de sa protection qui autorise ou non l'acte.",V,"3<sup>e</sup> situation (représentation + inaptitude)."],
+["L'avis de Mme L. n'a pas à être pris en compte.",F,"Le protecteur décide « en tenant compte de l'avis de la personne protégée » (elle donne un avis mais ne consent pas au sens juridique)."],
+["Si elle redevenait apte, son consentement devrait être recherché, au besoin avec l'assistance de son protecteur.",V,"2<sup>e</sup> situation ; l'aptitude s'apprécie au cas par cas."],
+["En cas de conflit entre elle et son protecteur, le médecin tranche.",F,"C'est le <b>juge</b> qui autorise ou non l'acte."]]},
+{part:"II. Mise en situation",q:"Concernant le consentement aux soins du mineur :",i:[
+["Le principe est un consentement « substitué » donné par les titulaires de l'autorité parentale.",V,""],
+["Le consentement du mineur n'a pas à être recherché puisque les parents consentent.",F,"Le praticien a l'obligation de <b>rechercher systématiquement</b> son consentement s'il est apte à exprimer sa volonté et à participer à la décision."],
+["Le mineur est informé selon son degré de maturité.",V,""],
+["Un mineur voulant garder le secret peut recevoir les soins nécessaires sans le consentement de ses parents.",V,"Médecin ou sage-femme, soins nécessaires à la sauvegarde de sa santé."],
+["Dans ce cas, il peut venir seul, sans aucun accompagnant.",F,"Il doit être accompagné d'une <b>personne majeure de son choix</b>."]]},
+{part:"II. Mise en situation",q:"Concernant les directives anticipées :",def:[["Définition","<b>Directives anticipées</b> : volontés écrites d'une personne majeure sur la poursuite, la limitation, l'arrêt ou le refus de traitements, pour le cas où elle ne pourrait plus s'exprimer."]],i:[
+["Toute personne majeure peut en rédiger.",V,"(majeur protégé : autorisation du juge ou du conseil de famille)."],
+["Elles sont valables 3 ans.",F,"Piège : la limite de 3 ans a été <b>supprimée</b> par la loi de 2016 ; valables sans limitation de durée."],
+["Depuis 2016, elles s'imposent au médecin, sauf exceptions.",V,""],
+["Le médecin peut s'en écarter en urgence vitale pendant le temps nécessaire à l'évaluation de la situation.",V,"(exception 1)."],
+["Le médecin peut s'en écarter s'il n'est pas d'accord avec les valeurs du patient.",F,"Seule 2<sup>e</sup> exception = DA <b>manifestement inappropriées ou non conformes à la situation médicale</b>, pas un désaccord de valeurs."]]},
+{part:"II. Mise en situation",q:"Mme R., 82 ans, a désigné par écrit sa fille comme personne de confiance. Elle est hospitalisée, inconsciente. Quelle(s) proposition(s) est/sont exacte(s) ?",def:[["Définition","<b>Personne de confiance</b> : personne désignée par écrit, consultée (avis) quand le patient ne peut s'exprimer, et pouvant l'accompagner dans ses démarches."]],i:[
+["La fille doit être consultée avant tout geste médical.",V,"Lorsque la personne est hors d'état de manifester sa volonté."],
+["Le secret médical lui est opposable : elle ne peut recevoir aucune information médicale.",F,"Le secret médical <b>ne lui est pas opposable</b> dans ce cadre, et elle reçoit les informations nécessaires au soutien du patient, sauf opposition de celui-ci."],
+["Elle peut consentir à l'intervention à la place de sa mère.",F,"Piège majeur : « jamais une personne de confiance ne peut consentir à la place du patient » ; c'est un <b>avis</b>."],
+["Elle peut obtenir à la place de sa mère la communication de son dossier médical.",F,"Limite importante sur la diapo."],
+["La personne de confiance aurait pu être le médecin traitant.",V,"Un parent, un proche ou le médecin traitant."]]},
+];
+
+</script>
+<script>
+const R=[
+["Citez les 4 verbes de l'article L. 1110-5-3 CSP décrivant la manière dont la souffrance doit être prise en charge « en toutes circonstances ».",
+ "<b>Prévenue, prise en compte, évaluée et traitée.</b> (Le droit vise depuis 2016 la « souffrance », qui inclut la souffrance psychique.)"],
+["Quels sont les 3 critères permettant de caractériser une obstination déraisonnable ?",
+ "Actes qui apparaissent <b>inutiles</b>, <b>disproportionnés</b> ou n'ayant d'autre effet que le <b>seul maintien artificiel de la vie</b> (déontologie ; art. L. 1110-5-1 CSP). Ils peuvent alors être suspendus ou ne pas être entrepris."],
+["Énoncez les deux hypothèses dans lesquelles un patient peut bénéficier d'une sédation profonde et continue jusqu'au décès.",
+ "1. Pronostic vital engagé <b>à court terme</b> ET <b>souffrance réfractaire</b> aux traitements.<br>2. Patient qui <b>décide d'arrêter un traitement</b>, ce qui engage son pronostic vital à court terme ET l'expose à une <b>souffrance insupportable</b>.<br>Toujours après procédure collégiale (loi du 2 février 2016)."],
+["Citez les trois situations qui limitent l'obligation d'information du médecin.",
+ "1. L'<b>urgence</b> ; 2. L'<b>impossibilité matérielle</b> (ex. coma) ; 3. L'<b>impossibilité psychologique</b> (état du malade, refus d'être informé) — à tracer dans le dossier, avec information progressive ensuite."],
+["Pour quels motifs les ayants droit d'un patient décédé peuvent-ils accéder à son dossier médical ?",
+ "1. <b>Connaître les causes du décès</b> ; 2. <b>Défendre la mémoire du défunt</b> ; 3. <b>Faire valoir leurs droits</b>. Ils doivent invoquer l'un de ces motifs."],
+["Dans quels cas le médecin peut-il ne pas appliquer les directives anticipées d'un patient ?",
+ "1. En cas d'<b>urgence vitale</b>, pendant le <b>temps nécessaire à une évaluation complète</b> de la situation ;<br>2. Lorsqu'elles apparaissent <b>manifestement inappropriées ou non conformes à la situation médicale</b>."],
+["Citez les 5 conditions cumulatives d'accès à l'aide à mourir (art. L. 1111-12-2 CSP).",
+ "1. Âge ≥ <b>18 ans</b> ; 2. <b>Nationalité française</b> ou <b>résidence stable et régulière</b> en France ; 3. <b>Affection grave et incurable</b>, engageant le pronostic vital, en <b>phase avancée ou terminale</b> ; 4. <b>Souffrance</b> liée à l'affection, <b>réfractaire</b> aux traitements ou <b>insupportable</b> selon la personne ; 5. <b>Aptitude à manifester une volonté libre et éclairée</b>."],
+["Qu'est-ce qu'une maison d'accompagnement (loi du 26 mai 2026) ?",
+ "Une nouvelle catégorie d'<b>établissement médico-social</b>, intermédiaire entre le <b>domicile</b> (inadapté) et l'<b>unité de soins palliatifs</b> (non nécessaire), qui accueille et accompagne la personne (et ses proches) ; actuellement en expérimentation."],
+["À quels trois moments du parcours le plan personnalisé d'accompagnement doit-il être proposé ?",
+ "1. À la suite de l'<b>annonce d'une affection grave</b> ; 2. Lors de l'<b>aggravation d'une pathologie chronique</b> ; 3. Au <b>début d'une perte d'autonomie</b>."],
+["Décrivez qui consent aux soins selon les 4 situations d'un majeur protégé.",
+ "1. Protection <b>sans représentation</b> relative à la personne : il <b>consent seul</b>.<br>2. <b>Avec représentation + apte</b> : son consentement est obtenu, <b>au besoin avec l'assistance</b> du protecteur.<br>3. <b>Avec représentation + inapte</b> : le <b>protecteur autorise</b> en tenant compte de son avis.<br>4. <b>Conflit</b> : le <b>juge</b> autorise ou non l'acte."],
+];
+
+</script>
+<script>
+const L='ABCDE',res={},nav=document.getElementById('nav'),ql=document.getElementById('qlist');
+function edn(d){return d===0?1:d===1?0.5:d===2?0.2:0}
+function fr(x){return (Math.round(x*100)/100).toString().replace('.',',')}
+let parts=[],cur=null;
+Q.forEach(o=>{if(o.part&&o.part!==cur){cur=o.part;parts.push(cur)}o._part=cur});
+let pi=0;cur=null;
+function cr(p){const k=(p||'').replace(/^img\//,'').replace(/\.(jpg|png)$/,'');const c=(typeof CREDITS!=='undefined')?CREDITS[k]:null;return c?`<span class="cr">${c}</span>`:''}
+function sx(p){var v=(typeof IMG!=='undefined'&&IMG[p])?IMG[p]:p;if(v&&typeof v==='object')v=v.q||v.a||'';var P=window.__PATHS||{};return P[v]||v}
+function figOne(p,cap){var v=(typeof IMG!=='undefined'&&IMG[p]);if(typeof v==='string'&&v.trim()[0]==='<')return v;
+ if(typeof p==='string'&&p.indexOf(',')>0){var t=p.split(','),segs=[],s=null;t.forEach(function(x){if(/\.(jpe?g|png|webp|gif|svg)$/i.test(x.trim())){s={f:x.trim(),r:[]};segs.push(s)}else if(s)s.r.push(x)});
+  return '<div class="figs">'+segs.map(function(g){var r=g.r,a=[];while(r.length>=3&&!isNaN(parseFloat(r[r.length-1]))&&!isNaN(parseFloat(r[r.length-2]))){a.unshift([r[r.length-3],r[r.length-2],r[r.length-1]]);r=r.slice(0,-3)}
+   return '<figure><div style="position:relative;display:inline-block;max-width:100%"><img src="'+sx(g.f)+'" alt="" loading="lazy" style="display:block;max-width:100%">'+a.map(function(l){return '<span style="position:absolute;left:'+l[1]+'%;top:'+l[2]+'%;background:rgba(17,17,17,.85);color:#ffd166;font:600 12px sans-serif;padding:2px 6px;border-radius:4px;border:1px solid #ffd166">'+l[0]+'</span>'}).join('')+'</div><figcaption>'+r.join(',')+cr(g.f)+'</figcaption></figure>'}).join('')+'</div>'}
+ return '<figure><img src="'+sx(p)+'" alt="" loading="lazy"><figcaption>'+(cap||'')+cr(p)+'</figcaption></figure>'}
+function figsH(o){let h='';
+ if(o.img)h+=figOne(o.img,o.cap);
+ if(o.figs)h+=`<div class="figs">${o.figs.map(f=>`<figure><img src="${sx(f[0])}" alt="" loading="lazy"><figcaption>${f[1]||''}${cr(f[0])}</figcaption></figure>`).join('')}</div>`;
+ if(o.svg)h+=`<figure>${o.svg}${o.cap?`<figcaption>${o.cap}</figcaption>`:''}</figure>`;return h}
+Q.forEach((o,k)=>{
+ if(o._part!==cur){cur=o._part;pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>${cur}`;ql.appendChild(h);
+  const a=document.createElement('a');a.href='#p'+pi;a.textContent=pi+'. '+cur.replace(/^[IVX]+\.\s*/,'').slice(0,26);nav.appendChild(a)}
+ const d=document.createElement('div');d.className='card';d.id='q'+k;
+ let h=(o.tag?`<span class="tag">${o.tag}</span>`:'')+`<div class="qtitle"><span class="num">Q${k+1}.</span> ${o.q}</div>`;
+ h+=figsH(o);
+ if(o.def)h+='<div class="defs">'+o.def.map(x=>'<b>'+x[0]+'</b> — '+x[1]).join('<br>')+'</div>';
+ if(o.html)h+=`<figure>${o.html}${o.cap?`<figcaption>${o.cap}</figcaption>`:''}</figure>`;
+ o.i.forEach((it,j)=>{h+=`<label class="item ${it[1]?'V':'F'}"><input type="checkbox"><span class="L">${L[j]}.</span>${it[0]}<div class="corr"><span class="pill">${it[1]?'VRAI':'FAUX'}</span><span class="you"></span> ${it[2]}${it[3]?`<div class="cours">${it[3]}</div>`:''}${it[4]?`<div class="hc">${it[4]}</div>`:''}</div></label>`});
+ h+=`<div class="btns"><button class="check">Corriger</button><button class="reset">Recommencer</button><span class="score"></span></div>`;
+ d.innerHTML=h;ql.appendChild(d);
+ d.querySelector('.check').onclick=()=>corr(d,o,k);
+ d.querySelector('.reset').onclick=()=>reset(d,k);
+});
+function corr(d,o,k){let ok=0;const n=o.i.length;
+ d.querySelectorAll('.item').forEach((el,j)=>{const c=el.querySelector('input').checked,g=c===!!o.i[j][1];
+  el.classList.toggle('err',!g);el.querySelector('.you').textContent=g?'✓ bien évalué':'✗ vous avez '+(c?'coché':'laissé');if(g)ok++});
+ d.classList.add('done');const dis=n-ok,note=edn(dis),s=d.querySelector('.score');
+ s.innerHTML=ok+'/'+n+' items bien évalués · '+dis+' discordance'+(dis>1?'s':'')+' → note EDN : <b>'+fr(note)+'</b>'+(dis===0?' — sans faute ✓':'');
+ s.classList.toggle('p',dis===0);res[k]=note;tot()}
+function reset(d,k){d.classList.remove('done');d.querySelectorAll('.item').forEach(el=>{el.classList.remove('err');el.querySelector('input').checked=false});d.querySelector('.score').textContent='';delete res[k];tot()}
+function tot(){const n=Object.keys(res).length,t=document.getElementById('tt');
+ if(!n){t.textContent='Note : corrigez des questions pour voir votre note.';return}
+ const s=Object.values(res).reduce((a,b)=>a+b,0),pf=Object.values(res).filter(x=>x===1).length;
+ t.innerHTML=`Note EDN : <b>${fr(s)} / ${n}</b> (moyenne ${fr(s/n)}) · ${pf}/${n} sans faute · ${n}/${Q.length} corrigées`}
+document.getElementById('all').onclick=()=>Q.forEach((o,k)=>corr(document.getElementById('q'+k),o,k));
+document.getElementById('rall').onclick=()=>Q.forEach((o,k)=>reset(document.getElementById('q'+k),k));
+const ex=document.getElementById('extra');
+function blk(title,arr,lab,pre){if(!arr||!arr.length)return;pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>${title}`;ex.appendChild(h);const a=document.createElement('a');a.href='#p'+pi;a.textContent=title;nav.appendChild(a);
+arr.forEach((r,k)=>{const d=document.createElement('details');d.innerHTML=`<summary>${lab} ${k+1}. ${r[0]}</summary><textarea placeholder="Votre réponse…"></textarea><div class="ans"><b>${pre}</b> ${r[1]}</div>`;ex.appendChild(d)})}
+blk('QROC',typeof R!=='undefined'?R:[],'QROC','Réponse attendue :');
+if(typeof DOS!=='undefined'&&DOS.length){pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>Dossiers cliniques progressifs`;ex.appendChild(h);const a=document.createElement('a');a.href='#p'+pi;a.textContent='Dossiers cliniques';nav.appendChild(a);
+const no=document.createElement('p');no.className='hint';no.textContent='Chaque étape se débloque après correction de la précédente. 8 questions par dossier, mêlant QROC et QCM difficiles.';ex.appendChild(no);
+DOS.forEach((D,k)=>{const c=document.createElement('div');c.className='dos';c.innerHTML=`<h3>${D.titre.match(/^Dossier/)?D.titre:'Dossier '+(k+1)+' — '+D.titre}</h3><div class="intro">${D.intro}</div>`;
+ D.steps.forEach((s,j)=>{const st=document.createElement('div');st.className='step'+(j?' locked':'');
+  let h=`<div class="sn">Étape ${j+1} / ${D.steps.length}${s.items?' · QCM':' · QROC'}</div>${s.ctx?`<div class="ctx">${s.ctx}</div>`:''}<div class="qtitle">${s.q}</div>${figsH(s)}`;
+  if(s.items){s.items.forEach((it,m)=>{h+=`<label class="item ${it[1]?'V':'F'}"><input type="checkbox"><span class="L">${L[m]}.</span>${it[0]}<div class="corr"><span class="pill">${it[1]?'VRAI':'FAUX'}</span><span class="you"></span> ${it[2]}${it[3]?`<div class="cours">${it[3]}</div>`:''}${it[4]?`<div class="hc">${it[4]}</div>`:''}</div></label>`});h+=`<div class="btns"><button class="check">Corriger et continuer</button><span class="score"></span></div>`}
+  else h+=`<textarea placeholder="Votre réponse…"></textarea><div class="btns"><button class="check">Afficher la réponse et continuer</button></div><div class="ans oans"><b>Réponse attendue :</b> ${s.r}</div>`;
+  st.innerHTML=h;const b=st.querySelector('.check');b.onclick=()=>{if(s.items){let ok=0;const n=s.items.length;
+    st.querySelectorAll('.item').forEach((el,m)=>{const ch=el.querySelector('input').checked,g=ch===!!s.items[m][1];el.classList.toggle('err',!g);el.querySelector('.you').textContent=g?'✓ bien évalué':'✗ vous avez '+(ch?'coché':'laissé');if(g)ok++});
+    const dis=n-ok;st.querySelector('.score').innerHTML=ok+'/'+n+' items bien évalués · note EDN : <b>'+fr(edn(dis))+'</b>'}
+   st.classList.add('done');const nx=st.nextElementSibling;if(nx&&nx.classList.contains('step'))nx.classList.remove('locked')};
+  c.appendChild(st)});ex.appendChild(c)})}
+blk('Questions de réflexion',typeof RF!=='undefined'?RF:[],'Réflexion','Pistes :');
+</script>
+</body>
+</html>

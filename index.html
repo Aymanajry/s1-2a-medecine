@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S1 2A médecine 2026/2027</title>
+<meta name="claude:search" content="Application de révision qui regroupe des fiches de cours de deuxième année de médecine par matière (biochimie, biologie cellulaire, SSH, imagerie, neurosciences, génétique, parasitologie-mycologie, virologie) avec leurs pages de QCM, une banque de QCM commune pour des examens blancs notés au barème EDN, la liste des questions ratées et un planning de relecture à J+1, J+7 et J+30 synchronisé entre appareils. On choisit une matière, on lit la fiche page par page, on ouvre ses QCM intégrés et on coche sa progression. Fond blanc, titres dorés et touches de noir, cartes de matières, recherche plein texte dans tous les cours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#fff;--card:#fff;--ink:#141414;--mute:#5b564c;--line:#e6dfcf;
+--gold:#b8892b;--gold2:#8a6514;--goldl:#f6efdd;--black:#111;
+--serif:"DejaVu Serif","Source Serif 4",Georgia,serif;--sans:"DejaVu Sans","Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header.top{background:var(--black);color:#fff;border-bottom:3px solid var(--gold)}
+header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.brand{font:700 21px/1.1 var(--serif);text-decoration:none;margin-right:auto;color:#d9b45a}
+.brand small{display:block;font:400 13px var(--sans);color:#cfc8b8}
+.sbox{flex:1 1 260px;max-width:420px}
+.sbox input{width:100%;font:16px var(--sans);padding:10px 14px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#fff}
+.sbox input::placeholder{color:#ffffffa0}
+/* accueil */
+.hero{padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.hero h1{font:700 clamp(30px,5vw,48px)/1.05 var(--serif);margin:6px 0 10px;color:var(--gold)}
+.hero p{margin:0;max-width:62ch;color:var(--ink)}
+.stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:22px}
+.stats b{display:block;font:700 32px/1 var(--serif);color:var(--black)}
+.stats span{font-size:14px;color:var(--gold2)}
+.resume{margin-top:22px;display:inline-flex;gap:10px;align-items:center;background:var(--black);color:#d9b45a;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin:26px auto 40px}
+.subj{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;overflow:hidden}
+.subj:hover{border-color:var(--gold)}
+.subj .band{padding:16px 18px 6px}
+.subj h2{font:700 24px/1.15 var(--serif);margin:0;color:var(--gold)}
+.subj .band span{font-size:14px;color:var(--mute)}
+.subj ul{margin:0;padding:8px 18px 6px;list-style:none;font-size:14.5px;color:var(--ink)}
+.subj li{padding:3px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:8px;background:var(--goldl);border-radius:6px;overflow:hidden;margin:8px 18px 16px}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:6px}
+.legend{font-size:13px;color:var(--mute);padding:0 18px 14px;margin-top:-8px}
+/* matière */
+.shead{padding:20px 0 22px;border-bottom:1px solid var(--line)}
+.crumb{font-size:14px;color:var(--gold2);font-weight:700;text-decoration:none}
+.shead h1{font:700 clamp(28px,4.5vw,42px)/1.05 var(--serif);margin:8px 0 4px;color:var(--gold)}
+.shead span{color:var(--mute)}
+.list{margin:18px auto 40px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px}
+.num{font:700 20px var(--serif);color:var(--gold);text-align:center}
+.row h3{font:700 17.5px/1.25 var(--serif);margin:0}
+.row h3 a{text-decoration:none}
+.row h3 a:hover{color:var(--gold2)}
+.meta{font-size:13.5px;color:var(--mute);margin-top:2px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--gold);background:#fff;color:var(--gold2);text-decoration:none;font-weight:700;font-size:15px}
+.btn.q{background:var(--black);color:#d9b45a;border-color:var(--black)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{font-size:12.5px;padding:2px 9px;border-radius:20px;background:var(--goldl);color:var(--mute)}
+.chip.on{background:var(--gold);color:#fff}
+.chip.rv{background:var(--black);color:#d9b45a}
+@media(max-width:700px){.cbar{position:static!important}.cbar h1{font-size:17px}}
+@media(max-width:640px){.row{grid-template-columns:30px minmax(0,1fr)}.acts{grid-column:1/-1;justify-content:flex-start}}
+/* cours */
+.cbar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--gold)}
+.cbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:8px}
+.cbar .ttl{flex:1 1 280px}
+.cbar .ttl a{font-size:13.5px;color:var(--gold2);font-weight:700;text-decoration:none}
+.cbar h1{font:700 19px/1.2 var(--serif);margin:2px 0 0;color:var(--gold)}
+.tabs{display:flex;border:1px solid var(--gold);border-radius:11px;padding:3px}
+.tabs a{min-height:40px;display:flex;align-items:center;padding:0 16px;border-radius:8px;text-decoration:none;font-weight:700;color:var(--gold2)}
+.tabs a.on{background:var(--black);color:#d9b45a}
+.status{display:flex;gap:6px;flex-wrap:wrap}
+.tg{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--mute);font-size:14px;font-weight:600}
+.tg[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tg.rv[aria-pressed=true]{background:var(--black);border-color:var(--black);color:#d9b45a}
+.pages{max-width:900px;margin:18px auto 30px;padding:0 10px;display:grid;gap:14px}
+.chunk{position:relative;box-shadow:0 1px 8px #0002;border-radius:4px;overflow:hidden;background:#fff}
+.chunk img{width:100%;height:auto;display:block}.chunk.hv{box-shadow:none;background:none;overflow:visible}.fiche{display:block;width:100%;height:90vh;border:0}
+.pm{position:absolute;left:0;right:0;pointer-events:none;scroll-margin-top:84px}
+.pgn{position:fixed;right:14px;bottom:14px;z-index:6;background:var(--black);color:#d9b45a;border-radius:22px;padding:8px 14px;font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center;border:1px solid var(--gold)}
+.pgn input{width:3.4em;font:16px var(--sans);border-radius:8px;border:0;padding:3px 6px;text-align:center}
+.qzone{max-width:1000px;margin:18px auto 40px;padding:0 10px;display:grid;gap:18px}
+.qzone h2{font:700 18px var(--serif);margin:0 0 -8px;color:var(--gold)}
+.embed{min-height:200px}.qframe{display:block;width:100%;height:80vh;border:0;border-radius:12px;background:#12121a}
+.embed a{display:inline-block;padding:14px 0;font-weight:700;color:var(--gold2)}
+/* recherche */
+.res{margin:18px auto 40px;display:grid;gap:10px}
+.res h1{color:var(--gold)}
+.hit{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px}
+.hit p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.hit mark{background:#f3dfa6;color:#141414;border-radius:3px;padding:0 2px}
+.empty{color:var(--mute);padding:30px 0}
+/* navigation */
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{white-space:nowrap;color:#e9e2cf;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;min-height:40px;display:flex;align-items:center}
+.nav a.on,.nav a:hover{background:#ffffff18;color:#d9b45a}
+.inst{background:#d9b45a;color:#111;border:0;border-radius:10px;font-weight:700;padding:0 14px;min-height:40px}
+/* outils accueil */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:22px}
+.tool{display:grid;text-decoration:none;background:var(--black);color:#e9e2cf;border-radius:12px;padding:16px 18px;border:1px solid var(--black)}
+.tool b{font:700 34px/1 var(--serif);color:#d9b45a}
+.tool span{font-size:14.5px;margin-top:4px}
+.tool em{font-style:normal;font-weight:700;color:#d9b45a;margin-top:10px;font-size:14.5px}
+.tool.hot{border-color:#d9b45a}
+.sec{font:700 21px var(--serif);color:var(--gold);margin:18px 0 0}
+.tg.due{background:var(--goldl);border-color:var(--gold);color:var(--gold2)}
+.qbank{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--goldl);border:1px solid var(--gold);border-radius:12px;padding:14px 16px}
+.qbank b{display:block;font:700 17px var(--serif);color:var(--gold2)}
+.qbank span{font-size:14.5px;color:var(--ink)}
+/* réglages banque */
+.setup{margin:18px auto 40px;display:grid;gap:16px}
+.setup fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 16px 14px;margin:0}
+.setup legend{font:700 16px var(--serif);color:var(--gold2);padding:0 6px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:15px}
+.opt:has(input:checked){border-color:var(--gold);background:var(--goldl)}
+.opt input{accent-color:var(--gold2);width:18px;height:18px;margin:0}
+.opt small{color:var(--mute)}
+.go{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn.big{min-height:52px;padding:0 26px;font-size:17px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.hist{width:100%;border-collapse:collapse;font-size:14.5px}
+.hist th{background:var(--goldl);color:var(--gold2);text-align:left;padding:8px 10px}
+.hist td{border-bottom:1px solid var(--line);padding:8px 10px}
+/* session de QCM : thème sombre */
+.dark{background:#15141c;color:#ece9f5;min-height:calc(100vh - 63px);padding:18px 0 50px}
+.qwrap{max-width:900px;display:grid;gap:14px}
+.qtop{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.qtop b{display:block;font:700 19px var(--serif);color:#d9b45a}
+.qtop span{font-size:14px;color:#b9b4cc}
+.prog{height:6px;background:#2c2a3a;border-radius:4px;overflow:hidden}.prog i{display:block;height:100%;background:#d9b45a}
+.qcard{background:#1f1e29;border:1px solid #34324a;border-radius:14px;padding:16px 18px}
+.qhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:#b9b4cc;font-weight:600}
+.qpart{display:inline-block;margin-top:10px;background:#3d3a8c;color:#fff;font:700 13px var(--sans);padding:3px 10px;border-radius:6px}
+.qq{font:700 18px/1.4 var(--serif);margin:10px 0 12px;color:#fff}
+.qdef{background:#26243a;border-radius:10px;padding:8px 12px;margin-bottom:12px;font-size:14.5px}
+.qdef summary{cursor:pointer;color:#c9c3f2;font-weight:700}
+.items{display:grid;gap:8px}
+.ib{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#272636;border:1px solid #3a3850;color:#ece9f5;border-radius:10px;padding:10px 12px;min-height:48px;font-size:15.5px;line-height:1.45}
+.ib[aria-pressed=true]{background:#3d3a8c;border-color:#8c86e0}
+.ib:disabled{cursor:default}
+.lt{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#ffffff14;font-weight:700;font-size:14px}
+.ib[aria-pressed=true] .lt{background:#d9b45a;color:#111}
+.it{flex:1}
+.vf{flex:none;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px;align-self:center}
+.vf.v{background:#1d7a52;color:#fff}.vf.f{background:#7a2e2e;color:#fff}
+.item.bad .ib{outline:3px solid #ffd166;outline-offset:1px}
+.corr{font-size:14.5px;padding:8px 4px 4px 38px;display:grid;gap:8px;color:#dcd8ea}
+.corr p{margin:0}
+.miss{color:#ffd166;font-weight:700}
+.crs{background:#eceaf8;color:#23214a;border-left:4px solid #3d3a8c;border-radius:8px;padding:8px 12px}
+.hc{background:#fff4d6;color:#4a3a10;border-left:4px solid #d9b45a;border-radius:8px;padding:8px 12px}
+.score{margin-top:12px;padding:10px 14px;border-radius:10px;background:#2c2a3a;font-size:15px}
+.score.s1{background:#1d4d38}.score.s0{background:#4d2323}
+.qnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.dbtn{min-height:48px;padding:0 22px;border-radius:10px;border:1px solid #d9b45a;background:#d9b45a;color:#111;font-weight:700;font-size:16px}
+.dbtn.ghost{background:transparent;color:#d9b45a}
+.grid-q{display:flex;flex-wrap:wrap;gap:6px}
+.grid-q button{width:40px;height:40px;border-radius:8px;border:1px solid #3a3850;background:#1f1e29;color:#b9b4cc;font-weight:700}
+.grid-q button.ok{background:#3d3a8c;color:#fff}
+.grid-q button.cur{border-color:#d9b45a;border-width:2px}
+.res-head{text-align:center;padding:10px 0}
+.res-head span{color:#b9b4cc;font-size:14.5px}
+.res-head .big{font:700 64px/1 var(--serif);color:#d9b45a;margin-top:8px}
+.res-head .big small{font-size:28px;color:#b9b4cc}
+.note{font-size:17px;margin-top:4px}
+.hist.dk th{background:#2c2a3a;color:#d9b45a}.hist.dk td{border-color:#34324a}
+.dsec{font:700 21px var(--serif);color:#d9b45a;margin:12px 0 0}
+@media(max-width:700px){.nav{order:3;width:100%}.nav a{flex:1;justify-content:center;padding:6px;font-size:14px}.corr{padding-left:4px}.res-head .big{font-size:48px}}
+footer{color:var(--mute);font-size:13px;padding:10px 0 30px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="S1 2A Méd">
+<style>
+#offl{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:99;background:#111;color:#fff;border:1px solid #b8892b;border-radius:12px;padding:10px 14px;font:14px "DejaVu Sans",sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;max-width:92vw}
+#offl button{background:#b8892b;color:#111;border:0;border-radius:8px;padding:6px 10px;font-weight:700;cursor:pointer}
+#offl .x{background:none;color:#ccc;padding:0 4px}
+#offl progress{width:120px;accent-color:#b8892b}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">S1 2A médecine 2026/2027<small>Faculté de médecine Henri Warembourg · Lille</small></a>
+  <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
+  <button class="inst" id="install" hidden></button>
+  <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
+</div></header>
+<main id="view"><p class="wrap" style="padding:30px 18px">Chargement des cours…</p></main>
+<script type="module">
+{
+const SUBJ = {
+  biochimie:{n:'Biochimie'},
+  biocell:{n:'Biologie cellulaire'},
+  imagerie:{n:'Imagerie'},
+  ssh:{n:'SSH'},
+  neuro:{n:'Neurosciences'},
+  genetique:{n:'Génétique'},
+  parasito:{n:'Parasitologie-mycologie'},
+  viro:{n:'Virologie'},
+};
+const QLABEL = {'https://claude.ai/artifact/3v2zKAyXZMmGfemr7Dqb8w':'Épilepsies : QCM et dossiers cliniques',
+  'https://claude.ai/artifact/QCiVmgqVP9a2dn5Ds4bakN':'Paludisme : QCM, QROC et dossiers',
+  'https://claude.ai/artifact/HnwKXVKpRQz7xbjnJaJUxS':'Parasitoses digestives exotiques : QCM et dossiers'};
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const fmt = x => String(Math.round(x*100)/100).replace('.', ',');
+const DAY = 86400000;
+const today0 = () => { const d = new Date(); d.setHours(0,0,0,0); return d.getTime(); };
+const dstr = t => new Date(t).toLocaleDateString('fr-FR', {weekday:'short', day:'numeric', month:'short'});
+let C = [], byId = {}, text = null, embedApi, BANK = null, QBY = {};
+
+/* ---------- état local (progression + banque) ---------- */
+const KEY = 'med2-progress-v1', KB = 'med2-bank-v1', KS = 'med2-session-v1';
+const jget = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
+let P = jget(KEY, {});
+let B = jget(KB, {q:{}, h:[]}); B.q ||= {}; B.h ||= [];
+let S = jget(KS, null);
+const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(P)); localStorage.setItem(KB, JSON.stringify(B)); } catch {} };
+const save = () => { persist(); queuePush(); };
+const saveSession = () => { try { S ? localStorage.setItem(KS, JSON.stringify(S)) : localStorage.removeItem(KS); } catch {} };
+const st = id => (P[id] ||= {});
+const touch = id => { st(id).t = Date.now(); };
+
+/* ---------- synchronisation entre appareils (db privée) ---------- */
+let syncRef = null, syncReady = false, syncMode = 'local', pushT = null, pushing = false, pushAgain = false;
+function mergeState(r){
+  let changed = false;
+  for (const [k,v] of Object.entries(r.P || {})) {
+    if (k.startsWith('_')) continue;
+    if (!P[k] || (v.t||0) > (P[k].t||0)) { P[k] = v; changed = true; }
+  }
+  if ((r.P?._lt||0) > (P._lt||0)) { P._last = r.P._last; P._lt = r.P._lt; changed = true; }
+  for (const [k,v] of Object.entries(r.B?.q || {})) if (!B.q[k] || (v.t||0) > (B.q[k].t||0)) { B.q[k] = v; changed = true; }
+  const seen = new Set(B.h.map(h=>h.d));
+  for (const h of (r.B?.h || [])) if (!seen.has(h.d)) { B.h.push(h); changed = true; }
+  B.h.sort((a,b)=>b.d-a.d); B.h = B.h.slice(0,60);
+  return changed;
+}
+const differs = r => JSON.stringify(r.P||{}) !== JSON.stringify(P) || JSON.stringify(r.B||{}) !== JSON.stringify(B);
+function queuePush(){ if (!syncRef || !syncReady) return; clearTimeout(pushT); pushT = setTimeout(push, 1200); }
+async function push(){
+  if (pushing) { pushAgain = true; return; }
+  pushing = true;
+  try { await syncRef.set({json: JSON.stringify({P, B}), ts: Date.now()}); setSync('sync'); }
+  catch { setSync('err'); }
+  pushing = false;
+  if (pushAgain) { pushAgain = false; push(); }
+}
+function setSync(m){ syncMode = m; const el = $('#syncst'); if (el) el.textContent = syncLabel(); }
+const syncLabel = () => ({local:'Progression enregistrée dans ce navigateur', sync:'Progression synchronisée avec ton compte Claude', err:'Synchronisation momentanément impossible : progression gardée dans ce navigateur', wait:'Synchronisation…'})[syncMode];
+async function initSync(){
+  try {
+    const [db, user] = await Promise.all([window.claude?.use?.('db'), window.claude?.use?.('user')]);
+    if (!db || !user) return;
+    const uid = await user.id(); if (!uid) return;
+    syncRef = db.doc('data/users/' + uid + '/progress');
+    setSync('wait');
+    syncRef.onSnapshot(snap => {
+      if (snap.metadata?.fromCache && !syncReady) { if (snap.exists) { let r; try { r = JSON.parse(snap.data().json); } catch {} if (r && mergeState(r)) { persist(); refresh(); } } return; }
+      let r = null;
+      if (snap.exists) { try { r = JSON.parse(snap.data().json); } catch {} }
+      const first = !syncReady; syncReady = true;
+      if (r && mergeState(r)) { persist(); refresh(); }
+      if (!r || differs(r)) queuePush(); else if (first) setSync('sync');
+      if (r && !differs(r)) setSync('sync');
+    }, () => setSync('err'));
+  } catch { setSync('err'); }
+}
+function refresh(){
+  const h = location.hash.slice(1);
+  if (!h || h === 'plan' || h === 'banque' || h.startsWith('m-')) route();
+}
+
+/* ---------- application de bureau ---------- */
+async function initDesktop(){
+  try {
+    const d = await window.claude?.use?.('desktop'); if (!d?.install) return;
+    const s = await d.install.state();
+    const b = $('#install');
+    if (s === 'available') { b.hidden = false; b.textContent = 'Installer l’app'; b.onclick = () => d.install.request(); }
+    else if (s === 'installed' && d.install.open) { b.hidden = false; b.textContent = 'Ouvrir l’app'; b.onclick = () => d.install.open(); }
+  } catch {}
+}
+
+/* ---------- planning J+1 / J+7 / J+30 ---------- */
+const STEPS = [1,7,30];
+function nextDue(p){ if (!p?.lu || !p.luAt) return null; const r = p.rev || 0; if (r >= STEPS.length) return null; return p.luAt + STEPS[r]*DAY; }
+const dueToday = () => C.filter(c => { const d = nextDue(P[c.id]); return d != null && d <= today0(); });
+function markLu(p, on){ p.lu = on; if (on && !p.luAt) { p.luAt = today0(); p.rev = 0; } if (!on) { delete p.luAt; delete p.rev; } }
+function markRevised(id){ const p = st(id); p.rev = (p.rev||0) + 1; p.revAt = Date.now(); touch(id); save(); }
+
+/* ---------- banque de QCM ---------- */
+let bankP = null;
+function loadBank(){
+  return bankP ||= fetch('data/qcm.json').then(r => r.json()).then(d => { BANK = d; d.forEach(q => QBY[q.id] = q); return d; });
+}
+const errIds = () => Object.entries(B.q).filter(([k,v]) => v.s < 1 && QBY[k]).map(([k]) => k);
+const errCount = () => Object.values(B.q).filter(v => v.s < 1).length;
+function edn(q, ans){
+  let dis = 0; q.i.forEach((it,k) => { if (!!ans[k] !== !!it.v) dis++; });
+  return {dis, s: dis === 0 ? 1 : dis === 1 ? .5 : dis === 2 ? .2 : 0};
+}
+function shuffle(a){ for (let i = a.length-1; i > 0; i--) { const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; }
+function startSession(ids, mode, title){
+  S = {ids, i:0, ans:{}, done:{}, mode, title, start:Date.now(), fin:false};
+  saveSession();
+  if (location.hash === '#session') { session(); scrollTo(0,0); } else location.hash = 'session';
+}
+
+/* ---------- vues ---------- */
+const done = id => P[id]?.lu && P[id]?.qcm;
+function subjCourses(s){ return C.filter(c => c.s === s); }
+
+function home(){
+  const total = C.reduce((a,c)=>a+c.n,0);
+  const last = P._last && byId[P._last];
+  const fini = C.filter(c=>done(c.id)).length;
+  const due = dueToday().length, ne = errCount();
+  $('#view').innerHTML = `
+  <section class="hero"><div class="wrap">
+    <h1>Toutes tes fiches et leurs QCM, par matière</h1>
+    <p>Lis la fiche, fais ses QCM, puis laisse le planning te rappeler de la relire à J+1, J+7 et J+30. La banque de QCM mélange toutes les matières pour tes examens blancs.</p>
+    <div class="stats">
+      <div><b>${Object.keys(SUBJ).length}</b><span>matières</span></div>
+      <div><b>${C.length}</b><span>fiches de cours</span></div>
+      <div><b>${total}</b><span>pages</span></div>
+      <div><b id="nbq">…</b><span>QCM dans la banque</span></div>
+      <div><b>${fini}/${C.length}</b><span>fiches lues + QCM faits</span></div>
+    </div>
+    ${last ? `<a class="resume" href="#c-${last.id}${P[last.id]?.page>1?'-p'+P[last.id].page:''}">Reprendre : ${esc(last.t)} →</a>` : ''}
+  </div></section>
+  <div class="wrap tools">
+    <a class="tool" href="#plan"><b>${due}</b><span>fiche${due>1?'s':''} à relire aujourd’hui</span><em>Planning de révision →</em></a>
+    <a class="tool" href="#banque"><b>${B.h.length}</b><span>examen${B.h.length>1?'s':''} blanc${B.h.length>1?'s':''} et sessions faits</span><em>Banque de QCM →</em></a>
+    <a class="tool ${ne?'hot':''}" href="#banque" data-err="1"><b>${ne}</b><span>question${ne>1?'s':''} ratée${ne>1?'s':''} à refaire</span><em>Revoir mes erreurs →</em></a>
+  </div>
+  <div class="wrap grid">${Object.entries(SUBJ).map(([k,s])=>{
+    const cs = subjCourses(k), d = cs.filter(c=>done(c.id)).length, rv = cs.filter(c=>P[c.id]?.revoir).length;
+    return `<a class="subj" href="#m-${k}">
+      <div class="band"><h2>${s.n}</h2><span>${cs.length} fiches · ${cs.reduce((a,c)=>a+c.n,0)} pages</span></div>
+      <ul>${cs.slice(0,4).map(c=>`<li>${esc(c.t)}</li>`).join('')}${cs.length>4?`<li>+ ${cs.length-4} autre${cs.length-4>1?'s':''}</li>`:''}</ul>
+      <div class="bar"><i style="width:${cs.length?d/cs.length*100:0}%"></i></div>
+      <div class="legend">${d}/${cs.length} terminées${rv?` · ${rv} à revoir`:''}</div></a>`;
+  }).join('')}</div>
+  <footer class="wrap" id="syncst">${syncLabel()}</footer>`;
+  const e = $('[data-err]'); if (e) e.onclick = ev => { ev.preventDefault(); startErrors(); };
+  loadBank().then(d => { const n = $('#nbq'); if (n) n.textContent = d.length; }).catch(()=>{});
+}
+
+function chips(c){
+  const p = P[c.id] || {};
+  const nd = nextDue(p);
+  return `<div class="chips"><span class="chip ${p.lu?'on':''}">Fiche lue</span><span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
+}
+function subject(k){
+  const s = SUBJ[k]; if(!s) return home();
+  const cs = subjCourses(k);
+  $('#view').innerHTML = `<section class="shead"><div class="wrap">
+    <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.length} fiches de cours</span>
+    <div style="margin-top:12px"><button class="btn q" id="subjq">S’entraîner sur toute la matière</button></div></div></section>
+    <div class="wrap list">${cs.map((c,i)=>`
+      <div class="row"><div class="num">${i+1}</div>
+        <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
+          <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}</div>${chips(c)}</div>
+        <div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
+      </div>`).join('')}</div>`;
+  $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
+}
+
+const qcache = {};
+function qzone(c){
+  if (qcache[c.id]) return qcache[c.id];
+  const z = document.createElement('div'); z.className = 'qzone';
+  const tb = document.createElement('div'); tb.className = 'qbank';
+  tb.innerHTML = `<div><b>Banque de QCM</b><span id="qbn-${c.id}">Les QCM de ce cours, notés au barème EDN, avec suivi de tes erreurs.</span></div><button class="btn q">S’entraîner sur ce cours</button>`;
+  tb.querySelector('button').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => q.c === c.id).map(q=>q.id)); if (ids.length) startSession(ids, 'train', c.t); else alert('Pas de QCM de ce cours dans la banque : utilise la page de QCM ci-dessous.'); };
+  z.append(tb);
+  loadBank().then(() => { const n = BANK.filter(q=>q.c===c.id).length; const el = tb.querySelector('span'); el.textContent = n ? `${n} QCM de ce cours, notés au barème EDN, avec suivi de tes erreurs. Les questions avec image et les dossiers restent sur la page ci-dessous.` : 'Ce cours n’a que des dossiers ou des questions à image : utilise la page ci-dessous.'; if (!n) tb.querySelector('button').hidden = true; }).catch(()=>{});
+  c.q.forEach((u,i) => {
+    if (c.q.length > 1) { const h = document.createElement('h2'); h.textContent = QLABEL[u] || 'QCM et dossiers cliniques'; z.append(h); }
+    const d = document.createElement('div'); d.className = 'embed'; d.title = 'QCM : ' + c.t;
+    const a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Ouvrir la page de QCM →';
+    const sl = String(u).split(/[/?#]/).filter(Boolean).pop();
+    const f = document.createElement('iframe'); f.className = 'qframe'; f.src = 'q/' + sl + '.html'; f.loading = 'lazy'; f.title = 'QCM : ' + c.t;
+    a.className = 'qopen'; a.textContent = 'Ouvrir la page de QCM en plein écran →';
+    d.append(f, a); z.append(d);
+  });
+  return qcache[c.id] = z;
+}
+
+let pageObs, ficheMsg;
+addEventListener('message', e => ficheMsg?.(e));
+function course(id, mode, page){
+  const c = byId[id]; if(!c) return home();
+  const s = SUBJ[c.s];
+  P._last = id; P._lt = Date.now(); save();
+  const p = st(id);
+  const nd = nextDue(p), isDue = nd != null && nd <= today0();
+  $('#view').innerHTML = `<div class="cbar"><div class="wrap">
+    <div class="ttl"><a href="#m-${c.s}">← ${s.n}</a><h1>${esc(c.t)}</h1></div>
+    <nav class="tabs" aria-label="Affichage"><a href="#c-${id}" class="${mode!=='qcm'?'on':''}">Fiche</a>${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
+    <div class="status">
+      <button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>
+      <button class="tg" data-k="qcm" aria-pressed="${!!p.qcm}">✓ QCM faits</button>
+      <button class="tg rv" data-k="revoir" aria-pressed="${!!p.revoir}">À revoir</button>
+      ${isDue?`<button class="tg due" id="revd">✓ Relecture J+${STEPS[p.rev||0]} faite</button>`:''}
+    </div></div></div><div id="body"></div>`;
+  $$('.tg[data-k]').forEach(b => b.onclick = () => {
+    const k = b.dataset.k; if (k === 'lu') markLu(p, !p.lu); else p[k] = !p[k];
+    touch(id); save(); b.setAttribute('aria-pressed', !!p[k]);
+  });
+  const rd = $('#revd'); if (rd) rd.onclick = () => { markRevised(id); rd.remove(); };
+  const body = $('#body');
+  pageObs?.disconnect();
+  const target = page || 0;
+  if (mode === 'qcm') { body.append(qzone(c)); scrollTo(0,0); return; }
+  body.innerHTML = `<div class="pages"><div class="chunk hv"><iframe class="fiche" src="c/${id}.html" title="${esc(c.t)}"></iframe><div id="pms"></div></div></div>
+    <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="1"> / ${c.n}</form>`;
+  const fr = body.querySelector('iframe.fiche'), pms = $('#pms');
+  pms.innerHTML = Array.from({length:c.n},(_,i)=>`<div class="pm" id="pg${i+1}" style="top:${i/c.n*100}%;height:${100/c.n}%"></div>`).join('');
+  const t0 = Date.now();
+  ficheMsg = e => {
+    if (e.source !== fr.contentWindow || !e.data) return;
+    const d = e.data;
+    if (d.fh) { fr.style.height = d.fh + 'px';
+      (d.pg||[]).forEach(([t,h],i) => { const m = document.getElementById('pg'+(i+1)); if (m) { m.style.top = t+'px'; m.style.height = h+'px'; } });
+      if (target > 1 && Date.now() - t0 < 2500) document.getElementById('pg'+Math.min(target,c.n))?.scrollIntoView({behavior:'instant'}); }
+    if (d.go) document.getElementById('pg'+d.go)?.scrollIntoView();
+    if (d.qcm) location.hash = 'c-'+id+'-qcm';
+  };
+  if (!(target > 1)) scrollTo(0,0);
+  const pgi = $('#pgi');
+  $('#pgn').onsubmit = e => { e.preventDefault(); const n = Math.max(1, Math.min(c.n, parseInt(pgi.value)||1)); document.getElementById('pg'+n).scrollIntoView(); };
+  pageObs = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      const n = +e.target.id.slice(2);
+      if (document.activeElement !== pgi) pgi.value = n;
+      if (p.page !== n) { p.page = n; persist(); }
+    }
+  }, {rootMargin:'-45% 0px -45% 0px'});
+  $$('.pm').forEach(i => pageObs.observe(i));
+}
+
+/* planning */
+function plan(){
+  const t0 = today0();
+  const rows = C.map(c => ({c, p:P[c.id]||{}, d:nextDue(P[c.id])})).filter(x => x.p.lu);
+  const due = rows.filter(x => x.d != null && x.d <= t0).sort((a,b)=>a.d-b.d);
+  const soon = rows.filter(x => x.d != null && x.d > t0 && x.d <= t0 + 14*DAY).sort((a,b)=>a.d-b.d);
+  const later = rows.filter(x => x.d != null && x.d > t0 + 14*DAY).sort((a,b)=>a.d-b.d);
+  const fin = rows.filter(x => x.d == null);
+  const notRead = C.filter(c => !P[c.id]?.lu).length;
+  const line = (x, isDue) => {
+    const late = isDue ? Math.round((t0 - x.d)/DAY) : 0;
+    return `<div class="row"><div class="num">J+${STEPS[x.p.rev||0]}</div>
+      <div><h3><a href="#c-${x.c.id}">${esc(x.c.t)}</a></h3>
+      <div class="meta">${SUBJ[x.c.s].n} · lue le ${dstr(x.p.luAt)} · ${isDue ? (late ? `en retard de ${late} jour${late>1?'s':''}` : 'à relire aujourd’hui') : 'prévue le ' + dstr(x.d)}</div></div>
+      <div class="acts"><a class="btn" href="#c-${x.c.id}">Relire</a><button class="btn q" data-bq="${x.c.id}">QCM du cours</button>${isDue?`<button class="btn" data-rv="${x.c.id}">✓ Relue</button>`:''}</div></div>`;
+  };
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Planning de révision</h1>
+    <span>Quand tu coches « Fiche lue », la fiche revient ici à J+1, puis J+7, puis J+30. ${notRead} fiche${notRead>1?'s':''} pas encore cochée${notRead>1?'s':''}.</span></div></section>
+    <div class="wrap list">
+      <h2 class="sec">Aujourd’hui (${due.length})</h2>
+      ${due.length ? due.map(x=>line(x,true)).join('') : '<p class="empty">Rien à relire aujourd’hui.</p>'}
+      <h2 class="sec">Dans les 14 prochains jours (${soon.length})</h2>
+      ${soon.length ? soon.map(x=>line(x,false)).join('') : '<p class="empty">Rien de prévu.</p>'}
+      ${later.length ? `<h2 class="sec">Plus tard (${later.length})</h2>${later.map(x=>line(x,false)).join('')}` : ''}
+      ${fin.length ? `<h2 class="sec">Cycle terminé (${fin.length})</h2><p class="meta">${fin.map(x=>esc(x.c.t)).join(' · ')}</p>` : ''}
+    </div>`;
+  $$('[data-rv]').forEach(b => b.onclick = () => { markRevised(b.dataset.rv); plan(); });
+  $$('[data-bq]').forEach(b => b.onclick = async () => { await loadBank(); const c = byId[b.dataset.bq]; const ids = shuffle(BANK.filter(q=>q.c===c.id).map(q=>q.id)); if (ids.length) startSession(ids,'train',c.t); else location.hash = 'c-'+c.id+'-qcm'; });
+  scrollTo(0,0);
+}
+
+/* banque : réglages */
+let cfg = {subj: Object.keys(SUBJ), src:'all', n:15, mode:'exam'};
+async function startErrors(){ await loadBank(); const ids = shuffle(errIds()); if (ids.length) startSession(ids.slice(0,50), 'train', 'Mes erreurs'); else location.hash = 'banque'; }
+async function banque(){
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Banque de QCM</h1><span>Chargement des questions…</span></div></section>`;
+  try { await loadBank(); } catch { $('#view .shead span').textContent = 'Impossible de charger la banque.'; return; }
+  const pool = () => BANK.filter(q => cfg.subj.includes(byId[q.c]?.s) && (cfg.src === 'all' || (cfg.src === 'new' && !B.q[q.id]) || (cfg.src === 'err' && B.q[q.id]?.s < 1) || (cfg.src === 'rv' && P[q.c]?.revoir)));
+  const cnt = k => BANK.filter(q => byId[q.c]?.s === k).length;
+  const ne = errIds().length;
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Banque de QCM</h1>
+    <span>${BANK.length} QCM tirés de toutes tes pages, corrigés item par item et notés au barème EDN (1 · 0,5 · 0,2 · 0).</span></div></section>
+    <div class="wrap setup">
+      ${ne ? `<div class="qbank"><div><b>${ne} question${ne>1?'s':''} ratée${ne>1?'s':''}</b><span>Une question quitte la liste quand tu la réussis sans discordance.</span></div><button class="btn q" id="goerr">Refaire mes erreurs</button></div>` : ''}
+      <fieldset><legend>Matières</legend><div class="opts">
+        <label class="opt"><input type="checkbox" id="all" ${cfg.subj.length===Object.keys(SUBJ).length?'checked':''}> Toutes</label>
+        ${Object.entries(SUBJ).map(([k,s])=>`<label class="opt"><input type="checkbox" name="s" value="${k}" ${cfg.subj.includes(k)?'checked':''}> ${s.n} <small>${cnt(k)}</small></label>`).join('')}
+      </div></fieldset>
+      <fieldset><legend>Questions</legend><div class="opts">
+        ${[['all','Toutes'],['new','Jamais faites'],['err','Mes erreurs'],['rv','Cours marqués « À revoir »']].map(([v,l])=>`<label class="opt"><input type="radio" name="src" value="${v}" ${cfg.src===v?'checked':''}> ${l}</label>`).join('')}
+      </div></fieldset>
+      <fieldset><legend>Nombre de questions</legend><div class="opts">
+        ${[10,15,20,30,50].map(v=>`<label class="opt"><input type="radio" name="n" value="${v}" ${cfg.n===v?'checked':''}> ${v}</label>`).join('')}
+      </div></fieldset>
+      <fieldset><legend>Mode</legend><div class="opts">
+        <label class="opt"><input type="radio" name="mode" value="exam" ${cfg.mode==='exam'?'checked':''}> Examen blanc : correction et note à la fin, chronomètre</label>
+        <label class="opt"><input type="radio" name="mode" value="train" ${cfg.mode==='train'?'checked':''}> Entraînement : correction après chaque question</label>
+      </div></fieldset>
+      <div class="go"><button class="btn q big" id="go">Commencer</button><span id="avail"></span></div>
+      ${B.h.length ? `<h2 class="sec">Tes dernières sessions</h2><table class="hist"><thead><tr><th>Date</th><th>Session</th><th>Note</th><th>/20</th></tr></thead><tbody>${B.h.slice(0,15).map(h=>`<tr><td>${new Date(h.d).toLocaleDateString('fr-FR')}</td><td>${esc(h.t)}${h.m==='exam'?' · examen blanc':''}</td><td>${fmt(h.sc)} / ${h.n}</td><td><b>${fmt(h.sc/h.n*20)}</b></td></tr>`).join('')}</tbody></table>` : ''}
+    </div>`;
+  const upd = () => {
+    cfg.subj = $$('input[name=s]:checked').map(i=>i.value);
+    cfg.src = $('input[name=src]:checked').value; cfg.n = +$('input[name=n]:checked').value; cfg.mode = $('input[name=mode]:checked').value;
+    $('#all').checked = cfg.subj.length === Object.keys(SUBJ).length;
+    const n = pool().length; $('#avail').textContent = `${n} question${n>1?'s':''} disponible${n>1?'s':''}`; $('#go').disabled = !n;
+  };
+  $('#all').onchange = e => { $$('input[name=s]').forEach(i => i.checked = e.target.checked); upd(); };
+  $$('.setup input').forEach(i => { if (i.id !== 'all') i.onchange = upd; });
+  upd();
+  $('#go').onclick = () => {
+    const ids = shuffle(pool().map(q=>q.id)).slice(0, cfg.n);
+    const names = cfg.subj.length === Object.keys(SUBJ).length ? 'Toutes matières' : cfg.subj.map(k=>SUBJ[k].n).join(', ');
+    startSession(ids, cfg.mode, names);
+  };
+  const ge = $('#goerr'); if (ge) ge.onclick = startErrors;
+  scrollTo(0,0);
+}
+
+/* session de QCM (thème sombre) */
+const L = 'ABCDE';
+function qHTML(q, ans, corrected, n, tot){
+  const c = byId[q.c];
+  const r = corrected ? edn(q, ans) : null;
+  return `<div class="qhead"><span>Question ${n} / ${tot}</span><span>${esc(SUBJ[c.s].n)} · ${esc(c.t)}</span></div>
+    ${q.p ? `<div class="qpart">${q.p}</div>` : ''}
+    <p class="qq">${q.q}</p>
+    ${q.d ? `<details class="qdef"><summary>Définitions utiles</summary><div>${q.d}</div></details>` : ''}
+    <div class="items">${q.i.map((it,k)=>{
+      const sel = !!ans[k], bad = corrected && sel !== !!it.v;
+      return `<div class="item ${bad?'bad':''} ${corrected?'cor':''}">
+        <button class="ib" data-k="${k}" aria-pressed="${sel}" ${corrected?'disabled':''}><span class="lt">${L[k]}</span><span class="it">${it.t}</span>${corrected?`<span class="vf ${it.v?'v':'f'}">${it.v?'VRAI':'FAUX'}</span>`:''}</button>
+        ${corrected ? `<div class="corr">${bad?`<p class="miss">${sel?'Tu l’as coché : c’était faux.':'Tu ne l’as pas coché : c’était vrai.'}</p>`:''}
+          ${it.e?`<p>${it.e}</p>`:''}
+          ${it.c?`<div class="crs"><b>📖 Cours</b> ${it.c}</div>`:''}
+          ${it.h?`<div class="hc"><b>Hors cours</b> ${it.h}</div>`:''}</div>` : ''}
+      </div>`; }).join('')}</div>
+    ${r ? `<div class="score s${String(r.s).replace('.','')}">${r.dis === 0 ? 'Tout concordant' : r.dis + ' discordance' + (r.dis>1?'s':'')} : <b>${fmt(r.s)} point${r.s>1?'s':''}</b></div>` : ''}`;
+}
+function record(q, ans){
+  const r = edn(q, ans);
+  const o = B.q[q.id] || {n:0};
+  B.q[q.id] = {s:r.s, n:(o.n||0)+1, t:Date.now()};
+  return r.s;
+}
+let timerI = null;
+async function session(){
+  clearInterval(timerI);
+  if (!S) { location.hash = 'banque'; return; }
+  try { await loadBank(); } catch { $('#view').innerHTML = '<p class="wrap empty">Impossible de charger la banque.</p>'; return; }
+  S.ids = S.ids.filter(id => QBY[id]);
+  if (!S.ids.length) { S = null; saveSession(); location.hash = 'banque'; return; }
+  if (S.fin) return results();
+  const tot = S.ids.length, q = QBY[S.ids[S.i]], ans = S.ans[q.id] ||= [];
+  const corrected = S.mode === 'train' && q.id in S.done;
+  const answered = S.ids.filter(id => (S.ans[id]||[]).some(Boolean)).length;
+  $('#view').innerHTML = `<div class="dark"><div class="wrap qwrap">
+    <div class="qtop"><div><b>${esc(S.title)}</b><span>${S.mode==='exam'?'Examen blanc':'Entraînement'} · ${S.mode==='exam'?`${answered}/${tot} répondues`:`${Object.keys(S.done).length}/${tot} corrigées`}${S.mode==='exam'?' · <span id="tm"></span>':''}</span></div>
+      <button class="dbtn ghost" id="quit">Quitter</button></div>
+    <div class="prog"><i style="width:${(S.i+ (corrected?1:0))/tot*100}%"></i></div>
+    <article class="qcard">${qHTML(q, ans, corrected, S.i+1, tot)}</article>
+    <div class="qnav">
+      ${S.mode==='exam' && S.i>0 ? '<button class="dbtn ghost" id="prev">← Précédente</button>' : '<span></span>'}
+      ${S.mode==='train'
+        ? (corrected ? `<button class="dbtn" id="next">${S.i+1<tot?'Question suivante →':'Voir le résultat'}</button>` : '<button class="dbtn" id="val">Valider</button>')
+        : (S.i+1<tot ? '<button class="dbtn" id="next">Suivante →</button>' : '<button class="dbtn" id="end">Terminer et corriger</button>')}
+    </div>
+    ${S.mode==='exam' ? `<div class="grid-q">${S.ids.map((id,k)=>`<button data-g="${k}" class="${k===S.i?'cur':''} ${(S.ans[id]||[]).some(Boolean)?'ok':''}">${k+1}</button>`).join('')}</div>` : ''}
+  </div></div>`;
+  if (S.mode === 'exam') { const tm = $('#tm'); const tick = () => { const s = Math.floor((Date.now()-S.start)/1000); tm.textContent = `${Math.floor(s/60)} min ${String(s%60).padStart(2,'0')}`; }; tick(); timerI = setInterval(tick, 1000); }
+  if (!corrected) $$('.ib').forEach(b => b.onclick = () => { const k = +b.dataset.k; ans[k] = !ans[k]; b.setAttribute('aria-pressed', !!ans[k]); saveSession(); });
+  const go = i => { S.i = i; saveSession(); session(); scrollTo(0,0); };
+  $('#quit').onclick = () => { if (confirm('Quitter la session ? Les questions déjà corrigées restent enregistrées.')) { finish(false); } };
+  $('#val')?.addEventListener('click', () => { S.done[q.id] = record(q, ans); save(); saveSession(); session(); });
+  $('#next')?.addEventListener('click', () => { if (S.i+1 < tot) go(S.i+1); else finish(true); });
+  $('#prev')?.addEventListener('click', () => go(S.i-1));
+  $('#end')?.addEventListener('click', () => { const left = tot - answered; if (!left || confirm(`${left} question${left>1?'s':''} sans réponse (compteront 0 ou presque). Terminer quand même ?`)) finish(true); });
+  $$('[data-g]').forEach(b => b.onclick = () => go(+b.dataset.g));
+}
+function finish(show){
+  clearInterval(timerI);
+  if (S.mode === 'exam') S.ids.forEach(id => { S.done[id] = record(QBY[id], S.ans[id] || []); });
+  const n = Object.keys(S.done).length;
+  if (n) { const sc = Object.values(S.done).reduce((a,b)=>a+b,0); B.h.unshift({d:Date.now(), n, sc, m:S.mode, t:S.title}); B.h = B.h.slice(0,60); }
+  save();
+  if (!show || !n) { S = null; saveSession(); location.hash = 'banque'; return; }
+  S.fin = true; S.end = Date.now(); saveSession(); results();
+}
+function results(){
+  clearInterval(timerI);
+  const ids = S.ids.filter(id => id in S.done), n = ids.length;
+  const sc = ids.reduce((a,id)=>a+S.done[id],0);
+  const bySub = {};
+  ids.forEach(id => { const k = byId[QBY[id].c].s; (bySub[k] ||= {n:0,s:0}); bySub[k].n++; bySub[k].s += S.done[id]; });
+  const wrong = ids.filter(id => S.done[id] < 1);
+  const dur = S.end ? Math.round((S.end - S.start)/60000) : null;
+  $('#view').innerHTML = `<div class="dark"><div class="wrap qwrap">
+    <div class="res-head"><span>${esc(S.title)} · ${S.mode==='exam'?'examen blanc':'entraînement'}${dur!=null?` · ${dur} min`:''}</span>
+      <div class="big">${fmt(sc)} <small>/ ${n}</small></div><div class="note">soit <b>${fmt(sc/n*20)} / 20</b> au barème EDN</div></div>
+    <table class="hist dk"><thead><tr><th>Matière</th><th>Questions</th><th>Points</th><th>/20</th></tr></thead><tbody>
+      ${Object.entries(bySub).map(([k,v])=>`<tr><td>${SUBJ[k].n}</td><td>${v.n}</td><td>${fmt(v.s)}</td><td><b>${fmt(v.s/v.n*20)}</b></td></tr>`).join('')}</tbody></table>
+    <div class="qnav">${wrong.length?`<button class="dbtn" id="redo">Refaire les ${wrong.length} question${wrong.length>1?'s':''} ratée${wrong.length>1?'s':''}</button>`:'<span></span>'}<button class="dbtn ghost" id="new">Nouvelle session</button></div>
+    <h2 class="dsec">Correction détaillée</h2>
+    ${ids.map((id,k)=>`<article class="qcard">${qHTML(QBY[id], S.ans[id]||[], true, k+1, n)}</article>`).join('')}
+  </div></div>`;
+  $('#new').onclick = () => { S = null; saveSession(); location.hash = 'banque'; };
+  const r = $('#redo'); if (r) r.onclick = () => startSession(shuffle(wrong.slice()), 'train', 'Questions ratées : ' + S.title);
+  scrollTo(0,0);
+}
+
+async function search(q){
+  const v = $('#view');
+  v.innerHTML = `<div class="wrap res"><p class="empty">Recherche…</p></div>`;
+  if (!text) {
+    try { text = await (await fetch('data/text.json')).json(); text.forEach(t => t.n = t.p.map(norm)); }
+    catch { v.innerHTML = `<div class="wrap res"><p class="empty">La recherche n'a pas pu charger le texte des cours.</p></div>`; return; }
+  }
+  const nq = norm(q.trim());
+  if (nq.length < 2) { v.innerHTML = `<div class="wrap res"><p class="empty">Tape au moins 2 lettres.</p></div>`; return; }
+  const hits = [];
+  for (const t of text) t.n.forEach((pg,i) => {
+    const k = pg.indexOf(nq); if (k < 0) return;
+    let cnt = 0, j = k; while (j >= 0) { cnt++; j = pg.indexOf(nq, j+1); }
+    hits.push({c:byId[t.id], page:i+1, k, cnt, raw:t.p[i]});
+  });
+  hits.sort((a,b)=>b.cnt-a.cnt);
+  const shown = hits.slice(0,80);
+  v.innerHTML = `<div class="wrap res"><h1 style="font:700 26px var(--serif);margin:6px 0">« ${esc(q)} » : ${hits.length} page${hits.length>1?'s':''}</h1>
+  ${shown.length ? shown.map(h=>{
+    const a = Math.max(0,h.k-90), b = h.k+nq.length;
+    const snip = esc(h.raw.slice(a,h.k)) + '<mark>' + esc(h.raw.slice(h.k,b)) + '</mark>' + esc(h.raw.slice(b,b+120));
+    return `<a class="hit" href="#c-${h.c.id}-p${h.page}"><b>${esc(h.c.t)}</b> · ${SUBJ[h.c.s].n} · page ${h.page}${h.cnt>1?` · ${h.cnt} fois`:''}<p>${a?'…':''}${snip}…</p></a>`;
+  }).join('') : '<p class="empty">Aucun résultat.</p>'}
+  ${hits.length>80?'<p class="empty">Seuls les 80 premiers résultats sont affichés : précise ta recherche.</p>':''}</div>`;
+  scrollTo(0,0);
+}
+
+function route(){
+  clearInterval(timerI);
+  const h = decodeURIComponent(location.hash.slice(1));
+  $$('.nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h || (h === 'session' && a.getAttribute('href') === '#banque')));
+  let m;
+  if (!h) return home();
+  if (h === 'plan') return plan();
+  if (h === 'banque') return banque();
+  if (h === 'session') return session();
+  if ((m = h.match(/^m-(\w+)$/))) return subject(m[1]);
+  if ((m = h.match(/^c-([a-z0-9-]+?)-qcm$/))) return course(m[1],'qcm');
+  if ((m = h.match(/^c-([a-z0-9-]+?)-p(\d+)$/))) return course(m[1],'fiche',+m[2]);
+  if ((m = h.match(/^c-([a-z0-9-]+)$/))) return course(m[1],'fiche', P[m[1]]?.page || 1);
+  home();
+}
+$('.brand').onclick = () => { if (!location.hash.slice(1)) setTimeout(home); };
+$('#sform').onsubmit = e => { e.preventDefault(); const q = $('#q').value; if (q.trim()) { if (location.hash) history.pushState(null,'',location.pathname+location.search); search(q); } };
+
+fetch('data/courses.json').then(r=>r.json()).then(d => {
+  C = d; C.forEach(c => byId[c.id] = c);
+  route(); addEventListener('hashchange', route);
+  initSync(); initDesktop();
+}).catch(() => { $('#view').innerHTML = '<p class="wrap">Impossible de charger la liste des cours.</p>'; });
+}
+addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.querySelectorAll('iframe.qframe').forEach(f=>{if(f.contentWindow===e.source)f.style.height=Math.max(400,h+4)+'px'})});
+</script>
+<div id="offl" hidden></div>
+<script>
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  const box=document.getElementById('offl'), KEY='offline-done-v';
+  const show=h=>{box.innerHTML=h;box.hidden=false;};
+  async function download(){
+    const L=await (await fetch('files.json',{cache:'no-store'})).json();
+    const c=await caches.open('s1-2a-v1'); let done=0, fail=0; const q=L.files.slice();
+    show('Téléchargement pour le hors ligne… <progress max="'+q.length+'" value="0"></progress> <span>0 %</span>');
+    const pr=box.querySelector('progress'), sp=box.querySelector('span');
+    try{ if(navigator.storage&&navigator.storage.persist) await navigator.storage.persist(); }catch(e){}
+    async function worker(){ while(q.length){ const f=q.shift();
+      try{ if(!(await c.match(f))){ const r=await fetch(f,{cache:'no-store'}); if(!r.ok) throw 0; await c.put(f,r); } }catch(e){ fail++; }
+      done++; pr.value=done; sp.textContent=Math.round(done*100/L.files.length)+' %'; } }
+    await Promise.all([worker(),worker(),worker(),worker(),worker(),worker()]);
+    if(fail){ show('Téléchargement incomplet ('+fail+' fichiers manquants). <button id="ofr">Réessayer</button>'); box.querySelector('#ofr').onclick=download; }
+    else { localStorage.setItem(KEY,L.v); show('✓ Tout est disponible hors ligne. <button class="x" id="ofx">✕</button>'); box.querySelector('#ofx').onclick=()=>box.hidden=true; setTimeout(()=>box.hidden=true,6000); }
+  }
+  navigator.serviceWorker.register('sw.js').then(async()=>{
+    await navigator.serviceWorker.ready;
+    let v=null; try{ v=(await (await fetch('files.json',{cache:'no-store'})).json()).v; }catch(e){ return; }
+    if(String(localStorage.getItem(KEY))===String(v)) return;
+    show('Télécharger les cours et QCM (≈ 390 Mo) pour les avoir hors ligne ? <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
+    box.querySelector('#ofgo').onclick=download; box.querySelector('#ofx').onclick=()=>box.hidden=true;
+  });
+})();
+</script>
+</body>
+</html>

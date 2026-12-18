@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style><script>(function(){try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){var m={};var S={getItem:function(k){return k in m?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}},key:function(i){return Object.keys(m)[i]||null},get length(){return Object.keys(m).length}};try{Object.defineProperty(window,'localStorage',{value:S})}catch(_){}}
+var P=window.__PATHS={};function fx(el){if(el&&el.tagName==='IMG'){var s=el.getAttribute('src');if(s&&P[s])el.setAttribute('src',P[s]);}}
+var t;function rh(){clearTimeout(t);t=setTimeout(function(){try{parent.postMessage({qh:document.documentElement.scrollHeight},'*')}catch(e){}},60)}
+new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='attributes')fx(m.target);else m.addedNodes.forEach(function(n){if(n.nodeType===1){fx(n);n.querySelectorAll&&n.querySelectorAll('img').forEach(fx)}})});rh()}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','class','style','open']});
+addEventListener('load',rh);addEventListener('resize',rh);addEventListener('click',function(){rh();setTimeout(rh,400)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&/^https?:/.test(a.getAttribute('href'))){a.target='_blank';a.rel='noopener'}},true);
+})()</script><script>window.__PATHS&&Object.assign(window.__PATHS,{})</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tests génétiques (FC1) — 18 QCM et 1 dossier</title>
+<style>
+:root{color-scheme:dark;--bg:#14121f;--card:#1e1b30;--card2:#25223b;--ink:#e8e6f3;--mute:#a9a6c6;--line:#34305a;--indigo:#3d3a8c;--indigo2:#5a56b8;--lav:#2a2750;--lavtx:#d8d5f5;--green:#1d7a52;--greenbg:#16302a;--greentx:#7fd8a8;--rose:#c2416b;--rosebg:#3a1d28;--rosetx:#f29ab4;--gold:#d4a73a;--creambg:#2e2716;--creamtx:#f3dfae;--yellow:#ffd166}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"DejaVu Sans",Verdana,system-ui,sans-serif;line-height:1.55;font-size:15.5px}
+h1,h2,h3,.qtitle{font-family:"DejaVu Serif",Georgia,serif}
+header{padding:26px 16px 18px;max-width:860px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:1.55rem;font-weight:700;color:#c9c6f5}
+header .sub{color:var(--mute);font-size:.92rem}
+.box{border-radius:10px;padding:12px 14px;margin:12px 0;font-size:.93rem}
+.box.train{background:var(--indigo);color:#fff}
+.box.train b{color:var(--yellow)}
+.box.train a{color:var(--yellow);font-weight:700}
+.box.fil{background:var(--greenbg);border-left:5px solid var(--green);color:#d6efe2}
+.box.fil b{color:var(--greentx)}
+.box.bar{background:var(--creambg);border-left:5px solid var(--gold);color:var(--creamtx)}
+.box.bar b{color:var(--gold)}
+nav{position:sticky;top:0;z-index:9;background:rgba(20,18,31,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px 12px;overflow-x:auto}
+nav a{white-space:nowrap;text-decoration:none;color:var(--yellow);font-weight:600;font-size:.85rem;padding:5px 10px;border-radius:8px;background:var(--lav)}
+main{max-width:860px;margin:0 auto;padding:6px 14px 60px}
+h2.band{background:var(--indigo);color:#fff;padding:9px 14px;border-radius:8px;font-size:1.12rem;margin:30px 0 12px;font-weight:700}
+h2.band .n{display:inline-block;background:#fff;color:var(--indigo);border-radius:6px;padding:0 8px;margin-right:8px;font-family:"DejaVu Sans",sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 10px;margin:14px 0}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--lavtx);background:var(--lav);border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.qtitle{font-weight:700;margin:2px 0 10px;font-size:1.02rem;color:#f0eefc}
+.qtitle .num{color:var(--yellow)}
+figure{margin:8px 0 12px;background:#0f0e18;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+figure img,figure svg{max-width:100%;height:auto;border-radius:6px}
+figure img{background:#fff}
+figcaption{font-size:.82rem;color:var(--mute);margin-top:6px;text-align:left}
+figcaption b{color:var(--lavtx)}
+figcaption .cr{display:block;font-size:.74rem;opacity:.75;margin-top:4px}
+.item{display:block;border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;cursor:pointer;background:var(--card2);transition:background .15s}
+.item:hover{background:#2c2846}
+.item input{margin-right:8px;transform:scale(1.2);accent-color:#8f8ae0}
+.item .L{color:var(--yellow);font-weight:700;margin-right:4px}
+.corr{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed #4a4573;font-size:.9rem}
+.done .corr{display:block}
+.done .item.V{background:var(--greenbg);border-color:#2f6b52}
+.done .item.F{background:var(--rosebg);border-color:#6b2f42}
+.done .item.err{outline:2px solid var(--yellow);outline-offset:1px}
+.pill{display:inline-block;font-weight:800;font-size:.75rem;border-radius:5px;padding:1px 7px;margin-right:6px;letter-spacing:.03em}
+.V .pill{background:var(--green);color:#fff}.F .pill{background:var(--rose);color:#fff}
+.you{font-size:.75rem;color:var(--yellow);margin-left:4px}
+.cours{margin-top:7px;background:var(--lav);border-left:4px solid #8f8ae0;border-radius:6px;padding:6px 9px;color:var(--lavtx);font-size:.86rem}
+.cours::before{content:"📖 Cours — ";font-weight:700;color:#c9c6f5}
+.hc{margin-top:7px;background:var(--creambg);border-left:4px solid var(--gold);border-radius:6px;padding:6px 9px;color:var(--creamtx);font-size:.86rem}
+.hc::before{content:"Hors cours — ";font-weight:700;color:var(--gold)}
+.btns{display:flex;gap:8px;margin:10px 0 4px;flex-wrap:wrap;align-items:center}
+button{border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:.88rem;font-family:inherit}
+.check{background:var(--indigo2);color:#fff}.reset{background:#34305a;color:var(--ink)}
+.score{font-size:.86rem;color:var(--mute)}
+.score.p{color:var(--greentx)}
+.score b{color:var(--yellow)}
+#total{position:sticky;bottom:0;background:rgba(30,27,48,.97);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:16px;font-weight:700;color:#c9c6f5;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;color:#f0eefc}
+textarea{width:100%;min-height:64px;margin-top:9px;border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;background:var(--card2);color:var(--ink)}
+.ans{margin-top:10px;padding:10px;background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;font-size:.92rem}
+.hint{font-size:.86rem;color:var(--mute)}
+table.t{border-collapse:collapse;margin:6px auto;font-size:.85rem}
+table.t th{background:var(--lav);color:var(--lavtx);padding:4px 9px;border:1px solid var(--line)}
+table.t td{padding:4px 9px;border:1px solid var(--line);text-align:center}
+.dos{background:var(--card);border:1px solid var(--line);border-left:5px solid #c39be0;border-radius:12px;padding:14px;margin:16px 0}
+.dos h3{margin:0 0 8px;color:#e0c8f5;font-size:1.05rem}
+.dos .intro{background:#251f3a;border-radius:8px;padding:10px 12px;font-size:.93rem;margin-bottom:6px}
+.step{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}
+.step.locked{display:none}
+.step .ctx{background:#1a1729;border-radius:8px;padding:8px 10px;font-size:.92rem;margin-bottom:8px}
+.step .sn{font-size:.75rem;font-weight:700;color:#c39be0}
+.figs{display:flex;gap:8px;flex-wrap:wrap}.figs figure{flex:1 1 240px}
+.oans{display:none}.done .oans{display:block}
+.defs{background:var(--lav);color:var(--lavtx);border-radius:8px;padding:8px 11px;margin:0 0 10px;font-size:.86rem;line-height:1.5}
+footer{max-width:860px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+<h1>Tests génétiques — page d’entraînement (FC1)</h1>
+<div class="sub">Génétique · choix et interprétation d’un test, données incidentes, cadre légal · <b>18 QCM</b> corrigés item par item, <b>3 QROC</b> et <b>1 dossier progressif</b></div>
+<div class="box train"><b>S'entraîner.</b> Cochez les items que vous jugez <b>vrais</b>, puis « Corriger ». La correction s'affiche sous <b>chaque</b> item, vrai ou faux, avec le passage du cours qui la justifie. Un item mal évalué est entouré en jaune.</div>
+<div class="box bar"><b>Barème EDN.</b> Tout concordant = <b>1</b> · 1 discordance = <b>0,5</b> · 2 discordances = <b>0,2</b> · 3 discordances ou plus = <b>0</b>. La note de chaque question et la moyenne générale sont affichées automatiquement.</div>
+<div class="box fil"><b>Fil conducteur.</b> Un test génétique ne se prescrit pas comme un examen ordinaire : il renseigne sur le patient <b>et sur sa famille</b>, parfois pour toute la vie. D’où l’ordre du cours — définir la question clinique d’abord, choisir la technique ensuite, et n’interpréter un variant qu’au regard du phénotype. Le cadre légal (consentement, information de la parentèle) découle de cette portée familiale.</div>
+</header>
+<nav id="nav"></nav>
+<main>
+<div id="qlist"></div>
+<div id="total"><span id="tt">Note : corrigez des questions pour voir votre note.</span><button class="check" id="all">Tout corriger</button><button class="reset" id="rall">Tout effacer</button></div>
+<div id="extra"></div>
+</main>
+<footer><p>Tests génétiques (FC1) · page d’entraînement · DFGSM2</p></footer>
+<script>
+const V=1,F=0;
+const SCALE=`<svg viewBox="0 0 520 150" width="520" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans" font-size="12"><rect width="520" height="150" fill="#fff"/><line x1="30" y1="60" x2="490" y2="60" stroke="#3d3a8c" stroke-width="3"/><polygon points="490,54 502,60 490,66" fill="#3d3a8c"/><g fill="#3d3a8c"><circle cx="60" cy="60" r="7"/><circle cx="200" cy="60" r="7"/><circle cx="330" cy="60" r="7"/><circle cx="460" cy="60" r="7"/></g><g text-anchor="middle" fill="#222"><text x="60" y="40" font-weight="bold">Technique W</text><text x="60" y="88">≈ 5–10 Mb</text><text x="200" y="40" font-weight="bold">Technique X</text><text x="200" y="88">≈ 100 kb</text><text x="330" y="40" font-weight="bold">Technique Y</text><text x="330" y="88">locus ciblé</text><text x="460" y="40" font-weight="bold">Technique Z</text><text x="460" y="88">nucléotide</text></g><text x="30" y="130" fill="#c2416b">résolution faible</text><text x="380" y="130" fill="#1d7a52">résolution maximale</text></svg>`;
+const Q=[
+{part:"1. Les bases",q:"Concernant les maladies génétiques :",i:[
+["Prises ensemble, elles concernent environ 5 % de la population.",V,"Vrai : rares individuellement, fréquentes ensemble, enjeu de santé publique.","« Ce sont pour la plupart des maladies rares individuellement, mais, toutes ensemble, elles concernent environ 5 % de la population. »"],
+["Le diabète de type 2 et l'HTA font l'objet d'un conseil génétique avec calcul de risque.",F,"Faux : maladies multifactorielles, pas de conseil génétique avec calcul de risque.","« Maladies génétiques ≠ maladies multifactorielles (HTA, diabète…) : … On n'y fait pas de conseil génétique avec calcul de risque. »"],
+["Une maladie génétique est forcément congénitale.",F,"Faux : elle peut se révéler plus tard, y compris à l'âge adulte.","« Elles peuvent être congénitales ou se révéler plus tard, y compris à l'âge adulte. »"],
+["Les régions non codantes peuvent contenir des séquences régulatrices de l'expression des gènes.",V,"Vrai : non codant ne veut pas dire sans importance.","« Non codant ne veut pas dire sans importance : on y trouve des séquences régulatrices. »"],
+["Les exons représentent la majeure partie du génome humain.",F,"Faux : une faible part ; la majeure partie est non codante.","« Les parties codantes des gènes (exons) ne représentent qu'une faible part du génome. »"]]},
+{part:"2. Choisir un test",q:"Le schéma classe 4 techniques (W, X, Y, Z) selon leur résolution. Quelles propositions sont exactes ?",svg:SCALE,cap:"<b>Échelle de résolution</b> : W ≈ 5–10 Mb, X ≈ 100 kb, Y = locus ciblé par sondes fluorescentes, Z = nucléotide. À vous d'identifier les techniques.",i:[
+["W correspond au caryotype.",V,"Vrai : pangénomique, résolution ≈ 5–10 Mb.","Tableau : « Caryotype : pangénomique ; résolution faible ≈ 5–10 Mb. »"],
+["X correspond à l'ACPA, la technique de cytogénétique la plus utilisée.",V,"Vrai : ≈ 100 kb, délétions et duplications sur tout le génome.","Tableau : « ACPA : pangénomique ; ≈ 100 kb ; la plus utilisée en cytogénétique. »"],
+["Y (FISH) explore l'ensemble du génome.",F,"Faux : la FISH est ciblée et « ne voit rien d'autre » que les loci des sondes.","Tableau : « FISH : ciblée… Ne voit rien d'autre. »"],
+["Le caryotype permet le diagnostic de mucoviscidose.",F,"Faux : il ne permet pas d'étudier un gène.","Tableau : « Caryotype : … Ne permet pas d'étudier un gène (ex. pas de diagnostic de mucoviscidose). »"],
+["Z peut correspondre au séquençage Sanger, qui analyse des fragments d'environ 500 pb.",V,"Vrai : très ciblé, surtout pour un variant déjà connu.","Tableau : « Séquençage Sanger : très ciblée ; nucléotide ; fragments d'environ 500 pb… surtout utilisé pour rechercher un variant déjà connu. »"]]},
+{part:"2. Choisir un test",q:"Séquençage haut débit (NGS) :",i:[
+["Le panel de gènes est la forme la plus ciblée du NGS.",V,"Vrai : liste de gènes décrits dans une pathologie (ex. surdité).","« Panel de gènes (ciblé) : liste de gènes décrits dans une pathologie. »"],
+["L'exome analyse les régions codantes et non codantes.",F,"Faux : exhaustif sur les parties codantes, il n'analyse pas le non codant.","« Exome : toutes les parties codantes ; exhaustif sur celles-ci, mais n'analyse pas le non codant. »"],
+["Plus la résolution et la couverture augmentent, plus l'interprétation est difficile.",V,"Vrai : davantage de variants à interpréter.","« Plus la résolution augmente, plus l'interprétation est difficile. »"],
+["Un génome humain contient environ 3 000 variants nucléotidiques par rapport à la référence.",F,"Faux : environ 3 millions, dont ≈ 10 000 modifient la protéine.","« Environ 3 millions de variants nucléotidiques par génome, dont environ 10 000 modifient la protéine. »"],
+["Devant une déficience intellectuelle sans orientation, on prescrit volontiers un exome ou un génome.",V,"Vrai : pathologie trop hétérogène pour un panel.","« Ex. enfant avec une déficience intellectuelle → séquençage d'exome ou de génome. »"]]},
+{part:"2. Choisir un test",q:"Un nouveau-né a une surdité isolée. Quel(s) argument(s) justifie(nt) de préférer un panel « surdité » à un génome entier ?",i:[
+["Le panel limite le nombre de variants à interpréter.",V,"Vrai.","« Plus la couverture est large, plus il y a de variants à interpréter. »"],
+["Le panel réduit le risque de données incidentes.",V,"Vrai : avec un génome, on pourrait découvrir une prédisposition au cancer.","« Avec un génome au lieu d'un panel de surdité, on pourrait découvrir par exemple une prédisposition génétique au cancer, alors qu'on ne la cherchait pas. »"],
+["Le panel a une meilleure résolution nucléotidique que le génome.",F,"Faux : les deux sont à l'échelle du nucléotide ; c'est la couverture qui diffère.","Tableau : NGS — résolution nucléotide ; couverture panel → exome → génome."],
+["Le génome entier est interdit en France.",F,"Faux : il est même aujourd'hui en routine diagnostique.","« La génétique clinique… évolue très vite (ex. le génome entier, aujourd'hui en routine diagnostique). »"],
+["Un panel ne peut jamais trouver de VSI.",F,"Faux : toute analyse peut trouver des VSI, simplement moins nombreux.","« Classe 3 : VSI… Classe très fournie. »"]]},
+{part:"3. Interpréter",q:"Filtres d'interprétation des variants :",i:[
+["Un variant fréquent en population générale est exclu comme cause d'une maladie rare.",V,"Vrai.","« Exclure les variants décrits en population générale : fréquents chez les sujets sains, ils ne sont pas associés à une maladie rare. »"],
+["Un variant synonyme est plutôt délétère.",F,"Faux : même acide aminé → plutôt bénin.","« Un variant synonyme (même acide aminé) → plutôt bénin. »"],
+["Un faux-sens avec un grand écart physico-chimique entre acides aminés est plutôt délétère.",V,"Vrai (prédiction in silico).","« Un faux-sens avec un écart physico-chimique important entre les deux acides aminés → plutôt délétère. »"],
+["La ségrégation familiale vérifie que le variant est présent chez les atteints et absent chez les sains.",V,"Vrai.","« Ségrégation familiale : le variant est-il présent chez les apparentés atteints et absent chez les sains ? »"],
+["Le biologiste peut interpréter les variants sans aucune information clinique.",F,"Faux : la coopération clinicien–biologiste est primordiale ; dossiers discutés en RCP.","« La coopération clinicien–biologiste est primordiale : le biologiste a besoin de l'orientation clinique pour trier les variants. »"]]},
+{part:"3. Interpréter",q:"Classement des variants en 5 classes :",i:[
+["Les variants de classe 3 (VSI) figurent dans le compte rendu.",V,"Vrai : classes 3, 4, 5 rendues ; 1 et 2 non.","Tableau : « Classe 3 – VSI : rendu oui. Classes 2 et 1 : non. »"],
+["Un variant probablement bénin (classe 2) est rendu au patient.",F,"Faux.","Tableau : « 2 – Probablement bénin : non. »"],
+["Un VSI peut être reclassé plus tard en pathogène ou en bénin.",V,"Vrai : nouvelles connaissances ou tests fonctionnels.","« Un VSI peut être reclassé plus tard (en pathogène ou en bénin) grâce à de nouvelles connaissances ou à des tests fonctionnels. »"],
+["Un résultat génétique est définitif et ne peut pas évoluer.",F,"Faux : valable en fonction des connaissances du moment.","« Un résultat génétique est donc valable en fonction des connaissances du moment et peut évoluer. »"],
+["Ce classement suit les recommandations de l'ACMG.",V,"Vrai (hors cours).","Le cours présente le classement en 5 classes.","Recommandations internationales de l'ACMG, utilisées en France."]]},
+{part:"3. Interpréter",q:"Une mère et son fils ont une surdité congénitale et une anomalie de pigmentation (syndrome de Waardenburg). Un variant est trouvé chez l'enfant. Quelle est l'étape la plus utile pour conforter sa pathogénicité ?",i:[
+["Rechercher le variant chez la mère atteinte.",V,"Vrai : s'il est absent, l'hypothèse tombe. C'est la ségrégation familiale.","« On vérifie que le variant est présent chez la mère atteinte : s'il est absent, l'hypothèse tombe. »"],
+["Rechercher un variant de novo, absent chez les deux parents.",F,"Faux ici : la mère est atteinte, on attend un variant hérité d'elle. Le de novo serait cherché si les deux parents étaient indemnes.","« Si les deux parents étaient indemnes, on chercherait plutôt un variant de novo. »"],
+["Refaire l'analyse avec un génome entier.",F,"Faux : inutile et source de données incidentes ; la question est la ségrégation.","« Pourquoi cibler quand c'est possible ? »"],
+["Ne pas transmettre au biologiste l'information « hérité de la mère », pour ne pas biaiser l'analyse.",F,"Faux : le clinicien doit transmettre cette information.","« Le clinicien doit donc transmettre l'information au biologiste (\"c'est hérité de la mère\"). »"],
+["Considérer le variant comme pathogène d'emblée, sans autre vérification.",F,"Faux : il faut des arguments, dont la ségrégation.","« Classe 5 – Pathogène : lien établi avec le phénotype du patient. »"]]},
+{part:"4. Données incidentes et secondaires",q:"Données incidentes et données secondaires :",i:[
+["Les données incidentes sont découvertes fortuitement.",V,"Vrai.","Tableau : « Données incidentes : découvertes de façon fortuite, sans les avoir cherchées. »"],
+["Les données secondaires sont recherchées activement à partir d'une liste de gènes.",V,"Vrai.","Tableau : « Données secondaires : recherchées activement, à partir d'une liste de gènes établie à l'avance. »"],
+["La recherche de données secondaires est autorisée en France depuis l'avis du Conseil d'État de 2018.",F,"Faux : non autorisée (bénéfice/risque non démontré, impact psychologique, inégalité d'accès).","« France : avis du Conseil d'État (2018), la recherche n'est pas autorisée. »"],
+["Un gène « actionnable » est un gène pour lequel des mesures de prévention ou de soins existent.",V,"Vrai (liste américaine).","« Actionnable = des mesures de prévention ou de soins existent si un variant est trouvé. »"],
+["Les données incidentes sont plus fréquentes avec une analyse ciblée qu'avec une analyse pangénomique.",F,"Faux : surtout lors d'analyses larges.","« … surtout trouvées lors d'analyses larges (pangénomiques). »"]]},
+{part:"4. Données incidentes et secondaires",q:"Une ACPA chez une fillette de 6 ans avec un trouble du spectre autistique montre une délétion de BRCA2 sans expliquer l'autisme.",i:[
+["Il s'agit d'une donnée secondaire.",F,"Faux : découverte fortuite → donnée incidente.","« Données incidentes : découvertes de façon fortuite. »"],
+["La surveillance mammaire doit débuter immédiatement.",F,"Faux : aucun impact clinique à 6 ans, surveillance à l'âge adulte.","« À 6 ans : aucun impact clinique, la surveillance (voire la chirurgie prophylactique) ne commence qu'à l'âge adulte. »"],
+["Le rendu a été décidé notamment pour les femmes adultes de la famille potentiellement à risque.",V,"Vrai, et pour ne pas la perdre de vue.","« Décision : rendu, pour ne pas la perdre de vue et surtout parce que des femmes de la famille, déjà adultes, pouvaient être à risque. »"],
+["Le rendu des données incidentes dépend du consentement du patient ou de ses représentants.",V,"Vrai.","Tableau : « En France : possibles : leur rendu se discute (selon le consentement). »"],
+["Cette décision se prend en discussion clinico-biologique.",V,"Vrai.","« On discute toujours en clinico-biologique : faut-il rendre, et quand ? »"]]},
+{part:"4. Données incidentes et secondaires",q:"Autres découvertes possibles lors d'un test :",i:[
+["Une fille d'un homme hémophile A qui n'est pas conductrice doit faire évoquer une non-paternité.",V,"Vrai : un père transmet obligatoirement son X à ses filles.","« Un père atteint d'hémophilie A… transmet obligatoirement son X à ses filles, qui sont toutes conductrices. »"],
+["Il faut se ménager une « porte de sortie » avant le test (« très probablement porteuse »).",V,"Vrai : il existe de rares exceptions (néomutation).","« Toujours se ménager une \"porte de sortie\" avant le test… il existe de rares exceptions (néomutation). »"],
+["Une consanguinité méconnue peut apparaître sur une analyse pangénomique.",V,"Vrai.","« Consanguinité méconnue, visible sur une analyse pangénomique. »"],
+["Le père d'un enfant atteint de mucoviscidose est forcément porteur, sans exception.",F,"Faux : non-paternité ou, rarement, néomutation.","Exemple : « enfant atteint de mucoviscidose : les deux parents devraient être porteurs, mais le père ne l'est pas. »"],
+["Les tests de paternité font partie des tests médicaux traités dans le cours.",F,"Faux : tests non médicaux, non traités.","« Non traités dans ce cours : … les tests non médicaux (généalogie, paternité). »"]]},
+{part:"5. Cadre légal",q:"Règles légales des tests génétiques en France :",i:[
+["Un test peut être réalisé « pour la science » sans intérêt pour la personne.",F,"Faux : seulement s'il y a un intérêt pour la personne ou sa famille.","« Test réalisé seulement s'il y a un intérêt pour la personne ou sa famille (pas \"pour la science\"). »"],
+["Le résultat peut être rendu par téléphone s'il est normal.",F,"Faux : rendu en consultation par le prescripteur, jamais par courrier, mail ou téléphone.","« Rendu en consultation par le prescripteur (inscrit dans la loi)… jamais par courrier, mail ou téléphone. »"],
+["Le consentement doit être écrit, libre et éclairé.",V,"Vrai.","« Consentement écrit, libre et éclairé : une grosse part de la consultation. »"],
+["Les tests génétiques en accès libre sur Internet sont autorisés en France.",F,"Faux : interdits en France et vivement déconseillés.","« Tests en accès libre sur Internet : interdits en France (mais accessibles à l'étranger). »"],
+["Les biologistes doivent être agréés par l'Agence de la biomédecine.",V,"Vrai.","« Laboratoires autorisés…; biologistes agréés par l'Agence de la biomédecine. »"]]},
+{part:"5. Cadre légal",q:"Le consentement en trois parties : quelle(s) partie(s) en fait/font partie ?",i:[
+["L'examen lui-même (indication, maladie recherchée, souhait d'être informé).",V,"Vrai : partie 1.","« 1) L'examen lui-même : indication, maladie recherchée… Le patient consent à l'analyse et dit s'il veut être informé du résultat. »"],
+["Les données incidentes souhaitées (avec ou sans mesures de prévention).",V,"Vrai : partie 2.","« 2) Les données incidentes : les souhaite-t-il ? … Seulement celles avec mesures de prévention ou de soins… ou aussi celles sans mesures. »"],
+["L'information de la parentèle (par lui-même ou par le médecin).",V,"Vrai : partie 3.","« 3) L'information de la parentèle : … informera-t-il lui-même sa famille ou demandera-t-il au médecin de le faire ? »"],
+["La recherche de données secondaires sur une liste de gènes actionnables.",F,"Faux : non autorisée en France, donc ne figure pas au consentement.","« France : … la recherche n'est pas autorisée. »"],
+["Pour un mineur, le consentement est signé par l'enfant seul.",F,"Faux : par les parents ou tuteurs.","« Signé par le patient, ou par les parents ou tuteurs pour un mineur. »"]]},
+{part:"6. Situations de prescription",q:"Chez l'individu malade :",i:[
+["La génétique est une spécialité clinique : la clinique passe d'abord.",V,"Vrai.","« La clinique d'abord : la génétique est une spécialité clinique. »"],
+["Devant une clinique évocatrice de trisomie 21, on prescrit d'emblée un exome.",F,"Faux : un caryotype standard suffit.","« Si la clinique évoque une trisomie 21, un caryotype standard suffit. »"],
+["Dans le syndrome nail-patella, on peut demander l'étude directe du gène en cause.",V,"Vrai : diagnostic clinique, test ciblé.","« Syndrome nail-patella : … on demande au biologiste d'étudier directement le gène en cause. »"],
+["Toutes les déficiences intellectuelles sont d'origine génétique.",F,"Faux : il existe des déficiences intellectuelles non génétiques.","« Il existe aussi des déficiences intellectuelles non génétiques. »"],
+["Avant l'annonce, il est utile de regarder soi-même ce qu'on trouve sur Internet et de remettre un support fiable.",V,"Vrai (ex. Orphanet, hors cours).","« Regarder soi-même avant l'annonce et remettre un support d'information fiable. »"]]},
+{part:"6. Situations de prescription",q:"Interruption médicale de grossesse (IMG) en France :",i:[
+["Elle peut être demandée jusqu'au terme pour raison médicale.",V,"Vrai.","« Demande possible jusqu'au terme pour raison médicale. »"],
+["Il existe une liste officielle des maladies justifiant une IMG.",F,"Faux : « gravité » est une notion subjective, décision au cas par cas.","« \"Gravité\" : notion subjective, pas de liste de maladies. »"],
+["Elle exige la certitude absolue que l'enfant sera atteint.",F,"Faux : « forte probabilité », la certitude absolue est rare en anténatal.","« \"Forte probabilité\" ≠ certitude : en anténatal, la certitude absolue est rare. »"],
+["Sa recevabilité est examinée par un CPDPN.",V,"Vrai.","« Examinée par un CPDPN (centre pluridisciplinaire de diagnostic prénatal), qui juge sa recevabilité. »"],
+["Une même maladie peut être jugée recevable dans une famille et pas dans une autre.",V,"Vrai, selon l'histoire familiale.","« Décision au cas par cas, selon l'histoire familiale. »"]]},
+{part:"6. Situations de prescription",q:"Prélèvements prénatals :",i:[
+["La biopsie de trophoblaste se fait vers 11–13 SA.",V,"Vrai.","Tableau : « Biopsie de trophoblaste (vers 11–13 SA) ; amniocentèse (à partir de 15–16 SA). »"],
+["L'ADN fœtal libre circulant permet toutes les analyses : caryotype, ACPA, exome.",F,"Faux : analyses restreintes (sexe fœtal, aneuploïdies, variant familial connu).","Tableau : « Non invasif : … Restreintes : sexe fœtal, dépistage des aneuploïdies, tests ciblés pour un variant familial connu. »"],
+["Le risque de fausse couche d'un prélèvement invasif est de l'ordre de 0,1–0,5 %.",V,"Vrai.","Tableau : « Fausse couche ≈ 0,1–0,5 % en début de grossesse. »"],
+["L'ADN fœtal libre comporte un risque de fausse couche identique à l'amniocentèse.",F,"Faux : aucun risque pour la grossesse (prise de sang maternel).","Tableau : « ADN fœtal libre : aucun risque pour la grossesse. »"],
+["Le CPDPN comprend obligatoirement un généticien clinicien.",V,"Vrai, avec gynécologue-obstétricien, pédiatre néonatologiste, échographiste fœtal.","« CPDPN : membres obligatoires = gynécologue-obstétricien, généticien clinicien, pédiatre néonatologiste, échographiste fœtal. »"]]},
+{part:"6. Situations de prescription",q:"Information de la parentèle :",i:[
+["Le plus simple est que le patient informe lui-même ses apparentés.",V,"Vrai : c'est lui qui lève son propre secret.","« Le plus simple : le patient informe lui-même ses apparentés (c'est lui qui lève son propre secret). »"],
+["Si le médecin informe la famille, sa lettre précise l'anomalie et les risques.",F,"Faux : il ne peut révéler ni l'identité du patient, ni l'anomalie, ni les risques ; il invite à consulter.","« Le médecin envoie une lettre-type : il ne peut révéler ni l'identité du patient, ni l'anomalie, ni les risques. »"],
+["Le patient doit être informé des risques qu'un silence ferait courir à sa famille.",V,"Vrai, si l'anomalie est grave et permet prévention, conseil ou soins.","« Le patient doit être informé des risques qu'un silence ferait courir à sa famille si une anomalie génétique grave… est diagnostiquée. »"],
+["Le médecin peut contacter directement les apparentés sans l'accord du patient.",F,"Faux : c'est le patient qui demande au médecin de le faire, en donnant les coordonnées.","« S'il ne veut pas le faire, il peut demander au médecin, en lui donnant les coordonnées des apparentés. »"],
+["Les apparentés peuvent refuser l'information ou la consultation.",V,"Vrai (« je vais très bien »).","« Difficultés : … apparentés qui refusent (\"je vais très bien\"). »"]]},
+{part:"6. Situations de prescription",q:"Sujet asymptomatique : tests de conseil génétique et présymptomatiques",i:[
+["Chez un mineur, un test de conseil génétique est autorisé sans projet parental.",F,"Faux : interdits chez les mineurs, sauf projet parental ou grossesse.","« Chez les mineurs, ces tests sont interdits, sauf projet parental ou grossesse : c'est à eux de décider à leur majorité. »"],
+["Un test présymptomatique se fait avec une équipe pluridisciplinaire et un accompagnement psychologique.",V,"Vrai : encadrement légal strict, plusieurs consultations.","« Encadrement légal strict : équipe pluridisciplinaire, accompagnement psychologique, plusieurs consultations. »"],
+["Quand des mesures de prévention existent, la démarche est portée par le médecin et plus courte.",V,"Vrai : « plus courte » = moins de consultations et moins de délai entre la demande et le résultat, car le test change directement la prise en charge (surveillance, chirurgie prophylactique) et c'est le médecin qui le propose. Sinon, c'est le patient qui est moteur et le parcours est long.","« Mesures de prévention ? Si oui, la démarche est plus courte et le médecin la porte. Si non, c'est le patient qui est moteur. »","Sans mesure possible (ex. Huntington) : protocole long et encadré (recommandations françaises de bonnes pratiques) en plusieurs consultations espacées – généticien, psychologue, parfois neurologue –, délai de réflexion avant le prélèvement, résultat rendu en main propre, souvent sur plusieurs mois ; la personne peut renoncer à tout moment. Avec mesures (ex. BRCA, syndrome de Lynch) : le bénéfice médical est clair, donc le test est proposé plus vite, avec moins d'étapes obligatoires (psychologue proposé mais non systématique, délai de réflexion plus court), et le résultat sert tout de suite à organiser la surveillance."],
+["Un test présymptomatique de maladie débutant dans l'enfance peut être fait chez un mineur s'il y a un bénéfice.",V,"Vrai.","« Âge : pas de test chez le mineur, sauf maladie débutant dans l'enfance (avec bénéfice) ou grossesse en cours. »"],
+["Dans l'exemple de l'actrice porteuse d'une mutation BRCA, aucune mesure n'était possible.",F,"Faux : surveillance ou chirurgie prophylactique (elle a choisi une mastectomie bilatérale).","« Ici, des mesures existent : surveillance ou chirurgie prophylactique. »"]]},
+{part:"6. Situations de prescription",q:"Un homme en PMA a une duplication emportant APP (Alzheimer précoce, AD) découverte fortuitement sur caryotype + ACPA. Il avait accepté les données incidentes « avec mesures de prévention ou de soins ».",i:[
+["Cette duplication explique son infertilité.",F,"Faux : elle n'explique pas l'infertilité.","« Elle n'explique pas l'infertilité. »"],
+["Il existe un traitement curatif de cette affection.",F,"Faux : ni prévention ni traitement curatif.","« Or il n'y a ni prévention ni traitement curatif. »"],
+["Le rendu a surtout un intérêt pour le projet parental (risque de transmission, DPI).",V,"Vrai.","« Le rendu a un intérêt surtout pour le projet parental (risque de transmission, possibilité de DPI). »"],
+["Le caryotype est systématique chez les deux membres d'un couple avant une FIV.",V,"Vrai : pour éviter de transmettre une anomalie chromosomique.","« Avant une FIV, on fait systématiquement un caryotype aux deux membres du couple. »"],
+["Ce cas illustre la difficulté d'appliquer le consentement aux données incidentes.",V,"Vrai : il avait accepté uniquement celles avec mesures, alors qu'il n'en existe pas ici.","« Le patient avait accepté les données incidentes \"avec mesures de prévention ou de soins\", or il n'y a ni prévention ni traitement curatif. »"]]}
+];
+
+</script>
+<script>
+const R=[["Comment appelle-t-on un variant pathogène découvert fortuitement, sans lien avec l'indication du test ?", "Donnée incidente — À distinguer de la donnée secondaire, recherchée activement (non autorisée en France). <br><i>Réponses acceptées : donnee incidente, donnees incidentes, decouverte incidente, decouvertes incidentes, incidente, donnee fortuite, decouverte fortuite</i>"], ["Quel centre examine la recevabilité d'une demande d'IMG ?", "CPDPN — Centre pluridisciplinaire de diagnostic prénatal. <br><i>Réponses acceptées : cpdpn, un cpdpn, le cpdpn, centre pluridisciplinaire de diagnostic prenatal</i>"], ["Quel type de test évalue le risque qu'un sujet sain développe lui-même une maladie génétique ?", "Test présymptomatique — À distinguer du test pour le conseil génétique (risque de transmission). <br><i>Réponses acceptées : presymptomatique, test presymptomatique, diagnostic presymptomatique, pre symptomatique, test pre symptomatique</i>"]];
+const DOS=[{"titre": "Dossier clinique – Léa, la famille et les tests", "intro": "Léa, 3 ans, est adressée en consultation de génétique pour une déficience intellectuelle (retard global du développement) sans orientation clinique particulière. Ses parents sont en bonne santé ; elle a un frère de 8 ans. La mère a perdu sa propre mère à 45 ans d'un cancer de l'ovaire.", "steps": [{"ctx": "Vous devez choisir le test génétique à prescrire pour Léa.", "q": "Concernant le choix du test :", "items": [["Il faut d'abord se demander quelle résolution et quelle couverture sont nécessaires.", 1, "Vrai. Ce sont les deux questions à se poser avant toute prescription."], ["La déficience intellectuelle est trop hétérogène pour un panel restreint : une analyse pangénomique est adaptée.", 1, "Vrai. Exome ou génome, à défaut ACPA."], ["Le caryotype standard est l'examen le plus résolutif pour cette indication.", 0, "Faux. C'est le moins résolutif (5-10 Mb). Il serait adapté seulement en cas de suspicion clinique de trisomie 21."], ["Une analyse plus large expose davantage aux données incidentes.", 1, "Vrai. Il faut l'anticiper dès la prescription."], ["La clinique passe en second, le test génétique suffit au diagnostic.", 0, "Faux. La génétique est d'abord une spécialité clinique : c'est la clinique qui oriente le biologiste."]]}, {"ctx": "Vous optez pour un séquençage de génome en trio. Vous recueillez le consentement.", "q": "Concernant le consentement :", "items": [["Pour Léa, mineure, il est signé par les titulaires de l'autorité parentale.", 1, "Vrai."], ["Les parents, testés pour aider à l'interprétation, peuvent refuser de connaître leurs propres résultats.", 1, "Vrai. Exemple donné dans le cours."], ["Il porte sur l'examen lui-même, les données incidentes et l'information de la parentèle.", 1, "Vrai. Les trois parties du consentement."], ["Un consentement oral suffit.", 0, "Faux. Consentement écrit, libre et éclairé."], ["On peut choisir de connaître uniquement les données incidentes avec mesures de prévention ou de soins.", 1, "Vrai. C'est l'un des choix proposés."]]}, {"ctx": "Le laboratoire identifie chez Léa un variant faux-sens hétérozygote dans un gène connu de déficience intellectuelle. Il est absent des bases de population et absent chez ses deux parents.", "q": "Concernant l'interprétation :", "items": [["L'absence dans les bases de population est un argument en faveur de la pathogénicité.", 1, "Vrai. Un variant fréquent chez les sujets sains est écarté."], ["Le caractère de novo est cohérent avec l'absence d'atteinte des parents.", 1, "Vrai. Une forme dominante de novo est l'hypothèse attendue ici."], ["Les prédictions in silico suffisent à elles seules à classer un variant pathogène.", 0, "Faux. C'est un argument parmi d'autres, plutôt faible."], ["Le dossier est discuté en RCP clinico-biologique avant le compte rendu.", 1, "Vrai. La coopération clinicien-biologiste est primordiale."], ["S'il est classé en classe 2, il apparaîtra dans le compte rendu.", 0, "Faux. Les classes 1 et 2 ne sont pas rendues."]]}, {"ctx": "Le variant est classé pathogène (classe 5). Le génome révèle aussi chez la mère, qui avait accepté les données incidentes avec mesures de prévention, un variant pathogène de BRCA1.", "q": "Concernant cette découverte :", "items": [["Il s'agit d'une donnée incidente.", 1, "Vrai. Découverte fortuite, sans lien avec la déficience de Léa."], ["Elle aurait pu être recherchée activement en France grâce à une liste de gènes actionnables.", 0, "Faux. La recherche de données secondaires n'est pas autorisée en France (avis du Conseil d'État, 2018)."], ["Elle est rendue à la mère en consultation, par le prescripteur.", 1, "Vrai. Jamais par courrier, mail ou téléphone."], ["Des mesures de surveillance ou de chirurgie prophylactique existent.", 1, "Vrai. Comme dans l'exemple de l'actrice ayant eu une mastectomie prophylactique."], ["Les antécédents de la grand-mère maternelle sont cohérents avec cette découverte.", 1, "Vrai. Cancer de l'ovaire à 45 ans : prédisposition sein-ovaire."]]}, {"ctx": "La mère a une sœur, qu'elle ne voit plus depuis des années. Elle refuse de la contacter elle-même.", "q": "Concernant l'information de la parentèle :", "items": [["La loi prévoit que la patiente soit informée des risques que son silence ferait courir à sa famille.", 1, "Vrai. Anomalie grave pouvant donner lieu à prévention ou soins."], ["Elle peut demander au médecin d'informer sa sœur à sa place.", 1, "Vrai. En lui donnant ses coordonnées."], ["Le médecin écrit alors à la sœur en précisant le gène BRCA1 et le nom de la patiente.", 0, "Faux. Il ne révèle ni l'identité de la patiente, ni l'anomalie, ni les risques."], ["La lettre-type invite simplement la sœur à consulter un service de génétique.", 1, "Vrai."], ["La sœur garde le droit de ne pas savoir.", 1, "Vrai. Elle reste libre de consulter ou non."]]}, {"ctx": "La mère demande qu'on teste maintenant le frère de Léa (8 ans) pour BRCA1.", "q": "Concernant cette demande :", "items": [["Il s'agirait d'un test présymptomatique (risque de développer la maladie lui-même).", 1, "Vrai. Il est asymptomatique."], ["Ce test n'est pas proposé à 8 ans : il n'y a pas de bénéfice médical pendant l'enfance.", 1, "Vrai. Les mesures de surveillance ne commencent qu'à l'âge adulte."], ["On attend sa majorité pour qu'il décide lui-même.", 1, "Vrai. Respect de son autonomie."], ["Le diagnostic présymptomatique se fait avec un encadrement pluridisciplinaire et psychologique.", 1, "Vrai. Plusieurs consultations, encadrement légal strict."], ["Une exception est prévue si la maladie débute à l'âge adulte.", 0, "Faux. L'exception concerne une maladie débutant dans l'enfance, avec un bénéfice (ou une grossesse en cours)."]]}, {"ctx": "Les parents de Léa ont un projet de nouvelle grossesse et s'interrogent sur un diagnostic prénatal.", "q": "Concernant la grossesse et le diagnostic prénatal :", "items": [["Une biopsie de trophoblaste peut se faire vers 11-13 SA, une amniocentèse à partir de 15-16 SA.", 1, "Vrai."], ["Les prélèvements invasifs comportent un risque de fausse couche d'environ 0,1 à 0,5 %.", 1, "Vrai."], ["L'ADN fœtal libre circulant permet toutes les analyses d'un prélèvement invasif.", 0, "Faux. Analyses restreintes : sexe fœtal, aneuploïdies, variant familial connu."], ["Une IMG ne peut être acceptée qu'avec une certitude absolue que l'enfant sera atteint.", 0, "Faux. La loi parle de « forte probabilité » d'une affection d'une particulière gravité, incurable."], ["La recevabilité d'une demande d'IMG est examinée par un CPDPN.", 1, "Vrai. Centre pluridisciplinaire de diagnostic prénatal."]]}]}];
+
+</script>
+<script>
+const L='ABCDE',res={},nav=document.getElementById('nav'),ql=document.getElementById('qlist');
+function edn(d){return d===0?1:d===1?0.5:d===2?0.2:0}
+function fr(x){return (Math.round(x*100)/100).toString().replace('.',',')}
+let parts=[],cur=null;
+Q.forEach(o=>{if(o.part&&o.part!==cur){cur=o.part;parts.push(cur)}o._part=cur});
+let pi=0;cur=null;
+function cr(p){const k=(p||'').replace(/^img\//,'').replace(/\.(jpg|png)$/,'');const c=(typeof CREDITS!=='undefined')?CREDITS[k]:null;return c?`<span class="cr">${c}</span>`:''}
+function sx(p){var v=(typeof IMG!=='undefined'&&IMG[p])?IMG[p]:p;if(v&&typeof v==='object')v=v.q||v.a||'';var P=window.__PATHS||{};return P[v]||v}
+function figOne(p,cap){var v=(typeof IMG!=='undefined'&&IMG[p]);if(typeof v==='string'&&v.trim()[0]==='<')return v;
+ if(typeof p==='string'&&p.indexOf(',')>0){var t=p.split(','),segs=[],s=null;t.forEach(function(x){if(/\.(jpe?g|png|webp|gif|svg)$/i.test(x.trim())){s={f:x.trim(),r:[]};segs.push(s)}else if(s)s.r.push(x)});
+  return '<div class="figs">'+segs.map(function(g){var r=g.r,a=[];while(r.length>=3&&!isNaN(parseFloat(r[r.length-1]))&&!isNaN(parseFloat(r[r.length-2]))){a.unshift([r[r.length-3],r[r.length-2],r[r.length-1]]);r=r.slice(0,-3)}
+   return '<figure><div style="position:relative;display:inline-block;max-width:100%"><img src="'+sx(g.f)+'" alt="" loading="lazy" style="display:block;max-width:100%">'+a.map(function(l){return '<span style="position:absolute;left:'+l[1]+'%;top:'+l[2]+'%;background:rgba(17,17,17,.85);color:#ffd166;font:600 12px sans-serif;padding:2px 6px;border-radius:4px;border:1px solid #ffd166">'+l[0]+'</span>'}).join('')+'</div><figcaption>'+r.join(',')+cr(g.f)+'</figcaption></figure>'}).join('')+'</div>'}
+ return '<figure><img src="'+sx(p)+'" alt="" loading="lazy"><figcaption>'+(cap||'')+cr(p)+'</figcaption></figure>'}
+function figsH(o){let h='';
+ if(o.img)h+=figOne(o.img,o.cap);
+ if(o.figs)h+=`<div class="figs">${o.figs.map(f=>`<figure><img src="${sx(f[0])}" alt="" loading="lazy"><figcaption>${f[1]||''}${cr(f[0])}</figcaption></figure>`).join('')}</div>`;
+ if(o.svg)h+=`<figure>${o.svg}${o.cap?`<figcaption>${o.cap}</figcaption>`:''}</figure>`;return h}
+Q.forEach((o,k)=>{
+ if(o._part!==cur){cur=o._part;pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>${cur}`;ql.appendChild(h);
+  const a=document.createElement('a');a.href='#p'+pi;a.textContent=pi+'. '+cur.replace(/^[IVX]+\.\s*/,'').slice(0,26);nav.appendChild(a)}
+ const d=document.createElement('div');d.className='card';d.id='q'+k;
+ let h=(o.tag?`<span class="tag">${o.tag}</span>`:'')+`<div class="qtitle"><span class="num">Q${k+1}.</span> ${o.q}</div>`;
+ h+=figsH(o);
+ if(o.def)h+='<div class="defs">'+o.def.map(x=>'<b>'+x[0]+'</b> — '+x[1]).join('<br>')+'</div>';
+ if(o.html)h+=`<figure>${o.html}${o.cap?`<figcaption>${o.cap}</figcaption>`:''}</figure>`;
+ o.i.forEach((it,j)=>{h+=`<label class="item ${it[1]?'V':'F'}"><input type="checkbox"><span class="L">${L[j]}.</span>${it[0]}<div class="corr"><span class="pill">${it[1]?'VRAI':'FAUX'}</span><span class="you"></span> ${it[2]}${it[3]?`<div class="cours">${it[3]}</div>`:''}${it[4]?`<div class="hc">${it[4]}</div>`:''}</div></label>`});
+ h+=`<div class="btns"><button class="check">Corriger</button><button class="reset">Recommencer</button><span class="score"></span></div>`;
+ d.innerHTML=h;ql.appendChild(d);
+ d.querySelector('.check').onclick=()=>corr(d,o,k);
+ d.querySelector('.reset').onclick=()=>reset(d,k);
+});
+function corr(d,o,k){let ok=0;const n=o.i.length;
+ d.querySelectorAll('.item').forEach((el,j)=>{const c=el.querySelector('input').checked,g=c===!!o.i[j][1];
+  el.classList.toggle('err',!g);el.querySelector('.you').textContent=g?'✓ bien évalué':'✗ vous avez '+(c?'coché':'laissé');if(g)ok++});
+ d.classList.add('done');const dis=n-ok,note=edn(dis),s=d.querySelector('.score');
+ s.innerHTML=ok+'/'+n+' items bien évalués · '+dis+' discordance'+(dis>1?'s':'')+' → note EDN : <b>'+fr(note)+'</b>'+(dis===0?' — sans faute ✓':'');
+ s.classList.toggle('p',dis===0);res[k]=note;tot()}
+function reset(d,k){d.classList.remove('done');d.querySelectorAll('.item').forEach(el=>{el.classList.remove('err');el.querySelector('input').checked=false});d.querySelector('.score').textContent='';delete res[k];tot()}
+function tot(){const n=Object.keys(res).length,t=document.getElementById('tt');
+ if(!n){t.textContent='Note : corrigez des questions pour voir votre note.';return}
+ const s=Object.values(res).reduce((a,b)=>a+b,0),pf=Object.values(res).filter(x=>x===1).length;
+ t.innerHTML=`Note EDN : <b>${fr(s)} / ${n}</b> (moyenne ${fr(s/n)}) · ${pf}/${n} sans faute · ${n}/${Q.length} corrigées`}
+document.getElementById('all').onclick=()=>Q.forEach((o,k)=>corr(document.getElementById('q'+k),o,k));
+document.getElementById('rall').onclick=()=>Q.forEach((o,k)=>reset(document.getElementById('q'+k),k));
+const ex=document.getElementById('extra');
+function blk(title,arr,lab,pre){if(!arr||!arr.length)return;pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>${title}`;ex.appendChild(h);const a=document.createElement('a');a.href='#p'+pi;a.textContent=title;nav.appendChild(a);
+arr.forEach((r,k)=>{const d=document.createElement('details');d.innerHTML=`<summary>${lab} ${k+1}. ${r[0]}</summary><textarea placeholder="Votre réponse…"></textarea><div class="ans"><b>${pre}</b> ${r[1]}</div>`;ex.appendChild(d)})}
+blk('QROC',typeof R!=='undefined'?R:[],'QROC','Réponse attendue :');
+if(typeof DOS!=='undefined'&&DOS.length){pi++;const h=document.createElement('h2');h.className='band';h.id='p'+pi;h.innerHTML=`<span class="n">${pi}</span>Dossiers cliniques progressifs`;ex.appendChild(h);const a=document.createElement('a');a.href='#p'+pi;a.textContent='Dossiers cliniques';nav.appendChild(a);
+const no=document.createElement('p');no.className='hint';no.textContent='Chaque étape se débloque après correction de la précédente. 8 questions par dossier, mêlant QROC et QCM difficiles.';ex.appendChild(no);
+DOS.forEach((D,k)=>{const c=document.createElement('div');c.className='dos';c.innerHTML=`<h3>${D.titre.match(/^Dossier/)?D.titre:'Dossier '+(k+1)+' — '+D.titre}</h3><div class="intro">${D.intro}</div>`;
+ D.steps.forEach((s,j)=>{const st=document.createElement('div');st.className='step'+(j?' locked':'');
+  let h=`<div class="sn">Étape ${j+1} / ${D.steps.length}${s.items?' · QCM':' · QROC'}</div>${s.ctx?`<div class="ctx">${s.ctx}</div>`:''}<div class="qtitle">${s.q}</div>${figsH(s)}`;
+  if(s.items){s.items.forEach((it,m)=>{h+=`<label class="item ${it[1]?'V':'F'}"><input type="checkbox"><span class="L">${L[m]}.</span>${it[0]}<div class="corr"><span class="pill">${it[1]?'VRAI':'FAUX'}</span><span class="you"></span> ${it[2]}${it[3]?`<div class="cours">${it[3]}</div>`:''}${it[4]?`<div class="hc">${it[4]}</div>`:''}</div></label>`});h+=`<div class="btns"><button class="check">Corriger et continuer</button><span class="score"></span></div>`}
+  else h+=`<textarea placeholder="Votre réponse…"></textarea><div class="btns"><button class="check">Afficher la réponse et continuer</button></div><div class="ans oans"><b>Réponse attendue :</b> ${s.r}</div>`;
+  st.innerHTML=h;const b=st.querySelector('.check');b.onclick=()=>{if(s.items){let ok=0;const n=s.items.length;
+    st.querySelectorAll('.item').forEach((el,m)=>{const ch=el.querySelector('input').checked,g=ch===!!s.items[m][1];el.classList.toggle('err',!g);el.querySelector('.you').textContent=g?'✓ bien évalué':'✗ vous avez '+(ch?'coché':'laissé');if(g)ok++});
+    const dis=n-ok;st.querySelector('.score').innerHTML=ok+'/'+n+' items bien évalués · note EDN : <b>'+fr(edn(dis))+'</b>'}
+   st.classList.add('done');const nx=st.nextElementSibling;if(nx&&nx.classList.contains('step'))nx.classList.remove('locked')};
+  c.appendChild(st)});ex.appendChild(c)})}
+blk('Questions de réflexion',typeof RF!=='undefined'?RF:[],'Réflexion','Pistes :');
+</script>
+</body>
+</html>
