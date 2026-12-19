@@ -683,12 +683,12 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   const show=h=>{box.innerHTML=h;box.hidden=false;};
   async function download(){
     const L=await (await fetch('files.json',{cache:'no-store'})).json();
-    const c=await caches.open('s1-2a-v1'); let done=0, fail=0; const q=L.files.slice();
+    const c=await caches.open('s1-2a-v1'); let done=0, fail=0; const q=L.files.slice(); const prev=localStorage.getItem(KEY); const CH=new Set(prev&&String(prev)!==String(L.v)?(L.changed||[]):[]);
     show('Téléchargement pour le hors ligne… <progress max="'+q.length+'" value="0"></progress> <span>0 %</span>');
     const pr=box.querySelector('progress'), sp=box.querySelector('span');
     try{ if(navigator.storage&&navigator.storage.persist) await navigator.storage.persist(); }catch(e){}
     async function worker(){ while(q.length){ const f=q.shift();
-      try{ if(!(await c.match(f))){ const r=await fetch(f,{cache:'no-store'}); if(!r.ok) throw 0; await c.put(f,r); } }catch(e){ fail++; }
+      try{ if(CH.has(f)||!(await c.match(f))){ const r=await fetch(f,{cache:'no-store'}); if(!r.ok) throw 0; await c.put(f,r); } }catch(e){ fail++; }
       done++; pr.value=done; sp.textContent=Math.round(done*100/L.files.length)+' %'; } }
     await Promise.all([worker(),worker(),worker(),worker(),worker(),worker()]);
     if(fail){ show('Téléchargement incomplet ('+fail+' fichiers manquants). <button id="ofr">Réessayer</button>'); box.querySelector('#ofr').onclick=download; }
@@ -696,9 +696,9 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   }
   navigator.serviceWorker.register('sw.js').then(async()=>{
     await navigator.serviceWorker.ready;
-    let v=null; try{ v=(await (await fetch('files.json',{cache:'no-store'})).json()).v; }catch(e){ return; }
+    let v=null,F; try{ F=await (await fetch('files.json',{cache:'no-store'})).json(); v=F.v; }catch(e){ return; }
     if(String(localStorage.getItem(KEY))===String(v)) return;
-    show('Télécharger les cours et QCM (≈ 390 Mo) pour les avoir hors ligne ? <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
+    show(''+(localStorage.getItem(KEY)?'Mise à jour des cours disponible (images plus nettes). Télécharger ?':'Télécharger les cours et QCM (≈ '+Math.round(F.bytes/1048576)+' Mo) pour les avoir hors ligne ?')+' <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
     box.querySelector('#ofgo').onclick=download; box.querySelector('#ofx').onclick=()=>box.hidden=true;
   });
 })();
