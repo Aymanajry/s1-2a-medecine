@@ -683,7 +683,7 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   const show=h=>{box.innerHTML=h;box.hidden=false;};
   async function download(){
     const L=await (await fetch('files.json',{cache:'no-store'})).json();
-    const c=await caches.open('s1-2a-v1'); let done=0, fail=0; const q=L.files.slice(); const prev=localStorage.getItem(KEY); const CH=new Set(prev&&String(prev)!==String(L.v)?(L.changed||[]):[]);
+    const c=await caches.open('s1-2a-v1'); let done=0, fail=0; const q=L.files.slice(); const prev=localStorage.getItem(KEY); const CH=new Set(); if(prev&&String(prev)!==String(L.v)){ if(L.chg){ for(const [k,a] of Object.entries(L.chg)) if(+k>+prev) a.forEach(x=>CH.add(x)); } else (L.changed||[]).forEach(x=>CH.add(x)); }
     show('Téléchargement pour le hors ligne… <progress max="'+q.length+'" value="0"></progress> <span>0 %</span>');
     const pr=box.querySelector('progress'), sp=box.querySelector('span');
     try{ if(navigator.storage&&navigator.storage.persist) await navigator.storage.persist(); }catch(e){}
@@ -698,7 +698,7 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
     await navigator.serviceWorker.ready;
     let v=null,F; try{ F=await (await fetch('files.json',{cache:'no-store'})).json(); v=F.v; }catch(e){ return; }
     if(String(localStorage.getItem(KEY))===String(v)) return;
-    show(''+(localStorage.getItem(KEY)?'Mise à jour des cours disponible (images plus nettes). Télécharger ?':'Télécharger les cours et QCM (≈ '+Math.round(F.bytes/1048576)+' Mo) pour les avoir hors ligne ?')+' <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
+    show(''+(localStorage.getItem(KEY)?'Mise à jour des cours disponible. Télécharger ?':'Télécharger les cours et QCM (≈ '+Math.round(F.bytes/1048576)+' Mo) pour les avoir hors ligne ?')+' <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
     box.querySelector('#ofgo').onclick=download; box.querySelector('#ofx').onclick=()=>box.hidden=true;
   });
 })();
