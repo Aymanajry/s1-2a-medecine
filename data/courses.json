@@ -1,5 +1,34 @@
 [
 {
+"id": "synth-bioch",
+"s": "biochimie",
+"t": "Fiche synthèse · Biochimie",
+"n": 15,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/RQ5WUTmFavaJTSf91mUaeE"
+],
+"nq": 36,
+"d": null
+},
+{
 "id": "metab-general",
 "s": "biochimie",
 "t": "Métabolisme cellulaire général",
@@ -303,6 +332,33 @@
 "d": "26 octobre 2026"
 },
 {
+"id": "synth-bcell",
+"s": "biocell",
+"t": "Fiche synthèse · Biologie cellulaire",
+"n": 13,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/2W6ZUH25XCEX9xuk63ctmr"
+],
+"nq": 36,
+"d": null
+},
+{
 "id": "communication",
 "s": "biocell",
 "t": "Communication cellulaire et récepteurs",
@@ -581,6 +637,31 @@
 "d": "lundi 30 novembre 2026"
 },
 {
+"id": "synth-imag",
+"s": "imagerie",
+"t": "Fiche synthèse · Imagerie",
+"n": 11,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/TCxZne67sE4LWZV3Zo3qnZ"
+],
+"nq": 36,
+"d": null
+},
+{
 "id": "bases",
 "s": "imagerie",
 "t": "Bases de l'imagerie (Pr Demondion)",
@@ -799,6 +880,56 @@
 "https://claude.ai/artifact/9uf5LqnHqNKJwAKjAXBNjG"
 ],
 "nq": 30,
+"d": null
+},
+{
+"id": "synth-ssh",
+"s": "ssh",
+"t": "Fiche synthèse · SSH (hors littérature)",
+"n": 15,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/7EjKnG24H91xFGnrdd1TFz"
+],
+"nq": 25,
+"d": null
+},
+{
+"id": "synth-litt",
+"s": "ssh",
+"t": "Fiche synthèse · Littérature, Le Lambeau",
+"n": 7,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/7EjKnG24H91xFGnrdd1TFz"
+],
+"nq": 25,
 "d": null
 },
 {
@@ -1674,6 +1805,34 @@
 "d": null
 },
 {
+"id": "synth-para",
+"s": "parasito",
+"t": "Fiche synthèse · Parasitologie-mycologie",
+"n": 14,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/95qMspyzFwLWztm6C7m63R"
+],
+"nq": 84,
+"d": null
+},
+{
 "id": "parasitisme",
 "s": "parasito",
 "t": "Parasitisme et champignons d'intérêt médical",
@@ -1973,6 +2132,37 @@
 "https://claude.ai/artifact/UW56FuTbvnYRkggXCXKiKT"
 ],
 "nq": 10,
+"d": null
+},
+{
+"id": "synth-viro",
+"s": "viro",
+"t": "Fiche synthèse · Virologie",
+"n": 17,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"https://claude.ai/artifact/Q24KPEJbSVsYFfjcyiAvtk"
+],
+"nq": 84,
 "d": null
 },
 {
