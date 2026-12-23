@@ -86,7 +86,7 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 .pgn input{width:3.4em;font:16px var(--sans);border-radius:8px;border:0;padding:3px 6px;text-align:center}
 .qzone{max-width:1000px;margin:18px auto 40px;padding:0 10px;display:grid;gap:18px}
 .qzone h2{font:700 18px var(--serif);margin:0 0 -8px;color:var(--gold)}
-.embed{min-height:200px}.qframe{display:block;width:100%;height:80vh;border:0;border-radius:12px;background:#12121a}
+.embed{min-height:200px}.qframe{display:block;width:100%;height:80vh;border:0;border-radius:12px;background:#12121a}html[data-theme=light] .qframe{background:#f7f6fb}html[data-theme=royal] .qframe{background:#2b0a12}
 .embed a{display:inline-block;padding:14px 0;font-weight:700;color:var(--gold2)}
 /* recherche */
 .res{margin:18px auto 40px;display:grid;gap:10px}
@@ -174,6 +174,29 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 @media(max-width:700px){.nav{order:3;width:100%}.nav a{flex:1;justify-content:center;padding:6px;font-size:14px}.corr{padding-left:4px}.res-head .big{font-size:48px}}
 footer{color:var(--mute);font-size:13px;padding:10px 0 30px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* mode sombre de l'application (les pages de cours restent blanches, comme du papier) */
+html[data-theme=dark]{color-scheme:dark;--bg:#15141c;--card:#1f1e29;--ink:#ece9f5;--mute:#b9b4cc;--line:#34324a;--gold:#d9b45a;--gold2:#e7c873;--goldl:#2c2a3a;--black:#0d0c12}
+html[data-theme=dark] .btn,html[data-theme=dark] .tg,html[data-theme=dark] .hit{background:var(--card)}
+html[data-theme=dark] .cbar{background:#1a1922}
+html[data-theme=dark] .stats b{color:var(--ink)}
+html[data-theme=dark] .tool{border-color:#34324a}
+html[data-theme=dark] .chip.on,html[data-theme=dark] .tg[aria-pressed=true]{color:#111}
+html[data-theme=dark] .hit mark{background:#d9b45a;color:#111}
+html[data-theme=dark] .chunk{box-shadow:0 1px 10px #0008}
+html[data-theme=royal]{color-scheme:dark;--bg:#2b0a12;--card:#3d1019;--ink:#f6ead2;--mute:#d9c3a3;--line:#6b2a33;--gold:#d9b24c;--gold2:#f0d48a;--goldl:#521722;--black:#1c050b}
+html[data-theme=royal] body{background:radial-gradient(ellipse at top,#3a0f19,#2b0a12 60%)}
+html[data-theme=royal] header.top{background:linear-gradient(#5a0f1e,#3d0913);border-bottom:3px double #d9b24c}
+html[data-theme=royal] .btn,html[data-theme=royal] .tg,html[data-theme=royal] .hit{background:var(--card)}
+html[data-theme=royal] .cbar{background:#36101a}
+html[data-theme=royal] .stats b{color:var(--gold2)}
+html[data-theme=royal] .subj,html[data-theme=royal] .row{border-color:#7a3a2a;box-shadow:inset 0 0 0 1px #d9b24c22}
+html[data-theme=royal] .tool{background:#1c050b;border-color:#d9b24c55}
+html[data-theme=royal] .chip.on,html[data-theme=royal] .tg[aria-pressed=true]{color:#2b0a12}
+html[data-theme=royal] .hit mark{background:#d9b24c;color:#2b0a12}
+html[data-theme=royal] .hero h1,html[data-theme=royal] .shead h1,html[data-theme=royal] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}
+html[data-theme=royal] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
+.thm{flex:none;min-width:44px;min-height:40px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#d9b45a;font-size:18px;display:grid;place-items:center}
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -186,11 +209,13 @@ footer{color:var(--mute);font-size:13px;padding:10px 0 30px}
 #offl .x{background:none;color:#ccc;padding:0 4px}
 #offl progress{width:120px;accent-color:#b8892b}
 </style>
+<script>try{var m=localStorage.getItem('theme');if(!m)m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=m}catch(e){}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#">S1 2A médecine 2026/2027<small>Ayman Ajarray · Faculté de médecine Henri Warembourg · Lille</small></a>
   <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
+  <button class="thm" id="thm" type="button" aria-label="Passer en mode sombre" title="Mode clair / sombre">☾</button>
   <button class="inst" id="install" hidden></button>
   <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
 </div></header>
@@ -207,7 +232,8 @@ const SUBJ = {
   parasito:{n:'Parasitologie-mycologie'},
   viro:{n:'Virologie'},
 };
-const QLABEL = {'https://claude.ai/artifact/3v2zKAyXZMmGfemr7Dqb8w':'Épilepsies : QCM et dossiers cliniques',
+const QLABEL = {'https://claude.ai/artifact/4QSgysLRXXLEBQjDvc9ckF':'25 QCM et 3 dossiers cliniques (nouvelle page)','https://claude.ai/artifact/YKQ7J37ymR8qPMgdqhcNw6':'50 QCM (première page)',
+  'https://claude.ai/artifact/3v2zKAyXZMmGfemr7Dqb8w':'Épilepsies : QCM et dossiers cliniques',
   'https://claude.ai/artifact/QCiVmgqVP9a2dn5Ds4bakN':'Paludisme : QCM, QROC et dossiers',
   'https://claude.ai/artifact/HnwKXVKpRQz7xbjnJaJUxS':'Parasitoses digestives exotiques : QCM et dossiers'};
 const $ = s => document.querySelector(s);
@@ -703,5 +729,10 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   });
 })();
 </script>
+<script>(function(){var b=document.getElementById('thm'),r=document.documentElement,O=['light','dark','royal'],I={light:'☾',dark:'♛',royal:'☀'},N={light:'mode sombre',dark:'mode doré bordeaux',royal:'mode clair'};
+function upd(){var m=r.dataset.theme;if(O.indexOf(m)<0)m=r.dataset.theme='light';b.textContent=I[m];b.setAttribute('aria-label','Passer en '+N[m]);b.title='Thème : clair, sombre ou doré bordeaux'}
+function bc(){[].forEach.call(document.querySelectorAll('iframe'),function(f){try{f.contentWindow.postMessage({theme:r.dataset.theme},'*')}catch(e){}})}
+addEventListener('message',function(e){if(e.data&&e.data.ask==='theme'&&e.source)e.source.postMessage({theme:r.dataset.theme},'*')});
+b.onclick=function(){r.dataset.theme=O[(O.indexOf(r.dataset.theme)+1)%3];try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}upd();bc()};upd()})();</script>
 </body>
 </html>

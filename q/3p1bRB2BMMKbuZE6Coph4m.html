@@ -84,7 +84,19 @@ table.t td{padding:4px 9px;border:1px solid var(--line);text-align:center}
 .defs{background:var(--lav);color:var(--lavtx);border-radius:8px;padding:8px 11px;margin:0 0 10px;font-size:.86rem;line-height:1.5}
 footer{max-width:860px;margin:0 auto;padding:0 14px 30px;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
 </style>
-</head>
+<style id="qth">html[data-theme=light]{color-scheme:light;--bg:#f7f6fb;--card:#fff;--card2:#f4f3fa;--ink:#23242e;--mute:#5b6170;--line:#d9d6ee;--lav:#eceaf8;--lavtx:#3d3a8c;--greenbg:#e5f4ec;--greentx:#1d7a52;--rosebg:#fce6ee;--rosetx:#b03a6c;--creambg:#f7edcf;--creamtx:#6b4e0a;--yellow:#a8761a;--gold:#b8892b}
+html[data-theme=light] header h1,html[data-theme=light] #total,html[data-theme=light] .cours::before{color:#3d3a8c}html[data-theme=light] .box.fil{color:#1f3b2e}html[data-theme=light] nav{background:rgba(247,246,251,.96)}html[data-theme=light] nav a{color:#3d3a8c}
+html[data-theme=light] .qtitle,html[data-theme=light] summary{color:#23242e}html[data-theme=light] figure{background:#fff}html[data-theme=light] .item:hover{background:#efedf9}html[data-theme=light] .corr{border-top-color:#cfcae8}
+html[data-theme=light] .done .item.V{border-color:#9ccdb5}html[data-theme=light] .done .item.F{border-color:#e3a5bb}html[data-theme=light] .reset{background:#e6e3f5}html[data-theme=light] #total{background:rgba(255,255,255,.97)}
+html[data-theme=light] .dos{border-left-color:#8c6bc8}html[data-theme=light] .dos h3{color:#5a3d8c}html[data-theme=light] .dos .intro{background:#f1edfa}html[data-theme=light] .step .ctx{background:#f4f3fa}html[data-theme=light] .step .sn{color:#7a4fb8}
+html[data-theme=light] .done .item.err{outline-color:#d49a16}html[data-theme=light] .you{color:#a8761a}html[data-theme=light] .hc{color:#5a420a}html[data-theme=light] .hc::before{color:#8a6514}html[data-theme=light] .score.p{color:#1d7a52}html[data-theme=light] .ans{color:#1f3b2e}html[data-theme=light] textarea{color:#23242e}
+html[data-theme=royal]{color-scheme:dark;--bg:#2b0a12;--card:#3d1019;--card2:#4a1420;--ink:#f6ead2;--mute:#d9c3a3;--line:#6b2a33;--indigo:#5a0f1e;--indigo2:#8a2a3a;--lav:#521722;--lavtx:#f0d48a;--greenbg:#16302a;--rosebg:#4a1424;--creambg:#3a2a12;--creamtx:#f3dfae;--yellow:#f0d48a;--gold:#d9b24c}
+html[data-theme=royal] body{background:radial-gradient(ellipse at top,#3a0f19,#2b0a12 60%) fixed}html[data-theme=royal] header h1,html[data-theme=royal] #total,html[data-theme=royal] .cours::before{color:#f0d48a}html[data-theme=royal] nav{background:rgba(43,10,18,.96)}html[data-theme=royal] nav a{color:#f0d48a}
+html[data-theme=royal] .qtitle,html[data-theme=royal] summary{color:#f6ead2}html[data-theme=royal] figure{background:#1c050b}html[data-theme=royal] .item:hover{background:#5a1a26}html[data-theme=royal] .corr{border-top-color:#7a3a2a}html[data-theme=royal] .reset{background:#5a1a26}html[data-theme=royal] #total{background:rgba(61,16,25,.97)}
+html[data-theme=royal] .dos{border-left-color:#d9b24c}html[data-theme=royal] .dos h3{color:#f0d48a}html[data-theme=royal] .dos .intro{background:#4a1420}html[data-theme=royal] .step .ctx{background:#36101a}html[data-theme=royal] .step .sn{color:#e7c873}html[data-theme=royal] h2.band{border-bottom:2px solid #d9b24c}html[data-theme=royal] .box.train{border:1px solid #d9b24c}</style><script id="qths">(function(){var r=document.documentElement;function set(m){if(m)r.dataset.theme=m}
+try{set(localStorage.getItem('theme'))}catch(e){}
+addEventListener('message',function(e){if(e.data&&e.data.theme)set(e.data.theme)});
+try{parent.postMessage({ask:'theme'},'*')}catch(e){}})();</script></head>
 <body>
 <header>
 <h1>Parasitisme et classification — page d'entraînement</h1>
@@ -142,7 +154,7 @@ const Q=[
 ["Commensalisme : association bénéfique aux deux partenaires.",F,"Faux. <b>Commensalisme</b> = ni bénéfice ni désagrément pour l'hôte (flore cutanée, <i>Entamoeba coli</i>). Le bénéfice mutuel définit la <b>symbiose</b>.<span class=\"crs\">Cours.</span>"],
 ["Saprophytisme : se nourrir de matière organique en décomposition dans le milieu extérieur.",V,"Vrai. Ex. les moisissures (Aspergillus), utiles dans l'environnement mais parfois très virulentes chez certains patients.<span class=\"crs\">Cours.</span>"],
 ["Vie libre : dépendre d'un hôte pour ses besoins métaboliques.",F,"Faux : la <b>vie libre</b> = subvenir seul à ses besoins (végétaux).<span class=\"crs\">Cours.</span>"],
-["Blastocystis hominis est cité comme exemple de parasite responsable de diarrhées majeures.",F,"Faux : le cours oppose <i>Blastocystis</i>, qui <b>ne cause pas de diarrhée</b>, à <i>E. histolytica</i>, qui cause des troubles digestifs majeurs.<span class=\"crs\">Cours.</span>"],
+["<i>Blastocystis hominis</i> est un parasite responsable de diarrhées majeures.",F,"Faux : le cours oppose <i>Blastocystis</i>, qui <b>ne cause pas de diarrhée</b>, à <i>E. histolytica</i>, qui cause des troubles digestifs majeurs.<span class=\"crs\">Cours.</span>"],
 ["Le microbiote intestinal illustre la symbiose.",V,"Vrai : synthèse de vitamines, récupération de nutriments, dégradation de polymères de glucose, en échange de nutriments pour les bactéries.<span class=\"crs\">Cours.</span>"]]},
 {part:"I. Le monde des agents infectieux",tag:"Relation hôte-parasite",q:"Concernant la relation hôte-parasite :",i:[
 ["Un patient fébrile au retour d'Afrique de l'Ouest a un paludisme jusqu'à preuve du contraire.",V,"Vrai. Le cours : tout patient revenant d'une région tropicale avec de la fièvre est atteint de paludisme jusqu'à preuve du contraire ; passer à côté serait une erreur professionnelle.<span class=\"crs\">Cours.</span>"],
@@ -224,7 +236,7 @@ const Q=[
 ["Ils se développent préférentiellement entre 20 et 27 °C.",V,"Vrai. Cours : ils se développent dans les sols, préférentiellement entre <b>20 et 27 °C</b> ; ils aiment l'humidité et la chaleur.<span class=\"crs\">Cours.</span>"]]},
 {part:"IV. Le règne des Fungi",tag:"Les levures",q:"Observe cet examen direct d'un crachat (coloration de Gram).",figs:[["../img/685e86fae979a092042074efb01aac38.jpg","Document brut"],["../img/53199135069d7adf29df908fcd539a9b.jpg","Document annoté"]],i:[
 ["On voit des levures et des pseudofilaments.",V,"Vrai : Candida peut bourgeonner (cellules filles) et germer en filament.<span class=\"crs\">Cours.</span>"],
-["C. albicans, glabrata, tropicalis, parapsilosis et krusei sont les 5 espèces à retenir.",V,"Vrai (+++). Ce sont les 5 espèces de <b>Candida</b> à retenir absolument ; Candida est très fréquent en milieu hospitalier.<span class=\"crs\">Cours.</span>"],
+["<i>C. albicans</i>, <i>glabrata</i>, <i>tropicalis</i>, <i>parapsilosis</i> et <i>krusei</i> sont les 5 principales espèces de <i>Candida</i> en pathologie humaine.",V,"Vrai (+++). <i>Candida</i> est très fréquent en milieu hospitalier.<span class=\"crs\">Cours.</span>"],
 ["Une levure est un champignon pluricellulaire filamenteux.",F,"Faux : levure = thalle <b>unicellulaire</b>, levuriforme.<span class=\"crs\">Cours.</span>"],
 ["Cryptococcus neoformans est responsable du pityriasis versicolor.",F,"Faux : atteinte <b>méningée</b> grave ; le pityriasis versicolor est dû à <b>Malassezia</b>.<span class=\"crs\">Cours.</span>"],
 ["Trichosporon et Geotrichum sont des levures allongées retrouvées dans les aliments et le tube digestif.",V,"Vrai. Cours : levures plutôt <b>allongées</b>, trouvées dans les produits alimentaires et le tube digestif ; elles produisent des <b>arthroconidies</b>.<span class=\"crs\">Cours.</span>"]]},
