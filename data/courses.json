@@ -1833,6 +1833,31 @@
 "d": null
 },
 {
+"id": "para-agents",
+"s": "parasito",
+"t": "Fiches par agent · structure, cycle, clinique, traitement",
+"n": 11,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"q/para-agents.html#para-agents"
+],
+"nq": 80,
+"d": null
+},
+{
 "id": "parasitisme",
 "s": "parasito",
 "t": "Parasitisme et champignons d'intérêt médical",
@@ -2163,6 +2188,37 @@
 "https://claude.ai/artifact/Q24KPEJbSVsYFfjcyiAvtk"
 ],
 "nq": 84,
+"d": null
+},
+{
+"id": "viro-agents",
+"s": "viro",
+"t": "Fiches par virus · capside, génome, clinique, traitement",
+"n": 17,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"q/viro-agents.html#viro-agents"
+],
+"nq": 80,
 "d": null
 },
 {
