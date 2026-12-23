@@ -1,3 +1,7 @@
+(function(){var r=document.documentElement;function set(m){if(m)r.dataset.theme=m}
+try{set(localStorage.getItem('theme'))}catch(e){}
+addEventListener('message',function(e){if(e.data&&e.data.theme)set(e.data.theme)});
+try{parent.postMessage({ask:'theme'},'*')}catch(e){}})();
 (function(){
 function unclip(){[].forEach.call(document.querySelectorAll('.pf .in'),function(el){
   var w=el.firstElementChild;
