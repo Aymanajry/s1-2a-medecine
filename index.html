@@ -174,6 +174,17 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 @media(max-width:700px){.nav{order:3;width:100%}.nav a{flex:1;justify-content:center;padding:6px;font-size:14px}.corr{padding-left:4px}.res-head .big{font-size:48px}}
 footer{color:var(--mute);font-size:13px;padding:10px 0 30px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* mode sombre de l'application (les pages de cours restent blanches, comme du papier) */
+html[data-theme=dark]{color-scheme:dark;--bg:#15141c;--card:#1f1e29;--ink:#ece9f5;--mute:#b9b4cc;--line:#34324a;--gold:#d9b45a;--gold2:#e7c873;--goldl:#2c2a3a;--black:#0d0c12}
+html[data-theme=dark] .btn,html[data-theme=dark] .tg,html[data-theme=dark] .hit{background:var(--card)}
+html[data-theme=dark] .cbar{background:#1a1922}
+html[data-theme=dark] .stats b{color:var(--ink)}
+html[data-theme=dark] .tool{border-color:#34324a}
+html[data-theme=dark] .chip.on,html[data-theme=dark] .tg[aria-pressed=true]{color:#111}
+html[data-theme=dark] .hit mark{background:#d9b45a;color:#111}
+html[data-theme=dark] .chunk{box-shadow:0 1px 10px #0008}
+.thm{flex:none;min-width:44px;min-height:40px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#d9b45a;font-size:18px;display:grid;place-items:center}
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -186,11 +197,13 @@ footer{color:var(--mute);font-size:13px;padding:10px 0 30px}
 #offl .x{background:none;color:#ccc;padding:0 4px}
 #offl progress{width:120px;accent-color:#b8892b}
 </style>
+<script>try{var m=localStorage.getItem('theme');if(!m)m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=m}catch(e){}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#">S1 2A médecine 2026/2027<small>Ayman Ajarray · Faculté de médecine Henri Warembourg · Lille</small></a>
   <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
+  <button class="thm" id="thm" type="button" aria-label="Passer en mode sombre" title="Mode clair / sombre">☾</button>
   <button class="inst" id="install" hidden></button>
   <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
 </div></header>
@@ -703,5 +716,7 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   });
 })();
 </script>
+<script>(function(){var b=document.getElementById('thm'),r=document.documentElement;function upd(){var d=r.dataset.theme==='dark';b.textContent=d?'☀':'☾';b.setAttribute('aria-label',d?'Passer en mode clair':'Passer en mode sombre');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#15141c':'#111111'}
+b.onclick=function(){r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}upd()};upd()})();</script>
 </body>
 </html>
