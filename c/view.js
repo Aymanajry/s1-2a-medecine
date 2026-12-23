@@ -1,6 +1,12 @@
 (function(){
+function unclip(){[].forEach.call(document.querySelectorAll('.pf .in'),function(el){
+  var w=el.firstElementChild;
+  if(!w||!w.classList.contains('zw')){w=document.createElement('div');w.className='zw';while(el.firstChild)w.appendChild(el.firstChild);el.appendChild(w)}
+  w.style.zoom='';var c=el.clientHeight,i=0;
+  while(el.scrollHeight>c+1&&i<8){w.style.zoom=(parseFloat(w.style.zoom)||1)*Math.max(.85,(c-2)/el.scrollHeight);i++}
+})}
 var pc=document.getElementById('page-container'),pfs=[].slice.call(document.querySelectorAll('.pf'));
-function fit(){
+function fit(){unclip();
   var w=0;pfs.forEach(function(p){w=Math.max(w,p.offsetWidth)});w=w||800;
   pc.style.width=w+'px';
   var W=document.documentElement.clientWidth||innerWidth,z=Math.min(1.5,W/w);
