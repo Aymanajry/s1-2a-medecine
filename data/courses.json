@@ -1299,6 +1299,32 @@
 "d": null
 },
 {
+"id": "synth-neuro",
+"s": "neuro",
+"t": "Fiche synthèse · Neurosciences",
+"n": 12,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"q/synth-neuro.html#synth-neuro"
+],
+"nq": 110,
+"d": null
+},
+{
 "id": "atlas",
 "s": "neuro",
 "t": "Développement du SNC : atlas du cerveau fœtal",
@@ -1679,6 +1705,30 @@
 "https://claude.ai/artifact/49RX9cTicPXd27Zb2484Uk"
 ],
 "nq": null,
+"d": null
+},
+{
+"id": "synth-gen",
+"s": "genetique",
+"t": "Fiche synthèse · Génétique",
+"n": 10,
+"w": 794,
+"ph": [
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123,
+1123
+],
+"q": [
+"q/synth-gen.html#synth-gen"
+],
+"nq": 110,
 "d": null
 },
 {
