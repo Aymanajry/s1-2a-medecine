@@ -51,3 +51,5 @@ html[data-theme=vert] .card .k1 th{background:#4a1426;color:#f2a0bd}
 html[data-theme=vert] .card .k2 th{background:#23293d;color:#a9c8ee}
 html[data-theme=vert] .card .k3 th{background:#0f3f45;color:#8fdcd8}
 html[data-theme=vert] .card .k4 th{background:#3d2a10;color:#f0d48a}
+
+html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]{color-scheme:dark}
