@@ -19,6 +19,16 @@ Règles associées :
 - Signaler ce qui est hors cours.
 - Même contenu dans la page de QCM et dans la banque.
 
+## Illustrations (demande permanente)
+
+Quand une notion est visuelle (structure, cycle, comparaison), illustrer comme l'annexe du cours `parasitisme` (p. 29-30) :
+
+1. **De vraies photos annotées**, côte à côte pour comparer : étiquettes violettes, trait et point jaune sur la structure, une phrase de légende.
+2. **Un schéma original** : un panneau de couleur par notion, étapes numérotées, puis un panneau « Le lien » avec des flèches.
+3. **Un court « À retenir »** à côté des schémas.
+
+Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; source inconnue signalée ; hors cours surligné ; texte lisible sur téléphone ; vérifier dans les 4 thèmes que rien ne déborde sur le pied de page. Dans un QCM ou un dossier, image brute avant la correction et image annotée seulement après, si l'annotation donne la réponse.
+
 ## Où c'est dans le code
 
 - Pages `q/*.html` : bloc entre `<!--plus-->` et `<!--/plus-->` (style, données JSON `#plus`, script). Clé d'un item : empreinte FNV-1a de son texte ; clé d'une question : empreinte des clés d'items triées. Modifier le texte d'un item impose donc de recalculer ses clés.
