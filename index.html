@@ -394,7 +394,7 @@ function chips(c){
   return `<div class="chips"><span class="chip ${p.lu?'on':''}">Fiche lue</span><span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
 }
 const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse']];
-function ckind(c){return /^synth-|-agents$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
+function ckind(c){return /^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
 function subject(k){
   const s = SUBJ[k]; if(!s) return home();
   const cs = subjCourses(k);
@@ -571,7 +571,6 @@ function qHTML(q, ans, corrected, n, tot){
   return `<div class="qhead"><span>Question ${n} / ${tot}</span><span>${esc(SUBJ[c.s].n)} · ${esc(c.t)}</span></div>
     ${q.p ? `<div class="qpart">${q.p}</div>` : ''}
     <p class="qq">${q.q}</p>
-    ${q.d ? `<details class="qdef"><summary>Définitions utiles</summary><div>${q.d}</div></details>` : ''}
     <div class="items">${q.i.map((it,k)=>{
       const sel = !!ans[k], bad = corrected && sel !== !!it.v;
       return `<div class="item ${bad?'bad':''} ${corrected?'cor':''}">
@@ -581,7 +580,7 @@ function qHTML(q, ans, corrected, n, tot){
           ${it.c?`<div class="crs"><b>📖 Cours</b> ${it.c}</div>`:''}
           ${it.h?`<div class="hc"><b>Hors cours</b> ${it.h}</div>`:''}</div>` : ''}
       </div>`; }).join('')}</div>
-    ${r ? `<div class="score s${String(r.s).replace('.','')}">${r.dis === 0 ? 'Tout concordant' : r.dis + ' discordance' + (r.dis>1?'s':'')} : <b>${fmt(r.s)} point${r.s>1?'s':''}</b></div>${(q.r||[]).filter(k=>RAP[k]).map((k,j)=>`<details class="rapc"${j?'':' open'}><summary>Rappel de cours : ${RAP[k][0]}</summary>${RAP[k][1]}</details>`).join('')}` : ''}`;
+    ${r ? `<div class="score s${String(r.s).replace('.','')}">${r.dis === 0 ? 'Tout concordant' : r.dis + ' discordance' + (r.dis>1?'s':'')} : <b>${fmt(r.s)} point${r.s>1?'s':''}</b></div>${q.d ? `<details class="qdef"><summary>Définitions utiles</summary><div>${q.d}</div></details>` : ''}${(q.r||[]).filter(k=>RAP[k]).map((k,j)=>`<details class="rapc"${j?'':' open'}><summary>Rappel de cours : ${RAP[k][0]}</summary>${RAP[k][1]}</details>`).join('')}` : ''}`;
 }
 function record(q, ans){
   const r = edn(q, ans);
