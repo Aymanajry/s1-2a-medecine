@@ -1,0 +1,25 @@
+# Consignes pour ce dépôt
+
+Répondre en français. Application de révision (DFGSM2) : cours dans `c/`, QCM dans `q/`, banque dans `data/qcm.json`.
+
+## Corrections des QCM (demande permanente)
+
+Tout QCM créé ou modifié doit avoir, une fois corrigé :
+
+1. **Une explication par item**, vrai ou faux : dire pourquoi, jamais seulement « Vrai », « Cours » ou un champ vide.
+2. **Une preuve par le cours** : phrase exacte du cours, avec son titre et la page. Si le passage est seulement lié au sujet, l'étiqueter « À relier au cours ». Sans passage sûr, ne rien citer.
+3. **Les définitions des termes importants** (3 au plus), sauf si l'énoncé les donne déjà.
+4. **Un « Rappel de cours » après chaque QCM** : résumé global de la partie correspondante. Exemple : après un QCM sur un parasite, son cycle, puis clinique, diagnostic, traitement et piège.
+
+Règles associées :
+- Rien de tout cela n'est visible avant la correction.
+- Dossiers progressifs : ne pas nommer le pathogène ou la maladie au départ ; rappel replié, car il peut donner des indices pour la suite.
+- Signaler ce qui est hors cours.
+- Même contenu dans la page de QCM et dans la banque.
+
+## Où c'est dans le code
+
+- Pages `q/*.html` : bloc entre `<!--plus-->` et `<!--/plus-->` (style, données JSON `#plus`, script). Clé d'un item : empreinte FNV-1a de son texte ; clé d'une question : empreinte des clés d'items triées. Modifier le texte d'un item impose donc de recalculer ses clés.
+- `data/qcm.json` : `e` explication, `c` citation, `d` définitions, `r` identifiants de rappels.
+- `data/rappels.json` : `{id: [titre, html]}`.
+- À chaque publication : augmenter `v` dans `files.json`, avec la liste des fichiers changés (`chg`, `changed`) et `bytes`.
