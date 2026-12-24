@@ -196,8 +196,9 @@ html[data-theme=royal] .chip.on,html[data-theme=royal] .tg[aria-pressed=true]{co
 html[data-theme=royal] .hit mark{background:#d9b24c;color:#2b0a12}
 html[data-theme=royal] .hero h1,html[data-theme=royal] .shead h1,html[data-theme=royal] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}
 html[data-theme=royal] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
+html[data-theme=vert] .qframe{background:#0b231a}html[data-theme=vert]{color-scheme:dark;--bg:#0b231a;--card:#113225;--ink:#f6ead2;--mute:#d9c3a3;--line:#285846;--gold:#d9b24c;--gold2:#f0d48a;--goldl:#184332;--black:#061710}html[data-theme=vert] body{background:radial-gradient(ellipse at top,#102f23,#0b231a 60%)}html[data-theme=vert] header.top{background:linear-gradient(#124934,#0b3122);border-bottom:3px double #d9b24c}html[data-theme=vert] .btn,html[data-theme=vert] .tg,html[data-theme=vert] .hit{background:var(--card)}html[data-theme=vert] .cbar{background:#102c21}html[data-theme=vert] .stats b{color:var(--gold2)}html[data-theme=vert] .subj,html[data-theme=vert] .row{border-color:#29644d;box-shadow:inset 0 0 0 1px #d9b24c22}html[data-theme=vert] .tool{background:#061710;border-color:#d9b24c55}html[data-theme=vert] .chip.on,html[data-theme=vert] .tg[aria-pressed=true]{color:#0b231a}html[data-theme=vert] .hit mark{background:#d9b24c;color:#0b231a}html[data-theme=vert] .hero h1,html[data-theme=vert] .shead h1,html[data-theme=vert] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}html[data-theme=vert] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
 .thm{flex:none;min-width:44px;min-height:40px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#d9b45a;font-size:18px;display:grid;place-items:center}
-</style>
+.kgr{max-width:1240px;margin:22px auto 6px;padding:0 18px;font:700 18px/1.3 "DejaVu Serif",Georgia,serif;color:var(--gold2,#8a6514)}.kgr span{font:400 13px "DejaVu Sans",sans-serif;color:var(--mute)}</style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -389,18 +390,20 @@ function chips(c){
   const nd = nextDue(p);
   return `<div class="chips"><span class="chip ${p.lu?'on':''}">Fiche lue</span><span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
 }
+const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse']];
+function ckind(c){return /^synth-|-agents$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
 function subject(k){
   const s = SUBJ[k]; if(!s) return home();
   const cs = subjCourses(k);
   $('#view').innerHTML = `<section class="shead"><div class="wrap">
     <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.length} fiches de cours</span>
     <div style="margin-top:12px"><button class="btn q" id="subjq">S’entraîner sur toute la matière</button></div></div></section>
-    <div class="wrap list">${cs.map((c,i)=>`
+    ${KGR.map(([kk,lab])=>{const g=cs.filter(c=>ckind(c)===kk);return g.length?`<h2 class="kgr">${lab} <span>(${g.length})</span></h2><div class="wrap list">${g.map((c,i)=>`
       <div class="row"><div class="num">${i+1}</div>
         <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
           <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}</div>${chips(c)}</div>
         <div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
-      </div>`).join('')}</div>`;
+      </div>`).join('')}</div>`:''}).join('')}`;
   $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
 }
 
@@ -729,10 +732,10 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   });
 })();
 </script>
-<script>(function(){var b=document.getElementById('thm'),r=document.documentElement,O=['light','dark','royal'],I={light:'☾',dark:'♛',royal:'☀'},N={light:'mode sombre',dark:'mode doré bordeaux',royal:'mode clair'};
-function upd(){var m=r.dataset.theme;if(O.indexOf(m)<0)m=r.dataset.theme='light';b.textContent=I[m];b.setAttribute('aria-label','Passer en '+N[m]);b.title='Thème : clair, sombre ou doré bordeaux'}
+<script>(function(){var b=document.getElementById('thm'),r=document.documentElement,O=['light','dark','royal','vert'],I={light:'☾',dark:'♛',royal:'♣',vert:'☀'},N={light:'mode sombre',dark:'mode doré bordeaux',royal:'mode doré vert foncé',vert:'mode clair'};
+function upd(){var m=r.dataset.theme;if(O.indexOf(m)<0)m=r.dataset.theme='light';b.textContent=I[m];b.setAttribute('aria-label','Passer en '+N[m]);b.title='Thème : clair, sombre, doré bordeaux ou doré vert foncé'}
 function bc(){[].forEach.call(document.querySelectorAll('iframe'),function(f){try{f.contentWindow.postMessage({theme:r.dataset.theme},'*')}catch(e){}})}
 addEventListener('message',function(e){if(e.data&&e.data.ask==='theme'&&e.source)e.source.postMessage({theme:r.dataset.theme},'*')});
-b.onclick=function(){r.dataset.theme=O[(O.indexOf(r.dataset.theme)+1)%3];try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}upd();bc()};upd()})();</script>
+b.onclick=function(){r.dataset.theme=O[(O.indexOf(r.dataset.theme)+1)%O.length];try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}upd();bc()};upd()})();</script>
 </body>
 </html>
