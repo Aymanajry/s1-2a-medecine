@@ -199,7 +199,42 @@ html[data-theme=royal] .hero h1,html[data-theme=royal] .shead h1,html[data-theme
 html[data-theme=royal] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
 html[data-theme=vert] .qframe{background:#0b231a}html[data-theme=vert]{color-scheme:dark;--bg:#0b231a;--card:#113225;--ink:#f6ead2;--mute:#d9c3a3;--line:#285846;--gold:#d9b24c;--gold2:#f0d48a;--goldl:#184332;--black:#061710}html[data-theme=vert] body{background:radial-gradient(ellipse at top,#102f23,#0b231a 60%)}html[data-theme=vert] header.top{background:linear-gradient(#124934,#0b3122);border-bottom:3px double #d9b24c}html[data-theme=vert] .btn,html[data-theme=vert] .tg,html[data-theme=vert] .hit{background:var(--card)}html[data-theme=vert] .cbar{background:#102c21}html[data-theme=vert] .stats b{color:var(--gold2)}html[data-theme=vert] .subj,html[data-theme=vert] .row{border-color:#29644d;box-shadow:inset 0 0 0 1px #d9b24c22}html[data-theme=vert] .tool{background:#061710;border-color:#d9b24c55}html[data-theme=vert] .chip.on,html[data-theme=vert] .tg[aria-pressed=true]{color:#0b231a}html[data-theme=vert] .hit mark{background:#d9b24c;color:#0b231a}html[data-theme=vert] .hero h1,html[data-theme=vert] .shead h1,html[data-theme=vert] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}html[data-theme=vert] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
 .thm{flex:none;min-width:44px;min-height:40px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#d9b45a;font-size:18px;display:grid;place-items:center}
-.kgr{max-width:1240px;margin:22px auto 6px;padding:0 18px;font:700 18px/1.3 "DejaVu Serif",Georgia,serif;color:var(--gold2,#8a6514)}.kgr span{font:400 13px "DejaVu Sans",sans-serif;color:var(--mute)}</style>
+.kgr{max-width:1240px;margin:22px auto 6px;padding:0 18px;font:700 18px/1.3 "DejaVu Serif",Georgia,serif;color:var(--gold2,#8a6514)}.kgr span{font:400 13px "DejaVu Sans",sans-serif;color:var(--mute)}
+/* session de QCM : couleurs du thème */
+html[data-theme=light] .dark{--qbg:#fff;--qcard:#fff;--qline:#dcd8ec;--qin:#f7f6fb;--qinl:#dcd8ec;--qtx:#23242e;--qmu:#595e6e;--qgo:#8a6514;--qgoi:#fff;--qsel:#e4e1f8;--qsell:#3d3a8c;--qtag:#3d3a8c;--qtagx:#fff;--qdf:#f1effa;--qdfx:#3d3a8c;--qok:#dff2e8;--qko:#fbe3e3;--qcrs:#f1effa;--qcrsx:#23214a;--qcrsl:#3d3a8c;--qhc:#fff4d6;--qhcx:#4a3a10;--qhcl:#b8892b;--qw:#b3261e}
+html[data-theme=royal] .dark{--qbg:#2b0a12;--qcard:#3d1019;--qline:#6b2a33;--qin:#4a1520;--qinl:#7a3a40;--qtx:#f6ead2;--qmu:#d9c3a3;--qgo:#f0d48a;--qgoi:#2b0a12;--qsel:#6d1f2c;--qsell:#f0d48a;--qtag:#6d1f2c;--qtagx:#f6ead2;--qdf:#521722;--qdfx:#f0d48a;--qok:#1f4630;--qko:#7a1f2a;--qcrs:#521722;--qcrsx:#f6ead2;--qcrsl:#d9b24c;--qhc:#3d2a10;--qhcx:#f6e3b0;--qhcl:#e7c873;--qw:#ffd166}
+html[data-theme=vert] .dark{--qbg:#0b231a;--qcard:#113225;--qline:#285846;--qin:#173d2e;--qinl:#2f6350;--qtx:#f6ead2;--qmu:#d9c3a3;--qgo:#f0d48a;--qgoi:#0b231a;--qsel:#1e5a43;--qsell:#f0d48a;--qtag:#1e5a43;--qtagx:#f6ead2;--qdf:#184332;--qdfx:#f0d48a;--qok:#1d5a3c;--qko:#5a2323;--qcrs:#184332;--qcrsx:#f6ead2;--qcrsl:#d9b24c;--qhc:#3d2a10;--qhcx:#f6e3b0;--qhcl:#e7c873;--qw:#ffd166}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark{background:var(--qbg);color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qtop b,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .res-head .big,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .dsec{color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qtop span,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qhead,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .res-head span,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .res-head .big small{color:var(--qmu)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .prog{background:var(--qdf)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .prog i{background:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qcard{background:var(--qcard);border-color:var(--qline)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qpart{background:var(--qtag);color:var(--qtagx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qq{color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qdef{background:var(--qdf)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qdef summary{color:var(--qdfx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .ib{background:var(--qin);border-color:var(--qinl);color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .ib[aria-pressed=true]{background:var(--qsel);border-color:var(--qsell)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .lt{background:var(--qline)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .ib[aria-pressed=true] .lt{background:var(--qgo);color:var(--qgoi)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .corr{color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .miss{color:var(--qw)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .item.bad .ib{outline-color:var(--qw)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .score{background:var(--qdf)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .score.s1{background:var(--qok)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .score.s0{background:var(--qko)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .dbtn{background:var(--qgo);border-color:var(--qgo);color:var(--qgoi)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .dbtn.ghost{background:transparent;color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .grid-q button{background:var(--qcard);border-color:var(--qinl);color:var(--qmu)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .grid-q button.ok{background:var(--qtag);color:var(--qtagx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .grid-q button.cur{border-color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .hist.dk th{background:var(--qdf);color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .hist.dk td{border-color:var(--qline)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .crs{background:var(--qcrs);color:var(--qcrsx);border-left-color:var(--qcrsl)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .hc{background:var(--qhc);color:var(--qhcx);border-left-color:var(--qhcl)}
+html[data-theme=dark] .dark .crs{background:#2a2750;color:#e6e4f0;border-left-color:#a9a3ec}html[data-theme=dark] .dark .hc{background:#2e2716;color:#f3e3b8;border-left-color:#f0d48a}
+</style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
