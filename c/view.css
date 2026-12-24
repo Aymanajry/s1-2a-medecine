@@ -53,3 +53,30 @@ html[data-theme=vert] .card .k3 th{background:#0f3f45;color:#8fdcd8}
 html[data-theme=vert] .card .k4 th{background:#3d2a10;color:#f0d48a}
 
 html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]{color-scheme:dark}
+/* schémas : couleurs du thème */
+html[data-theme=dark] svg.sv{--p1:#2c2a4d;--p2:#3a3670;--ac:#b3adf5;--ad:#4a45a8;--ik:#eceaf8;--mu:#b9b4cc;--ro:#f08db0;--rb:#4a1f30;--ve:#7fd6ac;--vb:#173a2b;--ob:#3a3010;--or:#e7c873;--pg:#1c1b26;background:none;padding:0;color:var(--ik)}
+html[data-theme=royal] svg.sv{--p1:#4a1420;--p2:#6a1a2b;--ac:#e7c873;--ad:#7a1a2e;--ik:#f6ead2;--mu:#d9c3a3;--ro:#f5a3bf;--rb:#5e1a35;--ve:#9fe0bd;--vb:#1d4030;--ob:#4a3310;--or:#f0d48a;--pg:#2f0c15;background:none;padding:0;color:var(--ik)}
+html[data-theme=vert] svg.sv{--p1:#184332;--p2:#1f5a43;--ac:#e7c873;--ad:#1c6b4c;--ik:#f6ead2;--mu:#d9c3a3;--ro:#f2a0bd;--rb:#4a1426;--ve:#9fe0bd;--vb:#0f3f45;--ob:#3d2a10;--or:#f0d48a;--pg:#0d261c;background:none;padding:0;color:var(--ik)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#eceaf8"],[fill="#cfcaf2"],[fill="#f3f1fc"]){fill:var(--p1)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#ddd8f5"],[fill="#e4e4ea"]){fill:var(--p2)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#2c2a6b"],[fill="#23242e"],[fill="#3d3a8c"],[fill="#222"],[fill="#333"]){fill:var(--ik)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is(rect[fill="#3d3a8c"]){fill:var(--ad)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is(path[fill="#3d3a8c"],circle[fill="#3d3a8c"]){fill:var(--ac)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#5b6170"]){fill:var(--mu)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is(text[fill="#5b4fc4"],text[fill="#6b3fa0"],path[fill="#5b4fc4"]){fill:var(--ac)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#c04a7a"],[fill="#c2416b"],[fill="#c2185b"]){fill:var(--ro)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#6a64a8"]){fill:var(--mu)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#1d7a52"]){fill:var(--ve)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is(text[fill="#b8892b"],text[fill="#8a6d1d"],path[fill="#b8892b"]){fill:var(--or)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#fce6ee"],[fill="#fce8ef"]){fill:var(--rb)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#e5f4ec"]){fill:var(--vb)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([fill="#fffbe3"]){fill:var(--ob)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is(rect[fill="#fff"],circle[fill="#fff"],polygon[fill="#fff"]){fill:var(--pg)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#3d3a8c"],[stroke="#5b4fc4"],[stroke="#6b3fa0"]){stroke:var(--ac)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#8a8fa8"],[stroke="#b9b2e6"],[stroke="#444"],[stroke="#555"],[stroke="#888"]){stroke:var(--mu)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#c04a7a"],[stroke="#c2416b"],[stroke="#c2185b"]){stroke:var(--ro)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#1d7a52"]){stroke:var(--ve)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#b8892b"]){stroke:var(--or)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#eceaf8"]){stroke:var(--p1)}
+:is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv.sg [fill="#3d3a8c"]{fill:var(--ac)}
+/* fin schémas */
