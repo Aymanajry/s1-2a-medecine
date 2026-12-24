@@ -138,6 +138,7 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 .qhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:#b9b4cc;font-weight:600}
 .qpart{display:inline-block;margin-top:10px;background:#3d3a8c;color:#fff;font:700 13px var(--sans);padding:3px 10px;border-radius:6px}
 .qq{font:700 18px/1.4 var(--serif);margin:10px 0 12px;color:#fff}
+.rapc{border:1px solid #b8892b;border-radius:10px;padding:8px 14px;margin-top:12px;font-size:14.5px;line-height:1.55;overflow-wrap:anywhere}.rapc summary{cursor:pointer;font-weight:700}.rapc ul{padding-left:18px;margin:6px 0}.rapc li{margin:4px 0}.rapc .ch{border-left:3px solid #b8892b;padding:4px 10px}.rapc .pg{font-weight:600}
 .qdef{background:#26243a;border-radius:10px;padding:8px 12px;margin-bottom:12px;font-size:14.5px}
 .qdef summary{cursor:pointer;color:#c9c3f2;font-weight:700}
 .items{display:grid;gap:8px}
@@ -329,8 +330,9 @@ function markRevised(id){ const p = st(id); p.rev = (p.rev||0) + 1; p.revAt = Da
 
 /* ---------- banque de QCM ---------- */
 let bankP = null;
+let RAP = {};
 function loadBank(){
-  return bankP ||= fetch('data/qcm.json').then(r => r.json()).then(d => { BANK = d; d.forEach(q => QBY[q.id] = q); return d; });
+  return bankP ||= Promise.all([fetch('data/qcm.json').then(r => r.json()), fetch('data/rappels.json').then(r => r.json()).catch(() => ({}))]).then(([d, rp]) => { RAP = rp; BANK = d; d.forEach(q => QBY[q.id] = q); return d; });
 }
 const errIds = () => Object.entries(B.q).filter(([k,v]) => v.s < 1 && QBY[k]).map(([k]) => k);
 const errCount = () => Object.values(B.q).filter(v => v.s < 1).length;
@@ -578,7 +580,7 @@ function qHTML(q, ans, corrected, n, tot){
           ${it.c?`<div class="crs"><b>📖 Cours</b> ${it.c}</div>`:''}
           ${it.h?`<div class="hc"><b>Hors cours</b> ${it.h}</div>`:''}</div>` : ''}
       </div>`; }).join('')}</div>
-    ${r ? `<div class="score s${String(r.s).replace('.','')}">${r.dis === 0 ? 'Tout concordant' : r.dis + ' discordance' + (r.dis>1?'s':'')} : <b>${fmt(r.s)} point${r.s>1?'s':''}</b></div>` : ''}`;
+    ${r ? `<div class="score s${String(r.s).replace('.','')}">${r.dis === 0 ? 'Tout concordant' : r.dis + ' discordance' + (r.dis>1?'s':'')} : <b>${fmt(r.s)} point${r.s>1?'s':''}</b></div>${(q.r||[]).filter(k=>RAP[k]).map((k,j)=>`<details class="rapc"${j?'':' open'}><summary>Rappel de cours : ${RAP[k][0]}</summary>${RAP[k][1]}</details>`).join('')}` : ''}`;
 }
 function record(q, ans){
   const r = edn(q, ans);
