@@ -23,7 +23,7 @@ Règles associées :
 
 Quand une notion est visuelle (structure, cycle, comparaison), illustrer comme l'annexe du cours `parasitisme` (p. 29-30) :
 
-1. **De vraies photos annotées**, côte à côte pour comparer : étiquettes violettes, trait et point jaune sur la structure, une phrase de légende.
+1. **De vraies photos annotées**, côte à côte pour comparer : étiquettes violettes, trait et point jaune sur la structure, une phrase de légende. Le point tombe **sur** la structure nommée (vérifier en agrandissant), et le trait ne traverse pas une autre structure.
 2. **Un schéma original** : un panneau de couleur par notion, étapes numérotées, puis un panneau « Le lien » avec des flèches.
 3. **Un court « À retenir »** à côté des schémas.
 
