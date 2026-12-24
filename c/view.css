@@ -5,3 +5,49 @@ html,body{margin:0;padding:0;background:transparent!important;overflow:hidden}
 .pf{margin:0 0 14px!important;box-shadow:0 1px 8px rgba(0,0,0,.13)!important;border:0!important;border-radius:4px;overflow:hidden!important}
 .pc{display:block!important}
 .pf::before,.pf::after{content:'';position:absolute;left:0;right:0;height:4px;background:#fff;z-index:20}.pf::before{top:0}.pf::after{bottom:0}
+/* thème vert foncé et doré */
+html[data-theme=vert] body{color:#f6ead2}
+html[data-theme=vert] .pf{background:#0d261c}
+html[data-theme=vert] h1{color:#f0d48a}
+html[data-theme=vert] h2{background:#124934;border-bottom:2px solid #d9b24c}
+html[data-theme=vert] h3,html[data-theme=vert] h4{color:#e7c873}
+html[data-theme=vert] .sub,html[data-theme=vert] .ft,html[data-theme=vert] .cap{color:#d9c3a3}
+html[data-theme=vert] .ft{border-color:#285846}
+html[data-theme=vert] th{background:#184332;color:#f0d48a;border-color:#285846}
+html[data-theme=vert] td{border-color:#234a3b}
+html[data-theme=vert] .train{background:#124934;border-color:#d9b24c}
+html[data-theme=vert] .train .h,html[data-theme=vert] .train a{color:#f0d48a}
+html[data-theme=vert] .fil{background:#0f3f45}
+html[data-theme=vert] .fil .h{color:#8fdcd8}
+html[data-theme=vert] .def{background:#153c2d;border-color:#d9b24c}
+html[data-theme=vert] .def .h,html[data-theme=vert] .syn .h{color:#f0d48a}
+html[data-theme=vert] .rose{background:#4a1426}
+html[data-theme=vert] .rose .h{color:#f2a0bd}
+html[data-theme=vert] .or{background:#3d2a10}
+html[data-theme=vert] .or .h{color:#f0d48a}
+html[data-theme=vert] .jaune{background:#3a3010}
+html[data-theme=vert] .jaune .h{color:#f3dfae}
+html[data-theme=vert] .syn{background:#113225;border-color:#d9b24c}
+html[data-theme=vert] .hcx{background:#6b5410;color:#fff3b0}
+html[data-theme=vert] .rk{background:#3d2a10;color:#f0d48a}
+html[data-theme=vert] a{color:#f0d48a}
+html[data-theme=vert] svg{background:#fff;border-radius:6px;padding:4px}
+html[data-theme=vert] .pf::before,html[data-theme=vert] .pf::after{background:#0d261c}
+html[data-theme=vert] .fi{background:#133c2c;border-color:#d9b24c}
+html[data-theme=vert] .fa{color:#d9b24c}
+html[data-theme=vert] .bx .fi{background:rgba(0,0,0,.25)}
+html[data-theme=vert] .ci{color:#f0d48a}
+html[data-theme=vert] .cr{color:#f5b8c8}
+html[data-theme=vert] .cg{color:#9fe0bd}
+html[data-theme=vert] .co,html[data-theme=vert] .cy{color:#e7c873}
+html[data-theme=vert] .im.fig{background:#fff}
+html[data-theme=vert] .card{border-color:#285846}
+html[data-theme=vert] .ch{background:#184332}
+html[data-theme=vert] .ch b{color:#f0d48a}
+html[data-theme=vert] .ch span{color:#d9c3a3}
+html[data-theme=vert] .ch em{background:#0d261c;color:#f0d48a}
+html[data-theme=vert] .card th{background:#113225}
+html[data-theme=vert] .card .k1 th{background:#4a1426;color:#f2a0bd}
+html[data-theme=vert] .card .k2 th{background:#23293d;color:#a9c8ee}
+html[data-theme=vert] .card .k3 th{background:#0f3f45;color:#8fdcd8}
+html[data-theme=vert] .card .k4 th{background:#3d2a10;color:#f0d48a}
