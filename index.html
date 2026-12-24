@@ -255,6 +255,9 @@ const jget = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; 
 let P = jget(KEY, {});
 let B = jget(KB, {q:{}, h:[]}); B.q ||= {}; B.h ||= [];
 let S = jget(KS, null);
+// fc1 à fc4 réunis en un seul cours : on reprend la progression déjà enregistrée
+function migFC(){ const o = ['fc1','fc2','fc3','fc4'].map(k => P[k]); if (P['viro-lutte'] || !o.some(Boolean)) return; const all = k => o.every(x => x?.[k]), v = {t:Math.max(...o.map(x => x?.t||0))}; if (all('lu')) { v.lu = true; v.luAt = Math.max(...o.map(x => x.luAt||0)) || Date.now(); v.rev = Math.min(...o.map(x => x.rev||0)); } if (all('qcm')) v.qcm = true; if (o.some(x => x?.revoir)) v.revoir = true; P['viro-lutte'] = v; }
+migFC();
 const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(P)); localStorage.setItem(KB, JSON.stringify(B)); } catch {} };
 const save = () => { persist(); queuePush(); };
 const saveSession = () => { try { S ? localStorage.setItem(KS, JSON.stringify(S)) : localStorage.removeItem(KS); } catch {} };
@@ -269,6 +272,7 @@ function mergeState(r){
     if (k.startsWith('_')) continue;
     if (!P[k] || (v.t||0) > (P[k].t||0)) { P[k] = v; changed = true; }
   }
+  migFC();
   if ((r.P?._lt||0) > (P._lt||0)) { P._last = r.P._last; P._lt = r.P._lt; changed = true; }
   for (const [k,v] of Object.entries(r.B?.q || {})) if (!B.q[k] || (v.t||0) > (B.q[k].t||0)) { B.q[k] = v; changed = true; }
   const seen = new Set(B.h.map(h=>h.d));
@@ -682,7 +686,7 @@ async function search(q){
 
 function route(){
   clearInterval(timerI);
-  const h = decodeURIComponent(location.hash.slice(1));
+  const h = decodeURIComponent(location.hash.slice(1)).replace(/^c-fc[1-4](?=$|-)(-p\d+)?/, 'c-viro-lutte');
   $$('.nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h || (h === 'session' && a.getAttribute('href') === '#banque')));
   let m;
   if (!h) return home();
