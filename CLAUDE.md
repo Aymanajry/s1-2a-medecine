@@ -4,12 +4,14 @@ Répondre en français. Application de révision (DFGSM2) : cours dans `c/`, QCM
 
 ## Corrections des QCM (demande permanente)
 
-Tout QCM créé ou modifié doit avoir, une fois corrigé :
+Valable pour **toutes les matières**, actuelles et futures. Tout QCM créé ou modifié doit avoir, une fois corrigé :
 
 1. **Une explication par item**, vrai ou faux : dire pourquoi, jamais seulement « Vrai », « Cours » ou un champ vide.
 2. **Une preuve par le cours** : phrase exacte du cours, avec son titre et la page. Si le passage est seulement lié au sujet, l'étiqueter « À relier au cours ». Sans passage sûr, ne rien citer.
 3. **Les définitions des termes importants** (3 au plus), sauf si l'énoncé les donne déjà.
 4. **Un « Rappel de cours » après chaque QCM** : résumé global de la partie correspondante. Exemple : après un QCM sur un parasite, son cycle, puis clinique, diagnostic, traitement et piège.
+
+État : fait en imagerie, biochimie, biologie cellulaire, SSH, virologie et parasitologie. Reste à faire pour les QCM existants de génétique et de neurosciences.
 
 Règles associées :
 - Rien de tout cela n'est visible avant la correction.
