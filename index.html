@@ -475,29 +475,31 @@ function vzone(c){
   const z = document.createElement('div'); z.className = 'vid';
   c.v.forEach(async n => {
     const d = document.createElement('section'); z.append(d);
-    d.innerHTML = `<h2></h2><video controls playsinline preload="metadata" src="v/${n}.mp4"></video><p class="vmsg"></p><div class="vctl sp" aria-label="Vitesse et sous-titres"></div><div class="vctl ch" aria-label="Chapitres"></div>`;
+    d.innerHTML = `<h2></h2><video controls playsinline preload="metadata"></video><p class="vmsg"></p><div class="vctl sp" aria-label="Vitesse et sous-titres"></div><div class="vctl ch" aria-label="Chapitres"></div>`;
     const v = d.querySelector('video'), msg = d.querySelector('.vmsg'), key = 'vid-' + n;
     const btn = (p, t, f) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => f(b); d.querySelector(p).append(b); return b; };
     v.addEventListener('play', () => document.querySelectorAll('.vid video').forEach(o => o !== v && o.pause()));
     v.addEventListener('error', async () => {
       if (v.dataset.b) { msg.textContent = 'Vidéo indisponible : vérifie ta connexion puis recharge la page.'; return; }
       v.dataset.b = 1; msg.textContent = 'Chargement de la vidéo…';
-      try { const r = await fetch(`v/${n}.mp4`); if (!r.ok) throw 0; v.src = URL.createObjectURL(new Blob([await r.arrayBuffer()], {type:'video/mp4'})); msg.textContent = ''; }
+      try { const r = await fetch(src); if (!r.ok) throw 0; v.src = URL.createObjectURL(new Blob([await r.arrayBuffer()], {type:'video/mp4'})); msg.textContent = ''; }
       catch { msg.textContent = 'Vidéo indisponible : vérifie ta connexion puis recharge la page.'; }
     });
     v.addEventListener('loadedmetadata', () => { let t = 0; try { t = +localStorage.getItem(key) || 0; } catch {} if (t > 5 && t < v.duration - 15 && v.currentTime < 1) v.currentTime = t; });
-    let last = 0;
+    let last = 0, j = null;
+    try { j = await (await fetch(`v/${n}.json`)).json(); } catch {}
+    const src = j?.src || `v/${n}.mp4`; // src : fichier rangé ailleurs (version Claude)
+    v.src = src;
     v.addEventListener('timeupdate', () => { if (Math.abs(v.currentTime - last) > 5) { last = v.currentTime; try { localStorage.setItem(key, Math.floor(last)); } catch {} } });
     const sp = [1, 1.25, 1.5, 2].map(x => btn('.sp', '×' + String(x).replace('.', ','), b => { v.playbackRate = x; sp.forEach(o => o.classList.toggle('on', o === b)); }));
     sp[0].classList.add('on');
-    try {
-      const j = await (await fetch(`v/${n}.json`)).json();
+    if (j) {
       d.querySelector('h2').textContent = `${j.t} · ${Math.round(j.d/60)} min`;
       const tr = v.addTextTrack('subtitles', 'Français', 'fr'); j.cues.forEach(q => tr.addCue(new VTTCue(q[0], q[1], q[2]))); tr.mode = 'hidden';
       btn('.sp', 'Sous-titres', b => { const on = tr.mode !== 'showing'; tr.mode = on ? 'showing' : 'hidden'; b.classList.toggle('on', on); });
       const cb = j.chap.map(([t, s]) => btn('.ch', `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')} ${s}`, () => { v.currentTime = t + .05; v.play().catch(() => {}); }));
       v.addEventListener('timeupdate', () => { let k = 0; j.chap.forEach(([t], i) => { if (v.currentTime >= t) k = i; }); cb.forEach((b, i) => b.classList.toggle('on', i === k)); });
-    } catch {}
+    }
   });
   return z;
 }
