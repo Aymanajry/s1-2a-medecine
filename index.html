@@ -86,7 +86,7 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 .pgn input{width:3.4em;font:16px var(--sans);border-radius:8px;border:0;padding:3px 6px;text-align:center}
 .qzone{max-width:1000px;margin:18px auto 40px;padding:0 10px;display:grid;gap:18px}
 .qzone h2{font:700 18px var(--serif);margin:0 0 -8px;color:var(--gold)}
-.embed{min-height:200px}.qframe{display:block;width:100%;height:80vh;border:0;border-radius:12px;background:#12121a}html[data-theme=light] .qframe{background:#f7f6fb}html[data-theme=royal] .qframe{background:#2b0a12}
+.vid{max-width:1280px;margin:18px auto;padding:0 14px}.vid h2{margin:22px 0 10px}.vid video{display:block;width:100%;aspect-ratio:16/9;background:#12121a;border-radius:12px}.vctl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.vctl button{min-height:44px;padding:0 14px;border:1px solid var(--gold);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}.vctl button.on{background:var(--black);color:#d9b45a;font-weight:700}.vmsg{color:var(--mute);font-size:14px}.embed{min-height:200px}.qframe{display:block;width:100%;height:80vh;border:0;border-radius:12px;background:#12121a}html[data-theme=light] .qframe{background:#f7f6fb}html[data-theme=royal] .qframe{background:#2b0a12}
 .embed a{display:inline-block;padding:14px 0;font-weight:700;color:var(--gold2)}
 /* recherche */
 .res{margin:18px auto 40px;display:grid;gap:10px}
@@ -444,7 +444,7 @@ function subject(k){
       <div class="row"><div class="num">${i+1}</div>
         <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
           <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}</div>${chips(c)}</div>
-        <div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
+        <div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
       </div>`).join('')}</div>`:''}).join('')}`;
   $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
 }
@@ -470,6 +470,38 @@ function qzone(c){
   return qcache[c.id] = z;
 }
 
+/* vidéos : c.v = noms de fichiers dans v/ (nom.mp4 + nom.json : titre, chapitres, sous-titres) */
+function vzone(c){
+  const z = document.createElement('div'); z.className = 'vid';
+  c.v.forEach(async n => {
+    const d = document.createElement('section'); z.append(d);
+    d.innerHTML = `<h2></h2><video controls playsinline preload="metadata" src="v/${n}.mp4"></video><p class="vmsg"></p><div class="vctl sp" aria-label="Vitesse et sous-titres"></div><div class="vctl ch" aria-label="Chapitres"></div>`;
+    const v = d.querySelector('video'), msg = d.querySelector('.vmsg'), key = 'vid-' + n;
+    const btn = (p, t, f) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => f(b); d.querySelector(p).append(b); return b; };
+    v.addEventListener('play', () => document.querySelectorAll('.vid video').forEach(o => o !== v && o.pause()));
+    v.addEventListener('error', async () => {
+      if (v.dataset.b) { msg.textContent = 'Vidéo indisponible : vérifie ta connexion puis recharge la page.'; return; }
+      v.dataset.b = 1; msg.textContent = 'Chargement de la vidéo…';
+      try { const r = await fetch(`v/${n}.mp4`); if (!r.ok) throw 0; v.src = URL.createObjectURL(new Blob([await r.arrayBuffer()], {type:'video/mp4'})); msg.textContent = ''; }
+      catch { msg.textContent = 'Vidéo indisponible : vérifie ta connexion puis recharge la page.'; }
+    });
+    v.addEventListener('loadedmetadata', () => { let t = 0; try { t = +localStorage.getItem(key) || 0; } catch {} if (t > 5 && t < v.duration - 15 && v.currentTime < 1) v.currentTime = t; });
+    let last = 0;
+    v.addEventListener('timeupdate', () => { if (Math.abs(v.currentTime - last) > 5) { last = v.currentTime; try { localStorage.setItem(key, Math.floor(last)); } catch {} } });
+    const sp = [1, 1.25, 1.5, 2].map(x => btn('.sp', '×' + String(x).replace('.', ','), b => { v.playbackRate = x; sp.forEach(o => o.classList.toggle('on', o === b)); }));
+    sp[0].classList.add('on');
+    try {
+      const j = await (await fetch(`v/${n}.json`)).json();
+      d.querySelector('h2').textContent = `${j.t} · ${Math.round(j.d/60)} min`;
+      const tr = v.addTextTrack('subtitles', 'Français', 'fr'); j.cues.forEach(q => tr.addCue(new VTTCue(q[0], q[1], q[2]))); tr.mode = 'hidden';
+      btn('.sp', 'Sous-titres', b => { const on = tr.mode !== 'showing'; tr.mode = on ? 'showing' : 'hidden'; b.classList.toggle('on', on); });
+      const cb = j.chap.map(([t, s]) => btn('.ch', `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')} ${s}`, () => { v.currentTime = t + .05; v.play().catch(() => {}); }));
+      v.addEventListener('timeupdate', () => { let k = 0; j.chap.forEach(([t], i) => { if (v.currentTime >= t) k = i; }); cb.forEach((b, i) => b.classList.toggle('on', i === k)); });
+    } catch {}
+  });
+  return z;
+}
+
 let pageObs, ficheMsg;
 addEventListener('message', e => ficheMsg?.(e));
 function course(id, mode, page){
@@ -480,7 +512,7 @@ function course(id, mode, page){
   const nd = nextDue(p), isDue = nd != null && nd <= today0();
   $('#view').innerHTML = `<div class="cbar"><div class="wrap">
     <div class="ttl"><a href="#m-${c.s}">← ${s.n}</a><h1>${esc(c.t)}</h1></div>
-    <nav class="tabs" aria-label="Affichage"><a href="#c-${id}" class="${mode!=='qcm'?'on':''}">Fiche</a>${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
+    <nav class="tabs" aria-label="Affichage"><a href="#c-${id}" class="${mode==='fiche'?'on':''}">Fiche</a>${c.v?`<a href="#c-${id}-video" class="${mode==='video'?'on':''}">Vidéo</a>`:''}${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
     <div class="status">
       <button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>
       <button class="tg" data-k="qcm" aria-pressed="${!!p.qcm}">✓ QCM faits</button>
@@ -496,6 +528,7 @@ function course(id, mode, page){
   pageObs?.disconnect();
   const target = page || 0;
   if (mode === 'qcm') { body.append(qzone(c)); scrollTo(0,0); return; }
+  if (mode === 'video' && c.v) { body.append(vzone(c)); scrollTo(0,0); return; }
   body.innerHTML = `<div class="pages"><div class="chunk hv"><iframe class="fiche" src="c/${id}.html" title="${esc(c.t)}"></iframe><div id="pms"></div></div></div>
     <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="1"> / ${c.n}</form>`;
   const fr = body.querySelector('iframe.fiche'), pms = $('#pms');
@@ -730,6 +763,7 @@ function route(){
   if (h === 'session') return session();
   if ((m = h.match(/^m-(\w+)$/))) return subject(m[1]);
   if ((m = h.match(/^c-([a-z0-9-]+?)-qcm$/))) return course(m[1],'qcm');
+  if ((m = h.match(/^c-([a-z0-9-]+?)-video$/))) return course(m[1],'video');
   if ((m = h.match(/^c-([a-z0-9-]+?)-p(\d+)$/))) return course(m[1],'fiche',+m[2]);
   if ((m = h.match(/^c-([a-z0-9-]+)$/))) return course(m[1],'fiche', P[m[1]]?.page || 1);
   home();

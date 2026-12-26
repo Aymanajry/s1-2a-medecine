@@ -35,3 +35,7 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 - `data/qcm.json` : `e` explication, `c` citation, `d` définitions, `r` identifiants de rappels.
 - `data/rappels.json` : `{id: [titre, html]}`.
 - À chaque publication : augmenter `v` dans `files.json`, avec la liste des fichiers changés (`chg`, `changed`) et `bytes`.
+
+## Vidéos
+- `v/<nom>.mp4` + `v/<nom>.json` (titre, durée, chapitres, sous-titres) ; un cours affiche l'onglet « Vidéo » si son entrée de `data/courses.json` contient `"v":["<nom>"]`.
+- Rester sous 32 Mo par fichier (limite de l'artifact). Les `.mp4` ne vont pas dans `files.json` : pas de téléchargement hors ligne, et `sw.js` les laisse passer sans cache.
