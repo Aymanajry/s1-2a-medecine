@@ -112,6 +112,7 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 .qbank{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--goldl);border:1px solid var(--gold);border-radius:12px;padding:14px 16px}
 .qbank b{display:block;font:700 17px var(--serif);color:var(--gold2)}
 .qbank span{font-size:14.5px;color:var(--ink)}
+.angr{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:14px}.angr a{display:block;border:1px solid var(--gold);border-radius:10px;padding:11px 13px;color:var(--ink);text-decoration:none}.angr b{display:block;color:var(--gold2)}.angr span{font-size:13px;color:var(--mute)}
 /* réglages banque */
 .setup{margin:18px auto 40px;display:grid;gap:16px}
 .setup fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 16px 14px;margin:0}
@@ -252,7 +253,7 @@ html[data-theme=dark] .dark .crs{background:#2a2750;color:#e6e4f0;border-left-co
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#">S1 2A médecine 2026/2027<small>Ayman Ajarray · Faculté de médecine Henri Warembourg · Lille</small></a>
-  <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#annales">Annales</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
   <button class="thm" id="thm" type="button" aria-label="Passer en mode sombre" title="Mode clair / sombre">☾</button>
   <button class="inst" id="install" hidden></button>
   <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
@@ -270,6 +271,7 @@ const SUBJ = {
   genetique:{n:'Génétique'},
   parasito:{n:'Parasitologie-mycologie'},
   viro:{n:'Virologie'},
+  bmcp:{n:'BMCP'},
 };
 const QLABEL = {'q/synth-viro-details.html#synth-viro-details':'15 QCM : les détails qui tombent','q/synth-para-details.html#synth-para-details':'10 QCM : les détails qui tombent','q/synth-gen-details.html#synth-gen-details':'10 QCM : les détails qui tombent','q/synth-imag-details.html#synth-imag-details':'10 QCM : les détails qui tombent','q/synth-bioch-details.html#synth-bioch-details':'10 QCM : les détails qui tombent','q/synth-bcell-details.html#synth-bcell-details':'10 QCM : les détails qui tombent','q/synth-neuro-details.html#synth-neuro-details':'10 QCM : les détails qui tombent','q/synth-ssh-details.html#synth-ssh-details':'10 QCM : les détails qui tombent','https://claude.ai/artifact/4QSgysLRXXLEBQjDvc9ckF':'25 QCM et 3 dossiers cliniques (nouvelle page)','https://claude.ai/artifact/YKQ7J37ymR8qPMgdqhcNw6':'50 QCM (première page)',
   'https://claude.ai/artifact/3v2zKAyXZMmGfemr7Dqb8w':'Épilepsies : QCM et dossiers cliniques',
@@ -348,7 +350,7 @@ async function initSync(){
 }
 function refresh(){
   const h = location.hash.slice(1);
-  if (!h || h === 'plan' || h === 'banque' || h.startsWith('m-')) route();
+  if (!h || h === 'plan' || h === 'annales' || h === 'banque' || h.startsWith('m-')) route();
 }
 
 /* ---------- application de bureau ---------- */
@@ -389,7 +391,9 @@ function startSession(ids, mode, title){
 }
 
 /* ---------- vues ---------- */
-const done = id => P[id]?.lu && P[id]?.qcm;
+const done = id => (P[id]?.lu || !byId[id]?.n) && P[id]?.qcm;
+const pl = (n,m) => `${n} ${m}${n>1?'s':''}`;
+const cnt2 = cs => { const f = cs.filter(c=>c.n), a = cs.length - f.length; return [f.length ? pl(f.length,'fiche')+' · '+pl(f.reduce((x,c)=>x+c.n,0),'page') : '', a ? pl(a,'sujet')+' d’annales' : ''].filter(Boolean).join(' · '); };
 function subjCourses(s){ return C.filter(c => c.s === s); }
 
 function home(){
@@ -403,7 +407,7 @@ function home(){
     <p>Lis la fiche, fais ses QCM, puis laisse le planning te rappeler de la relire à J+1, J+7 et J+30. La banque de QCM mélange toutes les matières pour tes examens blancs.</p>
     <div class="stats">
       <div><b>${Object.keys(SUBJ).length}</b><span>matières</span></div>
-      <div><b>${C.length}</b><span>fiches de cours</span></div>
+      <div><b>${C.filter(c=>c.n).length}</b><span>fiches de cours</span></div>
       <div><b>${total}</b><span>pages</span></div>
       <div><b id="nbq">…</b><span>QCM dans la banque</span></div>
       <div><b>${fini}/${C.length}</b><span>fiches lues + QCM faits</span></div>
@@ -418,7 +422,7 @@ function home(){
   <div class="wrap grid">${Object.entries(SUBJ).map(([k,s])=>{
     const cs = subjCourses(k), d = cs.filter(c=>done(c.id)).length, rv = cs.filter(c=>P[c.id]?.revoir).length;
     return `<a class="subj" href="#m-${k}">
-      <div class="band"><h2>${s.n}</h2><span>${cs.length} fiches · ${cs.reduce((a,c)=>a+c.n,0)} pages</span></div>
+      <div class="band"><h2>${s.n}</h2><span>${cnt2(cs)}</span></div>
       <ul>${cs.slice(0,4).map(c=>`<li>${esc(c.t)}</li>`).join('')}${cs.length>4?`<li>+ ${cs.length-4} autre${cs.length-4>1?'s':''}</li>`:''}</ul>
       <div class="bar"><i style="width:${cs.length?d/cs.length*100:0}%"></i></div>
       <div class="legend">${d}/${cs.length} terminées${rv?` · ${rv} à revoir`:''}</div></a>`;
@@ -431,24 +435,34 @@ function home(){
 function chips(c){
   const p = P[c.id] || {};
   const nd = nextDue(p);
-  return `<div class="chips"><span class="chip ${p.lu?'on':''}">Fiche lue</span><span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
+  return `<div class="chips">${c.n?`<span class="chip ${p.lu?'on':''}">Fiche lue</span>`:''}<span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
 }
-const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse'],['annales','Annales']];
-function ckind(c){return /^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
+const ANV=['viro','parasito','ssh','bmcp']; // matières avec une section Annales, même vide
+const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
+function ckind(c){return /^fa-/.test(c.id)?'fa':/^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
 function subject(k){
   const s = SUBJ[k]; if(!s) return home();
   const cs = subjCourses(k);
   $('#view').innerHTML = `<section class="shead"><div class="wrap">
-    <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.length} fiches de cours</span>
+    <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.some(c=>c.n)?cs.filter(c=>c.n).length+' fiches de cours':'Biochimie, biologie cellulaire et imagerie · '+pl(cs.length,'sujet')+' d’annales'}</span>
     <div style="margin-top:12px"><button class="btn q" id="subjq">S’entraîner sur toute la matière</button></div></div></section>
-    ${KGR.map(([kk,lab])=>{const g=cs.filter(c=>ckind(c)===kk);return g.length?`<h2 class="kgr">${lab} <span>(${g.length})</span></h2><div class="wrap list">${g.map((c,i)=>`
+    ${KGR.map(([kk,lab])=>{const g=cs.filter(c=>ckind(c)===kk);if(!g.length&&kk==='annales'&&ANV.includes(k))return `<h2 class="kgr">Annales <span>(0)</span></h2><div class="wrap list"><p class="empty">Section prête : les sujets arrivent bientôt.</p></div>`;return g.length?`<h2 class="kgr">${lab} <span>(${g.length})</span></h2><div class="wrap list">${g.map((c,i)=>`
       <div class="row"><div class="num">${i+1}</div>
         <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
-          <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}</div>${chips(c)}</div>
-        <div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
+          <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n?`${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}`:c.nq+' questions corrigées'}</div>${chips(c)}</div>
+        <div class="acts">${c.n?`<a class="btn" href="#c-${c.id}">Fiche</a>`:''}${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
       </div>`).join('')}</div>`:''}).join('')}`;
   subjPdf(k, cs, s.n);
   $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
+}
+
+function annales(){ // espace Annales : fiches synthèse d’annales puis sujets, par matière
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Toutes les matières</a><h1>Annales</h1><span>Les sujets des années précédentes corrigés, et l’essentiel de ce qui tombe</span></div></section>
+  ${ANV.map(k => { const cs = subjCourses(k), F = cs.filter(c=>ckind(c)==='fa'), A = cs.filter(c=>ckind(c)==='annales');
+    return `<h2 class="kgr">${SUBJ[k].n} <span>(${pl(A.length,'sujet')} · ${A.reduce((n,c)=>n+(c.nq||0),0)} questions)</span></h2>
+    ${F.length?`<div class="wrap list">${F.map(c=>`<div class="row"><div class="num">★</div><div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3><div class="meta">${c.n} pages</div></div><div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div></div>`).join('')}</div>`:''}
+    <div class="wrap angr">${A.map(c=>`<a class="${done(c.id)?'ok':''}" href="#c-${c.id}-qcm"><b>${(c.t.match(/\d{4}-\d{4}/)||['2025-2026'])[0]}</b><span>${c.nq} questions${P[c.id]?.qcm?' · faites':''}</span></a>`).join('')}</div>`; }).join('')}`;
+  scrollTo(0,0);
 }
 
 const qcache = {};
@@ -510,15 +524,16 @@ let pageObs, ficheMsg;
 addEventListener('message', e => ficheMsg?.(e));
 function course(id, mode, page){
   const c = byId[id]; if(!c) return home();
+  if (!c.n) mode = 'qcm'; // sujet d’annales sans fiche
   const s = SUBJ[c.s];
   P._last = id; P._lt = Date.now(); save();
   const p = st(id);
   const nd = nextDue(p), isDue = nd != null && nd <= today0();
   $('#view').innerHTML = `<div class="cbar"><div class="wrap">
     <div class="ttl"><a href="#m-${c.s}">← ${s.n}</a><h1>${esc(c.t)}</h1></div>
-    <nav class="tabs" aria-label="Affichage"><a href="#c-${id}" class="${mode==='fiche'?'on':''}">Fiche</a>${c.v?`<a href="#c-${id}-video" class="${mode==='video'?'on':''}">Vidéo</a>`:''}${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
+    <nav class="tabs" aria-label="Affichage">${c.n?`<a href="#c-${id}" class="${mode==='fiche'?'on':''}">Fiche</a>`:''}${c.v?`<a href="#c-${id}-video" class="${mode==='video'?'on':''}">Vidéo</a>`:''}${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
     <div class="status">
-      <button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>
+      ${c.n?`<button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>`:''}
       <button class="tg" data-k="qcm" aria-pressed="${!!p.qcm}">✓ QCM faits</button>
       <button class="tg rv" data-k="revoir" aria-pressed="${!!p.revoir}">À revoir</button>
       ${isDue?`<button class="tg due" id="revd">✓ Relecture J+${STEPS[p.rev||0]} faite</button>`:''}
@@ -569,7 +584,7 @@ function plan(){
   const soon = rows.filter(x => x.d != null && x.d > t0 && x.d <= t0 + 14*DAY).sort((a,b)=>a.d-b.d);
   const later = rows.filter(x => x.d != null && x.d > t0 + 14*DAY).sort((a,b)=>a.d-b.d);
   const fin = rows.filter(x => x.d == null);
-  const notRead = C.filter(c => !P[c.id]?.lu).length;
+  const notRead = C.filter(c => c.n && !P[c.id]?.lu).length;
   const line = (x, isDue) => {
     const late = isDue ? Math.round((t0 - x.d)/DAY) : 0;
     return `<div class="row"><div class="num">J+${STEPS[x.p.rev||0]}</div>
@@ -763,6 +778,7 @@ function route(){
   $$('.nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h || (h === 'session' && a.getAttribute('href') === '#banque')));
   let m;
   if (!h) return home();
+  if (h === 'annales') return annales();
   if (h === 'plan') return plan();
   if (h === 'banque') return banque();
   if (h === 'session') return session();
