@@ -34,7 +34,7 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 - Pages `q/*.html` : bloc entre `<!--plus-->` et `<!--/plus-->` (style, données JSON `#plus`, script). Clé d'un item : empreinte FNV-1a de son texte ; clé d'une question : empreinte des clés d'items triées. Modifier le texte d'un item impose donc de recalculer ses clés.
 - `data/qcm.json` : `e` explication, `c` citation, `d` définitions, `r` identifiants de rappels.
 - `data/rappels.json` : `{id: [titre, html]}`.
-- À chaque publication : augmenter `v` dans `files.json`, avec la liste des fichiers changés (`chg`, `changed`) et `bytes`.
+- À chaque publication : augmenter `v` dans `files.json`, avec la liste des fichiers changés (`chg`, `changed`) et `bytes`. Indispensable : `sw.js` compare `v` à l'ouverture et ne recharge aussitôt que les fichiers listés dans `chg`.
 
 ## Vidéos
 - `v/<nom>.mp4` + `v/<nom>.json` (titre, durée, chapitres, sous-titres) ; un cours affiche l'onglet « Vidéo » si son entrée de `data/courses.json` contient `"v":["<nom>"]`.
