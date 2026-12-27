@@ -47,3 +47,9 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 - `pdf/<id>.pdf` : un par cours (imagerie, biochimie, biologie cellulaire, parasitologie-mycologie, virologie, SSH) ; `data/pdfs.json` = `{id: [taille en Mo, adresse de la copie sur Claude]}` ; code dans `pdf.js`. Le bouton « ⤓ PDF » n'apparaît que pour les cours listés dans ce fichier ; « Tous les PDF » fabrique l'archive dans le navigateur.
 - **Après toute modification de `c/<id>.html`, refaire son PDF** : `node tools/pdf.js $PWD pdf <id>`, l'envoyer sur l'artifact avec `upload_asset`, puis mettre à jour sa taille et son adresse `/_blob/…` dans `data/pdfs.json`.
 - Les PDF ne vont pas dans `files.json`. Une page Claude ne peut pas télécharger seule : il faut la capacité `downloads`. Sur iPhone, le site passe par la feuille de partage.
+
+## Annales et fiches synthèse d'annales
+
+- Sujets : ids `an-<matière>-<année>` (page `q/`), espace `#annales`. Fiches synthèse d'annales : ids `fa-…` (`c/fa-*.html`), une par matière, trois pour BMCP (imagerie, biologie cellulaire, biochimie).
+- Les fiches `fa-` suivent un ordre logique et ne contiennent **que du programme**. Les items hors programme sont signalés dans les annales corrigées, pas dans les fiches.
+- Polices partagées dans `c/i/`. La version Claude est limitée à 256 Mio (hors PDF et vidéos, stockés à part) ; certaines images de cours y sont aussi sorties dans `c/i/` : ne pas y envoyer l'`index.html` du dépôt.
