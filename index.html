@@ -258,6 +258,7 @@ html[data-theme=dark] .dark .crs{background:#2a2750;color:#e6e4f0;border-left-co
   <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
 </div></header>
 <main id="view"><p class="wrap" style="padding:30px 18px">Chargement des cours…</p></main>
+<script src="pdf.js"></script>
 <script type="module">
 {
 const SUBJ = {
@@ -434,31 +435,6 @@ function chips(c){
 }
 const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse']];
 function ckind(c){return /^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
-/* PDF : pdf/<id>.pdf, liste et tailles (Mo) dans data/pdf.json ; la version Claude renvoie vers le site */
-const PSITE = 'https://aymanajry.github.io/s1-2a-medecine/', PCL = /claude/.test(location.hostname);
-let PDFS; const loadPdf = async () => PDFS ||= await fetch('data/pdf.json').then(r => r.json()).catch(() => ({}));
-const mo = x => String(x).replace('.', ',') + ' Mo', pname = c => c.t.replace(/[\\/:*?"<>|]+/g, ' -').replace(/\s+/g, ' ').trim() + '.pdf';
-const plink = (c, cls, lab) => `<a class="${cls}" href="${PCL?PSITE:''}pdf/${c.id}.pdf" ${PCL?'target="_blank" rel="noopener"':`download="${esc(pname(c))}"`} aria-label="Télécharger ${esc(c.t)} en PDF, ${mo(PDFS[c.id])}">${lab}</a>`;
-function crc32(u){ const T = crc32.t ||= Uint32Array.from({length:256}, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ n >>> 1 : n >>> 1; return n; }); let c = -1; for (let i = 0; i < u.length; i++) c = T[(c ^ u[i]) & 255] ^ c >>> 8; return ~c >>> 0; }
-async function zipPdf(cs, name, say){ // archive sans compression : les PDF sont déjà compressés
-  const parts = [], dir = []; let off = 0, i = 0;
-  const head = (sig, f, extra) => { const b = new DataView(new ArrayBuffer(sig === 0x04034b50 ? 30 : 46)); b.setUint32(0, sig, true); let o = 4; if (extra) { b.setUint16(o, 20, true); o += 2; } [[20,2],[0x800,2],[0,2],[0,2],[33,2],[f.crc,4],[f.n,4],[f.n,4],[f.nm.length,2]].forEach(([v, l]) => { l === 2 ? b.setUint16(o, v, true) : b.setUint32(o, v, true); o += l; }); if (extra) b.setUint32(42, f.off, true); return b.buffer; };
-  for (const c of cs) { say(`Préparation… ${++i} / ${cs.length}`);
-    const r = await fetch(`pdf/${c.id}.pdf`); if (!r.ok) throw 0; const u = new Uint8Array(await r.arrayBuffer());
-    const f = {nm: new TextEncoder().encode(String(i).padStart(2, '0') + ' ' + pname(c)), crc: crc32(u), n: u.length, off};
-    parts.push(head(0x04034b50, f), f.nm, new Blob([u])); off += 30 + f.nm.length + f.n; dir.push(f); }
-  const st = off; dir.forEach(f => { parts.push(head(0x02014b50, f, 1), f.nm); off += 46 + f.nm.length; });
-  const e = new DataView(new ArrayBuffer(22)); e.setUint32(0, 0x06054b50, true); e.setUint16(8, dir.length, true); e.setUint16(10, dir.length, true); e.setUint32(12, off - st, true); e.setUint32(16, st, true); parts.push(e.buffer);
-  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(parts, {type:'application/zip'})); a.download = name + '.zip'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4);
-}
-async function subjPdf(k){
-  await loadPdf(); const cs = subjCourses(k).filter(c => PDFS[c.id]); if (!cs.length || !$('#subjq')) return;
-  cs.forEach(c => document.querySelector(`.row[data-c="${c.id}"] .acts`)?.insertAdjacentHTML('beforeend', plink(c, 'btn', '⤓ PDF')));
-  if (PCL) return $('#subjq').insertAdjacentHTML('afterend', ` <a class="btn" style="margin-top:8px" href="${PSITE}#m-${k}" target="_blank" rel="noopener">⤓ Tous les PDF</a>`);
-  const n = Math.round(cs.reduce((t, c) => t + PDFS[c.id], 0)), lab = `⤓ Tous les PDF (${n} Mo)`;
-  $('#subjq').insertAdjacentHTML('afterend', ` <button class="btn" id="subjp" style="margin-top:8px">${lab}</button>`);
-  const b = $('#subjp'); b.onclick = async () => { b.disabled = true; try { await zipPdf(cs, SUBJ[k].n + ' - PDF', t => b.textContent = t); b.textContent = lab; } catch { b.textContent = 'Échec : vérifie ta connexion, puis réessaie'; } b.disabled = false; };
-}
 function subject(k){
   const s = SUBJ[k]; if(!s) return home();
   const cs = subjCourses(k);
@@ -466,12 +442,12 @@ function subject(k){
     <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.length} fiches de cours</span>
     <div style="margin-top:12px"><button class="btn q" id="subjq">S’entraîner sur toute la matière</button></div></div></section>
     ${KGR.map(([kk,lab])=>{const g=cs.filter(c=>ckind(c)===kk);return g.length?`<h2 class="kgr">${lab} <span>(${g.length})</span></h2><div class="wrap list">${g.map((c,i)=>`
-      <div class="row" data-c="${c.id}"><div class="num">${i+1}</div>
+      <div class="row"><div class="num">${i+1}</div>
         <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
           <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}</div>${chips(c)}</div>
         <div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
       </div>`).join('')}</div>`:''}).join('')}`;
-  subjPdf(k);
+  subjPdf(k, cs, s.n);
   $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
 }
 
@@ -551,7 +527,7 @@ function course(id, mode, page){
     const k = b.dataset.k; if (k === 'lu') markLu(p, !p.lu); else p[k] = !p[k];
     touch(id); save(); b.setAttribute('aria-pressed', !!p[k]);
   });
-  loadPdf().then(() => { const z = document.querySelector('.cbar .status'); if (PDFS[id] && z?.isConnected && !z.querySelector('.pdfl') && document.querySelector('.cbar h1')?.textContent === c.t) z.insertAdjacentHTML('beforeend', plink(c, 'tg pdfl', `⤓ PDF · ${mo(PDFS[id])}`)); });
+  pdfCourse(c);
   const rd = $('#revd'); if (rd) rd.onclick = () => { markRevised(id); rd.remove(); };
   const body = $('#body');
   pageObs?.disconnect();
