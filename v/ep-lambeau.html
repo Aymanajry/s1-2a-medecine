@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Le Lambeau et la médecine narrative</title>
+<meta name="claude:search" content="Vidéo animée avec voix off : Philippe Lançon, Rita Charon, cinq caractéristiques, trois compétences, suture, citation et fiction. On la lance, on avance dans la barre, on choisit une partie ; sous-titres et questions à la fin.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ep.css"><style>
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#071529;color:#F7F5F0;font:600 16px/1.45 Inter,system-ui,sans-serif;min-height:100vh;overflow-x:clip}
+#film{display:flex;flex-direction:column;justify-content:center;background:#071529;max-width:min(100%,calc((100vh - 130px)*16/9));margin:auto}
+#cadre{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;container-type:inline-size;background:#0B1F3A;cursor:pointer;touch-action:manipulation}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-select:none}
+#grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay}
+#st{position:absolute;left:0;right:0;bottom:2.4%;display:flex;justify-content:center;pointer-events:none}
+#st[hidden],[hidden]{display:none!important}
+#st p{margin:0;max-width:84cqw;padding:.55em 1em;border-radius:.7em;background:rgba(7,21,41,.93);color:#C9D3DF;font-size:2.15cqw;line-height:1.35;text-align:center;text-wrap:balance}
+#st .dit{color:#fff}#st b{font-weight:700;color:#FFD166}#st .dit b{color:#FFD166;box-shadow:inset 0 -.14em #FF6B5E}
+#depart{position:absolute;inset:0;border:0;border-radius:0;width:100%;background:#0B1F3A;color:#F7F5F0;display:grid;place-content:center;justify-items:center;gap:2.2cqw;cursor:pointer;font:800 5.2cqw/1.12 Poppins,sans-serif}
+#depart small{font:600 max(13px,2cqw)/1.4 Inter,sans-serif;color:#D5F1EC}
+#depart i{width:13cqw;height:13cqw;border-radius:50%;background:#FF6B5E;display:grid;place-items:center}#depart svg{width:46%;fill:#0B1F3A;margin-left:8%}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px 14px}
+#barre{flex:1 0 100%;height:32px;display:flex;align-items:center;position:relative;cursor:pointer;touch-action:none}
+#barre div{position:absolute;inset:12px 0;border-radius:4px;background:#24436C;overflow:hidden}#fait{height:100%;background:#19C3B1}
+#reperes i{position:absolute;top:8px;width:3px;height:16px;background:#FFD166;border-radius:2px}
+button,select,.b{font:600 16px Inter,sans-serif;color:#F7F5F0;background:#15335C;border:0;border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+select{max-width:210px}nav button svg{width:22px;fill:currentColor}
+#jouer{background:#19C3B1;color:#0B1F3A;width:56px}
+[aria-pressed=false]{opacity:.55}:focus-visible,.b:focus-within{outline:3px solid #FFD166;outline-offset:2px}
+#heure{font-variant-numeric:tabular-nums;margin-inline:4px auto}
+.b input{position:absolute;opacity:0;width:1px;height:1px}
+#infos{max-width:900px;margin:auto;padding:0 14px 22px;color:#D5F1EC}#infos p{margin:4px 0 10px}
+#calage{background:#0F2A4E;border-radius:16px;padding:14px}#calage select{max-width:100%;width:100%;margin-bottom:8px}#cal-ok{background:#FFD166;color:#0B1F3A}
+#film:fullscreen,#film:-webkit-full-screen{max-width:none;width:100%;height:100%}
+#film:fullscreen #cadre,#film:-webkit-full-screen #cadre{width:min(100vw,calc((100vh - 110px)*16/9));margin:auto}
+#film:fullscreen nav,#film:-webkit-full-screen nav{width:min(100vw,1300px);margin:auto}
+body.large #infos{display:none}body.large #film{position:fixed;inset:0;max-width:none;z-index:9}body.large #cadre{width:min(100vw,calc((100vh - 110px)*16/9));margin:auto 0;align-self:center}
+@media(max-width:600px){#st p{font-size:max(12px,2.6cqw);max-width:94cqw}#heure{font-size:14px}select{max-width:none}}
+body.app{min-height:0}body.app:not(.large) #film:not(:fullscreen){max-width:100%}
+</style></head><body>
+<div id="film">
+  <div id="cadre">
+    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : Le Lambeau et la médecine narrative"></svg>
+    <div id="grain"></div><div id="st" hidden><p></p></div>
+    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>Le Lambeau et la médecine narrative</span><small>S7ab Med 2 · SSH · Épisode 8</small></button>
+  </div>
+  <nav>
+    <div id="barre" role="slider" tabindex="0" aria-label="Avancement" aria-valuemin="0" aria-valuemax="900"><div><p id="fait" style="margin:0;width:0"></p></div><span id="reperes"></span></div>
+    <button id="jouer"></button><button id="moins" aria-label="Reculer de 10 secondes">−10 s</button><button id="plus" aria-label="Avancer de 10 secondes">+10 s</button><span id="heure"></span>
+    <select id="partie" aria-label="Aller à une partie"></select>
+    <select id="vit" aria-label="Vitesse"><option value=".75">× 0,75</option><option value="1" selected>× 1</option><option value="1.25">× 1,25</option><option value="1.5">× 1,5</option><option value="2">× 2</option></select>
+    <button id="sst" aria-pressed="true">Sous-titres</button><label class="b">Changer l’audio<input id="fichier" type="file" accept="audio/*,.mp3,.m4a,.wav"></label><button id="plein">Plein écran</button>
+  </nav>
+</div>
+<div id="infos"><p id="nomson"></p>
+  <div id="calage" hidden><p>Si une scène arrive trop tôt ou trop tard : choisis-la, lance le son, et touche le bouton jaune au moment exact où elle doit commencer.</p>
+  <select id="cal-s" aria-label="Scène à caler"></select><button id="cal-ok">Cette scène commence maintenant</button> <button id="cal-non">Effacer les recalages</button><p id="cal-m" role="status"></p></div></div>
+<audio id="son" preload="auto"></audio>
+
+<script>
+{
+/* 1. RÉGLAGES COMMUNS À TOUTE LA SÉRIE */
+const PALETTE = {
+  nuit: '#0B1F3A', turquoise: '#19C3B1', corail: '#FF6B5E', jaune: '#FFD166', blanc: '#F7F5F0',
+  nuit2: '#15335C', turquoiseFonce: '#0A7A70', turquoiseClair: '#D5F1EC', corailClair: '#FFE0DB',
+  jauneClair: '#FFEFC7', gris: '#5B6B82', pur: '#FFFFFF',
+};
+const REGLAGES = {
+  duree: 0,              // calculée avec la voix
+  transition: 0.7,       // durée d'une transition entre deux scènes (s)
+  grain: 0.07,           // force du grain (0 = aucun)
+  motsParSousTitre: 13,  // longueur maximale d'un sous-titre
+};
+
+/* S7ab Med 2, ÉPISODE 8 */
+const EPISODE = { cle: 'med2-08', num: 'Épisode 8', numero: '8', titre: 'Le Lambeau et la médecine narrative', sousTitre: 'Littérature et médecine', icone: 'plume', fin: 'S7ab Med 2 · SSH · Épisode 8' };
+const PARTIES = [
+  { court: 'Introduction' },
+  { num: '1', court: 'Le livre', titre: 'Le livre' },
+  { num: '2', court: 'La médecine narrative', titre: 'La médecine narrative' },
+  { num: '3', court: 'Cinq et trois', titre: 'Cinq caractéristiques, trois compétences' },
+  { num: '4', court: 'La suture', titre: 'La suture' },
+  { num: '5', court: 'Le patient à l’hôpital', titre: 'Le patient à l’hôpital' },
+  { num: '6', court: 'Citation et fiction', titre: 'La citation et la fiction' },
+  { num: '?', court: 'Questions', titre: 'Questions' },
+];
+
+/* **mot** = mot-clé ; [5] = silence de la question */
+const SCENES = [
+{ id:'generique', t:'0:00.00', p:0, pause:0, txt:"" },
+{ id:'accroche', t:'0:09.10', p:0, pause:0, txt:"Le 7 janvier 2015, un tir arrache le bas du visage d’un journaliste. Pendant des mois, deux sutures vont le reconstruire. Sa chirurgienne relie des **tissus**. Lui, il relie des **mots**." },
+{ id:'question', t:'0:21.34', p:0, pause:0, txt:"Alors, à quoi sert la **littérature**, quand on soigne ?" },
+{ id:'titre', t:'0:25.34', p:0, pause:0, txt:"Épisode 8 : **Le Lambeau**, et la médecine narrative." },
+{ id:'frise', t:'0:29.82', p:0, pause:1, txt:"D’abord, le **livre**. Puis la **médecine narrative**. Ensuite, les **cinq caractéristiques**, et les trois compétences. Après, la **suture**. Puis le patient à l’**hôpital**. Et pour finir, la **citation**, et la fiction." },
+{ id:'lancon', t:'0:45.70', p:1, pause:0, txt:"**Philippe Lançon** est journaliste, chroniqueur et romancier. Il écrit pour **Charlie Hebdo**, et pour Libération. Il est blessé dans l’attentat contre Charlie Hebdo, et il perd surtout sa **mâchoire**." },
+{ id:'livre', t:'0:57.06', p:1, pause:0, txt:"Son livre, **Le Lambeau**, paraît en **2018**. Vingt chapitres, 200 000 exemplaires. Le vrai sujet, ce n’est pas l’attentat : c’est près d’un an d’**hôpital**, à la Pitié-Salpêtrière, puis aux Invalides. Le ton : pas de haine, et pas de **pathos**. C’est aussi un hommage aux **soignants**, et d’abord à sa chirurgienne, **Chloé Bertolus**." },
+{ id:'bornes', t:'1:17.46', p:1, pause:0, txt:"Le récit commence la **veille** de l’attentat, au théâtre, devant **La Nuit des rois**, de Shakespeare. Il finit au **Bataclan**, le 13 novembre. Ce sont des bornes **choisies** : commencer par la tuerie lui semblait obscène. Une réplique l’obsède : « Rien de ce qui est, n’est. »" },
+{ id:'goncourt', t:'1:34.02', p:1, pause:0, txt:"Pourquoi pas le prix **Goncourt** ? Parce que ce prix récompense une œuvre d’**imagination**, dit son président, Bernard Pivot. Or ici, tout est vécu. Le livre, lui, ne tranche pas : ni « roman », ni « témoignage » sur la couverture." },
+{ id:'fingo', t:'1:48.02', p:1, pause:0, txt:"La clé, c’est le mot **fiction**. Il vient du latin **fingo** : « je façonne ». Les faits sont-ils inventés ? **Non**. Le récit est-il fabriqué ? **Oui** : l’auteur choisit les mots, les scènes, l’ordre. Tout est fiction, et rien ne l’est. On parle de littérature du **réel**. Retiens-le : le récit d’un patient aussi est sincère, **et** construit." },
+{ id:'retenir1', t:'2:10.10', p:1, pause:0.5, txt:"À retenir : Le Lambeau, 2018, un récit d’hôpital. De la veille de l’attentat au Bataclan. Pas de Goncourt, car ce n’est pas de l’imagination. Fingo, c’est façonner. Et tout récit est construit, même vrai." },
+{ id:'charon', t:'2:25.08', p:2, pause:0, txt:"La **médecine narrative** vient de **Rita Charon**. Elle est médecin interniste, **et** docteur en littérature, à l’université Columbia. Le cours la date des **années 1990**. Son idée : étudier la littérature rend **meilleur soignant**." },
+{ id:'outils', t:'2:39.80', p:2, pause:0, txt:"Pourquoi ? Parce que lire apprend à analyser, à ressentir, et à prendre de la distance. Le médecin gagne des outils : **écouter**, **comprendre**, mieux **communiquer**, et créer une **communauté** autour du patient." },
+{ id:'recit', t:'2:53.24', p:2, pause:0, txt:"Un patient ne donne pas que des faits. Il utilise des **images**. Et ça lui sert : il s’approprie sa douleur, et il lui donne un **sens**. Il fait une **mise en intrigue** : une origine, des causes, des conséquences." },
+{ id:'doubletravail', t:'3:06.20', p:2, pause:0, txt:"Le médecin fait alors un **double travail**. Il **catégorise** : quel type de douleur, quel traitement ? Et il garde la **singularité** : cette personne, cette histoire. Le patient n’est pas un échantillon. Il ne faut pas choisir : on fait **les deux**." },
+{ id:'retenir2', t:'3:20.92', p:2, pause:0.5, txt:"À retenir : Rita Charon, médecin et littéraire. La littérature apprend à écouter. Le patient fait une mise en intrigue. Le médecin catégorise, et garde la singularité." },
+{ id:'cinq', t:'3:34.06', p:3, pause:0, txt:"Médecine et littérature ont **cinq caractéristiques** communes. La **temporalité**. La **singularité**. La **causalité**, et la contingence. L’**intersubjectivité**. Et l’**éthique**." },
+{ id:'temporalite', t:'3:46.54', p:3, pause:0, txt:"Un, la temporalité. Le temps du médecin est une **flèche** : une cause, une maladie, une conséquence. C’est l’**anamnèse**. Le temps du patient est une **boucle** : un **éternel présent**, où la douleur ne finit jamais. Le récit le fait repasser de la boucle à la flèche. Il redonne un **sens** : une signification, et une direction." },
+{ id:'proust', t:'4:07.66', p:3, pause:0, txt:"Lançon s’aide aussi de **rituels**. Avant chaque bloc, il relit un passage de **Proust** : la mort de la grand-mère. C’est un **objet transitionnel**, au sens de **Winnicott** : comme un doudou. Il le relit à chaque fois, donc il **revient** à chaque fois." },
+{ id:'singularite', t:'4:22.54', p:3, pause:0, txt:"Deux, la singularité. La littérature cherche l’**unique**. La médecine cherche des **régularités** : il le faut, pour le diagnostic. Le risque, c’est de dire « le cancer du pancréas », au lieu de « **monsieur X** »." },
+{ id:'causalite', t:'4:37.10', p:3, pause:0, txt:"Trois, la **causalité** : une cause, une conséquence. Et la **contingence** : la part du **hasard**. Lançon s’attarde pour montrer un livre de **jazz**. Ce détail le sauve sans doute. Une maladie due au hasard, c’est presque insupportable. Alors on met en **ordre**, pour donner du sens." },
+{ id:'intersubjectivite', t:'4:54.78', p:3, pause:0, txt:"Quatre, l’**intersubjectivité** : deux sujets qui cherchent à se comprendre. Le soin passe par les **mots**. Parfois, une bonne écoute fait dire : « C’est vrai, maintenant que j’y pense. » Et chacun a besoin de l’autre : la relation n’est pas seulement hiérarchique." },
+{ id:'ethique', t:'5:10.30', p:3, pause:0, txt:"Cinq, l’**éthique**. Raconter engage l’auteur, mais aussi le **lecteur** : sans lui, l’œuvre est une lettre morte. Et choisir ses **métaphores**, c’est reprendre la main. Lançon parle d’une **anémone** de mer, ou d’une escalope. Il ne maîtrise pas ce qui lui arrive, mais il maîtrise **comment il le raconte**." },
+{ id:'connais', t:'5:28.86', p:3, pause:0, txt:"Et pour soigner, il faut se connaître. « **Connais-toi toi-même** », dit la maxime de Delphes. On repère ses réflexes, ses œillères, et ses **biais**. Et on écoute mieux." },
+{ id:'competences', t:'5:39.34', p:3, pause:0, txt:"Attention, ne confonds pas avec les **trois compétences** du médecin. L’**attention** : une présence totale. La **représentation** : donner une forme à ce que vit le patient. Et l’**affiliation** : créer un lien, donc de la confiance, et de l’**action**. Un patient qui refusait un traitement peut alors l’accepter." },
+{ id:'retenir3', t:'5:58.06', p:3, pause:0.5, txt:"À retenir : cinq caractéristiques : temporalité, singularité, causalité et contingence, intersubjectivité, éthique. Trois compétences : attention, représentation, affiliation. Le patient vit un éternel présent. Et le récit lui redonne une direction." },
+{ id:'victime', t:'6:17.84', p:4, pause:0, txt:"Le mot **victime** a changé de sens. Dans l’Antiquité, c’est un être **sacrifié** à un dieu. Au dix-septième siècle, un être faible, **jouet des passions**, comme Phèdre. Aujourd’hui, c’est quelqu’un qui a subi un préjudice, avec un **statut**, et un droit à réparation. Lançon l’emploie peu pour lui-même." },
+{ id:'solution', t:'6:36.16', p:4, pause:0, txt:"Un piège : la **solution de continuité**. Ça veut dire **rupture**, et pas continuité retrouvée ! « Solution » vient du latin **solvere**, délier. Une plaie, c’est une solution de continuité de la peau. Et l’attentat en est une, entre l’avant et l’après." },
+{ id:'suture', t:'6:52.88', p:4, pause:0, txt:"La réponse, c’est la **suture**. Celle des **tissus** : la chirurgienne reconstruit le visage avec un os de sa jambe. Un **lambeau** est déplacé avec ses vaisseaux. Une **greffe**, elle, est déplacée sans. Et il y a la suture des **textes**, par l’écrivain. La cicatrice reste **visible**, mais elle relie." },
+{ id:'intertextualite', t:'7:11.28', p:4, pause:0, txt:"Cette couture de textes s’appelle l’**intertextualité** : un livre dialogue avec d’autres livres. Trois œuvres reviennent sans cesse. **Proust**, À la recherche du temps perdu. **Thomas Mann**, La Montagne magique. Et **Kafka**, les Lettres à Milena." },
+{ id:'retenir4', t:'7:26.56', p:4, pause:0.5, txt:"À retenir : victime : sacrifié, puis jouet des passions, puis un statut. Solution de continuité : une rupture. La suture relie les tissus, et les textes. L’intertextualité : Proust, Mann, Kafka." },
+{ id:'journaliste', t:'7:43.78', p:5, pause:0, txt:"Comment un patient devient-il **écrivain** ? D’abord, il réagit en **journaliste**. Pour lui, les terroristes sont des censeurs, qui suppriment tout sans avoir rien lu. Mais il **refuse la polémique**. Il veut protéger sa guérison, et sa vision est **œcuménique** : rassembler, par la culture." },
+{ id:'temoin', t:'8:01.06', p:5, pause:0, txt:"Il vit une **injonction paradoxale** : deux ordres incompatibles. Le survivant se dit : je dois **témoigner**. Mais témoigner, c’est toujours **trahir** un peu : on ne montre qu’une facette." },
+{ id:'survivre', t:'8:12.90', p:5, pause:0, txt:"La blessure touche la **parole**, et le visage, donc l’**identité**. Écrire devient vital : une **bouée de sauvetage**. Au début, c’est une **tablette** effaçable, pour communiquer. Puis des **chroniques**. Puis un récit. Et enfin, un livre." },
+{ id:'migrant', t:'8:28.82', p:5, pause:0, txt:"À l’hôpital, le patient est un **migrant**. Il vit une **acculturation** : il apprend une langue, le **jargon**, et des **rites**, comme la toilette, ou les visites. Il s’en défend par l’ironie : il se compare à Louis XIV." },
+{ id:'domination', t:'8:41.86', p:5, pause:0, txt:"Au départ, c’est une **domination** : le médecin sait, le patient subit. Il a deux choix : accepter, ou amener le soignant **sur son terrain**. Lançon offre des livres, il parle de musique. Son **capital culturel** ne sert pas à se vanter : il crée un lieu d’échange, un **entre-deux**." },
+{ id:'analgesique', t:'8:59.94', p:5, pause:0, txt:"La culture calme même la douleur. **Bach**, et L’Art de la fugue, pendant les soins. **Baudelaire**, et Le Voyage, récité en boucle. **Kafka**, caché sous le drap. Et **Proust**, avant chaque opération." },
+{ id:'patientexpert', t:'9:13.54', p:5, pause:0, txt:"Peu à peu, il devient presque **patient expert**. Il résume tout en une formule : « **À elle l’action, à moi le récit.** » Chacun son terrain, pour une guérison commune." },
+{ id:'interculturalite', t:'9:24.42', p:5, pause:0, txt:"Et ça marche dans les deux sens : c’est l’**interculturalité**. Chloé a cité **Sophocle** dans sa thèse. Ils visitent une exposition ensemble. **Denise**, la kiné, rééduque le visage avec des exercices de **comédien**. Les soignants aussi ont une histoire, et une fatigue. Mais il y a une **limite** : un jour, il faut savoir **partir**." },
+{ id:'retenir5', t:'9:44.18', p:5, pause:0.5, txt:"À retenir : écrire pour survivre. L’injonction paradoxale : témoigner, sans trahir. Acculturation : s’adapter à une autre culture. Interculturalité : un échange dans les deux sens. Et la culture calme la douleur." },
+{ id:'citation', t:'10:02.04', p:6, pause:0, txt:"Une **citation**, c’est un morceau détaché d’un tout. C’est déjà un **lambeau** ! D’abord, elle sert de **doudou**. Puis elle organise la **mémoire**. Et elle **adoucit** le souvenir, car un texte est plus abstrait qu’une image." },
+{ id:'exclure', t:'10:15.48', p:6, pause:0, txt:"Mais une citation peut **exclure**, si on ne la connaît pas. Alors Lançon **s’adapte**, il explique, il plaisante. Il ne classe pas les cultures : il cite Racine, mais aussi **Docteur House**. Avoir de la culture, c’est savoir faire des **différences**." },
+{ id:'poetique', t:'10:30.12', p:6, pause:0, txt:"Chez lui, la citation est surtout **poétique** : elle attire l’attention sur elle-même. Pour trois raisons. La **saturation** : des citations partout. L’**auto-réflexivité** : il se cite lui-même, comme sa chronique Le yaourt. Et la **déconstruction** : il attribue exprès un vers au mauvais auteur. C’est un **jeu**." },
+{ id:'rhapsodie', t:'10:49.40', p:6, pause:0, txt:"La citation **coud** l’avant et l’après. C’est une **rhapsodie** : en grec, « coudre », et « chant ». Une suite de morceaux, cousus ensemble." },
+{ id:'mediateur', t:'10:59.00', p:6, pause:0, txt:"Lançon rejoint une tradition : celle des **médecins poètes** du dix-neuvième et du vingtième siècle. Lui, c’est un **médiateur** entre deux mondes. Un patient qui **écoute** aussi ses soignants." },
+{ id:'fictionroles', t:'11:10.12', p:6, pause:0, txt:"Et la fiction encadre tout le livre : Shakespeare au début, trois romanciers à la fin. Elle a **trois rôles**. Un **refuge**. La traduction d’une **dissociation** : le réel est si violent qu’il paraît faux. Et un outil de **continuité**. Pourtant, ce jour-là, la réalité a dépassé la fiction : même **Soumission**, le roman de Houellebecq qu’il venait de chroniquer." },
+{ id:'pratique', t:'11:32.04', p:6, pause:0, txt:"Alors, devant un patient, retiens cinq gestes. Prends le **temps**. Écoute ses **images**. Ne réduis pas la personne à sa **maladie**. Traduis ton **jargon**. Et connais tes **biais**." },
+{ id:'retenir6', t:'11:43.72', p:6, pause:0.5, txt:"À retenir : la citation est un lambeau : doudou, mémoire, adoucissement. Elle peut exclure. Trois facteurs : saturation, auto-réflexivité, déconstruction. La rhapsodie coud l’avant et l’après. Et la fiction : refuge, dissociation, continuité." },
+{ id:'quiz0', t:'12:04.06', p:7, pause:0.4, txt:"Et maintenant, passons aux **questions**. Huit questions courtes, comme à l’examen. Réponds dans ta tête, et mets **pause** si tu veux plus de temps." },
+{ id:'quiz1', t:'12:13.77', p:7, pause:0.7, txt:"Question 1. Pourquoi dit-on que tout est fiction, et que rien ne l’est ? [5] Les faits sont vrais, rien n’est inventé. Mais le récit est façonné : c’est le sens du latin fingo." },
+{ id:'quiz2', t:'12:33.00', p:7, pause:0.7, txt:"Question 2. C’est quoi, la médecine narrative ? [5] Une pratique du soin, créée par Rita Charon. Elle utilise la lecture et l’écriture, pour mieux écouter le récit du patient." },
+{ id:'quiz3', t:'12:52.31', p:7, pause:0.7, txt:"Question 3. Quelles sont les cinq caractéristiques communes ? [5] La temporalité. La singularité. La causalité et la contingence. L’intersubjectivité. Et l’éthique." },
+{ id:'quiz4', t:'13:12.18', p:7, pause:0.7, txt:"Question 4. Et les trois compétences du médecin ? [5] L’attention. La représentation. Et l’affiliation." },
+{ id:'quiz5', t:'13:27.49', p:7, pause:0.7, txt:"Question 5. Que veut dire « solution de continuité » ? [5] Une rupture. Ça vient du latin solvere, délier. Une plaie en est une, et l’attentat aussi." },
+{ id:'quiz6', t:'13:46.80', p:7, pause:0.7, txt:"Question 6. Quelle différence entre acculturation et interculturalité ? [5] L’acculturation : le patient s’adapte à la culture de l’hôpital. L’interculturalité : un échange dans les deux sens." },
+{ id:'quiz7', t:'14:07.95', p:7, pause:0.7, txt:"Question 7. Explique la double suture. [5] La chirurgienne relie les tissus. L’écrivain relie les textes. La cicatrice reste visible, mais elle relie l’avant et l’après." },
+{ id:'quiz8', t:'14:28.06', p:7, pause:0.7, txt:"Question 8. Quels sont les trois rôles de la fiction dans le livre ? [5] Un refuge. La traduction d’une dissociation. Et un outil de continuité." },
+{ id:'fin', t:'14:45.77', p:7, pause:2.5, txt:"Voilà, tu as tout le cours. Bon courage pour tes partiels !" },
+];
+
+/*VOIX*/
+/* Début et fin (secondes, dans la scène) de chaque mot dit par la voix */
+const VOIX = {"accroche":[[0.35,0.47],[0.51,0.71],[0.75,1.07],[1.15,2.03],[2.07,2.11],[2.27,2.51],[2.59,2.99],[3.03,3.07],[3.23,3.31],[3.35,3.39],[3.47,3.79],[3.83,3.95],[4.11,4.79],[4.99,5.31],[5.39,5.47],[5.51,6.03],[6.07,6.19],[6.27,6.67],[6.71,6.83],[6.87,6.91],[6.99,7.87],[8.11,8.19],[8.27,8.83],[8.91,9.15],[9.23,9.31],[9.39,10.19],[10.27,10.75],[10.83,10.91],[10.99,11.23],[11.31,11.39],[11.44,11.87]],"question":[[0.35,0.67],[0.99,1.15],[1.23,1.31],[1.39,1.63],[1.67,1.71],[1.75,2.67],[2.71,2.83],[2.91,2.95],[2.99,3.39],[3.47,3.63]],"titre":[[0.35,0.83],[0.91,1.15],[1.63,1.71],[1.75,1.79],[1.87,2.59],[2.63,2.67],[2.75,2.79],[2.83,3.23],[3.27,4.11]],"frise":[[0.35,0.83],[0.99,1.05],[1.07,1.55],[1.63,2.27],[2.43,2.51],[2.59,2.91],[2.99,3.83],[4.03,4.67],[4.75,4.91],[4.99,5.15],[5.23,6.11],[6.43,6.51],[6.59,6.67],[6.71,6.83],[6.91,7.79],[8.03,8.55],[8.67,8.75],[8.83,9.39],[9.79,10.03],[10.19,10.27],[10.35,10.67],[10.71,10.75],[10.78,11.47],[11.63,11.71],[11.79,11.87],[11.95,12.59],[12.63,12.67],[12.75,13.63],[13.67,13.71],[13.75,13.79],[13.87,14.51]],"lancon":[[0.35,0.63],[0.67,1.04],[1.15,1.28],[1.31,2.19],[2.31,2.91],[2.99,3.07],[3.15,4.11],[4.15,4.19],[4.27,4.51],[4.59,4.67],[4.75,4.99],[5.03,5.55],[5.59,5.63],[5.71,5.79],[5.87,6.91],[6.95,6.99],[7.03,7.07],[7.15,7.47],[7.55,7.63],[7.66,8.03],[8.15,8.27],[8.35,8.59],[8.63,9.23],[9.27,9.31],[9.39,9.47],[9.55,9.71],[9.75,10.03],[10.11,10.19],[10.22,10.99]],"livre":[[0.35,0.59],[0.71,1.15],[1.23,1.31],[1.35,1.95],[2.07,2.27],[2.35,2.43],[2.46,3.63],[3.68,3.79],[3.87,4.59],[4.67,4.75],[4.83,5.15],[5.23,6.03],[6.27,6.35],[6.4,6.51],[6.59,7.15],[7.19,7.23],[7.28,7.39],[7.43,7.47],[7.51,7.95],[8.35,8.38],[8.4,8.51],[8.59,8.83],[8.87,9.07],[9.15,9.23],[9.26,9.95],[9.99,10.03],[10.07,10.11],[10.19,11.39],[11.43,11.55],[11.63,11.71],[11.91,12.67],[12.71,12.75],[12.83,13.07],[13.47,13.52],[13.58,13.63],[13.71,13.79],[13.9,14.27],[14.35,14.43],[14.51,14.59],[14.63,14.67],[14.75,15.31],[15.71,15.87],[15.95,16.08],[16.14,16.19],[16.24,16.43],[16.51,16.59],[16.67,17.23],[17.35,17.47],[17.5,17.79],[17.83,17.87],[17.95,18.03],[18.07,18.83],[18.87,19.15],[19.19,20.03]],"bornes":[[0.35,0.47],[0.51,0.79],[0.83,1.17],[1.23,1.35],[1.39,1.59],[1.63,1.71],[1.74,2.43],[2.47,2.51],[2.59,3.23],[3.31,3.55],[3.59,3.63],[3.71,3.79],[3.87,3.95],[4.03,4.35],[4.39,4.43],[4.51,5.55],[5.63,5.71],[5.75,6.03],[6.07,6.11],[6.15,6.91],[6.95,6.99],[7.07,7.23],[7.31,8.19],[8.27,8.35],[8.4,8.51],[8.55,8.59],[8.67,8.91],[8.99,9.39],[9.79,9.84],[9.9,10.19],[10.27,10.35],[10.39,10.43],[10.51,10.83],[10.87,10.99],[11.07,11.39],[11.47,12.35],[12.43,12.51],[12.59,12.91],[12.95,13.47],[13.95,13.97],[13.99,14.01],[14.03,14.27],[14.35,14.43],[14.51,14.59],[14.71,14.83],[14.91,15.39],[15.47,15.87],[15.99,16.19]],"goncourt":[[0.35,0.65],[0.67,0.74],[0.75,0.87],[0.91,1.05],[1.07,1.49],[1.55,2],[2.06,2.14],[2.16,2.19],[2.27,2.35],[2.43,2.59],[2.67,3.15],[3.19,3.23],[3.31,3.55],[3.63,4.67],[4.75,4.83],[4.91,4.99],[5.07,5.63],[5.71,5.95],[5.99,6.75],[6.83,6.99],[7.15,7.63],[7.71,7.79],[7.87,7.95],[8.03,8.83],[8.91,8.99],[9.11,9.47],[9.51,9.87],[9.95,10.03],[10.07,10.35],[10.43,10.51],[10.91,10.95],[10.99,11.07],[11.1,11.12],[11.15,11.47],[11.71,11.75],[11.79,11.83],[11.87,11.91],[11.95,12.51],[12.54,12.56],[12.59,12.67],[12.71,12.75],[12.83,13.63]],"fingo":[[0.35,0.47],[0.51,0.83],[1.07,1.21],[1.23,1.29],[1.31,1.5],[1.55,2.27],[2.59,2.67],[2.71,2.91],[2.95,2.99],[3.15,3.31],[3.55,4.11],[4.43,4.45],[4.47,4.49],[4.51,4.59],[4.67,5.15],[5.43,5.71],[5.79,5.87],[5.91,6.03],[6.07,6.35],[6.39,6.75],[7.23,7.31],[7.43,7.75],[7.95,8.03],[8.11,8.35],[8.43,8.67],[8.75,9.15],[9.55,9.58],[9.6,9.79],[10.19,10.22],[10.24,10.59],[10.67,10.91],[10.99,11.07],[11.15,11.55],[11.59,11.63],[11.79,12.35],[12.39,13.23],[13.28,13.39],[13.43,13.47],[13.55,14.27],[14.31,14.35],[14.43,14.67],[14.71,14.75],[14.83,15.39],[15.47,15.55],[15.63,15.87],[15.91,15.95],[16.03,16.59],[16.63,16.67],[16.75,17.55],[17.67,18.03],[18.43,18.46],[18.48,18.51],[18.59,18.83],[18.87,18.99],[19.23,19.47],[19.63,19.95],[20.03,20.11],[20.19,20.83],[20.91,20.99],[21.07,21.71]],"retenir1":[[0.35,0.43],[0.51,0.95],[1.07,1.55],[1.59,1.71],[1.75,2.43],[2.47,3.55],[3.59,3.63],[3.71,4.03],[4.06,4.83],[5.07,5.15],[5.23,5.31],[5.39,5.55],[5.59,5.63],[5.67,6.11],[6.15,6.19],[6.23,7.15],[7.19,7.23],[7.27,7.31],[7.35,8.03],[8.11,8.19],[8.27,8.35],[8.39,8.59],[8.63,8.67],[8.71,8.75],[8.78,9.95],[10.07,10.67],[10.71,10.91],[10.95,11.79],[11.87,11.95],[12.03,12.11],[12.15,12.43],[12.51,12.59],[12.67,13.31],[13.39,13.55],[13.63,14.11]],"charon":[[0.35,0.47],[0.51,0.8],[0.83,1.45],[1.55,1.87],[1.91,1.95],[2.03,2.35],[2.47,3.23],[3.27,3.35],[3.39,3.43],[3.47,3.71],[3.79,4.51],[4.59,4.67],[4.75,5.07],[5.15,5.19],[5.23,6.03],[6.07,6.11],[6.16,6.75],[6.83,7.55],[7.79,7.87],[7.95,8.19],[8.27,8.35],[8.47,8.59],[8.67,8.75],[8.83,8.99],[9.07,10.67],[10.75,10.83],[10.91,11.15],[11.63,11.71],[11.79,12.03],[12.11,12.19],[12.24,12.99],[13.07,13.31],[13.35,13.63],[13.71,14.35]],"outils":[[0.35,0.71],[0.75,1.28],[1.34,1.47],[1.51,1.55],[1.63,2.03],[2.15,2.43],[2.51,2.59],[2.75,3.39],[3.43,3.47],[3.55,4.43],[4.47,4.51],[4.59,4.67],[4.79,4.99],[5.07,5.11],[5.15,5.23],[5.51,6.27],[6.31,6.35],[6.43,6.75],[6.83,6.99],[7.07,7.15],[7.23,7.55],[8.03,8.08],[8.14,8.83],[8.95,9.71],[9.76,9.87],[9.95,10.91],[10.99,11.07],[11.15,11.31],[11.39,11.47],[11.55,12.11],[12.19,12.35],[12.43,12.51],[12.67,13.07]],"recit":[[0.35,0.47],[0.51,0.81],[0.83,0.89],[0.91,1.15],[1.23,1.31],[1.39,1.47],[1.55,1.63],[1.71,2.27],[2.31,2.35],[2.43,2.75],[2.83,2.91],[2.99,3.87],[3.91,3.95],[3.99,4.03],[4.11,4.27],[4.43,4.59],[4.99,5.07],[5.15,5.23],[5.27,5.79],[5.83,5.87],[5.95,6.59],[6.63,6.67],[6.71,6.75],[6.83,6.99],[7.03,7.15],[7.23,7.31],[7.35,8.19],[8.27,8.35],[8.43,8.51],[8.59,8.67],[8.75,8.83],[8.91,8.99],[9.11,9.47],[9.79,9.82],[9.84,9.87],[9.95,10.67],[10.75,10.83],[10.91,11.47],[11.55,11.63],[11.75,12.59]],"doubletravail":[[0.35,0.47],[0.51,0.79],[0.83,0.97],[0.99,1.2],[1.23,1.39],[1.47,1.71],[1.79,2.43],[2.59,2.75],[2.87,3.47],[3.95,4],[4.06,4.11],[4.19,4.27],[4.35,4.39],[4.43,5.07],[5.15,5.23],[5.35,5.63],[6.11,6.19],[6.27,6.35],[6.43,6.59],[6.67,6.83],[6.91,6.99],[7.07,7.71],[8.11,8.15],[8.19,8.43],[8.59,9.15],[9.19,9.39],[9.63,10.35],[10.39,10.43],[10.51,10.75],[10.79,10.99],[11.07,11.15],[11.19,11.23],[11.31,12.11],[12.19,12.23],[12.27,12.35],[12.4,12.51],[12.55,12.59],[12.67,13.15],[13.47,13.52],[13.58,13.63],[13.67,13.71],[13.79,13.87],[13.91,14.35]],"retenir2":[[0.35,0.39],[0.43,0.87],[0.99,1.51],[1.55,1.87],[1.99,2.59],[2.67,3.15],[3.19,3.23],[3.31,4.35],[4.39,4.43],[4.51,5.15],[5.31,5.71],[5.75,5.79],[5.87,6.75],[6.79,6.83],[6.91,7.31],[7.39,7.47],[7.55,7.63],[7.71,7.87],[7.91,7.95],[8.03,8.99],[9.03,9.07],[9.15,9.55],[9.63,10.59],[10.67,10.75],[10.83,11.07],[11.11,11.15],[11.31,12.19]],"cinq":[[0.35,0.78],[0.83,0.87],[0.88,1.63],[1.71,1.95],[1.99,2.19],[2.27,3.07],[3.15,3.63],[4.11,4.19],[4.27,5.07],[5.47,5.55],[5.71,6.51],[6.91,6.99],[7.07,7.87],[8.03,8.11],[8.15,8.19],[8.35,9.15],[9.55,10.95],[11.15,11.23],[11.27,12.11]],"temporalite":[[0.35,0.59],[0.79,1.03],[1.07,1.87],[2.15,2.47],[2.51,2.65],[2.67,2.77],[2.79,3.23],[3.31,3.39],[3.47,3.55],[3.63,4.03],[4.43,4.48],[4.54,4.59],[4.67,5.31],[5.39,5.47],[5.55,6.27],[6.35,6.43],[6.51,7.39],[7.63,7.71],[7.79,8.43],[8.99,9.07],[9.15,9.23],[9.31,9.39],[9.63,9.87],[9.95,10.03],[10.11,10.27],[10.32,10.67],[10.99,11.04],[11.1,11.15],[11.23,11.63],[11.87,12.27],[12.31,12.39],[12.43,12.51],[12.55,12.83],[12.91,12.99],[13.03,13.31],[13.39,14.19],[14.23,14.27],[14.35,14.59],[14.67,14.75],[14.83,14.91],[14.99,15.31],[15.35,15.39],[15.47,15.55],[15.63,15.95],[16.03,16.07],[16.11,16.19],[16.27,16.99],[17.07,17.15],[17.23,17.39],[17.47,17.55],[17.63,18.03],[18.35,18.4],[18.46,18.51],[18.63,19.71],[19.75,19.79],[19.83,19.87],[19.95,20.75]],"proust":[[0.35,0.75],[0.83,0.98],[0.99,1.23],[1.27,1.35],[1.39,2.23],[2.43,2.67],[2.75,2.91],[2.99,3.47],[3.55,3.63],[3.71,3.87],[3.95,4.03],[4.11,4.35],[4.39,4.43],[4.51,4.91],[5.39,5.42],[5.44,5.47],[5.63,5.79],[5.87,5.91],[5.95,5.99],[6.03,6.59],[7.07,7.23],[7.27,7.31],[7.39,7.55],[7.63,8.51],[8.55,8.59],[8.67,8.83],[8.91,8.95],[8.99,9.47],[9.87,9.9],[9.92,10.03],[10.07,10.11],[10.15,10.51],[10.99,11.07],[11.15,11.23],[11.31,11.55],[11.63,11.71],[11.75,11.95],[12.03,12.43],[12.55,12.83],[13.07,13.15],[13.31,13.71],[13.75,13.79],[13.87,14.03],[14.11,14.51]],"singularite":[[0.35,0.59],[0.99,1.11],[1.15,2.31],[2.59,2.67],[2.72,3.31],[3.47,3.79],[3.87,4.67],[4.91,4.99],[5.03,5.55],[5.71,5.95],[5.99,6.03],[6.11,6.75],[7.15,7.18],[7.2,7.23],[7.31,7.39],[7.47,7.87],[7.91,7.95],[7.99,8.03],[8.11,8.75],[9.31,9.39],[9.51,9.95],[9.99,10.11],[10.15,10.19],[10.27,10.51],[10.75,10.78],[10.8,10.83],[10.99,11.39],[11.43,11.47],[11.55,12.11],[12.23,12.35],[12.39,12.43],[12.51,12.67],[12.75,12.91],[13.15,13.23],[13.31,13.47],[13.55,13.87],[13.99,14.19]],"causalite":[[0.35,0.59],[0.99,1.11],[1.15,1.87],[2.27,2.32],[2.38,2.43],[2.51,3.07],[3.11,3.15],[3.23,3.95],[4.35,4.43],[4.47,4.51],[4.67,5.39],[5.71,5.74],[5.76,5.79],[5.95,6.11],[6.19,6.23],[6.27,7.03],[7.31,7.63],[7.67,8.11],[8.19,8.27],[8.35,8.67],[8.71,8.75],[8.83,8.99],[9.07,9.15],[9.23,9.83],[10.03,10.11],[10.19,10.51],[10.55,10.59],[10.67,10.91],[10.99,11.07],[11.11,11.55],[11.71,11.87],[11.95,12.27],[12.35,12.51],[12.55,12.59],[12.71,13.23],[13.28,13.39],[13.51,13.71],[13.79,14.51],[14.99,15.23],[15.27,15.31],[15.39,15.47],[15.55,15.63],[15.71,16.11],[16.15,16.19],[16.27,16.43],[16.51,16.59],[16.67,17.23]],"intersubjectivite":[[0.35,0.75],[1.23,2.35],[2.83,2.86],[2.88,2.99],[3.07,3.39],[3.47,3.55],[3.63,3.87],[3.91,3.95],[3.99,4.03],[4.11,4.91],[5.15,5.23],[5.39,5.63],[5.79,6.03],[6.11,6.19],[6.27,6.35],[6.39,6.99],[7.11,7.63],[7.75,7.87],[7.91,8.03],[8.19,8.35],[8.43,8.51],[8.63,8.75],[9.23,9.25],[9.26,9.28],[9.29,9.39],[9.47,9.87],[9.95,10.19],[10.22,10.24],[10.27,10.35],[10.43,10.75],[11.15,11.18],[11.2,11.23],[11.31,11.71],[11.79,11.87],[11.95,12.27],[12.31,12.35],[12.39,12.67],[12.99,13.02],[13.04,13.07],[13.15,13.55],[13.59,13.79],[13.87,13.95],[13.99,14.27],[14.31,15.15]],"ethique":[[0.35,0.75],[1.15,1.79],[2.35,2.83],[2.91,3.23],[3.27,3.95],[3.99,4.11],[4.19,4.35],[4.39,4.43],[4.59,4.99],[5.39,5.44],[5.5,5.55],[5.63,6.11],[6.19,6.43],[6.51,6.59],[6.63,6.67],[6.75,6.99],[7.07,7.47],[7.95,8.03],[8.11,8.43],[8.51,8.59],[8.64,9.39],[9.44,9.55],[9.63,10.03],[10.07,10.11],[10.19,10.63],[10.91,11.31],[11.39,11.63],[11.68,11.79],[11.87,12.19],[12.27,12.31],[12.35,12.83],[12.87,12.91],[12.99,13.15],[13.31,13.79],[14.19,14.27],[14.31,14.35],[14.43,14.75],[14.83,14.91],[14.99,15.07],[15.11,15.15],[15.23,15.31],[15.39,15.95],[15.99,16.11],[16.15,16.19],[16.27,16.75],[16.83,17.15],[17.23,17.31],[17.39,17.47],[17.55,18.19]],"connais":[[0.35,0.47],[0.51,0.58],[0.59,1.31],[1.39,1.47],[1.55,1.63],[1.71,1.79],[1.87,2.35],[2.83,2.88],[2.94,3.31],[3.39,3.87],[3.99,4.11],[4.19,4.27],[4.31,4.35],[4.43,4.75],[4.83,4.87],[4.91,5.39],[5.79,5.87],[5.99,6.19],[6.27,6.35],[6.43,7.15],[7.23,7.31],[7.35,8.03],[8.07,8.11],[8.19,8.27],[8.35,8.99],[9.03,9.07],[9.15,9.19],[9.23,9.55],[9.63,10.11]],"competences":[[0.35,0.91],[1.15,1.31],[1.39,1.79],[1.87,1.95],[2.07,2.19],[2.23,2.27],[2.35,2.51],[2.59,2.99],[3.07,3.11],[3.15,3.87],[4.19,4.75],[5.15,5.2],[5.26,5.31],[5.39,5.79],[5.87,6.43],[6.91,6.99],[7.07,7.87],[8.27,8.31],[8.35,8.59],[8.71,8.83],[8.99,9.15],[9.23,9.31],[9.35,9.39],[9.47,9.55],[9.63,9.79],[9.83,9.87],[9.95,10.67],[10.75,10.83],[10.91,11.63],[12.03,12.11],[12.19,12.35],[12.43,12.51],[12.67,13.07],[13.15,13.31],[13.39,13.47],[13.51,13.55],[13.63,14.43],[14.47,14.51],[14.59,14.63],[14.67,15.27],[15.47,15.55],[15.63,15.87],[15.95,16.03],[16.11,16.43],[16.47,16.51],[16.63,16.99],[17.15,17.28],[17.34,17.47],[17.51,18.27]],"retenir3":[[0.35,0.43],[0.51,0.95],[1.07,1.47],[1.51,1.71],[1.79,2.59],[3.07,3.15],[3.23,4.11],[4.19,5.15],[5.23,5.87],[5.95,6.03],[6.11,7.23],[7.43,8.67],[8.75,9.23],[9.71,9.87],[9.95,10.59],[10.99,11.2],[11.42,11.87],[11.99,12.99],[13.11,13.79],[14.35,14.43],[14.51,14.91],[14.99,15.15],[15.23,15.31],[15.39,15.79],[15.87,16.67],[16.71,16.75],[16.83,16.91],[16.95,17.39],[17.43,17.55],[17.63,17.95],[18.03,18.11],[18.39,18.91]],"victime":[[0.35,0.47],[0.51,0.64],[0.67,1.2],[1.31,1.39],[1.47,1.79],[1.83,1.87],[1.95,2.43],[2.75,2.91],[2.94,3.71],[3.76,3.87],[3.95,4.03],[4.15,4.27],[4.35,4.91],[4.95,4.99],[5.03,5.07],[5.15,5.95],[5.99,6.03],[6.07,6.51],[6.59,7.07],[7.15,7.23],[7.35,7.47],[7.63,8.19],[8.23,8.43],[8.51,8.59],[8.71,9.15],[9.19,9.31],[9.39,10.27],[10.31,10.99],[11.03,11.15],[11.23,11.47],[11.51,11.55],[11.63,11.71],[11.79,12.03],[12.11,12.19],[12.31,13.07],[13.19,13.31],[13.35,13.39],[13.55,14.11],[14.15,14.19],[14.27,14.35],[14.47,14.75],[14.83,14.87],[14.91,15.95],[15.99,16.35],[16.39,16.83],[16.87,17.07],[17.11,17.15],[17.23,17.95]],"solution":[[0.35,0.47],[0.51,0.88],[0.99,1.39],[1.42,1.46],[1.47,2.05],[2.11,2.17],[2.19,2.91],[3.39,3.44],[3.47,3.55],[3.67,3.79],[4.03,4.75],[4.83,4.91],[4.99,5.07],[5.15,5.71],[5.79,6.19],[6.75,6.77],[6.79,6.81],[6.83,7.31],[7.47,7.51],[7.55,7.71],[7.79,7.83],[7.87,8.19],[8.43,9.23],[9.31,9.71],[10.19,10.35],[10.43,10.91],[10.96,11.07],[11.15,11.23],[11.47,11.71],[11.79,11.87],[12.03,12.43],[12.47,12.51],[12.55,12.59],[12.67,13.31],[13.39,13.47],[13.55,13.95],[13.99,14.03],[14.11,14.27],[14.39,14.75],[14.87,14.99],[15.07,15.63],[15.67,15.71],[15.75,16.35]],"suture":[[0.35,0.47],[0.51,1.31],[1.34,1.39],[1.47,1.55],[1.63,2.19],[2.67,2.83],[2.91,2.99],[3.03,3.39],[3.87,3.9],[3.92,3.95],[4.03,4.59],[4.67,5.07],[5.15,5.19],[5.23,5.63],[5.71,5.95],[6.03,6.11],[6.19,6.35],[6.39,6.43],[6.51,6.59],[6.67,7.39],[7.43,7.47],[7.55,7.87],[7.95,8.03],[8.07,8.51],[8.59,8.83],[8.91,8.99],[9.11,9.87],[9.95,10.03],[10.11,10.59],[10.71,10.99],[11.07,11.15],[11.23,11.63],[11.71,12.43],[12.55,12.67],[12.75,12.83],[12.87,12.91],[12.95,12.99],[13.03,13.07],[13.15,13.47],[13.55,13.63],[13.79,14.19],[14.23,14.27],[14.35,15.23],[15.27,15.31],[15.39,15.95],[16.11,16.27],[16.51,16.99],[17.07,17.19],[17.23,17.39],[17.47,18.03]],"intertextualite":[[0.35,0.57],[0.59,0.86],[0.91,0.97],[0.99,1.39],[1.47,1.95],[2.19,3.23],[3.71,3.74],[3.76,3.79],[3.87,4.19],[4.27,4.75],[4.83,5.07],[5.15,5.39],[5.47,6.07],[6.35,6.67],[6.71,6.99],[7.07,7.47],[7.55,7.63],[7.71,8.31],[8.51,9.23],[9.27,9.31],[9.35,9.39],[9.47,9.79],[9.83,9.87],[9.95,10.03],[10.11,10.51],[10.83,11.07],[11.15,11.63],[11.71,11.79],[11.87,12.11],[12.19,12.67],[12.91,12.99],[13.07,13.71],[13.79,13.87],[13.95,14.15],[14.19,14.23],[14.27,14.91]],"retenir4":[[0.35,0.39],[0.43,0.87],[0.99,1.55],[1.58,2.11],[2.59,2.62],[2.64,3.55],[3.63,3.87],[4.03,4.19],[4.27,4.35],[4.47,5.15],[5.23,5.47],[5.63,5.71],[5.79,6.27],[6.75,7.15],[7.19,7.23],[7.31,7.87],[8.35,8.4],[8.46,8.51],[8.67,9.15],[9.63,9.71],[9.79,10.27],[10.43,10.67],[10.75,10.83],[10.87,11.39],[11.71,11.79],[11.83,11.87],[11.95,12.59],[12.83,13.87],[14.27,14.3],[14.32,14.99],[15.07,15.63],[15.67,16.35]],"journaliste":[[0.35,0.67],[0.75,0.83],[1.03,1.23],[1.31,1.71],[1.75,2.19],[2.4,2.62],[2.83,3.47],[3.55,3.63],[3.71,4.03],[4.07,4.11],[4.19,5.15],[5.23,5.31],[5.39,5.79],[5.87,5.95],[6.11,6.51],[6.55,6.67],[6.75,6.83],[6.87,7.55],[7.63,7.71],[7.79,8.19],[8.31,8.43],[8.51,8.59],[8.67,8.91],[9.03,9.15],[9.23,9.79],[9.87,9.95],[10.03,10.11],[10.23,10.51],[10.55,10.59],[10.67,11.47],[11.55,11.63],[11.68,11.79],[11.91,12.19],[12.27,12.35],[12.39,13.07],[13.11,13.15],[13.23,13.31],[13.51,13.71],[13.79,13.95],[13.99,14.59],[14.99,15.07],[15.15,15.87],[15.95,16.03],[16.07,16.11],[16.19,16.91]],"temoin":[[0.35,0.47],[0.51,0.64],[0.67,0.8],[0.83,1.31],[1.39,2.11],[2.51,2.54],[2.56,2.75],[2.83,3.15],[3.23,4.19],[4.43,4.51],[4.59,4.99],[5.07,5.15],[5.27,5.39],[5.79,5.83],[5.87,6.03],[6.11,6.27],[6.35,7.07],[7.31,7.55],[7.63,8.43],[8.48,8.59],[8.63,8.91],[8.99,9.31],[9.39,9.47],[9.51,9.63],[10.03,10.06],[10.08,10.11],[10.19,10.27],[10.35,10.51],[10.55,10.75],[10.87,11.47]],"survivre":[[0.35,0.47],[0.51,0.91],[0.99,1.15],[1.23,1.31],[1.39,2.03],[2.07,2.11],[2.15,2.19],[2.27,2.99],[3.07,3.31],[3.47,4.59],[4.67,5.07],[5.15,5.47],[5.63,5.95],[6.27,6.35],[6.43,6.51],[6.54,6.67],[6.71,6.75],[6.79,7.79],[7.87,7.95],[7.99,8.51],[8.56,8.67],[8.75,8.83],[8.91,9.15],[9.23,9.95],[10.03,10.11],[10.19,11.15],[11.19,11.47],[11.55,11.63],[11.75,12.51],[12.55,12.83],[12.99,13.07],[13.15,13.95],[13.99,14.03],[14.11,14.75],[14.79,14.83],[14.91,15.55]],"migrant":[[0.35,0.39],[0.43,1.23],[1.31,1.39],[1.47,1.79],[1.87,1.95],[1.99,2.03],[2.07,2.83],[2.91,2.99],[3.07,3.15],[3.23,3.31],[3.39,4.11],[4.51,4.54],[4.56,4.59],[4.67,4.91],[4.95,4.99],[5.07,5.63],[5.67,5.71],[5.79,6.59],[6.63,6.67],[6.75,6.83],[6.99,7.31],[7.35,7.47],[7.55,7.63],[7.71,8.27],[8.31,8.35],[8.43,8.51],[8.59,9.39],[9.47,9.55],[9.59,9.71],[9.79,10.03],[10.11,10.19],[10.22,10.67],[10.99,11.04],[11.1,11.15],[11.23,11.31],[11.47,11.63],[11.71,11.76],[11.82,11.87],[11.95,12.67]],"domination":[[0.35,0.47],[0.51,0.99],[1.15,1.29],[1.31,1.5],[1.55,2.19],[2.59,2.62],[2.64,2.67],[2.75,3.15],[3.23,3.79],[3.83,3.87],[3.95,4.35],[4.43,5.31],[5.35,5.39],[5.43,5.47],[5.55,5.63],[5.71,5.95],[6.35,6.48],[6.62,7.31],[7.39,7.47],[7.63,7.95],[7.99,8.03],[8.11,8.43],[8.51,8.59],[8.67,8.75],[8.91,9.35],[9.63,10.11],[10.19,10.43],[10.51,10.59],[10.71,11.15],[11.27,11.39],[11.43,11.63],[11.67,11.71],[11.79,12.67],[12.75,12.83],[12.91,13.23],[13.31,13.79],[13.87,13.95],[14.07,14.19],[14.27,14.35],[14.38,14.4],[14.43,14.51],[14.59,14.91],[15.23,15.28],[15.34,15.39],[15.47,15.63],[15.67,15.71],[15.79,15.95],[16,16.75],[16.83,16.91],[17.03,17.71]],"analgesique":[[0.35,0.47],[0.51,0.93],[0.99,1.47],[1.55,1.87],[1.91,1.95],[2.03,2.59],[3.07,3.59],[3.71,3.87],[3.95,4.11],[4.19,4.23],[4.27,4.35],[4.43,4.91],[4.99,5.15],[5.19,5.23],[5.31,6.03],[6.07,6.83],[6.91,6.99],[7.07,7.15],[7.19,7.87],[7.91,8.35],[8.39,8.43],[8.51,9.03],[9.23,9.95],[9.99,10.27],[10.31,10.43],[10.47,10.51],[10.55,11.15],[11.19,11.23],[11.31,11.95],[12.03,12.19],[12.27,12.43],[12.71,13.15]],"patientexpert":[[0.35,0.43],[0.51,0.59],[0.67,0.91],[1.23,1.31],[1.39,1.63],[1.75,2.03],[2.11,2.43],[2.51,3.27],[3.47,3.55],[3.63,3.95],[4.07,4.19],[4.27,4.35],[4.43,4.51],[4.63,4.99],[5.47,5.49],[5.51,5.53],[5.55,5.63],[5.71,5.87],[5.9,6.59],[6.67,6.75],[6.83,6.99],[7.03,7.07],[7.11,7.55],[8.03,8.06],[8.08,8.27],[8.35,8.51],[8.67,9.07],[9.15,9.23],[9.31,9.39],[9.43,9.79],[9.87,10.51]],"interculturalite":[[0.35,0.47],[0.51,0.63],[0.67,0.83],[0.86,0.96],[0.99,1.06],[1.07,1.21],[1.23,1.71],[2.03,2.07],[2.11,2.27],[2.31,3.47],[3.95,4.27],[4.31,4.35],[4.51,4.67],[4.79,5.15],[5.23,5.31],[5.39,5.47],[5.55,6.07],[6.27,6.35],[6.43,6.67],[6.71,6.75],[6.83,7.31],[7.55,8.27],[8.39,8.83],[8.91,8.99],[9.11,9.71],[9.79,10.19],[10.23,10.27],[10.39,10.67],[10.79,10.91],[10.99,11.07],[11.15,11.55],[11.63,11.71],[11.79,12.59],[12.67,12.75],[12.79,13.15],[13.31,13.55],[13.63,13.71],[13.75,13.79],[13.87,14.67],[14.71,14.75],[14.83,14.91],[14.99,15.95],[16.03,16.11],[16.15,16.19],[16.27,16.3],[16.32,16.35],[16.39,16.43],[16.51,16.91],[17.39,17.44],[17.5,17.55],[17.71,18.11],[18.19,18.27],[18.32,18.43],[18.51,18.67],[18.75,19.39]],"retenir5":[[0.35,0.39],[0.43,0.95],[1.07,1.55],[1.66,2.03],[2.11,2.27],[2.35,2.99],[3.47,3.95],[4.03,4.75],[5.15,5.2],[5.26,5.79],[6.11,6.27],[6.35,7.07],[7.31,8.19],[8.59,8.63],[8.67,9.15],[9.31,9.35],[9.39,9.47],[9.55,9.71],[9.79,10.59],[10.83,11.87],[12.27,12.32],[12.38,12.43],[12.67,12.91],[12.95,13.03],[13.07,13.15],[13.19,13.31],[13.39,13.87],[14.19,14.43],[14.83,14.91],[14.99,15.47],[15.79,16.03],[16.11,16.19],[16.27,16.99]],"citation":[[0.35,0.48],[0.51,1.39],[1.43,1.55],[1.63,1.71],[1.79,2.11],[2.15,2.59],[2.63,2.83],[2.95,3.47],[3.51,3.63],[3.71,3.87],[3.95,4.03],[4.15,4.43],[4.99,5.07],[5.1,5.63],[5.71,5.79],[5.87,6.03],[6.11,6.19],[6.23,6.91],[6.95,7.31],[7.39,7.47],[7.59,7.87],[7.91,7.95],[8.03,8.83],[8.95,9.07],[9.15,9.23],[9.31,9.63],[9.71,9.79],[9.84,10.59],[10.67,10.75],[10.83,10.91],[11.07,11.39],[11.47,11.55],[11.63,11.71],[11.83,12.19],[12.23,12.35],[12.43,13.07]],"exclure":[[0.35,0.56],[0.59,0.78],[0.83,1.28],[1.31,1.43],[1.47,2.27],[2.31,2.35],[2.43,2.47],[2.51,2.54],[2.56,2.59],[2.67,2.91],[2.99,3.55],[3.63,3.87],[3.95,4.27],[4.35,4.99],[5.07,5.15],[5.23,5.87],[5.95,6.03],[6.07,6.79],[6.99,7.07],[7.11,7.15],[7.23,7.47],[7.51,7.55],[7.63,7.71],[7.83,8.19],[8.43,8.47],[8.51,8.59],[8.67,8.83],[8.87,9.55],[9.59,9.71],[9.83,10.03],[10.11,10.35],[10.43,11.07],[11.31,11.55],[11.59,11.63],[11.67,11.71],[11.79,12.51],[12.56,12.67],[12.75,12.99],[13.07,13.23],[13.27,13.31],[13.39,14.27]],"poetique":[[0.35,0.55],[0.59,0.99],[1.07,1.15],[1.23,1.63],[1.71,1.79],[1.87,2.11],[2.19,2.75],[3.15,3.2],[3.26,3.31],[3.43,3.71],[3.74,4.19],[4.27,4.35],[4.43,5.03],[5.23,5.31],[5.39,5.55],[5.63,5.95],[6.43,6.51],[6.59,7.23],[7.55,7.6],[7.66,7.71],[7.75,8.27],[8.43,8.91],[9.31,10.35],[10.67,10.72],[10.78,10.83],[10.91,10.99],[11.11,11.23],[11.27,11.87],[11.91,12.03],[12.11,12.19],[12.31,12.59],[12.83,12.91],[12.99,13.87],[13.95,14.03],[14.19,14.27],[14.35,15.07],[15.39,15.42],[15.44,15.47],[15.55,15.95],[16.15,16.51],[16.59,16.67],[16.75,16.99],[17.03,17.07],[17.15,17.39],[17.43,18.11],[18.16,18.27],[18.31,18.35],[18.43,18.91]],"rhapsodie":[[0.35,0.47],[0.51,1.07],[1.23,1.47],[1.55,2.03],[2.11,2.19],[2.22,2.67],[2.99,3.15],[3.23,3.31],[3.35,3.87],[4.27,4.31],[4.35,4.43],[4.51,4.95],[5.07,5.1],[5.12,5.47],[5.59,5.71],[5.79,5.87],[6.11,6.15],[6.19,6.43],[6.67,6.91],[6.99,7.07],[7.15,7.39],[7.43,7.47],[7.55,8.19],[8.23,8.51],[8.75,9.23]],"mediateur":[[0.35,0.75],[0.83,1.15],[1.19,1.23],[1.31,1.79],[2.27,2.32],[2.38,2.51],[2.59,2.67],[2.71,2.99],[3.07,3.47],[3.51,3.55],[3.63,4.27],[4.35,4.43],[4.47,4.51],[4.59,4.91],[4.99,5.79],[5.83,6.27],[6.35,6.51],[6.55,6.59],[6.67,7.15],[7.27,7.39],[7.47,7.59],[7.63,8.35],[8.43,8.51],[8.75,8.99],[9.07,9.15],[9.23,9.55],[9.67,9.87],[9.95,10.11],[10.15,10.75]],"fictionroles":[[0.35,0.41],[0.43,0.49],[0.51,0.93],[0.99,1.51],[1.63,1.79],[1.87,1.91],[1.95,2.27],[2.67,2.7],[2.72,3.15],[3.19,3.23],[3.31,3.87],[3.95,4.11],[4.19,4.75],[4.79,4.83],[4.87,4.91],[4.99,5.47],[5.71,5.79],[5.83,5.87],[5.95,6.11],[6.19,6.75],[6.99,7.07],[7.19,7.71],[8.11,8.19],[8.27,8.67],[8.75,8.91],[8.99,9.71],[10.11,10.16],[10.22,10.27],[10.35,10.59],[10.67,10.75],[10.83,10.91],[10.99,11.31],[11.39,11.55],[11.63,11.87],[11.95,12.51],[12.63,12.75],[12.83,12.91],[12.99,13.23],[13.27,13.31],[13.39,14.03],[14.51,15.15],[15.23,15.31],[15.39,15.95],[15.99,16.03],[16.11,16.59],[16.67,16.75],[16.83,17.15],[17.23,17.31],[17.51,17.71],[18.11,18.15],[18.19,18.43],[18.51,19.23],[19.27,19.31],[19.39,19.63],[19.67,19.71],[19.75,20.19],[20.27,20.43],[20.51,20.67],[20.71,20.75],[20.87,21.55]],"pratique":[[0.35,0.67],[0.91,1.23],[1.27,1.31],[1.39,2.03],[2.15,2.51],[2.59,2.75],[2.83,3.31],[3.79,3.95],[4.03,4.11],[4.19,4.51],[4.91,5.23],[5.35,5.47],[5.71,6.15],[6.35,6.43],[6.51,6.83],[6.87,6.91],[6.99,7.07],[7.23,7.47],[7.55,7.63],[7.67,7.71],[7.79,8.27],[8.67,9.07],[9.15,9.23],[9.31,9.87],[10.03,10.19],[10.27,10.59],[10.67,10.75],[10.83,11.31]],"retenir6":[[0.35,0.39],[0.43,0.87],[0.99,1.47],[1.52,1.6],[1.63,2.19],[2.27,2.43],[2.47,2.51],[2.59,2.99],[3.47,3.51],[3.55,4.27],[4.35,5.23],[5.31,6.03],[6.43,6.51],[6.59,6.75],[6.87,7.47],[7.87,8.03],[8.15,8.59],[8.99,9.07],[9.15,10.03],[10.15,11.47],[11.55,12.51],[12.75,12.83],[12.91,13.47],[13.63,13.79],[13.87,14.35],[14.43,14.47],[14.51,15.31],[15.35,15.39],[15.43,15.47],[15.55,16.03],[16.43,16.47],[16.51,17.39],[17.44,18.51],[18.67,19.47]],"quiz0":[[1.5,1.62],[1.66,2.06],[2.42,2.62],[2.66,2.7],[2.78,3.18],[3.58,3.74],[3.82,4.14],[4.22,4.7],[4.74,4.82],[4.86,4.89],[4.91,5.42],[5.82,6.14],[6.17,6.22],[6.3,6.38],[6.46,6.86],[6.94,7.02],[7.1,7.34],[7.5,7.66],[7.74,7.82],[7.9,7.98],[8.02,8.14],[8.22,8.3],[8.38,8.42],[8.46,8.94]],"quiz1":[[0.35,0.73],[0.75,1.07],[1.71,1.95],[2.03,2.35],[2.43,2.51],[2.67,2.83],[2.87,2.91],[3.15,3.71],[3.79,3.87],[3.91,3.95],[4.03,4.27],[4.35,4.43],[4.47,4.67],[4.75,4.91],[10.66,10.79],[10.82,10.95],[10.98,11.11],[11.14,11.7],[11.86,12.02],[12.1,12.26],[12.3,13.14],[13.22,13.3],[13.34,13.38],[13.42,13.78],[13.86,13.94],[14.02,14.5],[14.9,14.93],[14.95,15.06],[15.1,15.14],[15.22,15.46],[15.5,15.54],[15.62,15.94],[16.26,17.06]],"quiz2":[[0.35,0.75],[0.83,1.07],[1.63,1.79],[1.91,2.19],[2.27,2.31],[2.35,2.67],[2.71,3.23],[3.35,3.63],[9.38,9.51],[9.54,9.9],[9.94,10.1],[10.18,10.74],[10.86,11.14],[11.22,11.3],[11.38,11.62],[11.7,12.58],[12.62,12.7],[12.74,13.14],[13.18,13.22],[13.3,13.78],[13.82,13.86],[13.94,14.9],[15.02,15.14],[15.22,15.38],[15.46,15.86],[15.94,16.02],[16.1,16.34],[16.42,16.5],[16.7,17.06]],"quiz3":[[0.35,0.65],[0.67,0.99],[1.07,1.71],[1.79,1.87],[1.95,2.11],[2.19,2.43],[2.51,3.31],[3.39,3.79],[3.87,4.11],[9.86,9.98],[10.02,11.1],[11.3,11.46],[11.54,12.54],[12.74,12.82],[12.9,13.54],[13.7,13.78],[13.82,13.86],[13.94,14.94],[15.14,16.5],[16.66,16.82],[16.9,17.7]],"quiz4":[[0.35,0.73],[0.75,1.23],[1.71,1.87],[1.95,2.11],[2.15,2.27],[2.35,2.75],[2.79,2.83],[2.91,3.15],[3.31,3.55],[9.3,10.26],[10.5,10.58],[10.66,11.7],[11.86,12.1],[12.18,13.14]],"quiz5":[[0.35,0.73],[0.75,1.39],[1.87,1.95],[1.99,2.11],[2.19,2.43],[2.67,2.71],[2.75,3.23],[3.31,3.39],[3.47,4.11],[4.15,4.19],[4.35,4.59],[10.34,10.47],[10.5,11.14],[11.22,11.73],[11.75,11.86],[11.94,12.02],[12.22,12.42],[12.66,13.46],[13.54,14.02],[14.5,14.66],[14.74,14.9],[14.98,15.06],[15.14,15.22],[15.34,15.78],[15.9,16.02],[16.06,16.5],[16.62,17.14]],"quiz6":[[0.35,0.73],[0.75,1.23],[1.79,1.95],[2.03,2.51],[2.67,2.91],[2.99,3.87],[4.03,4.11],[4.27,5.39],[5.55,5.63],[11.38,12.19],[12.26,12.79],[12.85,12.9],[12.98,13.3],[13.38,13.78],[13.81,13.83],[13.86,13.94],[14.02,14.34],[14.42,14.45],[14.47,15.06],[15.62,16.74],[17.22,17.27],[17.33,17.38],[17.62,17.86],[17.9,17.98],[18.02,18.1],[18.18,18.26],[18.34,18.98]],"quiz7":[[0.35,0.75],[0.83,1.23],[1.71,2.19],[2.27,2.35],[2.43,2.67],[2.75,3.55],[9.3,9.42],[9.46,10.13],[10.18,10.54],[10.58,10.74],[10.78,11.22],[11.7,12.34],[12.5,12.74],[12.82,12.9],[13.06,13.78],[13.82,13.86],[13.94,14.5],[14.66,14.82],[14.9,15.62],[15.7,16.02],[16.1,16.18],[16.26,16.5],[16.58,17.14],[17.18,17.22],[17.26,17.94]],"quiz8":[[0.35,0.73],[0.75,1.23],[1.71,1.95],[1.99,2.11],[2.19,2.27],[2.35,2.51],[2.59,2.83],[2.87,2.91],[2.95,2.99],[3.15,3.55],[3.63,3.71],[3.79,3.83],[3.87,4.19],[4.27,4.51],[10.26,10.38],[10.42,11.06],[11.14,11.62],[11.7,12.18],[12.26,12.42],[12.46,13.42],[13.62,13.86],[14.02,14.1],[14.18,14.42],[14.46,14.5],[14.58,15.54]],"fin":[[0.35,0.67],[0.91,1.07],[1.15,1.23],[1.27,1.31],[1.39,1.47],[1.58,2.11],[2.19,2.27],[2.38,2.59],[2.63,2.67],[2.75,2.83],[2.95,3.23],[3.35,3.55]]};
+REGLAGES.duree = 892.19;
+
+/* ============================================================
+   2. MOTEUR : chaque image se calcule à partir du temps, donc on
+   peut avancer, reculer ou sauter n'importe où sans décalage.
+   ============================================================ */
+const sec = m => m.split(':').reduce((a, b) => a * 60 + +b, 0);
+SCENES.forEach((s, i) => { s.t0 = sec(s.t); s.t1 = i + 1 < SCENES.length ? sec(SCENES[i + 1].t) : REGLAGES.duree; s.d = s.t1 - s.t0; s.pause ??= 0; });
+const norm = m => m.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[^a-z0-9’'-]/g, '');
+
+/* Moment où chaque mot est prononcé (proportionnel à sa longueur + ponctuation) */
+SCENES.forEach(s => {
+  s.mots = []; let gras = false, poids = 0, fixe = 0;
+  for (const brut of s.txt.split(/\s+/).filter(Boolean)) {
+    const p = brut.match(/^\[(\d+)\]$/);
+    if (p) { const m = s.mots.at(-1); m.silence = +p[1]; fixe += +p[1]; continue; }
+    let g = gras, x = brut;
+    if (x.includes('**')) { const n = x.split('**').length - 1; g = true; if (n === 1) gras = !gras; }
+    const parts = x.split('**'), txt = parts.join('');
+    const seul = !norm(txt), w = seul ? 0 : 1.6 + norm(txt).length * .55;
+    const pt = /^[A-Z]\.$/.test(txt) ? 0 : /[.?!]$/.test(txt) ? 4 : /[:;]$/.test(txt) ? 2.2 : /[,)]$/.test(txt) ? 1.6 : 0;
+    s.mots.push({ brut: x, txt, g, p: w + pt }); poids += w + pt;
+  }
+  const u = (s.d - s.pause - fixe - .3) / (poids || 1); let t = .3;
+  for (const m of s.mots) { m.t = t; t += m.p * u; m.f = t; if (m.silence) t += m.silence; }
+  const v = VOIX[s.id]; if (v && v.length === s.mots.length) s.mots.forEach((m, i) => { m.t = v[i][0]; m.f = v[i][1]; }); // temps réels de la voix
+});
+
+/* Sous-titres */
+const CUES = [];
+SCENES.forEach(s => {
+  let c = [];
+  const pousse = () => { if (c.length) CUES.push({ t0: s.t0 + c[0].t, t1: s.t0 + c.at(-1).f, mots: c }); c = []; };
+  s.mots.forEach((m, i) => {
+    c.push(m);
+    const suite = s.mots[i + 1], n = c.length, reste = s.mots.slice(i + 1).findIndex(k => /[.?!:;,]$/.test(k.txt)) + 1;
+    const orphelin = suite && !norm(suite.txt);
+    if (orphelin) return;
+    if (/^[A-Z]\.$/.test(m.txt)) return;
+    if (m.silence || /[.?!]$/.test(m.txt) && (n > 1 || !suite || m.g)) return pousse();
+    if (/[.?!:;]$/.test(m.txt) && n >= 5) return pousse();
+    if (/[,]$/.test(m.txt) && (n + reste > REGLAGES.motsParSousTitre) && n >= 3) return pousse();
+    if (n >= REGLAGES.motsParSousTitre && reste > 2 && !(m.g && suite?.g)) pousse();
+  });
+  pousse();
+});
+CUES.forEach((c, i) => { const n = CUES[i + 1]; if (n && n.t0 - c.t1 < 1) c.t1 = n.t0; else c.t1 += .5; });
+
+const E = {
+  lin: p => p, out: p => 1 - (1 - p) ** 3, in: p => p ** 3, io: p => p < .5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2,
+  back: p => 1 + 2.4 * (p - 1) ** 3 + 1.4 * (p - 1) ** 2,
+  elas: p => p <= 0 ? 0 : p >= 1 ? 1 : 2 ** (-9 * p) * Math.sin((p * 8 - .75) * 2.1) + 1,
+};
+const DEF = { x: 0, y: 0, r: 0, s: 1, sx: 1, sy: 1, o: 1, trait: 1 };
+let S = null; // scène en cours de construction
+
+class Scene {
+  constructor(def) { Object.assign(this, def); this.pistes = {}; this.osc = {}; this.liens = []; this.ticks = []; this.nauto = 0; }
+  /* instant où une expression est prononcée */
+  a(expr, n = 1) {
+    const q = expr.split(/\s+/).map(norm).filter(Boolean), ms = this.mots.filter(m => norm(m.txt));
+    for (let i = 0, k = 0; i <= ms.length - q.length; i++)
+      if (q.every((w, j) => norm(ms[i + j].txt).replace(/^(l|d|c|s|n|qu)[’']/, '') === w.replace(/^(l|d|c|s|n|qu)[’']/, '')) && ++k === n) return Math.max(0, ms[i].t - .12);
+    console.error(`[${this.id}] expression introuvable : ${expr}`); return 0;
+  }
+  anim(n, prop, t, d, de, vers, ease = 'out') {
+    const l = ((this.pistes[n] ??= {})[prop] ??= []);
+    if (de == null) de = l.length ? l.at(-1).vers : DEF[prop];
+    l.push({ t, d: Math.max(d, .001), de, vers, e: E[ease] }); return this;
+  }
+  oscille(n, prop, amp, per, ph = 0) { ((this.osc[n] ??= {})[prop] = { amp, per, ph }); return this; }
+  lie(n, prop, src, sp, k) { this.liens.push({ n, prop, src, sp, k }); }
+  pop(n, t, d = .55) { this.anim(n, 's', t, d, 0, 1, 'back'); return this.anim(n, 'o', t, .15, 0, 1); }
+  fondu(n, t, d = .5) { return this.anim(n, 'o', t, d, 0, 1); }
+  monte(n, t, dy = 70, d = .6) { this.anim(n, 'y', t, d, dy, 0); return this.anim(n, 'o', t, d * .7, 0, 1); }
+  glisse(n, t, dx = 200, d = .7) { this.anim(n, 'x', t, d, dx, 0); return this.anim(n, 'o', t, d * .6, 0, 1); }
+  trace(n, t, d = .8) { return this.anim(n, 'trait', t, d, 0, 1, 'io'); }
+  sort(n, t, d = .4) { this.anim(n, 's', t, d, null, .8, 'in'); return this.anim(n, 'o', t, d, null, 0); }
+  bat(n, t, k = 1.14) { this.anim(n, 's', t, .16, null, k); return this.anim(n, 's', t + .16, .35, null, 1); }
+  serie(p, n, t, pas = .12, m = 'pop') { for (let i = 0; i < n; i++) this[m](p + i, t + i * pas); return this; }
+  plan(n, t0, t1) {
+    if (t0 > 0) { this.anim(n, 'x', t0, .7, 260, 0); this.anim(n, 'o', t0, .4, 0, 1); }
+    if (t1 != null) { this.anim(n, 'x', t1 - .1, .45, null, -260, 'in'); this.anim(n, 'o', t1 - .05, .4, null, 0); }
+    return this;
+  }
+  prepare(racine) {
+    this.g = racine; this.n = {};
+    racine.querySelectorAll('[data-n]').forEach(el => { this.n[el.dataset.n] = { el, traits: el.querySelectorAll('.trait'), v: {} }; });
+    for (const n of new Set([...Object.keys(this.pistes), ...Object.keys(this.osc), ...this.liens.map(l => l.n)]))
+      if (!this.n[n]) console.error(`[${this.id}] élément introuvable : ${n}`);
+    this.actifs = [...new Set([...Object.keys(this.pistes), ...Object.keys(this.osc), ...this.liens.map(l => l.n)])].filter(n => this.n[n]);
+    for (const n of this.aVoir || []) if (!this.pistes[n]) console.error(`[${this.id}] mot jamais animé : ${n}`);
+    this.yeux = racine.querySelectorAll('.yeux');
+  }
+  val(n, prop, t) {
+    let v = DEF[prop]; const l = this.pistes[n]?.[prop];
+    if (l) {
+      let k = l[0]; for (const q of l) if (q.t <= t) k = q;
+      const p = Math.min(1, Math.max(0, (t - k.t) / k.d)); v = k.de + (k.vers - k.de) * k.e(p);
+    }
+    const o = this.osc[n]?.[prop]; if (o) v += o.amp * Math.sin((t / o.per + o.ph) * 2 * Math.PI);
+    return v;
+  }
+  rendre(t) {
+    for (const n of this.actifs) {
+      const N = this.n[n], v = {}; for (const p in DEF) v[p] = this.val(n, p, t);
+      for (const l of this.liens) if (l.n === n) v[l.prop] += this.val(l.src, l.sp, t) * l.k;
+      const f = x => Math.round(x * 1000) / 1000;
+      const sx = Math.max(0, v.s * v.sx), sy = Math.max(0, v.s * v.sy);
+      const tr = `translate(${f(v.x)} ${f(v.y)}) rotate(${f(v.r)}) scale(${f(sx)} ${f(sy)})`;
+      if (N.v.tr !== tr) N.el.setAttribute('transform', N.v.tr = tr);
+      const o = f(Math.max(0, Math.min(1, v.o))); if (N.v.o !== o) { N.el.setAttribute('opacity', N.v.o = o); N.el.style.visibility = o === 0 ? 'hidden' : ''; }
+      if (this.pistes[n]?.trait && N.v.d !== v.trait) { N.v.d = v.trait; N.traits.forEach(e => { e.setAttribute('stroke-dasharray', v.trait >= 1 ? 'none' : `${v.trait} 2`); e.setAttribute('opacity', v.trait <= .001 ? 0 : 1); }); }
+    }
+    const cl = (t + 1.3) % 3.7 < .13 ? .1 : 1;
+    this.yeux.forEach(y => y.setAttribute('transform', `scale(1 ${cl})`));
+    for (const f of this.ticks) f(t, this.n);
+  }
+}
+
+/* ============================================================
+   3. DESSINS : textes, icônes, personnages, décors
+   ============================================================ */
+const P = PALETTE;
+const _ctx = document.createElement('canvas').getContext('2d');
+const larg = (t, s, w = 800, f = 'Poppins') => { _ctx.font = `${w} ${s}px ${f}`; return _ctx.measureText(t).width; };
+const g = (n, x, y, c, x2 = '') => `<g transform="translate(${x} ${y})"${x2}><g data-n="${n}">${c}</g></g>`;
+const at = (x, y, c, s = 1, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${c}</g>`;
+const rect = (x, y, w, h, f, r = 0, x2 = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${x2}/>`;
+const rond = (x, y, r, f, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${x2}/>`;
+const forme = (d, f, x2 = '') => `<path d="${d}" fill="${f}" ${x2}/>`;
+const trait = (d, c, w = 8, x2 = '') => `<path class="trait" pathLength="1" d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x2}/>`;
+const ligne = (d, c, w = 8, x2 = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x2}/>`;
+const fleche = (d, c, w, x, y, r) => trait(d, c, w) + `<g transform="translate(${x} ${y}) rotate(${r})">${trait('M-22 -20L0 0L-22 20', c, w)}</g>`;
+
+/* texte : { s taille, w graisse, c couleur, a ancrage, f police, max largeur, lh, n lignes max } */
+const insec = t => t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+function couper(t, o) {
+  t = insec(t);
+  const lignes = []; for (const par of t.split('\n')) {
+    let l = ''; for (const m of par.split(' ')) { const e = l ? l + ' ' + m : m; if (o.max && l && larg(e, o.s, o.w, o.f) > o.max) { lignes.push(l); l = m; } else l = e; } lignes.push(l);
+  } return lignes;
+}
+function opt(o) { return { s: 40, w: 800, c: P.nuit, a: 'middle', f: 'Poppins', lh: 1.18, ...o }; }
+function texte(x, y, t, o = {}) {
+  o = opt(o); let l = couper(t, o);
+  while (o.max && (l.length > (o.n || 9) || l.some(k => larg(k, o.s, o.w, o.f) > o.max)) && o.s > 20) { o.s -= 2; l = couper(t, o); }
+  const h = (l.length - 1) * o.s * o.lh, y0 = o.haut ? y + o.s * .8 : y - h / 2 + o.s * .35;
+  return `<text font-family="${o.f}" font-weight="${o.w}" font-size="${o.s}" fill="${o.c}" text-anchor="${o.a}">${l.map((k, i) => `<tspan x="${x}" y="${y0 + i * o.s * o.lh}">${k}</tspan>`).join('')}</text>`;
+}
+const corps = (x, y, t, o = {}) => texte(x, y, t, { f: 'Inter', w: 600, s: 34, lh: 1.3, ...o });
+/* texte cinétique : un élément animable par mot (p0, p1, p2…) ; *mot* = couleur d'accent */
+function mots(p, x, y, t, o = {}) {
+  o = opt(o); const net = insec(t).replace(/\*/g, ''); let l = couper(net, o);
+  while (o.max && l.length > (o.n || 9) && o.s > 24) { o.s -= 3; l = couper(net, o); }
+  const flags = []; let on = false; insec(t).split(/ |\n/).forEach(m => { const c = m.split('*').length - 1; flags.push(on || c > 0); if (c % 2) on = !on; });
+  let i = 0, r = ''; const h = (l.length - 1) * o.s * o.lh;
+  l.forEach((k, j) => {
+    const L = larg(k, o.s, o.w, o.f); let cx = o.a === 'middle' ? x - L / 2 : x; const sp = larg(' ', o.s, o.w, o.f);
+    for (const m of k.split(' ')) { const w = larg(m, o.s, o.w, o.f); S.aVoir = [...(S.aVoir || []), p + i]; r += g(p + i, cx + w / 2, y - h / 2 + j * o.s * o.lh, `<text font-family="${o.f}" font-weight="${o.w}" font-size="${o.s}" text-anchor="middle" y="${o.s * .35}" fill="${flags[i] ? (o.acc || P.corail) : o.c}">${m}</text>`); cx += w + sp; i++; }
+  });
+  return r;
+}
+/* pastille centrée sur 0,0 */
+const pastille = (t, o = {}) => { const s = o.s || 40, w = larg(t, s) + s * 1.5, h = s * 1.9; return rect(-w / 2, -h / 2 + 7, w, h, P.nuit, h / 2, 'opacity=".16"') + rect(-w / 2, -h / 2, w, h, o.f || P.nuit, h / 2) + texte(0, 0, t, { s, c: o.c || P.pur }); };
+const carte = (w, h, f = P.pur, r = 34) => rect(-w / 2, -h / 2 + 12, w, h, P.nuit, r, 'opacity=".14"') + rect(-w / 2, -h / 2, w, h, f, r);
+const ok = (c = P.turquoise, s = 1) => at(0, 0, rond(0, 0, 40, c) + ligne('M-18 2L-5 15L19 -13', P.pur, 10), s);
+const non = (c = P.corail, s = 1) => at(0, 0, rond(0, 0, 40, c) + ligne('M-15 -15L15 15M15 -15L-15 15', P.pur, 10), s);
+
+/* Icônes : environ 160 px de large, centrées */
+const I = {
+  coeur: (c = P.corail) => forme('M0 66C-90 6 -78 -62 -36 -62C-14 -62 -4 -48 0 -36C4 -48 14 -62 36 -62C78 -62 90 6 0 66Z', c) + ligne('M-46 -20Q-44 -40 -28 -42', '#fff', 8, 'opacity=".6"'),
+  steto: (c = P.nuit, d = P.turquoise) => ligne('M-52 -66V-20C-52 24 8 24 8 -20V-66M-22 13V34C-22 78 50 78 50 34V18', c, 13) + rond(-52, -68, 9, d) + rond(8, -68, 9, d) + rond(50, 2, 22, d) + rond(50, 2, 9, P.pur),
+  loupe: (c = P.nuit, v = P.turquoiseClair) => ligne('M30 30L68 68', c, 22) + rond(-10, -10, 52, v, `stroke="${c}" stroke-width="13"`) + ligne('M-38 -14Q-34 -36 -14 -40', '#fff', 8),
+  courbe: (c = P.nuit) => ligne('M-64 -60V60H68', c, 11) + ligne('M-44 34L-14 0L12 16L56 -44', P.corail, 12) + ligne('M28 -46H58V-16', P.corail, 12),
+  pilule: (c = P.corail) => `<g transform="rotate(-40)">` + forme('M0 -32H-40A32 32 0 0 0 -40 32H0Z', c) + forme('M0 -32H40A32 32 0 0 1 40 32H0Z', P.pur, `stroke="${c}" stroke-width="5"`) + ligne('M-42 -16H-14', '#fff', 7, 'opacity=".6"') + `</g>`,
+  hopital: () => rect(-70, -40, 140, 110, P.pur, 8) + rect(-34, -76, 68, 146, P.turquoise, 8) + rect(-7, -62, 14, 40, P.pur, 3) + rect(-20, -49, 40, 14, P.pur, 3) + [-60, 42].map(x => rect(x, -22, 18, 18, P.nuit2, 3) + rect(x, 12, 18, 18, P.nuit2, 3)).join('') + rect(-15, 26, 30, 44, P.nuit, 4),
+  maison: () => rect(-54, -14, 108, 82, P.pur, 6) + forme('M-78 -8L0 -76L78 -8Z', P.corail, `stroke="${P.corail}" stroke-width="10" stroke-linejoin="round"`) + rect(-15, 20, 30, 48, P.nuit, 4) + rect(-42, 6, 20, 20, P.jaune, 3) + rect(22, 6, 20, 20, P.jaune, 3),
+  sang: () => rect(-20, -72, 40, 18, P.nuit, 5) + forme('M-15 -54H15V44A15 15 0 0 1 -15 44Z', P.pur, `stroke="${P.nuit}" stroke-width="6"`) + forme('M-12 -10H12V43A12 12 0 0 1 -12 43Z', P.corail),
+  ecg: (c = P.turquoise) => rect(-74, -54, 148, 104, P.nuit, 14) + ligne('M-58 4H-24L-12 -30L6 32L18 4H58', c, 8) + rect(-24, 50, 48, 14, P.nuit, 4),
+  scanner: () => rect(-74, -60, 148, 120, P.nuit, 14) + ligne('M0 -44V44M0 -26C-34 -34 -46 -10 -46 18M0 -26C34 -34 46 -10 46 18M0 -2C-20 -8 -30 8 -30 30M0 -2C20 -8 30 8 30 30', P.turquoiseClair, 7),
+  cible: () => rond(0, 0, 66, P.corail) + rond(0, 0, 46, P.pur) + rond(0, 0, 27, P.corail) + rond(0, 0, 10, P.pur),
+  sirene: () => forme('M-46 34V-4A46 46 0 0 1 46 -4V34Z', P.corail) + rect(-62, 32, 124, 24, P.nuit, 8) + ligne('M0 -76V-62M-54 -56L-44 -46M54 -56L44 -46', P.jaune, 10) + ligne('M-22 4A24 24 0 0 1 -4 -24', '#fff', 8, 'opacity=".7"'),
+  cerveau: (c = P.corail) => forme('M-6 -56C-30 -72 -56 -52 -54 -32C-78 -24 -78 6 -60 14C-64 40 -34 58 -6 44Z', c) + forme('M6 -56C30 -72 56 -52 54 -32C78 -24 78 6 60 14C64 40 34 58 6 44Z', c) + ligne('M-28 -30Q-40 -18 -26 -8M-44 14Q-28 6 -22 24M28 -30Q40 -18 26 -8M44 14Q28 6 22 24', '#fff', 6, 'opacity=".75"'),
+  livre: (c = P.turquoise) => forme('M0 -36C-20 -54 -54 -54 -74 -46V46C-54 38 -20 38 0 56C20 38 54 38 74 46V-46C54 -54 20 -54 0 -36Z', P.pur, `stroke="${c}" stroke-width="9" stroke-linejoin="round"`) + ligne('M0 -34V52M-54 -20Q-34 -24 -18 -14M-54 6Q-34 2 -18 12M54 -20Q34 -24 18 -14M54 6Q34 2 18 12', c, 6),
+  feuille: (c = P.turquoise) => forme('M-46 -64H22L48 -38V64H-46Z', P.pur, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + ligne('M-26 -26H14M-26 0H28M-26 26H20', c, 8),
+  usine: () => forme('M-72 60V-6L-32 -30V-6L8 -30V-6L30 -20V60Z', P.nuit) + rect(36, -66, 26, 126, P.corail, 4) + [-52, -14, 12].map(x => rect(x, 16, 16, 18, P.jaune, 2)).join('') + ligne('M50 -84Q66 -92 60 -106', P.gris, 9),
+  sablier: () => ligne('M-42 -64H42M-42 64H42', P.nuit, 14) + forme('M-32 -58H32C32 -20 8 -12 8 0C8 12 32 20 32 58H-32C-32 20 -8 12 -8 0C-8 -12 -32 -20 -32 -58Z', P.turquoiseClair) + forme('M-22 -34H22C18 -16 4 -10 0 0C-4 -10 -18 -16 -22 -34ZM-26 54C-22 34 -8 30 0 26C8 30 22 34 26 54Z', P.jaune),
+  bulle: (c = P.turquoise) => forme('M-60 -50H60A18 18 0 0 1 78 -32V14A18 18 0 0 1 60 32H0L-32 62V32H-60A18 18 0 0 1 -78 14V-32A18 18 0 0 1 -60 -50Z', c) + rond(-34, -9, 9, P.pur) + rond(0, -9, 9, P.pur) + rond(34, -9, 9, P.pur),
+  mains: () => ligne('M-70 26L-20 -14L10 6', P.nuit2, 30) + ligne('M70 26L22 -18L-14 12', P.turquoise, 30) + rond(-4, 0, 18, '#E8B48C') + rond(12, 6, 15, '#A9714B'),
+  virus: (c = P.corail) => [0, 45, 90, 135, 180, 225, 270, 315].map(r => `<g transform="rotate(${r})">${ligne('M0 -40V-62', c, 9)}${rond(0, -66, 10, c)}</g>`).join('') + rond(0, 0, 44, c) + rond(-14, -10, 9, '#fff', 'opacity=".55"') + rond(14, 8, 7, '#fff', 'opacity=".55"') + rond(8, -20, 5, '#fff', 'opacity=".55"'),
+  boucle: (c = P.turquoise) => ligne('M46 -32A56 56 0 1 0 56 8', c, 15) + forme('M66 -56L58 -6L16 -30Z', c),
+  puzzle: (c = P.jaune) => forme('M-50 -34H-16C-30 -62 24 -62 10 -34H50V0C78 -14 78 40 50 26V60H-50Z', c),
+  question: (c = P.jaune, i = P.nuit) => rond(0, 0, 58, c) + texte(0, 0, '?', { s: 82, c: i }),
+  personne: (c = P.turquoise) => rond(0, -34, 28, c) + forme('M-50 58C-50 -14 50 -14 50 58Z', c),
+  eclair: (c = P.jaune) => forme('M10 -72L-40 10H-6L-14 72L42 -16H6Z', c),
+};
+const ico = (n, x, y, s = 1, ...a) => at(x, y, I[n](...a), s);
+
+/* Personnage : origine aux pieds, environ 620 px de haut */
+const BRAS = {
+  bas: 'M0 0L-14 100L-6 190', hanche: 'M0 0L-52 86L4 150', leve: 'M0 0L-58 70L-86 -30', montre: 'M0 0L-52 76L-150 50',
+  poitrine: 'M0 0L-40 104L62 74', menton: 'M0 0L-34 116L48 -4', tend: 'M0 0L-60 80L-140 96', carnet: 'M0 0L-30 110L58 120', tempe: 'M0 0L-84 -6L-4 -108', haut: 'M0 0L-62 -58L-44 -170',
+};
+const MAIN = { bas: [-6, 200], hanche: [4, 150], leve: [-88, -42], montre: [-162, 47], poitrine: [70, 72], menton: [54, -14], tend: [-152, 98], carnet: [68, 122], tempe: [4, -116], haut: [-43, -182] };
+function perso(n, x, y, s, o = {}) {
+  o = { peau: '#E8B48C', ombre: '#D39A70', cheveux: '#3A2A22', coupe: 'court', haut: P.turquoise, bas: P.nuit2, gauche: 'bas', droite: 'bas', humeur: 'neutre', ...o };
+  const manche = o.blouse ? P.pur : o.haut, bord = o.blouse ? '#C9D8E2' : 'none';
+  const bras = (cote, pose) => {
+    const [mx, my] = MAIN[pose];
+    return `<g transform="translate(${cote === 'g' ? -70 : 70} -432) scale(${cote === 'g' ? 1 : -1} 1)"><g data-n="${n}-bras${cote}">${o.blouse ? ligne(BRAS[pose], bord, 50) : ''}${ligne(BRAS[pose], manche, 44)}${rond(mx, my, 23, o.peau)}</g></g>`;
+  };
+  const coupe = {
+    court: forme('M-60 -552C-68 -628 -20 -640 6 -632C48 -640 68 -606 60 -552C54 -574 44 -588 28 -592C0 -584 -34 -586 -44 -590C-54 -580 -58 -566 -60 -552Z', o.cheveux),
+    degarni: forme('M-62 -536C-72 -580 -62 -606 -48 -614C-52 -590 -52 -566 -54 -536ZM62 -536C72 -580 62 -606 48 -614C52 -590 52 -566 54 -536Z', o.cheveux) + ligne('M-46 -606Q0 -634 46 -606', o.cheveux, 13),
+    long: forme('M-64 -470C-86 -560 -72 -640 0 -640C72 -640 86 -560 64 -470C54 -500 56 -550 48 -580C20 -576 -10 -590 -24 -604C-34 -590 -46 -580 -50 -560C-52 -530 -52 -500 -64 -470Z', o.cheveux),
+    chignon: rond(0, -642, 28, o.cheveux) + forme('M-60 -546C-70 -626 -24 -632 0 -632C24 -632 70 -626 60 -546C54 -580 34 -596 0 -596C-34 -596 -54 -580 -60 -546Z', o.cheveux),
+    boucles: [[-46, -590], [-26, -616], [2, -624], [30, -614], [48, -588], [-56, -562], [56, -562]].map(([a, b]) => rond(a, b, 24, o.cheveux)).join(''),
+    aucun: '',
+  }[o.coupe];
+  const bouche = { neutre: 'M-14 -510H14', content: 'M-18 -516Q0 -496 18 -516', inquiet: 'M-15 -506Q0 -520 15 -506', mal: 'M-18 -508L-8 -514L2 -506L14 -514', }[o.humeur];
+  const sc = { neutre: 0, content: -3, inquiet: 6, mal: 9 }[o.humeur];
+  return at(x, y, `<ellipse cx="0" cy="2" rx="110" ry="14" fill="${P.nuit}" opacity=".14"/>` + g(n, 0, 0,
+    (o.assis ? '' : ligne('M-32 -250L-36 -24', o.bas, 52) + ligne('M32 -250L36 -24', o.bas, 52) + forme('M-72 0C-72 -30 -14 -30 -12 0ZM72 0C72 -30 14 -30 12 0Z', P.nuit)) +
+    (o.coupe === 'long' ? forme('M-66 -440C-86 -560 -72 -640 0 -640C72 -640 86 -560 66 -440Z', o.cheveux) : '') +
+    rect(-21, -506, 42, 50, o.ombre) +
+    forme('M-88 -424C-86 -466 -60 -474 -24 -476Q0 -456 24 -476C60 -474 86 -466 88 -424L78 -226H-78Z', o.haut) +
+    (o.blouse ? forme('M-92 -424C-90 -468 -60 -476 -26 -478L-6 -360L-10 -140H-96Z', P.pur) + forme('M92 -424C90 -468 60 -476 26 -478L6 -360L10 -140H96Z', '#E9F1F5') +
+      ligne('M-26 -476L-44 -420L-8 -360M26 -476L44 -420L8 -360', '#C9D8E2', 5) + ligne('M-66 -262H-34M34 -262H66', '#C9D8E2', 6) +
+      ligne('M-40 -470C-44 -400 -34 -380 -22 -372M40 -470C44 -410 40 -390 38 -376', P.nuit, 7) + rond(38, -364, 13, P.corail) + rond(-22, -366, 7, P.nuit) : '') +
+    bras('g', o.gauche) + bras('d', o.droite) +
+    g(n + '-tete', 0, -480, `<g transform="translate(0 480)">` +
+      rond(-58, -546, 14, o.ombre) + rond(58, -546, 14, o.ombre) + `<ellipse cx="0" cy="-550" rx="58" ry="66" fill="${o.peau}"/>` + coupe +
+      `<g transform="translate(0 -548)"><g class="yeux">${rond(-21, 0, 6.5, P.nuit)}${rond(21, 0, 6.5, P.nuit)}</g></g>` +
+      ligne(`M-32 ${-566 + sc}L-12 ${-568 - sc}M32 ${-566 + sc}L12 ${-568 - sc}`, o.cheveux === 'none' ? P.gris : o.cheveux, 6) +
+      ligne('M0 -544Q8 -530 -2 -530', o.ombre, 5) + ligne(bouche, '#7A3B34', 6) +
+      rond(-36, -526, 9, P.corail, 'opacity=".25"') + rond(36, -526, 9, P.corail, 'opacity=".25"') +
+      (o.lunettes ? `<g fill="none" stroke="${P.nuit}" stroke-width="5"><circle cx="-21" cy="-548" r="17"/><circle cx="21" cy="-548" r="17"/><path d="M-4 -548H4"/></g>` : '') +
+      (o.moustache ? ligne('M-16 -522Q0 -530 16 -522', o.cheveux, 9) : '') + `</g>`)), s);
+}
+const DOC = { peau: '#A9714B', ombre: '#8E5B39', cheveux: '#1E1A1C', coupe: 'court', blouse: 1, haut: P.turquoise, lunettes: 1 };
+const PAT = { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#8B8F98', coupe: 'degarni', moustache: 1, haut: P.jaune, bas: '#33507A' };
+const doc = (n, x, y, s, o) => { S.oscille(n, 'sy', .006, 3.2); S.oscille(n + '-tete', 'r', 1.6, 4.7); return perso(n, x, y, s, { ...DOC, ...o }); };
+const pat = (n, x, y, s, o) => { S.oscille(n, 'sy', .007, 2.7, .3); S.oscille(n + '-tete', 'r', 1.8, 4.1, .4); return perso(n, x, y, s, { ...PAT, ...o }); };
+
+/* Balance « probabilités », le fil rouge */
+function balance(n, x, y, s = 1, o = {}) {
+  const c = o.c || P.nuit, plat = (k, xx, col, cont) => `<g transform="translate(${xx} 0)"><g data-n="${n}-${k}">${ligne('M0 0L-52 120M0 0L52 120', c, 4)}${forme('M-66 120H66C60 156 -60 156 -66 120Z', col)}${cont || ''}</g></g>`;
+  S.lie(`${n}-g`, 'r', `${n}-fleau`, 'r', -1); S.lie(`${n}-d`, 'r', `${n}-fleau`, 'r', -1);
+  if (!o.fixe) S.oscille(`${n}-fleau`, 'r', o.amp ?? 5, o.per ?? 3.4);
+  return at(x, y, g(n, 0, 0, ligne('M0 0V-300', c, 15) + forme('M-78 8C-74 -26 74 -26 78 8Z', c) + g(`${n}-fleau`, 0, -300, ligne('M-150 0H150', c, 13) + plat('g', -150, P.turquoise, o.g) + plat('d', 150, P.corail, o.d) + rond(0, 0, 17, P.jaune)) +
+    (o.sans ? '' : texte(0, 48, o.label || 'Probabilités', { s: 30, c: o.ct || c }))), s);
+}
+
+/* Cheval ou zèbre au galop : origine aux sabots */
+function cheval(n, x, y, s, zebre) {
+  const c = zebre ? '#FDFDFB' : '#A5673F', c2 = zebre ? '#E3E3DF' : '#8A5231', cr = zebre ? P.nuit : '#4A2A1B', per = .62;
+  const corps_ = 'M-150 -206C-158 -254 -112 -270 -60 -262C-10 -256 40 -256 72 -276C104 -298 118 -346 148 -378L152 -408L172 -386C198 -376 226 -338 238 -318C242 -300 226 -290 208 -296C194 -300 184 -304 172 -302C166 -268 156 -214 126 -180C90 -152 40 -164 0 -160C-50 -156 -80 -140 -115 -150C-140 -158 -148 -180 -150 -206Z';
+  const jambe = (k, xx, yy, col, ph) => { S.oscille(`${n}-j${k}`, 'r', 34, per, ph); S.oscille(`${n}-g${k}`, 'r', 30, per, ph + .28); return `<g transform="translate(${xx} ${yy})"><g data-n="${n}-j${k}">${ligne('M0 0V74', col, 30)}<g transform="translate(0 78)"><g data-n="${n}-g${k}">${ligne('M0 0V66', col, 19)}${rect(-13, 62, 28, 18, cr, 5)}${zebre ? ligne('M-8 14H8M-8 32H8M-8 50H8', cr, 6) : ''}</g></g></g></g>`; };
+  S.oscille(n, 'y', 13, per / 1, .1); S.oscille(n, 'r', 2.2, per, .4); S.oscille(n + '-queue', 'r', 12, per * 1.5);
+  return at(x, y, g(n, 0, 0, jambe(0, -98, -180, c2, .15) + jambe(1, 100, -190, c2, .6) +
+    g(n + '-queue', -148, -232, forme('M4 -12C-50 -34 -92 -8 -112 42C-78 22 -46 22 0 18Z', cr)) +
+    forme(corps_, c, zebre ? `stroke="${P.nuit}" stroke-width="5"` : '') +
+    (zebre ? `<clipPath id="cz-${S.id}"><path d="${corps_}"/></clipPath><g clip-path="url(#cz-${S.id})">${ligne('M-130 -280Q-112 -210 -136 -150M-96 -280Q-76 -210 -98 -140M-58 -280Q-40 -210 -60 -140M-18 -280Q0 -210 -18 -140M22 -280Q42 -210 24 -140M62 -300Q84 -220 66 -140M92 -320Q124 -250 110 -160M108 -336L172 -290M124 -362L186 -318M150 -384L190 -346M202 -352L190 -300', P.nuit, 13)}</g>` : '') +
+    forme('M74 -280C92 -312 108 -356 146 -388C132 -396 116 -384 104 -366C84 -340 72 -312 58 -286Z', cr) +
+    rond(184, -350, 6, P.nuit) + rond(226, -308, 4, P.nuit) +
+    jambe(2, -122, -176, c, .02) + jambe(3, 118, -196, c, .48)), s);
+}
+
+/* Fonds : aplats de couleur avec de grandes formes qui dérivent */
+function fond(k) {
+  const F = { nuit: [P.nuit, P.nuit2, '#103055'], clair: [P.blanc, P.turquoiseClair, P.corailClair], turquoise: [P.turquoise, '#13AE9E', '#3ED2C2'], jaune: [P.jaune, '#FFC23D', '#FFE09A'], corail: [P.corail, '#F4574A', '#FF8478'], menthe: [P.turquoiseClair, '#BFE8E1', P.blanc] }[k];
+  S.oscille('fa', 'x', 40, 17); S.oscille('fb', 'y', 34, 13, .3); S.oscille('fc', 'x', 30, 11, .6);
+  const pts = Array.from({ length: 24 }, (_, i) => rond((i % 6) * 34, (i / 6 | 0) * 34, 5, k === 'nuit' ? P.turquoise : P.nuit)).join('');
+  return rect(-60, -60, 2040, 1200, F[0]) + g('fa', 250, 170, rond(0, 0, 330, F[1])) + g('fb', 1700, 900, rond(0, 0, 420, F[2])) +
+    g('fc', 1500, 90, at(0, 0, pts, 1) , ' opacity=".16"') + at(90, 760, pts, 1).replace('<g', '<g opacity=".12"') + (k === 'nuit' ? '' : '');
+}
+const sol = (c, y = 860) => rect(-60, y, 2040, 400, c);
+const ECG = (x0, y, n, pas = 260, a = 1) => { let d = `M${x0} ${y}`; for (let i = 0; i < n; i++) d += `h${pas * .3}l${pas * .05} ${-18 * a}l${pas * .05} ${18 * a}h${pas * .08}l${pas * .04} ${22 * a}l${pas * .07} ${-150 * a}l${pas * .08} ${190 * a}l${pas * .05} ${-62 * a}h${pas * .08}q${pas * .05} ${-34 * a} ${pas * .1} 0h${pas * .1}`; return d; };
+
+/* ---- Ajouts pour la série ---- */
+Object.assign(I, {
+  micro: (c = P.nuit) => rect(-58, 58, 116, 16, c, 8) + ligne('M20 58C66 40 66 -26 14 -34', c, 15) + rect(-40, 24, 62, 12, c, 5) + `<g transform="rotate(-22)">` + rect(-22, -76, 34, 78, P.turquoise, 8) + rect(-15, -92, 20, 18, c, 4) + rect(-14, 2, 18, 18, c, 4) + '</g>',
+  euro: () => rond(0, 0, 64, '#EDB73B') + rond(0, -4, 60, P.jaune) + texte(0, -4, '€', { s: 84 }),
+  marteau: () => rect(-66, 48, 96, 18, P.nuit, 6) + `<g transform="rotate(-32)">` + rect(-10, -6, 20, 96, '#B9773F', 8) + rect(-52, -46, 104, 46, P.nuit2, 8) + rect(-60, -52, 16, 58, P.jaune, 4) + rect(44, -52, 16, 58, P.jaune, 4) + '</g>',
+  ondes: (c = P.corail) => rond(0, 44, 13, c) + ligne('M-26 16A38 38 0 0 1 26 16M-50 -10A72 72 0 0 1 50 -10M-74 -36A106 106 0 0 1 74 -36', c, 13),
+  terre: () => rond(0, 0, 66, '#3BA7D6') + forme('M-50 -42C-30 -66 4 -62 8 -46C12 -30 -12 -30 -14 -12C-16 6 -40 2 -46 -8C-52 -18 -58 -30 -50 -42ZM10 0C30 -10 58 0 58 14C52 42 26 62 14 58C4 50 14 36 4 26C-4 16 0 6 10 0ZM30 -48C44 -42 56 -30 60 -18C48 -16 34 -26 30 -48Z', '#3E9B62'),
+  os: (c = '#F3EAD6') => `<g transform="rotate(-38)">` + rond(-62, -15, 19, c) + rond(-62, 15, 19, c) + rond(62, -15, 19, c) + rond(62, 15, 19, c) + rect(-62, -15, 124, 30, c) + '</g>',
+  oeil: (c = P.turquoise) => forme('M-74 0C-40 -52 40 -52 74 0C40 52 -40 52 -74 0Z', P.pur, `stroke="${P.nuit}" stroke-width="9" stroke-linejoin="round"`) + rond(0, 0, 27, c) + rond(0, 0, 12, P.nuit) + rond(8, -9, 5, '#fff'),
+  lit: () => rect(-78, 6, 156, 30, P.turquoise, 8) + rect(-78, -40, 14, 104, P.nuit, 5) + rect(64, -10, 14, 74, P.nuit, 5) + rect(-58, -16, 44, 24, P.pur, 9) + rect(-78, 32, 156, 12, P.nuit),
+  mega: (c = P.corail) => `<g transform="rotate(-14)">` + forme('M-46 -20H-8L52 -54V54L-8 20H-46Z', c) + rect(-60, -22, 20, 44, P.nuit, 7) + forme('M-34 20H-10L-2 60H-26Z', P.nuit) + ligne('M68 -26L84 -34M72 0H92M68 26L84 34', P.jaune, 9) + '</g>',
+  pile: (n = 1, c = P.corail) => rect(-66, -34, 122, 68, P.pur, 14, `stroke="${P.nuit}" stroke-width="9"`) + rect(62, -14, 14, 28, P.nuit, 5) + [0, 1, 2, 3].slice(0, n).map(i => rect(-54 + i * 26, -22, 20, 44, c, 5)).join(''),
+  adn: () => [-52, -30, -8, 14, 36, 56].map((y, i) => ligne(`M${-34 * Math.cos(i * .85)} ${y}H${34 * Math.cos(i * .85)}`, P.jaune, 7)).join('') + ligne('M-36 -66C-36 -30 36 -30 36 4C36 38 -36 38 -36 70', P.turquoise, 11) + ligne('M36 -66C36 -30 -36 -30 -36 4C-36 38 36 38 36 70', P.corail, 11),
+  poumons: (c = P.corail) => ligne('M0 -70V-22M0 -24L-22 -2M0 -24L22 -2', P.nuit, 11) + forme('M-14 -16C-34 -44 -66 6 -66 44C-66 66 -34 58 -14 46Z', c) + forme('M14 -16C34 -44 66 6 66 44C66 66 34 58 14 46Z', c),
+  cellule: (c = P.corail) => forme('M-60 0C-70 -40 -30 -40 -24 -58C0 -72 24 -56 34 -44C66 -44 74 -6 58 12C70 44 34 64 10 54C-10 74 -46 62 -46 38C-66 34 -68 14 -60 0Z', c) + rond(2, 2, 26, P.nuit2) + rond(-34, -14, 6, '#fff', 'opacity=".6"') + rond(38, 30, 6, '#fff', 'opacity=".6"'),
+  ordi: (e = P.turquoiseClair) => rect(-64, -52, 128, 88, P.nuit, 9) + rect(-54, -43, 108, 69, e, 3) + forme('M-84 40H84L74 58H-74Z', P.gris),
+  dossier: (c = P.jaune) => forme('M-70 -44H-20L-6 -28H70V54H-70Z', '#E8B443') + rect(-58, -34, 116, 70, P.pur, 4) + forme('M-70 -10H70V54H-70Z', c),
+  fiole: (c = P.turquoise) => forme('M-16 -66V-20L-54 48C-60 60 -52 66 -44 66H44C52 66 60 60 54 48L16 -20V-66Z', P.pur, `stroke="${P.nuit}" stroke-width="8" stroke-linejoin="round"`) + forme('M-30 14L-46 46C-50 56 -46 58 -40 58H40C46 58 50 56 46 46L30 14Z', c) + ligne('M-24 -66H24', P.nuit, 12) + rond(-8, 38, 7, '#fff', 'opacity=".7"') + rond(14, 26, 5, '#fff', 'opacity=".7"'),
+  palette: () => forme('M0 -60C-46 -60 -74 -30 -74 4C-74 40 -44 62 -10 62C10 62 6 40 14 30C24 18 74 34 74 -4C74 -36 44 -60 0 -60Z', '#C98B55') + rond(-42, -8, 13, P.corail) + rond(-18, -36, 13, P.jaune) + rond(20, -36, 13, P.turquoise) + rond(46, -10, 13, P.nuit2) + rond(-34, 28, 13, P.pur),
+  papier: (c = P.turquoise) => rect(-48, -64, 96, 128, P.pur, 10, `stroke="${P.nuit}" stroke-width="6"`) + rect(-34, -48, 68, 18, c, 5) + ligne('M-30 -10H30M-30 12H30M-30 34H8', P.gris, 7),
+  alerte: (c = P.jaune) => forme('M0 -62L70 56H-70Z', c, `stroke="${c}" stroke-width="16" stroke-linejoin="round"`) + ligne('M0 -24V16', P.nuit, 14) + rond(0, 40, 8, P.nuit),
+  visage: (h = -1, c = P.jaune) => rond(0, 0, 62, c) + rond(-21, -12, 8, P.nuit) + rond(21, -12, 8, P.nuit) + ligne(h < 0 ? 'M-26 32Q0 8 26 32' : h ? 'M-28 14Q0 42 28 14' : 'M-24 24H24', P.nuit, 9),
+  engrenage: (c = P.gris, f = P.nuit) => Array.from({ length: 8 }, (_, i) => `<g transform="rotate(${i * 45})">${rect(-13, -72, 26, 26, c, 5)}</g>`).join('') + rond(0, 0, 54, c) + rond(0, 0, 22, f),
+});
+/* Autres personnages */
+const GENS = {
+  lea: { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#6B3A22', coupe: 'long', haut: P.corail, bas: P.nuit2 },
+  sam: { peau: '#8E5B39', ombre: '#754929', cheveux: '#1E1A1C', coupe: 'boucles', haut: P.jaune, bas: '#33507A' },
+  ines: { peau: '#C98F66', ombre: '#B07A53', cheveux: '#2A1D18', coupe: 'chignon', haut: '#7C6BD6', bas: P.nuit2 },
+  paul: { peau: '#F0C7A6', ombre: '#D9A983', cheveux: '#A8562B', coupe: 'court', haut: '#4C9BE8', bas: '#33507A' },
+  odile: { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#C9CDD3', coupe: 'chignon', haut: '#7C6BD6', bas: '#33507A', lunettes: 1 },
+  ancien: { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#C9CDD3', coupe: 'degarni', moustache: 1, blouse: 1, haut: P.nuit2, lunettes: 1 },
+  gris: { peau: '#B8C2CC', ombre: '#A3AEB9', cheveux: '#7D8995', coupe: 'court', haut: '#93A0AD', bas: '#7D8995' },
+};
+const qui = (n, x, y, s, k, o) => { const i = n.length % 5; S.oscille(n, 'sy', .007, 2.6 + i * .2, i / 5); S.oscille(n + '-tete', 'r', 1.7, 4 + i * .3, i / 5); return perso(n, x, y, s, { ...GENS[k], ...o }); };
+/* Tampon à l'encre ; s.tamp(nom, t) le fait claquer */
+const tampon = (t, o = {}) => { const s = o.s || 58, c = o.c || P.corail, L = t.split('\n'), w = Math.max(...L.map(k => larg(k, s))) + s * 1.3, h = L.length * s * 1.15 + s * .75; return `<g transform="rotate(${o.r ?? -8})">${rect(-w / 2, -h / 2, w, h, o.f || P.pur, 18, `stroke="${c}" stroke-width="11"`)}${rect(-w / 2 + 13, -h / 2 + 13, w - 26, h - 26, 'none', 9, `stroke="${c}" stroke-width="3"`)}${texte(0, 0, t, { s, c, lh: 1.15 })}</g>`; };
+Scene.prototype.tamp = function (n, t) { this.anim(n, 's', t, .28, 2.4, 1, 'in'); this.anim(n, 'o', t, .12, 0, 1); this.anim(n, 's', t + .28, .1, 1, .95); return this.anim(n, 's', t + .38, .2, .95, 1); };
+Scene.prototype.tombe = function (n, t, d = .6) { this.anim(n, 'y', t, d, -900, 0, 'in'); this.anim(n, 'o', t, .05, 0, 1); this.anim(n, 'y', t + d, .12, 0, -26); return this.anim(n, 'y', t + d + .12, .12, -26, 0, 'in'); };
+Scene.prototype.deborde = function (n, t, k = 1.1, pas = 2.6, fin) { for (let u = t; u < (fin ?? this.d - .8); u += pas) this.bat(n, u, k); return this; };
+/* Bulle de dialogue, pointe en bas à gauche (d=-1) ou à droite (d=1) */
+const dit = (t, o = {}) => { const s = o.s || 46, L = t.split('\n'), w = Math.max(...L.map(k => larg(k, s))) + s * 1.5, h = L.length * s * 1.2 + s * .9, d = o.d ?? -1, f = o.f || P.pur; return rect(-w / 2, -h / 2 + 9, w, h, P.nuit, 34, 'opacity=".14"') + forme(`M${d * w * .18} ${h / 2 - 6}L${d * w * .34} ${h / 2 + 46}L${d * w * .36} ${h / 2 - 6}Z`, f) + rect(-w / 2, -h / 2, w, h, f, 34) + texte(0, 0, t, { s, c: o.c || P.nuit, lh: 1.2 }); };
+/* Étiquette avec coche, croix ou « ? » : e = 1, 0 ou 2 */
+const fait = (t, e, o = {}) => { const s = o.s || 44, w = larg(t, s) + 170, c = [P.corail, P.turquoiseFonce, P.jaune][e]; return carte(w, 104, o.f || P.pur, 52) + at(-w / 2 + 56, 0, e === 2 ? ico('question', 0, 0, .62) : e ? ok(c, .85) : non(c, .85)) + texte(-w / 2 + 116, 0, t, { s, a: 'start', c: o.c || P.nuit }); };
+
+/* ============================================================
+   5. SCÈNES COMMUNES À TOUS LES ÉPISODES
+   ============================================================ */
+const VUES = {}, MARQUE = 'S7ab Med 2';
+const nbMots = t => insec(t).replace(/\*/g, '').split(/ |\n/).length;
+/* texte cinétique qui apparaît mot par mot */
+const cin = (s, p, x, y, t, quand, o = {}) => { s.serie(p, nbMots(t), quand, o.pas ?? .1, o.m || 'pop'); return mots(p, x, y, t, o); };
+const plan = (n, c) => g(n, 960, 520, `<g transform="translate(-960 -520)">${c}</g>`);
+const lettres = (n, s, y) => { let x = 0; const L = [...MARQUE].map(c => { const w = larg(c, s), r = [c, x + w / 2]; x += w + s * .025; return r; }); return L.map(([c, cx], i) => g(n + i, cx - x / 2, y, texte(0, 0, c, { s, c: i < 4 ? P.turquoise : P.blanc }))).join(''); };
+
+VUES.generique = s => {
+  /* Calé sur le son d'intro : 4 bips, 3 battements de cœur (« poum-poum »), 1 bip long */
+  const BIP = [.6, 1.6, 2.6, 3.6], COEUR = [4.7, 5.75, 6.8], LONG = 7.85, X = i => -630 + i * 420;
+  s.ticks.push((t, n) => { const x = X(0) + (t - BIP[0]) * 420; n.rid.el.querySelector('rect').setAttribute('width', Math.max(0, x + 1100)); n.tete.el.setAttribute('transform', `translate(${Math.min(x, 1100)} 0)`); });
+  BIP.forEach((t, i) => { s.anim('b' + i, 's', t, .8, .2, 1.6, 'out'); s.anim('b' + i, 'o', t, .05, 0, .9); s.anim('b' + i, 'o', t + .05, .75, .9, 0); });
+  s.anim('ecg', 'y', 4, .7, 0, 215, 'io'); s.anim('ecg', 'sy', 4, .7, 1, .32, 'io');
+  [...MARQUE].forEach((_, i) => s.pop('l' + i, COEUR[0] - .04 + (i < 4 ? i * .035 : .3 + (i - 4) * .035), .55));
+  s.pop('ssh', COEUR[1] - .03, .5); s.pop('ep', COEUR[1] + .27, .5); s.monte('sous', COEUR[2] - .05);
+  COEUR.slice(1).forEach(t => { s.anim('logo', 's', t, .09, 1, 1.07, 'out'); s.anim('logo', 's', t + .09, .19, 1.07, 1); s.anim('logo', 's', t + .3, .09, 1, 1.045, 'out'); s.anim('logo', 's', t + .39, .3, 1.045, 1); });
+  [0, 1].forEach(i => { s.anim('w' + i, 's', LONG + i * .16, 1.3, .2, 3.6, 'out'); s.anim('w' + i, 'o', LONG + i * .16, .06, 0, .55); s.anim('w' + i, 'o', LONG + i * .16 + .06, 1.1, .55, 0); });
+  let x = 0; const L = [...MARQUE].map(c => { const w = larg(c, 235), r = [c, x + w / 2]; x += w + 5; return r; });
+  return fond('nuit') + g('tout', 960, 500, [0, 1].map(i => g('w' + i, 0, 0, `<circle r="330" fill="none" stroke="${P.turquoise}" stroke-width="9"/>`)).join('') +
+    g('ecg', 0, 0, g('rid', 0, 0, '<clipPath id="cecg"><rect x="-1100" y="-400" width="0" height="800"/></clipPath><g clip-path="url(#cecg)">' + ligne('M-1000 0' + ECG(X(0) - 248, 0, 4, 420, 1.1).replace('M', 'L') + 'H1000', P.turquoise, 13) + '</g>') + BIP.map((_, i) => g('b' + i, X(i), -110, rond(0, 0, 70, P.turquoise, 'opacity=".55"') + rond(0, 0, 26, P.blanc))).join('') + g('tete', 0, 0, rond(0, 0, 13, P.blanc))) +
+    g('logo', 0, 0, L.map(([c, cx], i) => g('l' + i, cx - x / 2, -70, texte(0, 0, c, { s: 235, c: i < 4 ? P.turquoise : P.blanc }))).join('')) +
+    g('ssh', -170, 130, pastille('SSH', { s: 56, f: P.corail, c: P.nuit })) + g('ep', 130, 130, pastille(EPISODE.num, { s: 56, f: P.jaune, c: P.nuit })) + g('sous', 0, 330, corps(0, 0, EPISODE.titre, { s: 46, c: P.blanc })));
+};
+/* Titre de l'épisode : lignes = [[texte, taille, couleur, expression dite], …] */
+function vueTitre(s, lignes) {
+  s.pop('p', .4); s.pop('b', 1); s.anim('doc', 'x', .2, .8, 400, 0); const H = lignes.reduce((a, l) => a + l[1] * 1.18, 0); let y = 540 - H / 2;
+  return fond('turquoise') + g('p', 330, 200, pastille('SSH · ' + EPISODE.num, { s: 44 })) + lignes.map((l, i) => { y += l[1] * 1.18; return cin(s, 'k' + i + '_', 120, y - l[1] * .6, l[0], s.a(l[3]), { s: l[1], a: 'start', c: l[2] || P.nuit, pas: .22 }); }).join('') +
+    g('doc', 1450, 900, doc('m', 0, 0, 1.12, { gauche: 'leve', humeur: 'content' })) + g('b', 1090, 210, rond(0, 0, 118, P.blanc) + ico(EPISODE.icone || 'question', 0, 0, .95));
+}
+/* Frise des étapes : [court, icône, début, texte1, dit1, texte2, dit2] */
+function vueFrise(s, E5) {
+  const n = E5.length, pas = 1440 / (n - 1), X = i => 240 + i * pas, T = E5.map(e => s.a(...[].concat(e[2]))), fin = s.d - s.pause - .4;
+  s.anim('fil', 'trait', .4, 1, 0, .001); E5.forEach((e, i) => {
+    s.pop('st' + i, .5 + i * .18); s.pop('on' + i, T[i]); s.anim('m', 'x', T[i] - .3, .9, i ? null : -300, X(i) - 240, 'io'); s.anim('fil', 'trait', T[i] - .3, .9, null, Math.max(.001, i / (n - 1)), 'io');
+    s.monte('gr' + i, T[i]); s.pop('x' + i, s.a(...[].concat(e[4]))); s.pop('y' + i, s.a(...[].concat(e[6]))); s.oscille('ic' + i, 'r', 6, 2.7); if (i < n - 1) s.sort('gr' + i, T[i + 1] - .35, .3); });
+  s.sort('tt', T[0] - .3);
+  return fond('nuit') + g('tt', 960, 300, `<g transform="translate(-960 -300)">${cin(s, 't', 960, 300, `On avance en\n*${n} étapes*`, .3, { s: 130, c: P.blanc, acc: P.jaune, pas: .12 })}</g>`) + ligne('M240 760H1680', P.nuit2, 16) + g('fil', 0, 0, trait('M240 760H1680', P.turquoise, 16)) +
+    E5.map((e, i) => g('st' + i, X(i), 760, rond(0, 0, 44, P.nuit2, `stroke="${P.gris}" stroke-width="6"`) + texte(0, 0, '' + (i + 1), { s: 42, c: P.blanc })) + g('on' + i, X(i), 760, rond(0, 0, 54, P.jaune) + texte(0, 0, '' + (i + 1), { s: 52 }) + texte(0, 98, e[0], { s: 40, c: P.jaune })) +
+      g('gr' + i, 960, 350, rond(-470, 0, 190, P.nuit2) + rond(-470, 0, 150, P.blanc) + g('ic' + i, -470, 0, ico(e[1], 0, 0, 1.3)) + g('x' + i, 0, 0, texte(-230, -60, e[3], { s: 78, a: 'start', c: P.blanc, max: 960, n: 1 })) + g('y' + i, 0, 0, texte(-230, 55, e[5], { s: 78, a: 'start', c: P.turquoise, max: 960, n: 1 })))).join('') + g('m', 240, 716, doc('pm', 0, 0, .3));
+}
+/* Encadré « À retenir » : le même style partout */
+function retenir(s, lignes, icone) {
+  s.anim('fiche', 'y', .1, .8, 900, 0, 'back'); s.pop('sceau', .7); s.serie('t', 2, .5, .15); s.pop('bb', .9); s.deborde('bb', 4, 1.12, 3.6, s.d - 3); s.oscille('ico', 'r', 7, 3.3);
+  const n = lignes.length, h = Math.min(140, 570 / n), y0 = 565 - (n - 1) * h / 2;
+  return fond('jaune') + g('fiche', 0, 0, rect(120, 158, 1270, 730, P.nuit, 44, 'opacity=".16"') + rect(120, 140, 1270, 730, P.pur, 44) + forme('M120 184A44 44 0 0 1 164 140H1346A44 44 0 0 1 1390 184V270H120Z', P.nuit)) +
+    mots('t', 290, 205, 'À retenir', { s: 74, a: 'start', c: P.jaune }) + g('sceau', 205, 205, rond(0, 0, 46, P.jaune) + forme('M-20 -26H20V28L0 12L-20 28Z', P.nuit)) +
+    lignes.map(([t, q, c], i) => { const d = s.a(...[].concat(q)); s.glisse('l' + i, d, -90, .5); s.pop('v' + i, d + .25); return g('l' + i, 0, y0 + i * h, texte(275, 0, t, { s: 48, w: 600, a: 'start', max: 1050, n: h > 118 ? 2 : 1, lh: 1.12 })) + g('v' + i, 205, y0 + i * h, ok(c || P.turquoiseFonce, .72)); }).join('') +
+    doc('m', 1600, 900, .98, { gauche: 'montre', humeur: 'content' }) + g('bb', 1772, 200, rond(0, 0, 108, P.pur) + g('ico', 0, 0, ico(icone, 0, 0, .95)));
+}
+/* Récapitulatif : [titre, icône, dit, x, y, couleur, détail, dit du détail] ; les flèches se calculent seules */
+function vueRecap(s, N) {
+  const R = 118, fl = N.slice(1).map((b, i) => { const a = N[i], L = Math.hypot(b[3] - a[3], b[4] - a[4]), u = (b[3] - a[3]) / L, v = (b[4] - a[4]) / L, vert = Math.abs(v) > .5, d0 = vert && v > 0 ? 205 : R, d1 = R; return [a[3] + u * d0, a[4] + v * d0, b[3] - u * d1, b[4] - v * d1, Math.atan2(v, u) * 57.3]; });
+  N.forEach((n, i) => { const t = s.a(...[].concat(n[2])); s.pop('n' + i, t); s.monte('d' + i, s.a(...[].concat(n[7])), 24, .4); if (i) s.trace('v' + i, t - .45, .55); s.oscille('i' + i, 'r', 6, 2.8, i / 5); s.anim('n' + i, 's', s.d - s.pause - 1.6 + i * .07, .2, null, 1.07); s.anim('n' + i, 's', s.d - s.pause - 1.4 + i * .07, .3, null, 1); });
+  return fond('nuit') + fl.map((f, i) => g('v' + (i + 1), 0, 0, fleche(`M${f[0]} ${f[1]}L${f[2]} ${f[3]}`, P.gris, 11, f[2], f[3], f[4]))).join('') + N.map((n, i) => g('n' + i, n[3], n[4], rond(0, 0, 96, n[5]) + rond(0, 0, 79, P.blanc) + g('i' + i, 0, 0, ico(n[1], 0, 0, .7)) + texte(0, 134, n[0], { s: 42, c: n[5], max: 440 })) + g('d' + i, n[3], n[4] + 172, corps(0, 0, n[6], { s: 31, c: P.blanc, max: 400, haut: 1, lh: 1.2 }))).join('');
+}
+/* Quiz : [question avec *accents*, vrai (1/0), explication] */
+VUES.quiz0 = s => {
+  const q = s.a('passons au quiz'), n = s.a('Sept questions'), v = s.a('vrai ou'), f = s.a('faux'), r = s.a('réponds');
+  s.serie('m', 2, .45, .3); s.anim('mm', 'y', q - .05, .5, 0, -190, 'io'); s.anim('mm', 's', q - .05, .5, 1, .5, 'io');
+  s.anim('t', 's', q + .25, .55, .3, 1, 'back'); s.anim('t', 'o', q + .25, .15, 0, 1); s.pop('i', q + .5); s.oscille('i', 'r', 9, 1.4); s.pop('n', n); s.pop('v', v); s.pop('f', f);
+  s.anim('d', 'x', .5, .8, -700, 0, 'back'); s.anim('p', 'x', .7, .8, 700, 0, 'back'); s.pop('b', r); s.bat('v', r + .5, 1.12); s.bat('f', r + .7, 1.12);
+  return fond('turquoise') + sol(P.turquoiseFonce, 890) + g('mm', 960, 420, `<g transform="translate(-960 -420)">${mots('m', 960, 420, 'Et maintenant…', { s: 108, c: P.blanc })}</g>`) +
+    g('t', 960, 420, texte(0, 0, 'Quiz express', { s: 142 })) + g('i', 960, 110, ico('question', 0, 0, .95)) + g('n', 960, 580, pastille('7 questions', { s: 50 })) +
+    g('v', 790, 730, pastille('Vrai', { s: 72, f: P.blanc, c: P.turquoiseFonce })) + g('f', 1130, 730, pastille('Faux', { s: 72, f: P.corail, c: P.nuit })) +
+    g('d', 290, 900, doc('dq', 0, 0, .8, { droite: 'menton' })) + g('p', 1630, 900, pat('pq', 0, 0, .78, { gauche: 'leve', humeur: 'content' })) + g('b', 330, 250, dit('Réponds dans ta tête', { s: 46 }));
+};
+const quiz = L => L.forEach(([q, vrai, ex], i) => VUES['quiz' + (i + 1)] = s => {
+  const m = s.mots.find(m => m.silence), t0 = m.f, d = m.silence, t1 = t0 + d, C = vrai ? P.turquoise : P.corail;
+  s.pop('num', .1); s.anim('ca', 'y', .1, .6, 500, 0, 'back'); s.serie('q', nbMots(q), .4, .1); s.pop('vf0', 1.4); s.pop('vf1', 1.6); s.pop('ch', t0 - .1); s.trace('arc', t0, d); s.pistes.arc.trait[0] = { t: t0, d, de: 1, vers: .001, e: E.lin }; for (let k = 1; k < d; k++) s.bat('ch', t0 + k, 1.09); s.sort('ch', t1 - .15, .2);
+  s.anim(vrai ? 'vf1' : 'vf0', 'o', t1, .3, null, .18); s.anim(vrai ? 'vf0' : 'vf1', 's', t1, .5, null, 1.35, 'back'); s.anim(vrai ? 'vf0' : 'vf1', 'x', t1, .5, 0, vrai ? 90 : -90, 'back'); s.fondu('fl', t1, .1); s.anim('fl', 'o', t1 + .1, .7, null, 0); s.monte('ex', t1 + .5, 40);
+  for (let k = 0; k < 18; k++) { const a = k * .35, r = 340 + k % 4 * 90; s.anim('cf' + k, 'x', t1, 1.2, 0, Math.cos(a) * r); s.anim('cf' + k, 'y', t1, 1.2, 0, Math.sin(a) * r * .6); s.anim('cf' + k, 'r', t1, 1.4, 0, 300); s.anim('cf' + k, 'o', t1, .05, 0, 1); s.anim('cf' + k, 'o', t1 + .7, .5, null, 0); }
+  s.ticks.push((t, n) => { const k = Math.max(1, Math.min(d, Math.ceil(t1 - t))), T = n.cpt.el.querySelector('tspan'); if (T.textContent !== '' + k) T.textContent = k; });
+  return fond(i % 2 ? 'nuit' : 'menthe') + g('fl', 0, 0, rect(-60, -60, 2040, 1200, C)) + g('ca', 960, 370, carte(1560, 420)) + mots('q', 980, 380, q, { s: 74, max: 1230, n: 3, acc: '#C93A2D' }) + g('num', 240, 190, rond(0, 0, 86, P.jaune, `stroke="${P.nuit}" stroke-width="10"`) + texte(0, 0, `${i + 1}/${L.length}`, { s: 58 })) +
+    [...Array(18)].map((_, k) => g('cf' + k, vrai ? 740 : 1180, 700, k % 2 ? rect(-13, -13, 26, 26, [P.jaune, P.corail, P.turquoise][k % 3], 5) : rond(0, 0, 13, [P.jaune, P.corail, P.turquoise][k % 3]))).join('') +
+    g('vf0', 650, 700, pastille('Vrai', { s: 66, f: P.turquoise, c: P.nuit })) + g('vf1', 1270, 700, pastille('Faux', { s: 66, f: P.corail, c: P.nuit })) +
+    g('ch', 960, 700, rond(0, 0, 88, P.nuit) + `<circle r="70" fill="none" stroke="${P.nuit2}" stroke-width="15"/>` + g('arc', 0, 0, trait('M0 -70A70 70 0 1 1 -.1 -70', P.jaune, 15)) + g('cpt', 0, 0, texte(0, 0, '' + d, { s: 72, c: P.blanc }))) +
+    g('ex', 960, 852, `<g>${rect(-larg(ex, 44, 600) / 2 - 45, -44, larg(ex, 44, 600) + 90, 88, P.nuit, 44, `stroke="${C}" stroke-width="5"`)}${texte(0, 0, ex, { s: 44, w: 600, c: P.blanc })}</g>`);
+});
+/* Trois idées : [titre, détail, icône, dit, dit du détail, couleur] */
+function vueTrois(s, L) {
+  L.forEach((l, i) => { const t = s.a(...[].concat(l[3])); s.anim('c' + i, 'y', t, .7, 900, 0, 'back'); s.monte('d' + i, s.a(...[].concat(l[4])) + .1, 30); s.oscille('i' + i, 'r', 6, 2.8, i / 3); });
+  return fond('nuit') + cin(s, 't', 960, 180, 'Trois *choses* à garder', .3, { s: 88, c: P.blanc, acc: P.jaune, pas: .2 }) + L.map((l, i) => g('c' + i, 400 + i * 560, 570, carte(510, 600, P.blanc) + rect(-255, -300, 510, 200, l[5], 34) + rect(-255, -150, 510, 50, l[5]) + texte(-150, -200, '' + (i + 1), { s: 170 }) + rond(120, -195, 82, P.blanc) + g('i' + i, 120, -195, ico(l[2], 0, 0, .75)) + texte(0, -5, l[0], { s: 50, max: 440 }) + g('d' + i, 0, 170, corps(0, 0, l[1], { s: 36, c: P.gris, max: 430 })))).join('');
+}
+VUES.fin = s => {
+  s.trace('ecg', .3, 1.8); s.anim('ecg', 'y', 2.1, .6, 0, 170, 'io'); s.anim('ecg', 'sy', 2.1, .6, 1, .3, 'io'); [...MARQUE].forEach((_, i) => s.pop('l' + i, 2 + i * .08)); s.pop('ab', 3.6); s.oscille('ab', 's', .03, 1.1); s.monte('me', 4.6); s.anim('m', 'x', 2.6, .9, -500, 0); s.anim('p', 'x', 2.8, .9, 500, 0); s.fondu('noir', s.d - 1.3, 1.1);
+  return fond('nuit') + g('ecg', 960, 330, trait(ECG(-1000, 0, 7, 290, 1), P.turquoise, 12)) + at(960, 0, lettres('l', 200, 330)) + g('ab', 960, 660, pastille('Abonne-toi', { s: 84, f: P.corail, c: P.nuit })) + g('me', 960, 830, corps(0, 0, EPISODE.fin, { s: 40, c: P.blanc })) + g('m', 330, 930, doc('md', 0, 0, .8, { gauche: 'leve', humeur: 'content' })) + g('p', 1590, 930, pat('pd', 0, 0, .78, { droite: 'leve', humeur: 'content' })) + g('noir', 0, 0, rect(-60, -60, 2040, 1200, P.nuit));
+};
+
+/* ============================================================
+   6. OUTILS D'ÉCRITURE : vue('id','fond',(o,s)=>[…]) ; le 1er argument de
+   chaque élément = quand il entre : 'expression dite', 'expression#2@+.3', secondes
+   ============================================================ */
+const FONDS = { nuit: [P.nuit, P.nuit2, '#103055'], clair: [P.blanc, P.turquoiseClair, P.corailClair], turquoise: [P.turquoise, '#13AE9E', '#3ED2C2'], jaune: [P.jaune, '#FFC23D', '#FFE09A'], corail: [P.corail, '#F4574A', '#FF8478'], menthe: [P.turquoiseClair, '#BFE8E1', P.blanc] };
+const SOLS = { nuit: '#081830', clair: '#E8E4D9', turquoise: '#13AE9E', jaune: '#F0BD4B', corail: '#D94F43', menthe: '#BCE2D3' };
+const aplat = k => rect(-400, -60, 2720, 1200, FONDS[k][0]) + rond(250, 170, 330, FONDS[k][1]) + rond(1700, 900, 420, FONDS[k][2]);
+const VIE = { r: ['r', 6, 2.8], y: ['y', 10, 3], s: ['s', .05, 1.4], x: ['x', 9, 2.6] };
+const outils = s => {
+  let k = 0, np = 0; const o = { s };
+  const T = o.T = q => { if (q == null) return .3; if (typeof q === 'number') return q < 0 ? s.d + q : q; const m = q.match(/^(.*?)(?:#(\d+))?(?:@([-+.\d]+))?$/); return s.a(m[1], +(m[2] || 1)) + +(m[3] || 0); };
+  const plus = (n, x) => { if (x.v) { const v = [].concat(VIE[x.v] || x.v); s.oscille(n + 'v', v[0], v[1], v[2], (k * .37) % 1); }
+    [].concat(x.b ?? []).forEach(q => s.bat(n, T(q), x.kb || 1.1)); (x.va || []).forEach(([q, dx, dy, e, d]) => { const t = T(q); d ??= .7; if (dx != null) s.anim(n, 'x', t, d, null, dx, 'io'); if (dy != null) s.anim(n, 'y', t, d, null, dy, 'io'); if (e != null) s.anim(n, 's', t, d, null, e, 'io'); });
+    (x.op || []).forEach(([q, v]) => s.anim(n, 'o', T(q), .35, null, v)); if (x.f != null) s.sort(n, T(x.f) - .32, .28); };
+  const mk = f => (q, x, y, c, x2 = {}) => { const n = 'e' + k++; f(n, T(q), x2); plus(n, x2); return g(n, x, y, x2.v ? g(n + 'v', 0, 0, c) : c); };
+  Object.assign(o, { pop: mk((n, t) => s.pop(n, t)), mon: mk((n, t) => s.monte(n, t, 90)), gd: mk((n, t) => s.glisse(n, t, 300)), gg: mk((n, t) => s.glisse(n, t, -300)), bas: mk((n, t) => s.anim(n, 'y', t, .7, 1050, 0, 'back')), hau: mk((n, t) => s.tombe(n, t)), tam: mk((n, t) => s.tamp(n, t)), tra: mk((n, t, x) => s.trace(n, t, x.d || .7)), fon: mk((n, t) => s.fondu(n, t)), la: mk(() => {}), ex: mk((n, t, x) => { s.anim(n, 's', t, x.d || .7, 0, 1, 'out'); s.anim(n, 'o', t, .1, 0, 1); }), hy: mk((n, t, x) => { s.anim(n, 'sy', t, x.d || .8, .001, 1, 'io'); }), hx: mk((n, t, x) => { s.anim(n, 'sx', t, x.d || .8, .001, 1, 'io'); }) });
+  o.mots = (q, x, y, t, x2 = {}) => { const n = 'e' + k++, r = cin(s, n + 'm', x, y, t, T(q), x2); plus(n, x2); if (!s.pistes[n]) s.fondu(n, 0, .01); return g(n, x, y, `<g transform="translate(${-x} ${-y})">${r}</g>`); };
+  o.fl = (q, d, c, w, x, y, r, x2 = {}) => o.tra(q, 0, 0, fleche(d, c, w, x, y, r), x2);
+  /* écrans successifs : [quand, fond, [éléments]] */
+  o.suite = (...L) => L.map((l, i) => { const n = 'P' + np++; s.plan(n, i ? T(l[0]) - .15 : 0, L[i + 1] ? T(L[i + 1][0]) - .15 : null); return plan(n, (l[1] ? aplat(l[1]) : '') + l[2].flat(9).join('')); }).join('');
+  o.duel = (q0, c0, q1, c1) => { const a = 'e' + k++, b = 'e' + k++; s.anim(a, 'x', T(q0), .6, -1100, 0); s.anim(b, 'x', T(q1), .6, 1100, 0); return g(a, 0, 0, rect(-60, -60, 1020, 1200, c0)) + g(b, 0, 0, rect(960, -60, 1100, 1200, c1)); };
+  o.sol = (k2, y) => rect(-400, y || 890, 2720, 400, SOLS[k2] || k2);
+  return o;
+};
+const vue = (id, f, c) => { VUES[id] = s => (f ? fond(f) : '') + [c(outils(s), s)].flat(9).join(''); };
+/* petites formes toutes prêtes */
+const pj = (t, s = 46) => pastille(t, { s, f: P.jaune, c: P.nuit }), pc = (t, s = 46) => pastille(t, { s, f: P.corail, c: P.nuit }), pt = (t, s = 46) => pastille(t, { s, f: P.turquoise, c: P.nuit }), pn = (t, s = 46) => pastille(t, { s }), pb = (t, s = 46) => pastille(t, { s, f: P.pur, c: P.nuit });
+const fiche = (w, h, x = {}) => { const c = x.c || P.turquoise, e = Math.min(h * .5, 280); return carte(w, h, x.f || P.pur) + (x.i ? rond(0, -h / 2 + e * .5 + 22, e * .42, c) + rond(0, -h / 2 + e * .5 + 22, e * .35, P.pur) + ico(x.i, 0, -h / 2 + e * .5 + 22, e / 270) : rect(-w / 2, -h / 2, w, 26, c, 13)) + texte(0, x.i ? (x.d ? h * .14 : h * .25) : (x.d ? -h * .16 : 8), x.t, { s: x.s || 56, max: w - 50, n: x.n || 2 }) + (x.d ? corps(0, x.i ? h * .345 : h * .2, x.d, { s: x.ds || 36, max: w - 60, c: P.gris }) : ''); };
+const rang = (w, i, t, x = {}) => carte(w, x.h || 120, x.f || P.pur) + ico(i, -w / 2 + 75, 0, (x.h || 120) / 195) + texte(-w / 2 + 150, 0, t, { s: x.s || 46, a: 'start', max: w - 180, n: x.n || 1, c: x.c || P.nuit });
+const medaillon = (i, r, c, l, x = {}) => rond(0, 0, r, c) + rond(0, 0, r * .84, P.pur) + ico(i, 0, 0, r / 112) + (l ? at(0, r + (x.s || 42) * 1.05, pastille(l, { s: x.s || 42, f: x.f || P.nuit, c: x.c || P.pur })) : '');
+const sable = (t, W, H, c) => rect(-W / 2, -H / 2, W, H, c, 20) + t;
+Object.assign(I, {
+  temple: (c = P.pur) => forme('M-78 -34L0 -76L78 -34Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + [-54, -18, 18, 54].map(x => rect(x - 9, -30, 18, 74, c, 2, `stroke="${P.nuit}" stroke-width="5"`)).join('') + rect(-76, 44, 152, 18, c, 3, `stroke="${P.nuit}" stroke-width="6"`),
+  rouleau: (c = '#F0DDB4') => rect(-46, -56, 92, 112, c) + rect(-62, -70, 124, 22, '#D9BE84', 11) + rect(-62, 48, 124, 22, '#D9BE84', 11) + ligne('M-28 -30H28M-28 -8H28M-28 14H28M-28 34H6', '#8A6B3A', 6),
+  triangle: (c = P.turquoise) => forme('M-70 52L-20 -58L74 52Z', P.pur, `stroke="${c}" stroke-width="13" stroke-linejoin="round"`) + ligne('M-52 52A26 26 0 0 0 -58 28', P.corail, 7),
+  canon: () => `<g transform="rotate(-28)">` + rect(-50, -24, 122, 48, P.nuit, 20) + rect(58, -30, 18, 60, P.gris, 6) + '</g>' + rond(-22, 34, 34, '#8A5A33') + rond(-22, 34, 22, '#C98B55') + rond(-22, 34, 7, P.nuit) + rond(70, -72, 14, P.corail),
+  de: (c = P.pur) => `<g transform="rotate(-12)">` + rect(-52, -52, 104, 104, c, 20, `stroke="${P.nuit}" stroke-width="7"`) + [[-26, -26], [26, 26], [0, 0], [26, -26], [-26, 26]].map(([x, y]) => rond(x, y, 10, P.nuit)).join('') + '</g>',
+  bandeau: () => rond(0, 0, 62, '#EDBE9A') + rect(-68, -28, 136, 38, P.nuit, 8) + ligne('M64 -12L88 -24M64 -6L90 6', P.nuit, 10) + ligne('M-18 32Q0 42 18 32', '#7A3B34', 7),
+  parachute: () => forme('M-76 -10A76 70 0 0 1 76 -10Q50 -30 26 -10Q0 -30 -26 -10Q-50 -30 -76 -10Z', P.corail) + forme('M-26 -10Q0 -30 26 -10C24 -50 14 -72 0 -80C-14 -72 -24 -50 -26 -10Z', P.jaune) + ligne('M-74 -8L0 50M-26 -8L0 50M26 -8L0 50M74 -8L0 50', P.nuit, 4) + rond(0, 50, 11, '#EDBE9A') + rect(-9, 60, 18, 24, P.turquoise, 6),
+  boite: (c = P.turquoise) => rect(-70, -46, 140, 92, P.pur, 8, `stroke="${P.nuit}" stroke-width="6"`) + rect(-70, -46, 140, 30, c, 6) + rect(-9, -4, 18, 40, P.corail, 3) + rect(-20, 7, 40, 18, P.corail, 3),
+  journal: () => rect(-66, -54, 132, 112, P.pur, 6, `stroke="${P.nuit}" stroke-width="6"`) + rect(-54, -42, 108, 24, P.nuit, 3) + rect(-54, -8, 50, 52, P.turquoise, 3) + ligne('M8 -4H52M8 14H52M8 32H40', P.gris, 7),
+  robot: (c = P.turquoise) => ligne('M0 -52V-76', P.nuit, 7) + rond(0, -78, 9, P.corail) + rect(-58, -52, 116, 92, c, 22) + rect(-42, -34, 84, 50, P.nuit, 14) + rond(-20, -10, 9, P.jaune) + rond(20, -10, 9, P.jaune) + ligne('M-20 28H20', P.nuit, 6) + rect(-76, -24, 14, 36, P.nuit, 6) + rect(62, -24, 14, 36, P.nuit, 6) + rect(-34, 46, 68, 22, c, 8),
+  calendrier: (t = '', c = P.corail) => rect(-60, -52, 120, 116, P.pur, 12, `stroke="${P.nuit}" stroke-width="6"`) + rect(-60, -52, 120, 34, c, 10) + ligne('M-30 -66V-40M30 -66V-40', P.nuit, 9) + (t ? texte(0, 26, t, { s: 50 }) : [-34, 0, 34].map(x => [4, 34].map(y => rect(x - 11, y - 9, 22, 18, P.gris, 4)).join('')).join('')),
+  horloge: (c = P.pur) => rond(0, 0, 64, P.nuit) + rond(0, 0, 52, c) + ligne('M0 -34V0L24 14', P.nuit, 9) + rond(0, 0, 7, P.corail),
+  montre: () => rect(-26, -78, 52, 156, P.nuit, 14) + rect(-44, -46, 88, 92, P.nuit, 24) + rect(-34, -36, 68, 72, '#123', 16) + ligne('M-26 2H-10L-2 -18L8 18L14 2H26', P.turquoise, 6),
+  telephone: (c = P.turquoiseClair) => rect(-42, -74, 84, 148, P.nuit, 16) + rect(-34, -58, 68, 110, c, 5) + rond(0, 62, 6, P.gris),
+  cadenas: (c = P.jaune) => ligne('M-30 -8V-34A30 30 0 0 1 30 -34V-8', P.nuit, 14) + rect(-50, -12, 100, 80, c, 14) + rond(0, 20, 12, P.nuit) + rect(-5, 22, 10, 28, P.nuit, 4),
+  ouvert: (c = P.jaune) => ligne('M-30 -8V-38A30 30 0 0 1 28 -48', P.nuit, 14) + rect(-50, -12, 100, 80, c, 14) + rond(0, 20, 12, P.nuit) + rect(-5, 22, 10, 28, P.nuit, 4),
+  enveloppe: (c = P.pur) => rect(-74, -48, 148, 100, c, 8, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M-70 -42L0 14L70 -42', P.nuit, 7) + rond(0, 18, 15, P.corail),
+  balance: (c = P.nuit) => ligne('M0 -62V50M-60 -46H60M-34 58H34', c, 9) + ligne('M-60 -46L-80 8M-60 -46L-40 8M60 -46L40 8M60 -46L80 8', c, 4) + forme('M-86 8H-34C-38 34 -82 34 -86 8Z', P.turquoise) + forme('M34 8H86C82 34 38 34 34 8Z', P.corail) + rond(0, -62, 10, P.jaune),
+  bouclier: (c = P.turquoise) => forme('M0 -72L60 -50V-4C60 38 30 60 0 74C-30 60 -60 38 -60 -4V-50Z', c) + forme('M0 -56V58C-24 46 -46 28 -46 -4V-40Z', '#fff', 'opacity=".3"') + ligne('M-22 0L-6 18L24 -18', P.pur, 11),
+  bebe: () => forme('M-34 0C-50 70 50 70 34 0Z', P.pur, `stroke="${P.turquoise}" stroke-width="6"`) + rond(0, -22, 38, '#EDBE9A') + rond(-13, -22, 5, P.nuit) + rond(13, -22, 5, P.nuit) + ligne('M-9 -6Q0 2 9 -6', '#7A3B34', 5) + ligne('M0 -58Q12 -68 4 -76', '#6B3A22', 6),
+  famille: () => at(-42, 0, I.personne(P.turquoise), .8) + at(42, 0, I.personne(P.corail), .8) + at(0, 30, I.personne(P.jaune), .6),
+  voiture: (c = P.corail) => forme('M-46 -8L-28 -42H28L48 -8Z', P.turquoiseClair, `stroke="${c}" stroke-width="9" stroke-linejoin="round"`) + rect(-78, -10, 156, 40, c, 14) + rond(-42, 32, 20, P.nuit) + rond(42, 32, 20, P.nuit) + rond(-42, 32, 8, P.pur) + rond(42, 32, 8, P.pur),
+  cle: (c = P.jaune) => rond(-40, 0, 32, c) + rond(-40, 0, 13, P.nuit) + rect(-12, -9, 88, 18, c, 5) + rect(44, 4, 14, 26, c, 3) + rect(64, 4, 12, 20, c, 3),
+  soleil: (c = P.jaune) => Array.from({ length: 8 }, (_, i) => `<g transform="rotate(${i * 45})">${ligne('M0 -54V-74', c, 10)}</g>`).join('') + rond(0, 0, 42, c),
+  lune: () => rond(0, 0, 58, '#D9DEE4') + rond(-18, -16, 13, '#B8C2CC') + rond(22, 8, 17, '#B8C2CC') + rond(-10, 28, 9, '#B8C2CC'),
+  goutte: (c = '#3BA7D6') => forme('M0 -72C30 -30 50 -4 50 22A50 50 0 0 1 -50 22C-50 -4 -30 -30 0 -72Z', c) + ligne('M-28 22A28 28 0 0 0 -6 48', '#fff', 8, 'opacity=".6"'),
+  flamme: () => forme('M0 72C-56 72 -62 18 -30 -14C-26 6 -8 2 -10 -20C-12 -44 0 -62 14 -76C12 -46 58 -20 54 26C52 56 28 72 0 72Z', P.corail) + forme('M2 68C-26 66 -28 34 -4 10C4 28 30 30 28 48C26 60 16 68 2 68Z', P.jaune),
+  volcan: () => forme('M-80 60L-26 -34H26L80 60Z', '#8A5A33') + forme('M-26 -34H26L36 -14L18 -2L6 -18L-10 6L-24 -12L-36 -16Z', P.corail) + rond(0, -56, 12, P.corail) + rond(-22, -66, 8, P.jaune) + rond(24, -70, 9, P.jaune),
+  montagne: () => forme('M-80 56L-22 -56L16 14L36 -20L80 56Z', '#7D8995') + forme('M-22 -56L-42 -16L-26 -24L-14 -10L-2 -20Z', P.pur),
+  caillou: (c = '#8C7F76') => forme('M-64 30L-52 -24L-10 -50L40 -36L66 6L52 42L-30 50Z', c) + forme('M-52 -24L-10 -50L-4 -10L-30 16Z', '#fff', 'opacity=".18"') + forme('M66 6L52 42L-30 50L20 10Z', P.nuit, 'opacity=".16"'),
+  meteorite: () => ligne('M20 -20L84 -76M34 6L90 -36M-2 -34L44 -84', P.jaune, 11) + at(-18, 18, I.caillou('#6E5C55'), .86) + rond(-34, 12, 8, '#4B3E39') + rond(-4, 30, 11, '#4B3E39'),
+  bacterie: (c = P.turquoise) => ligne('M56 8C78 26 74 -14 94 2M-50 -24L-62 -40M-14 -36L-18 -54M24 -36L30 -54M-50 24L-62 40M-14 36L-18 54M24 36L30 54', c, 6) + rect(-66, -36, 130, 72, c, 36) + ligne('M-34 4C-20 -18 -8 18 8 -2S30 -8 36 6', P.pur, 7),
+  poisson: (c = P.turquoise) => forme('M-60 0C-34 -44 26 -40 48 0C26 40 -34 44 -60 0Z', c) + forme('M40 0L82 -34V34Z', c) + rond(-32, -8, 7, P.nuit) + ligne('M-6 -20Q8 0 -6 20', '#fff', 6, 'opacity=".5"'),
+  arbre: () => rect(-11, 4, 22, 66, '#8A5A33', 5) + rond(0, -28, 44, '#3E9B62') + rond(-32, 0, 28, '#52B177') + rond(32, 0, 28, '#52B177'),
+  fleur: (c = P.corail) => ligne('M0 10V72M0 46Q24 40 32 22', '#3E9B62', 8) + [0, 72, 144, 216, 288].map(a => `<g transform="translate(0 -20) rotate(${a})">${rond(0, -28, 20, c)}</g>`).join('') + rond(0, -20, 17, P.jaune),
+  dino: (c = '#3E9B62') => forme('M-86 34C-66 34 -52 22 -44 2C-34 -22 0 -34 24 -22C34 -46 34 -66 50 -72C70 -78 86 -66 84 -56C82 -48 66 -50 60 -50C56 -30 54 0 40 18V58H22V30H-10V58H-28V28C-44 40 -66 42 -86 34Z', c) + rond(60, -62, 5, P.nuit),
+  oiseau: (c = P.jaune) => forme('M-70 -10C-40 -50 -6 -30 0 -8C6 -30 40 -50 70 -10C40 -24 18 -10 0 20C-18 -10 -40 -24 -70 -10Z', c),
+  oeuf: () => forme('M0 -66C34 -66 54 -8 54 20A54 48 0 0 1 -54 20C-54 -8 -34 -66 0 -66Z', '#F3EAD6', `stroke="${P.nuit}" stroke-width="6"`) + rond(-14, 0, 6, '#D8C9A6') + rond(16, 24, 8, '#D8C9A6') + rond(12, -26, 5, '#D8C9A6'),
+  singe: () => rond(-52, -6, 20, '#8A5A33') + rond(52, -6, 20, '#8A5A33') + rond(0, -6, 52, '#8A5A33') + rond(-18, -14, 23, '#E8C49A') + rond(18, -14, 23, '#E8C49A') + `<ellipse cx="0" cy="18" rx="34" ry="25" fill="#E8C49A"/>` + rond(-16, -14, 7, P.nuit) + rond(16, -14, 7, P.nuit) + ligne('M-16 24Q0 34 16 24', P.nuit, 5),
+  girafe: (c = P.jaune) => ligne('M-34 66V22M30 66V22', c, 13) + forme('M-46 26C-50 -6 20 -8 26 -14L44 -84L60 -78L46 26Z', c) + forme('M40 -92C52 -100 84 -84 84 -72C74 -64 50 -68 44 -72Z', c) + ligne('M50 -90L48 -106', c, 5) + [[-22, 8], [6, 12], [30, -4], [44, -36], [50, -58]].map(([x, y]) => rond(x, y, 8, '#B9773F')).join('') + rond(64, -82, 4, P.nuit),
+  mouche: (c = P.nuit2) => `<ellipse cx="-34" cy="-6" rx="42" ry="17" fill="${P.turquoiseClair}" transform="rotate(24 -34 -6)" stroke="${c}" stroke-width="4"/><ellipse cx="34" cy="-6" rx="42" ry="17" fill="${P.turquoiseClair}" transform="rotate(-24 34 -6)" stroke="${c}" stroke-width="4"/><ellipse cx="0" cy="16" rx="19" ry="38" fill="${c}"/>` + rond(0, -32, 20, c) + rond(-13, -38, 9, P.corail) + rond(13, -38, 9, P.corail),
+  crane: (c = '#F3EAD6') => forme('M-52 -6C-56 -72 56 -72 52 -6C52 12 40 20 34 24V48H-34V24C-40 20 -52 12 -52 -6Z', c, `stroke="${P.nuit}" stroke-width="5"`) + rond(-21, -4, 15, P.nuit) + rond(21, -4, 15, P.nuit) + forme('M0 10L-8 26H8Z', P.nuit) + ligne('M-12 36V48M0 36V48M12 36V48', P.nuit, 5),
+  pansement: () => `<g transform="rotate(-32)">` + rect(-76, -24, 152, 48, '#E8B48C', 24) + rect(-26, -24, 52, 48, '#F3D3B6') + [[-10, -8], [10, -8], [-10, 9], [10, 9]].map(([x, y]) => rond(x, y, 4, '#B07A53')).join('') + '</g>',
+  croix: (c = P.corail) => rect(-20, -60, 40, 120, c, 8) + rect(-60, -20, 120, 40, c, 8),
+  plume: (c = P.turquoise) => forme('M60 -76C-10 -70 -50 -10 -40 42C10 40 60 0 60 -76Z', c) + ligne('M44 -52C10 -20 -30 30 -58 74', P.nuit, 7),
+  podium: () => rect(-30, -34, 60, 94, P.jaune, 4) + rect(-84, -4, 54, 64, P.turquoise, 4) + rect(30, 14, 54, 46, P.corail, 4) + texte(0, 0, '1', { s: 42 }),
+  drapeau: (c = P.corail) => ligne('M-44 72V-68', P.nuit, 10) + forme('M-40 -64C-10 -80 24 -44 62 -60V4C24 20 -10 -16 -40 0Z', c),
+  trophee: () => forme('M-36 -62H36C36 -10 22 14 0 18C-22 14 -36 -10 -36 -62Z', P.jaune) + ligne('M-38 -50C-70 -50 -62 -10 -30 -8M38 -50C70 -50 62 -10 30 -8', P.jaune, 9) + rect(-8, 14, 16, 26, P.jaune) + rect(-36, 38, 72, 22, P.nuit, 5),
+  chaine: (c = P.gris) => [-46, 0, 46].map(x => `<rect x="${x - 31}" y="-19" width="62" height="38" rx="19" fill="none" stroke="${c}" stroke-width="13"/>`).join(''),
+  ville: () => rect(-74, -20, 38, 84, P.nuit2, 3) + rect(-32, -64, 44, 128, P.nuit, 3) + rect(16, -36, 32, 100, P.turquoiseFonce, 3) + rect(52, 0, 26, 64, P.nuit2, 3) + [[-64, -6], [-50, 14], [-20, -48], [-4, -28], [-20, -8], [-4, 14], [26, -20], [26, 6], [60, 14]].map(([x, y]) => rect(x, y, 10, 12, P.jaune, 2)).join(''),
+  ampoule: (c = P.jaune) => forme('M-20 34C-20 14 -46 2 -46 -26A46 46 0 0 1 46 -26C46 2 20 14 20 34Z', c) + rect(-20, 36, 40, 12, P.nuit, 4) + rect(-14, 52, 28, 12, P.nuit, 5) + ligne('M-14 -20L0 -6L14 -20M0 -6V30', P.nuit, 5),
+  cercueil: () => forme('M-22 -74H22L42 -30L22 74H-22L-42 -30Z', '#8A5A33', `stroke="${P.nuit}" stroke-width="6"`) + rect(-5, -50, 10, 56, P.jaune) + rect(-18, -34, 36, 10, P.jaune),
+  menottes: () => `<circle cx="-40" cy="10" r="30" fill="none" stroke="${P.gris}" stroke-width="13"/><circle cx="40" cy="10" r="30" fill="none" stroke="${P.gris}" stroke-width="13"/>` + ligne('M-14 -12L0 -22L14 -12', P.gris, 9),
+  seringue: (c = P.turquoise) => `<g transform="rotate(45)">` + rect(-16, -36, 32, 78, P.pur, 5, `stroke="${P.nuit}" stroke-width="6"`) + rect(-12, 0, 24, 38, c) + ligne('M0 44V78', P.gris, 5) + ligne('M0 -36V-64M-20 -66H20M-24 -38H24', P.nuit, 8) + '</g>',
+  coche: (c = P.turquoiseFonce) => ok(c, 1.4), croixr: (c = P.corail) => non(c, 1.4),
+});
+/* Savant antique : toge, barbe, couronne */
+const grec = (n, x, y, s, nom, o = {}) => { const h = o.haut || P.pur; S.oscille(n + '-tete', 'r', 1.4, 4.4); return at(x, y, `<ellipse cx="0" cy="2" rx="120" ry="14" fill="${P.nuit}" opacity=".14"/>` + g(n, 0, 0, forme('M-88 -424C-86 -466 -60 -474 -24 -476Q0 -456 24 -476C60 -474 86 -466 88 -424L108 -6H-108Z', h) + ligne('M-60 -440C-20 -360 50 -300 90 -270M-70 -330C-40 -230 -50 -100 -70 -20M10 -300C30 -200 20 -100 10 -20M60 -240C70 -160 70 -80 70 -20', '#C9C0A8', 7) + ligne('M-66 -430L-104 -330L-20 -290', h, 46) + rond(-8, -288, 23, '#E8B48C') + at(26, -300, I.rouleau(), .55, 14) + rect(-21, -506, 42, 50, '#D39A70') +
+  g(n + '-tete', 0, -480, `<g transform="translate(0 480)">` + `<ellipse cx="0" cy="-550" rx="58" ry="66" fill="#E8B48C"/>` + forme('M-58 -540C-66 -470 -30 -430 0 -430C30 -430 66 -470 58 -540C44 -500 26 -512 0 -512C-26 -512 -44 -500 -58 -540Z', o.barbe || '#C9CDD3') + forme('M-60 -552C-68 -628 -20 -640 6 -632C48 -640 68 -606 60 -552C54 -574 44 -588 28 -592C0 -584 -34 -586 -44 -590C-54 -580 -58 -566 -60 -552Z', o.barbe || '#C9CDD3') + `<g transform="translate(0 -548)"><g class="yeux">${rond(-21, 0, 6.5, P.nuit)}${rond(21, 0, 6.5, P.nuit)}</g></g>` + ligne('M-32 -566L-12 -568M32 -566L12 -568', '#8B8F98', 6) + ligne('M-14 -500H14', '#7A3B34', 6) + ligne('M-58 -580C-30 -606 30 -606 58 -580', '#3E9B62', 11) + '</g>')) + (nom ? at(0, -700, pastille(nom, { s: 46 })) : ''), s); };
+/* Étoiles, Terre, savants et portraits ronds */
+const etoiles = (o, n = 16) => Array.from({ length: n }, (_, i) => o.la(0, 90 + (i * 397) % 1780, 90 + (i * 233) % 620, rond(0, 0, 3 + i % 3 * 2, i % 4 ? P.blanc : P.jaune), { v: ['s', .4, 1.5 + (i % 5) * .3] }));
+const terre = (n, r, ph = 14) => { const k = r / 66; S.oscille(n, 'r', 5, ph); return rond(0, 0, r * 1.12, '#3BA7D6', 'opacity=".25"') + g(n, 0, 0, at(0, 0, I.terre(), k)); };
+const braise = r => rond(0, 0, r * 1.2, P.corail, 'opacity=".25"') + rond(0, 0, r, '#7A2E22') + forme(`M${-r * .7} ${-r * .3}Q${-r * .2} ${-r * .1} ${-r * .3} ${r * .4}T${r * .1} ${r * .8}M0 ${-r * .9}Q${r * .2} ${-r * .3} ${r * .6} ${-r * .2}T${r * .8} ${r * .4}M${-r * .1} 0Q${r * .3} ${r * .2} ${r * .3} ${r * .6}`, 'none', `stroke="${P.jaune}" stroke-width="${r * .1}" stroke-linecap="round"`) + rond(-r * .45, -r * .4, r * .12, P.corail) + rond(r * .3, r * .1, r * .15, P.corail);
+const eveque = (n, x, y, s, o = {}) => qui(n, x, y, s, 'ancien', { blouse: 0, haut: '#7C2F3A', bas: '#7C2F3A', droite: 'leve', ...o }) + at(x, y - 545 * s, forme('M-46 0C-60 -70 -20 -120 0 -140C20 -120 60 -70 46 0Z', P.pur, `stroke="${P.jaune}" stroke-width="7"`) + ligne('M0 -112V-20M-24 -66H24', P.jaune, 8), s);
+const savant = (n, x, y, s, o = {}) => qui(n, x, y, s, 'ancien', { blouse: 0, haut: o.h || '#4B3A5E', bas: P.nuit2, lunettes: 0, ...o });
+/* Portrait rond avec nom */
+const portrait = (n, nom, c, k, x = {}) => rond(0, 0, 150, c) + `<clipPath id="cp-${n}"><circle r="136"/></clipPath><g clip-path="url(#cp-${n})">${rond(0, 0, 136, x.f || P.turquoiseClair)}${qui(n, 0, 640, 1.18, k, x)}</g>` + at(0, 190, pastille(nom, { s: x.s || 46 }));
+
+/* ---------- compositions toutes prêtes (épisodes 11 à 19) ---------- */
+const tit = (o, q, t, f = pn, s = 58, y = 140) => o.pop(q, 960, y, f(t, s));
+const PX = [[], [960], [500, 1420], [400, 960, 1520], [270, 730, 1190, 1650], [220, 590, 960, 1330, 1700]], PW = [0, 760, 700, 520, 430, 350];
+/* cartes(o, [[quand, icône, titre, couleur, quand2, détail]…], {y,h,s,ds}) */
+const cartes = (o, L, x = {}) => { const n = L.length, w = x.w || PW[n], h = x.h || 440, y = x.y || 470; return L.map((l, i) => [o.bas(l[0], (x.X || PX[n])[i], y, fiche(w, h, { i: l[1], c: l[3] || [P.turquoise, P.corail, P.jaune, '#7C6BD6', '#4E9BE6'][i], t: l[2], s: x.s || [0, 72, 62, 52, 44, 38][n], n: x.n || 2 })), l[5] ? o.pop(l[4], (x.X || PX[n])[i], y + h / 2 + 70, pb(l[5], x.ds || [0, 54, 50, 42, 36, 32][n])) : '']); };
+/* lignes(o, x, [[quand, icône, texte, fond]…], {w,h,s,y,pas}) : l'ensemble est centré sur y */
+const lignes = (o, X, L, x = {}) => { const h = x.h || 130, p = x.pas || h + 36, y = (x.y || 500) - (L.length - 1) * p / 2; return L.map((l, i) => o[x.m || 'gd'](l[0], X, y + i * p, rang(x.w || 980, l[1], l[2], { h, s: x.s || 54, f: l[3], n: x.n }))); };
+const cercle = (i, r, c = P.blanc, k = 1) => rond(0, 0, r, c) + ico(i, 0, 0, r / 100 * k);
+const chiffre = (t, l, c = '#C93A2D', s = 170, s2 = 48, c2 = P.nuit) => texte(0, -s * .22, t, { s, c }) + corps(0, s * .58, l, { s: s2, c: c2 });
+const groupe = (o, q, L, y = 900, k = .72, x0 = 300, pas = 440, d = .14) => L.map((l, i) => o.mon(typeof q === 'number' ? q + i * d : q.split('@')[0] + '@+' + (+(q.split('@')[1] || 0) + i * d).toFixed(2), x0 + i * pas, y, qui('gr' + (o.ng = (o.ng || 0) + 1), 0, 0, k, l[0], l[1] || {})));
+Object.assign(I, {
+  os: (c = '#F3EAD6') => { const b = (k, e) => ligne('M-38 34L38 -34', k, 26 + e) + rond(-52, 30, 17 + e / 2, k) + rond(-36, 50, 17 + e / 2, k) + rond(52, -30, 17 + e / 2, k) + rond(36, -50, 17 + e / 2, k); return b(P.nuit, 12) + b(c, 0); },
+  verre: (c = P.jaune) => forme('M-44 -66H44L32 66H-32Z', P.pur, `stroke="${P.nuit}" stroke-width="7" stroke-linejoin="round"`) + forme('M-38 -22H38L29 60H-29Z', c) + rond(-10, 10, 6, P.pur) + rond(12, 34, 5, P.pur) + rond(8, -6, 4, P.pur),
+  biere: () => ligne('M40 -20H66V34H40', P.nuit, 12) + rect(-46, -44, 90, 112, P.jaune, 8, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M-20 -10V44M0 -10V44M20 -10V44', '#E0A83A', 7) + [-36, -12, 12, 36].map((x, i) => rond(x, -48 - i % 2 * 8, 21, P.pur)).join(''),
+  bouteille: (c = '#3E9B62') => rect(-13, -78, 26, 44, c, 4) + rect(-16, -80, 32, 16, P.corail, 4) + forme('M-13 -38C-34 -20 -34 -6 -34 6V68H34V6C34 -6 34 -20 13 -38Z', c) + rect(-34, 8, 68, 36, P.pur),
+  cigarette: () => rect(-78, 8, 120, 26, P.pur, 5, `stroke="${P.nuit}" stroke-width="5"`) + rect(-78, 8, 44, 26, '#E0A25A', 5, `stroke="${P.nuit}" stroke-width="5"`) + rect(40, 9, 16, 24, P.corail, 4) + ligne('M62 -4C44 -22 78 -34 58 -58', P.gris, 8),
+  note: (c = P.nuit) => ligne('M-24 40V-50L44 -64V24', c, 12) + `<ellipse cx="-42" cy="44" rx="25" ry="19" fill="${c}" transform="rotate(-18 -42 44)"/><ellipse cx="26" cy="28" rx="25" ry="19" fill="${c}" transform="rotate(-18 26 28)"/>`,
+  faluche: () => `<ellipse cx="6" cy="-10" rx="78" ry="42" fill="${P.nuit}"/>` + forme('M-58 8H54V40Q-2 58 -58 40Z', P.corail) + rond(-20, -22, 9, P.jaune) + rond(14, -30, 9, P.turquoise) + rond(44, -14, 9, P.pur),
+  fresque: () => rect(-78, -58, 156, 116, '#8A5A33', 6) + rect(-66, -46, 132, 92, P.turquoiseClair) + rond(-30, -14, 18, P.corail) + forme('M-66 46L-20 6L10 30L36 0L66 34V46Z', P.turquoise) + rond(38, -24, 11, P.jaune),
+  groupe: () => at(-46, 6, I.personne(P.turquoise), .72) + at(46, 6, I.personne(P.corail), .72) + at(0, 14, I.personne(P.nuit2), .85),
+  loi: () => rect(-52, -66, 104, 132, P.corail, 8) + rect(-52, -66, 18, 132, '#C93A2D', 6) + texte(10, 0, '§', { s: 84, c: P.pur }),
+  stop: () => forme('M-28 -68H28L68 -28V28L28 68H-28L-68 28V-28Z', P.corail) + rect(-42, -13, 84, 26, P.pur, 5),
+  serveur: (c = P.turquoise) => [-46, 0, 46].map((y, i) => rect(-62, y - 19, 124, 38, P.nuit, 8) + rond(-42, y, 7, i === 1 ? P.corail : c) + rond(-22, y, 7, P.jaune) + ligne(`M8 ${y}H44`, P.gris, 6)).join(''),
+  usb: (c = P.turquoise) => rect(-26, -20, 52, 90, c, 12) + rect(-20, -62, 40, 44, '#C9D1D9', 3, `stroke="${P.nuit}" stroke-width="5"`) + rect(-11, -48, 7, 12, P.nuit) + rect(5, -48, 7, 12, P.nuit) + rond(0, 28, 9, P.pur),
+  qr: () => rect(-66, -66, 132, 132, P.pur, 8, `stroke="${P.nuit}" stroke-width="6"`) + [[-50, -50], [16, -50], [-50, 16]].map(([x, y]) => rect(x, y, 34, 34, P.nuit, 4) + rect(x + 7, y + 7, 20, 20, P.pur, 2) + rect(x + 12, y + 12, 10, 10, P.nuit)).join('') + [[18, 18], [36, 18], [26, 32], [44, 40], [18, 46], [34, 48], [-6, -44], [-6, -20], [-44, -6], [-20, -6], [4, 0], [-6, 22], [30, -4], [46, 4]].map(([x, y]) => rect(x - 5, y - 5, 10, 10, P.nuit)).join(''),
+  neurone: (c = '#7C6BD6') => ligne('M-34 -10L-74 -44M-34 -10L-80 0M-34 -10L-66 40M-34 -10L-20 -60M-34 -10L-28 48', c, 9) + rond(-34, -6, 27, c) + rond(-34, -6, 10, P.pur) + ligne('M-10 -4C16 6 20 -16 46 -6M46 -6L76 -34M46 -6L82 2M46 -6L70 32', c, 9),
+  biface: () => forme('M0 -76C26 -50 50 0 44 34C36 70 -36 70 -44 34C-50 0 -26 -50 0 -76Z', '#8C7F76', `stroke="${P.nuit}" stroke-width="6"`) + ligne('M0 -60L-14 -10L-34 20M-14 -10L10 26L-6 58M10 26L38 10', '#5D534C', 6),
+  bassin: (c = '#F3EAD6') => forme('M-74 -44C-50 -70 -22 -50 -12 -30H12C22 -50 50 -70 74 -44C84 -8 58 18 34 24L22 54H-22L-34 24C-58 18 -84 -8 -74 -44Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + `<ellipse cx="0" cy="12" rx="22" ry="17" fill="${P.nuit}"/>`,
+  pied: (c = '#EDBE9A') => forme('M-52 -70H-14V0C10 6 60 14 72 32C78 44 70 52 58 52H20C10 42 -10 42 -18 52H-46C-60 52 -58 20 -52 0Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`),
+  feu: () => I.flamme() + ligne('M-58 74L58 58M-58 58L58 74', '#8A5A33', 14),
+  herbes: () => [-60, -36, -12, 12, 36, 60].map((x, i) => ligne(`M${x} 56Q${x + 4} 10 ${x + (i % 2 ? 16 : -14)} ${-30 - i % 3 * 14}`, i % 2 ? '#D9A72E' : '#B98A1E', 9)).join(''),
+  valise: (c = '#A9714B') => ligne('M-24 -40V-60H24V-40', P.nuit, 10) + rect(-70, -40, 140, 96, c, 12) + rect(-46, -40, 12, 96, '#8A5A33') + rect(34, -40, 12, 96, '#8A5A33'),
+  cible2: () => rond(0, 0, 66, P.corail) + rond(0, 0, 46, P.pur) + rond(0, 0, 26, P.corail) + rond(0, 0, 9, P.pur),
+  balancier: () => I.balance(), liste: () => rect(-54, -66, 108, 132, P.pur, 10, `stroke="${P.nuit}" stroke-width="6"`) + [-34, 0, 34].map(y => ligne(`M-38 ${y}L-30 ${y + 9}L-16 ${y - 9}`, P.turquoiseFonce, 7) + ligne(`M0 ${y}H36`, P.gris, 8)).join(''),
+  signature: () => rect(-54, -66, 108, 132, P.pur, 8, `stroke="${P.nuit}" stroke-width="6"`) + ligne('M-34 -40H34M-34 -18H34M-34 4H10', P.gris, 7) + ligne('M-32 40C-16 16 -10 52 2 34S20 30 36 38', '#2A4F9A', 6),
+  camion: (c = P.pur) => rect(-78, -38, 96, 72, c, 8, `stroke="${P.nuit}" stroke-width="6"`) + forme('M18 -14H52L76 10V34H18Z', c, `stroke="${P.nuit}" stroke-width="6"`) + rect(-40, -24, 14, 40, P.corail) + rect(-53, -11, 40, 14, P.corail) + rond(-44, 40, 17, P.nuit) + rond(46, 40, 17, P.nuit) + rect(-10, -52, 22, 13, '#4E9BE6', 4),
+  tension: () => rect(-70, -34, 84, 68, P.nuit, 14) + rect(-58, -22, 60, 34, P.turquoiseClair, 5) + ligne('M14 0H44Q66 0 66 24V40', P.nuit, 7) + `<ellipse cx="66" cy="54" rx="15" ry="20" fill="${P.corail}"/>`,
+  poubelle: (c = P.gris) => rect(-46, -40, 92, 110, c, 10) + rect(-60, -56, 120, 18, P.nuit, 6) + rect(-18, -70, 36, 16, P.nuit, 6) + ligne('M-20 -18V48M0 -18V48M20 -18V48', P.pur, 7),
+});
+I.coffre = () => rect(-70, -62, 140, 124, '#8FA0B5', 14, `stroke="${P.nuit}" stroke-width="7"`) + rect(-52, -44, 104, 88, '#B9C6D6', 8) + rond(0, 0, 28, P.jaune, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M0 -18V18M-18 0H18', P.nuit, 6) + rect(-56, 62, 22, 12, P.nuit, 3) + rect(34, 62, 22, 12, P.nuit, 3);
+
+/* ===== outils communs S7ab Med 2 (épisodes 2 et suivants) ===== */
+const RG = '#C93A2D', SOMBRE = '#7E1F2E', VIF = '#E8443A', OCRE = '#D9BE84';
+const halo = r => `<circle r="${r}" fill="none" stroke="${P.corail}" stroke-width="10"/>`;
+const port = (n, nom, c, k, x) => portrait('po' + n, nom, c, k, { blouse: 0, ...x });
+Object.assign(I, {
+  mouton: () => ligne('M-26 34V66M22 34V66', P.nuit, 11) + [[-34, 4], [-12, -20], [16, -20], [36, 4], [14, 22], [-14, 22], [0, 0]].map(([x, y]) => rond(x, y, 27, P.pur)).join('') + `<ellipse cx="-62" cy="-8" rx="21" ry="26" fill="${P.nuit}"/>` + rond(-68, -12, 4, P.pur) + ligne('M-46 -24L-34 -30', P.nuit, 9),
+  cochon: () => ligne('M-30 30V62M28 30V62', '#D98B86', 14) + `<ellipse cx="2" cy="6" rx="60" ry="38" fill="#F4A9A4"/>` + rond(-54, -8, 27, '#F4A9A4') + `<ellipse cx="-74" cy="-2" rx="11" ry="14" fill="#D98B86"/>` + rond(-52, -16, 4, P.nuit) + forme('M-50 -34L-34 -46L-32 -22Z', '#D98B86') + ligne('M60 -6Q78 -14 70 -26', '#D98B86', 6),
+  elephant: () => ligne('M-8 30V64M44 30V64', '#7D8995', 24) + `<ellipse cx="20" cy="4" rx="56" ry="42" fill="#93A0AD"/>` + rond(-34, -18, 34, '#93A0AD') + `<ellipse cx="-16" cy="-16" rx="20" ry="28" fill="#7D8995"/>` + ligne('M-60 -10C-78 14 -70 44 -78 56Q-90 62 -92 48', '#93A0AD', 17) + rond(-46, -24, 5, P.nuit),
+  foie: (c = '#9C4636') => forme('M-74 -8C-70 -50 -10 -50 24 -40C54 -36 84 -30 76 -10C62 22 22 14 0 34C-26 56 -78 40 -74 -8Z', c) + ligne('M10 -38C14 -16 10 6 2 26', '#6E2C22', 6) + forme('M-10 34C-2 58 20 56 16 32Z', '#6FA85A'),
+  estomac: () => forme('M-24 -66H-2C-4 -30 10 -40 34 -34C70 -24 62 40 20 48C-10 54 -30 40 -52 56L-62 34C-40 18 -16 20 -20 -10Z', '#F0A79C', `stroke="${SOMBRE}" stroke-width="6"`),
+  uterus: (c = P.corail) => forme('M-30 -40C-14 -52 14 -52 30 -40C38 -20 16 10 14 44H-14C-16 10 -38 -20 -30 -40Z', c) + ligne('M-28 -38C-58 -56 -72 -30 -66 -8M28 -38C58 -56 72 -30 66 -8', c, 10) + rond(-66, 2, 13, P.jaune) + rond(66, 2, 13, P.jaune),
+  serpent: (c = '#3E9B62') => ligne('M-70 40C-40 70 -20 10 6 34S60 40 50 0S-10 -6 -6 -36S40 -60 60 -46', c, 22) + rond(60, -48, 15, c) + rond(66, -52, 4, P.nuit) + ligne('M74 -46L90 -44', P.corail, 5),
+  soufflet: () => forme('M-70 0L20 -46V46Z', '#8A5A33') + forme('M20 -46L44 -34V34L20 46Z', OCRE) + ligne('M-44 -12V12M-20 -24V24M4 -36V36', '#6E4527', 6) + ligne('M44 -26L78 -38M44 26L78 38', P.nuit, 12) + rect(-86, -6, 22, 12, P.nuit, 4),
+  pompe: () => rect(-24, -20, 48, 88, P.turquoise, 8, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M0 -20V-56M-34 -58H34', P.nuit, 11) + ligne('M24 40H60V60', P.nuit, 12) + rect(-46, 64, 92, 12, P.nuit, 5),
+  brique: () => [[-68, -40], [4, -40], [-32, 0], [-68, 40], [4, 40]].map(([x, y]) => rect(x, y - 16, 66, 32, P.corail, 4)).join(''),
+  cygne: (c = P.pur) => ligne('M-34 10C-60 -20 -20 -44 -44 -66', c, 17) + rond(-44, -66, 14, c) + forme('M-54 -72L-80 -62L-54 -58Z', P.corail) + forme('M-46 8C-50 60 40 66 76 6C60 -6 10 -28 -20 -8Z', c) + rond(-46, -70, 3.5, c === P.pur ? P.nuit : P.pur) + ligne('M-78 56Q-50 44 -22 56T34 56T84 56', '#3BA7D6', 8),
+  eglise: () => rect(-50, -8, 100, 76, P.pur, 4, `stroke="${P.nuit}" stroke-width="6"`) + forme('M-60 -6L0 -46L60 -6Z', P.corail) + ligne('M0 -46V-80M-13 -68H13', P.nuit, 8) + forme('M-14 68V34A14 14 0 0 1 14 34V68Z', P.nuit),
+  couronne: () => forme('M-60 34L-68 -34L-30 -4L0 -50L30 -4L68 -34L60 34Z', P.jaune, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + rect(-60, 34, 120, 18, P.jaune, 4, `stroke="${P.nuit}" stroke-width="6"`) + rond(0, 6, 9, P.corail),
+  ruban: () => ligne('M-34 66C-6 14 30 -26 22 -52C14 -76 -14 -76 -22 -52C-30 -26 6 14 34 66', VIF, 24),
+  train: () => rect(-70, -20, 60, 60, P.nuit2, 6) + rect(-18, -6, 88, 46, P.corail, 8) + rect(40, -36, 18, 34, P.nuit, 3) + rect(-56, -8, 30, 24, P.jaune, 3) + [-46, -4, 40].map(x => rond(x, 46, 17, P.nuit) + rond(x, 46, 6, P.gris)).join('') + rond(56, -54, 13, P.gris) + rond(74, -68, 9, P.gris),
+  tissu: () => [-48, -16, 16, 48].map((y, i) => rect(-66, y - 11, 132, 22, i % 2 ? OCRE : P.turquoise, 5)).join('') + [-48, -16, 16, 48].map((x, i) => rect(x - 9, -66, 18, 132, i % 2 ? P.turquoise : OCRE, 5, 'opacity=".75"')).join(''),
+  epee: () => `<g transform="rotate(40)">` + rect(-9, -80, 18, 104, '#C9D1D9', 4) + rect(-32, 22, 64, 13, P.jaune, 4) + rect(-8, 34, 16, 36, '#8A5A33', 4) + '</g>',
+  ecluse: () => rect(-78, 6, 156, 56, '#3BA7D6', 4) + rect(-78, -22, 70, 30, '#3BA7D6') + rect(-14, -52, 28, 114, P.nuit, 4) + rect(-28, -62, 56, 14, P.jaune, 4) + ligne('M-64 -8H-34M28 26H58', P.pur, 7),
+  valve: () => rect(-54, -70, 108, 140, '#F4A59C', 6) + rect(-40, -70, 80, 140, '#6E8CC9') + ligne('M-40 34C-36 0 -14 -8 -5 -26M40 34C36 0 14 -8 5 -26', P.pur, 10) + ligne('M0 58V-46M-12 -32L0 -48L12 -32', P.nuit, 8),
+  labo: () => at(-24, 4, I.fiole(), .8) + at(40, 10, I.micro(), .62),
+  momie: () => rect(-38, -74, 76, 148, OCRE, 36, `stroke="${P.nuit}" stroke-width="6"`) + ligne('M-34 -20L34 -4M-34 6L34 22M-34 32L34 48M-30 -44L30 -54', '#A98B55', 6) + rond(-12, -36, 5, P.nuit) + rond(12, -36, 5, P.nuit),
+  bibli: () => rect(-72, -64, 144, 128, '#8A5A33', 6) + [-52, 10].map(y => rect(-60, y, 120, 48, '#6E4527')).join('') + [-54, -38, -22, -4, 14, 30, 44].map((x, i) => rect(x, -48, 12, 44, [P.corail, P.jaune, P.turquoise][i % 3], 2) + rect(x, 14, 12, 44, [P.turquoise, P.pur, P.corail][i % 3], 2)).join(''),
+  bistouri: () => `<g transform="rotate(45)">` + rect(-9, -8, 18, 84, P.gris, 6) + forme('M-9 -8V-70Q14 -50 9 -8Z', '#DCE3EA', `stroke="${P.nuit}" stroke-width="5"`) + '</g>',
+  nerf: () => ligne('M-70 -30C-30 -50 10 10 70 -10M-10 -14L6 50M10 -8L56 40M-34 -36L-50 30', P.jaune, 12) + rond(-70, -30, 14, P.jaune),
+  dollar: () => rect(-76, -44, 152, 88, '#5FB37C', 10, `stroke="${P.nuit}" stroke-width="6"`) + rond(0, 0, 30, P.pur) + texte(0, 0, '$', { s: 46, c: '#2E7A4C' }),
+});
+/* Vaisseau coupé en long, avec le nom de ce qui circule */
+const tuyau = (w, h, paroi, sang, ep = 22) => rect(-w / 2, -h / 2 - ep, w, h + 2 * ep, paroi, 14) + rect(-w / 2 - 4, -h / 2, w + 8, h, sang);
+const point = (t, c = P.nuit) => rond(0, 0, 44, c) + texte(0, 0, '' + t, { s: 50, c: P.pur });
+
+const noeud = (t, c = P.pur, s = 46, w) => { const l = w || larg(t, s) + 90; return rect(-l / 2, -58, l, 124, P.nuit, 30, 'opacity=".2"') + rect(-l / 2, -64, l, 124, c, 30) + texte(0, -2, t, { s, max: l - 40, n: 2, lh: 1.05 }); };
+VUES.quiz0 = s => {
+  const q = s.a('passons aux questions'), n = s.a('Huit questions'), r = s.a('Réponds'), p = s.a('mets pause');
+  s.serie('m', 2, .45, .3); s.anim('mm', 'y', q - .05, .5, 0, -190, 'io'); s.anim('mm', 's', q - .05, .5, 1, .5, 'io'); s.anim('t', 's', q + .25, .55, .3, 1, 'back'); s.anim('t', 'o', q + .25, .15, 0, 1); s.pop('i', q + .5); s.oscille('i', 'r', 9, 1.4); s.pop('n', n); s.pop('b', r); s.pop('pp', p);
+  s.anim('d', 'x', .5, .8, -700, 0, 'back'); s.anim('p', 'x', .7, .8, 700, 0, 'back');
+  return fond('turquoise') + sol(P.turquoiseFonce, 890) + g('mm', 960, 420, `<g transform="translate(-960 -420)">${mots('m', 960, 420, 'Et maintenant…', { s: 108, c: P.blanc })}</g>`) + g('t', 960, 420, texte(0, 0, 'Les questions', { s: 142 })) + g('i', 960, 110, ico('question', 0, 0, .95)) + g('n', 960, 590, pastille('8 questions courtes', { s: 54 })) + g('pp', 960, 740, pj('Mets pause si tu veux plus de temps', 42)) +
+    g('d', 290, 900, doc('dq', 0, 0, .8, { droite: 'menton' })) + g('p', 1630, 900, pat('pq', 0, 0, .78, { gauche: 'leve', humeur: 'content' })) + g('b', 350, 250, dit('Réponds dans ta tête', { s: 46 }));
+};
+/* Question ouverte : la question, 5 s, puis la réponse point par point ; [question, [[texte, dit]…]] */
+const ouvertes = L => L.forEach(([q, rep], i) => VUES['quiz' + (i + 1)] = s => {
+  const m = s.mots.find(m => m.silence), t0 = m.f, d = m.silence, t1 = t0 + d;
+  s.pop('num', .1); s.anim('ca', 'y', .1, .6, 500, 0, 'back'); s.serie('q', nbMots(q), .4, .09); s.pop('ch', t0 - .1); s.trace('arc', t0, d); s.pistes.arc.trait[0] = { t: t0, d, de: 1, vers: .001, e: E.lin }; for (let k = 1; k < d; k++) s.bat('ch', t0 + k, 1.09); s.sort('ch', t1 - .15, .2);
+  s.anim('haut', 'y', t1, .6, 0, -95, 'io'); s.pop('lab', t1 + .1);
+  s.ticks.push((t, n) => { const k = Math.max(1, Math.min(d, Math.ceil(t1 - t))), T = n.cpt.el.querySelector('tspan'); if (T.textContent !== '' + k) T.textContent = k; });
+  const n = rep.length, h = Math.min(120, 380 / n), y0 = 670 - (n - 1) * h / 2; rep.forEach(([, a], k) => s.glisse('r' + k, Math.max(t1 + .3, s.a(...[].concat(a))), -120, .5));
+  return fond(i % 2 ? 'nuit' : 'menthe') + g('haut', 0, 0, g('ca', 960, 370, carte(1560, 330)) + mots('q', 940, 375, q, { s: 74, max: 1300, n: 2, acc: RG }) + g('num', 1705, 215, rond(0, 0, 86, P.jaune, `stroke="${P.nuit}" stroke-width="10"`) + texte(0, 0, `${i + 1}/${L.length}`, { s: 58 }))) +
+    g('ch', 960, 690, rond(0, 0, 100, P.nuit, `stroke="${P.jaune}" stroke-width="0"`) + `<circle r="80" fill="none" stroke="${P.nuit2}" stroke-width="16"/>` + g('arc', 0, 0, trait('M0 -80A80 80 0 1 1 -.1 -80', P.jaune, 16)) + g('cpt', 0, 0, texte(0, 0, '' + d, { s: 80, c: P.blanc }))) +
+    rep.map(([t], k) => g('r' + k, 960, y0 + k * h, carte(1420, h - 16, P.pur, 28) + at(-650, 0, ok(P.turquoiseFonce, h > 100 ? .85 : .7)) + texte(-585, 0, t, { s: Math.min(54, h * .54), w: 700, a: 'start', max: 1260, n: 1 }))).join('') + g('lab', 330, 440, pastille('Réponse', { s: 40, f: P.corail, c: P.nuit }));
+});
+
+VUES.fin = s => {
+  s.trace('ecg', .2, 1.4); s.anim('ecg', 'y', 1.7, .6, 0, 190, 'io'); s.anim('ecg', 'sy', 1.7, .6, 1, .3, 'io'); [...MARQUE].forEach((_, i) => s.pop('l' + i, 1.6 + i * .06)); s.pop('ab', s.a('Bon courage')); s.monte('me', s.a('partiels') + .5); s.anim('m', 'x', .5, .9, -500, 0); s.anim('p', 'x', .7, .9, 500, 0); s.fondu('noir', s.d - 1.1, 1);
+  return fond('nuit') + g('ecg', 960, 330, trait(ECG(-1000, 0, 7, 290, 1), P.turquoise, 12)) + at(960, 0, lettres('l', 200, 330)) + g('ab', 960, 680, pastille('Bon courage pour tes partiels !', { s: 58, f: P.corail, c: P.nuit })) + g('me', 960, 820, corps(0, 0, EPISODE.fin, { s: 40, c: P.blanc })) + g('m', 270, 930, doc('md', 0, 0, .8, { gauche: 'leve', humeur: 'content' })) + g('p', 1650, 930, pat('pd', 0, 0, .78, { droite: 'leve', humeur: 'content' })) + g('noir', 0, 0, rect(-60, -60, 2040, 1200, P.nuit));
+};
+
+Object.assign(I, {
+  avion: (c = P.pur) => `<g transform="rotate(-18)">` + forme('M-80 6C-70 -14 40 -16 70 -6C86 0 86 8 70 12C40 20 -70 20 -80 6Z', c, `stroke="${P.nuit}" stroke-width="6"`) + forme('M-10 6L-40 62H-18L30 8Z', P.turquoise, `stroke="${P.nuit}" stroke-width="5"`) + forme('M-72 0L-88 -34H-70L-46 -6Z', P.corail, `stroke="${P.nuit}" stroke-width="5"`) + [-20, 0, 20, 40].map(x => rond(x, -2, 4, P.nuit)).join('') + '</g>',
+  oreille: () => forme('M-6 70C-26 66 -22 42 -34 18C-60 -34 -30 -74 6 -74C44 -74 58 -34 36 0C22 20 26 66 -6 70Z', '#EDBE9A', `stroke="${P.nuit}" stroke-width="6"`) + ligne('M-18 -14C-24 -50 26 -54 22 -22C18 0 0 -2 2 24', '#B07A53', 8),
+  toge: () => forme('M-70 70C-66 0 -40 -20 0 -20C40 -20 66 0 70 70Z', P.nuit) + forme('M-14 -20H14L18 34L0 26L-18 34Z', P.pur) + rond(0, -44, 28, '#EDBE9A') + rect(-34, -78, 68, 18, P.nuit, 6),
+  miroir: () => `<ellipse cx="0" cy="-20" rx="44" ry="54" fill="${P.turquoiseClair}" stroke="${P.jaune}" stroke-width="13"/>` + ligne('M-18 -30L6 -52M-14 -6L20 -38', P.pur, 7) + rect(-8, 36, 16, 42, P.jaune, 6),
+  ecran: () => rect(-74, -56, 148, 100, P.nuit, 10) + rect(-62, -44, 124, 76, '#123', 4) + ligne('M-56 -6H-24L-12 -30L6 22L18 -6H56', P.turquoise, 7) + rect(-12, 44, 24, 18, P.nuit) + rect(-40, 58, 80, 12, P.nuit, 5),
+  mur: () => I.brique(), podiumb: () => I.podium(),
+});const noeudn = (t, s, w, f = P.nuit) => rect(-w / 2, -64, w, 124, f, 30) + texte(0, -2, t, { s, c: P.pur, max: w - 40 });
+const fleche2 = (o, q, x0, x1, y, c = P.nuit) => o.fl(q, `M${x0} ${y}H${x1}`, c, 20, x1, y, 0);
+I.liste = () => rect(-50, -66, 100, 132, P.pur, 8, `stroke="${P.nuit}" stroke-width="7"`) + [-36, -6, 24].map(y => rond(-28, y, 8, P.corail) + ligne(`M-10 ${y}H32`, P.nuit, 7)).join('');
+Object.assign(I, {
+  machoire: () => rond(0, -14, 56, '#EDBE9A') + rect(-46, 8, 92, 52, P.pur, 16, `stroke="${P.gris}" stroke-width="5"`) + ligne('M-46 26H46M-46 44H46', P.gris, 4) + rond(-20, -20, 7, P.nuit) + rond(20, -20, 7, P.nuit) + forme('M-58 -18C-62 -84 62 -84 58 -18C44 -46 -44 -46 -58 -18Z', '#6B3F2A'),
+  aiguille: () => ligne('M-62 62L44 -44', P.gris, 10) + `<ellipse cx="54" cy="-54" rx="20" ry="9" transform="rotate(-45 54 -54)" fill="none" stroke="${P.gris}" stroke-width="8"/>` + `<path d="M54 -54C90 -10 40 20 70 60" fill="none" stroke="${P.corail}" stroke-width="8"/>`,
+  masques: () => I.masque ? I.masque() : forme('M-60 -50C-20 -36 20 -36 60 -50C66 20 30 64 0 70C-30 64 -66 20 -60 -50Z', P.pur, `stroke="${P.nuit}" stroke-width="7"`) + rond(-22, -8, 9, P.nuit) + rond(22, -8, 9, P.nuit) + ligne('M-24 26C-8 42 8 42 24 26', P.corail, 8),
+  note2: () => rond(-26, 42, 20, P.nuit) + rond(38, 30, 20, P.nuit) + ligne('M-8 42V-48L56 -60V30', P.nuit, 10) + ligne('M-8 -30L56 -42', P.nuit, 10),
+  anemone: () => [-70, -42, -14, 14, 42, 70].map((x, i) => ligne(`M${x * .4} 40C${x * .7} 0 ${x * 1.2} -10 ${x} -${50 + (i % 2) * 14}`, P.corail, 13)).join('') + rect(-38, 30, 76, 40, '#C93F5A', 18),
+  argile: () => forme('M-40 -50H40C34 -30 60 -10 56 20C52 54 30 66 0 66S-52 54 -56 20C-60 -10 -34 -30 -40 -50Z', '#C9764A') + ligne('M-46 0C-20 10 20 10 46 0', '#A65A33', 7),
+  boussole: () => rond(0, 0, 66, P.pur, `stroke="${P.nuit}" stroke-width="9"`) + forme('M0 -48L14 0H-14Z', P.corail) + forme('M0 48L14 0H-14Z', P.nuit),
+  doudou: () => rond(-30, -46, 18, '#B5793F') + rond(30, -46, 18, '#B5793F') + rond(0, -16, 44, '#C98D52') + rond(0, 2, 18, '#F0D9B8') + rond(-16, -24, 6, P.nuit) + rond(16, -24, 6, P.nuit) + rond(0, -4, 6, P.nuit) + rect(-32, 26, 64, 46, '#C98D52', 22),
+});
+const croquis = (cx, cy, r) => `M${cx + r} ${cy}A${r} ${r} 0 1 1 ${cx + r * .6} ${cy - r * .8}`;
+
+/* ---------- INTRODUCTION ---------- */
+vue('accroche', null, (o, s) => o.suite([0, 'nuit', [o.mots(.1, 960, 230, '*7 janvier 2015*', { s: 140, acc: P.jaune }), o.pop('un tir arrache', 960, 510, cercle('machoire', 165))]],
+  ['Pendant des mois', 'nuit', [o.duel(.1, P.turquoise, 'Lui il relie', P.jaune), o.pop('deux sutures', 960, 130, pn('2 sutures', 60)), o.pop('Sa chirurgienne', 480, 430, medaillon('aiguille', 165, P.corail, 'Elle relie des tissus', { s: 50 })), o.pop('Lui il relie', 1440, 430, medaillon('plume', 165, P.corail, 'Lui relie des mots', { s: 50 }))]]));
+vue('question', 'corail', (o, s) => [o.pop('la littérature', 480, 390, medaillon('livre', 170, P.jaune, 'La littérature', { s: 58 })), o.pop('à quoi sert', 960, 390, texte(0, 0, '?', { s: 220, c: P.blanc })), o.pop('on soigne', 1440, 390, medaillon('steto', 170, P.turquoise, 'Le soin', { s: 58 }))]);
+VUES.titre = s => vueTitre(s, [['Le Lambeau', 140, P.nuit, 'Le Lambeau'], ['la médecine', 100, P.blanc, 'et la médecine'], ['narrative', 100, P.blanc, 'narrative']]);
+VUES.frise = s => vueFrise(s, [['Livre', 'livre', 'D’abord', 'Le livre', 'le livre', 'Philippe Lançon', 'le livre'], ['Médecine', 'steto', 'Puis la médecine', 'La médecine', 'la médecine', 'narrative', 'narrative'], ['5 et 3', 'liste', 'Ensuite', '5 caractéristiques', 'les cinq', '3 compétences', 'les trois'], ['Suture', 'aiguille', 'Après', 'La suture', 'la suture', 'tissus et textes', 'la suture'], ['Hôpital', 'hopital', 'Puis le patient', 'Le patient', 'le patient', 'à l’hôpital', 'à l’hôpital'], ['Citation', 'bulle', 'Et pour finir', 'La citation', 'la citation', 'et la fiction', 'la fiction']]);
+
+/* ---------- 1. LE LIVRE ---------- */
+vue('lancon', 'menthe', (o, s) => [o.pop('Philippe Lançon', 460, 400, port('lan', 'Philippe Lançon', P.corail, 'paul', { blouse: 0, haut: P.nuit2 })), o.pop('est journaliste', 1280, 190, noeud('Journaliste, romancier', P.jaune, 60, 860)), o.pop('pour Charlie Hebdo', 1280, 350, pb('Charlie Hebdo', 56)), o.pop('et pour Libération', 1280, 470, pb('Libération', 56)), o.pop('Il est blessé', 1280, 610, pn('Blessé dans l’attentat', 56)), o.pop('sa mâchoire', 1280, 740, pc('Il perd sa mâchoire', 56))]);
+vue('livre', null, (o, s) => o.suite([0, 'jaune', [o.pop('Le Lambeau', 480, 420, at(0, 0, rect(-190, -250, 380, 500, P.nuit, 14) + rect(-190, -250, 34, 500, P.nuit2, 8) + texte(16, -90, 'Le', { s: 64, c: P.blanc }) + texte(16, -10, 'Lambeau', { s: 64, c: P.jaune }) + texte(16, 150, 'Philippe Lançon', { s: 32, c: P.blanc }))), o.mots('en 2018', 1300, 230, '*2018*', { s: 170, acc: RG }), o.pop('Vingt chapitres', 1300, 440, pn('20 chapitres', 62)), o.pop('200 000 exemplaires', 1300, 600, pb('200 000 exemplaires', 58))]],
+  ['Le vrai sujet', 'turquoise', [o.pop('l’attentat', 960, 180, fait('Le sujet : l’attentat', 0, { s: 58 })), o.pop('d’un an d’hôpital', 960, 330, fait('Près d’un an d’hôpital', 1, { s: 62 })), o.pop('à la Pitié-Salpêtrière', 560, 520, noeud('Pitié-Salpêtrière', P.jaune, 58, 680)), fleche2(o, 'aux Invalides', 920, 1060, 520), o.pop('aux Invalides', 1400, 520, noeud('Les Invalides', P.jaune, 58, 600))]],
+  ['Le ton', 'nuit', [o.pop('pas de haine', 600, 240, fait('De la haine', 0, { s: 60 })), o.pop('pas de pathos', 1320, 240, fait('Du pathos', 0, { s: 60 })), o.pop('un hommage aux', 960, 460, pj('Un hommage aux soignants', 66)), o.pop('Chloé Bertolus', 960, 650, noeud('Chloé Bertolus, sa chirurgienne', P.turquoise, 58, 1160))]]));
+vue('bornes', null, (o, s) => o.suite([0, 'clair', [ligne('M260 440H1660', P.nuit, 12), o.pop('La Nuit des', 340, 440, rond(0, 0, 36, P.jaune, `stroke="${P.nuit}" stroke-width="9"`)), o.pop('la veille', 340, 330, pn('6 janvier', 54)), o.pop('La Nuit des', 340, 580, noeud('La Nuit des rois', P.jaune, 50, 500)), o.pop(.3, 760, 440, rond(0, 0, 36, P.corail, `stroke="${P.nuit}" stroke-width="9"`)), o.pop('de l’attentat', 760, 330, pc('7 janvier', 54)), o.pop('au Bataclan', 1560, 440, rond(0, 0, 36, P.turquoise, `stroke="${P.nuit}" stroke-width="9"`)), o.pop('le 13 novembre', 1560, 330, pn('13 novembre', 54)), o.pop('au Bataclan', 1560, 580, noeud('Le Bataclan', P.turquoise, 50, 440))]],
+  ['Ce sont des', 'nuit', [o.pop(.1, 960, 190, pj('Des bornes choisies', 64)), o.mots('Rien de ce', 960, 470, '« Rien de ce qui est,\n*n’est*. »', { s: 140, c: P.blanc, acc: P.corail }), o.pop('Rien de ce@+.8', 960, 730, pb('Shakespeare', 52))]]));
+vue('goncourt', 'jaune', (o, s) => [o.pop('le prix Goncourt', 480, 400, medaillon('trophee', 160, P.corail, 'Le Goncourt', { s: 56 })), o.pop('une œuvre d’imagination', 1300, 220, noeud('Une œuvre d’imagination', P.blanc, 58, 900)), o.pop('tout est vécu', 1300, 380, pn('Ici, tout est vécu', 58)), o.pop('ni roman', 1300, 570, fait('« Roman »', 0, { s: 54 })), o.pop('ni témoignage', 1300, 700, fait('« Témoignage »', 0, { s: 54 }))]);
+vue('fingo', null, (o, s) => o.suite([0, 'turquoise', [o.pop('le mot fiction', 480, 400, medaillon('argile', 165, P.jaune, 'Fingo', { s: 70 })), o.mots('je façonne', 1300, 400, '« Je\n*façonne* »', { s: 150, acc: P.blanc })]],
+  ['Les faits', 'nuit', [o.pop('Les faits sont-ils', 560, 200, pb('Les faits inventés ?', 58)), o.mots('inventés non', 560, 390, '*Non*', { s: 150, acc: P.corail }), o.pop('Le récit est-il', 1360, 200, pb('Le récit fabriqué ?', 58)), o.mots('fabriqué oui', 1360, 390, '*Oui*', { s: 150, acc: P.turquoise }), o.pop('Tout est fiction', 960, 620, pj('Tout est fiction, et rien ne l’est', 62)), o.pop('littérature du réel', 960, 760, pt('littérature du réel', 50))]],
+  ['Retiens-le', 'corail', [o.pop('d’un patient', 960, 220, pn('Le récit d’un patient', 62)), o.pop('est sincère', 960, 420, fait('Sincère', 1, { s: 76 })), o.pop('et construit', 960, 600, fait('Et construit', 1, { s: 76 }))]]));
+VUES.retenir1 = s => retenir(s, [['2018 : un récit d’hôpital', 'Le Lambeau'], ['De La Nuit des rois au Bataclan', 'De la veille'], ['Pas de Goncourt', 'Pas de Goncourt'], ['Fingo : façonner', 'Fingo'], ['Tout récit est construit', 'Et tout récit', P.corail]], 'livre');
+
+/* ---------- 2. MÉDECINE NARRATIVE ---------- */
+vue('charon', 'jaune', (o, s) => [o.pop('Rita Charon', 440, 410, port('rit', 'Rita Charon', P.turquoise, 'ines', { blouse: 1 })), o.pop('médecin interniste', 1280, 190, noeud('Médecin interniste', P.turquoise, 62, 820)), o.pop('docteur en littérature', 1280, 350, noeud('Docteur en littérature', P.corail, 62, 820)), o.pop('à l’université Columbia', 1280, 480, pb('Columbia', 50)), o.pop('des années 1990', 1280, 600, pn('années 1990', 54)), o.pop('rend meilleur soignant', 1280, 740, pc('La littérature rend meilleur soignant', 50))]);
+vue('outils', 'turquoise', (o, s) => [o.pop('lire apprend à', 960, 140, pn('Lire apprend à…', 62)), cartes(o, [['écouter', 'oreille', 'Écouter', P.corail], ['comprendre', 'ampoule', 'Comprendre', P.jaune], ['mieux communiquer', 'bulle', 'Communiquer', '#7C6BD6'], ['une communauté autour', 'groupe', 'Créer du lien', '#4E9BE6']], { y: 480, h: 420, s: 50 })]);
+vue('recit', null, (o, s) => o.suite([0, 'menthe', [o.sol('menthe'), o.mon(.1, 420, 890, pat('re1', 0, 0, .9)), o.pop('utilise des images', 1220, 330, dit('« Comme un train\ndans la figure »', { s: 72 })), o.pop('un sens', 1220, 640, pt('Il donne un sens à sa douleur', 56))]],
+  ['Il fait une', 'nuit', [o.mots('une mise en', 960, 220, 'Une *mise en intrigue*', { s: 126, c: P.blanc, acc: P.jaune }), o.pop('une origine', 350, 520, noeud('Une origine', P.turquoise, 58, 460)), fleche2(o, 'des causes', 615, 700, 520), o.pop('des causes', 940, 520, noeud('Des causes', P.jaune, 58, 440)), fleche2(o, 'des conséquences', 1170, 1240, 520), o.pop('des conséquences', 1550, 520, noeud('Des conséquences', P.corail, 48, 580))]]));
+vue('doubletravail', null, (o, s) => [o.duel(.1, P.jaune, 'Et il garde', P.turquoise), o.pop('un double travail', 960, 130, pn('Un double travail', 60)), o.pop('Il catégorise', 480, 420, medaillon('dossier', 150, P.corail, '1. Catégoriser', { s: 54 })), o.pop('quel type de', 480, 750, pb('type de douleur, traitement', 44)), o.pop('la singularité', 1440, 420, medaillon('visage', 150, P.corail, '2. La singularité', { s: 54 })), o.pop('cette personne', 1440, 750, pb('cette personne, cette histoire', 44)), o.pop('on fait les', 960, 420, pc('Les deux !', 52))]);
+VUES.retenir2 = s => retenir(s, [['Rita Charon : médecin et littéraire', 'Rita Charon'], ['La littérature apprend à écouter', 'La littérature apprend'], ['Le patient : mise en intrigue', 'Le patient fait'], ['Catégoriser…', 'Le médecin catégorise'], ['… et garder la singularité', 'et garde la', P.corail]], 'steto');
+/* ---------- 3. CINQ ET TROIS ---------- */
+const C5 = [['La temporalité', 'Temporalité', P.turquoise], ['La singularité', 'Singularité', P.jaune], ['La causalité', 'Causalité et contingence', P.corail], ['L’intersubjectivité', 'Intersubjectivité', '#B9ACF2'], ['Et l’éthique', 'Éthique', P.blanc]];
+vue('cinq', 'nuit', (o, s) => [o.pop('cinq caractéristiques', 960, 120, pj('5 caractéristiques communes', 58)), C5.map((l, i) => o.gd(l[0], 960, 255 + i * 125, carte(1060, 110, l[2]) + rond(-460, 0, 38, P.nuit) + texte(-460, 0, '' + (i + 1), { s: 46, c: P.blanc }) + texte(-390, 0, l[1], { s: 58, a: 'start' })))]);
+vue('temporalite', null, (o, s) => o.suite([0, 'nuit', [o.duel(.1, P.turquoise, 'est une boucle', P.corail), o.pop('la temporalité', 960, 120, pn('1. La temporalité', 58)), o.pop('Le temps du', 480, 250, pb('le médecin', 52)), o.fl('est une flèche', 'M190 440H760', P.nuit, 26, 770, 440, 0), o.pop('une cause une', 480, 580, pj('cause, maladie, conséquence', 44)), o.pop('C’est l’anamnèse', 480, 720, pn('L’anamnèse', 52)), o.pop('Le temps du patient', 1440, 250, pb('le patient', 52)), o.pop('est une boucle', 1440, 450, `<path d="${croquis(0, 0, 115)}" fill="none" stroke="${P.nuit}" stroke-width="24" stroke-linecap="round"/>` + texte(0, 0, 'douleur', { s: 40 })), o.pop('un éternel présent', 1440, 690, pn('Un éternel présent', 52))]],
+  ['Le récit le', 'jaune', [o.pop('Le récit le', 960, 180, pn('Le récit fait passer…', 58)), o.pop('de la boucle', 480, 420, `<path d="${croquis(0, 0, 100)}" fill="none" stroke="${P.corail}" stroke-width="24" stroke-linecap="round"/>`), fleche2(o, 'à la flèche', 760, 1500, 420), o.pop('une signification', 620, 690, noeud('Une signification', P.blanc, 58, 640)), o.pop('une direction', 1340, 690, noeud('Une direction', P.turquoise, 58, 640))]]));
+vue('proust', null, (o, s) => o.suite([0, 'menthe', [o.pop('de rituels', 960, 140, pn('Les rituels', 60)), o.pop('passage de Proust', 480, 430, medaillon('livre', 150, P.corail, 'Proust', { s: 58 })), o.pop('la mort de', 480, 760, pb('la mort de la grand-mère', 44)), o.pop('objet transitionnel', 1440, 430, medaillon('doudou', 150, P.jaune, 'Un objet transitionnel', { s: 46 })), o.pop('de Winnicott', 1440, 760, pb('Winnicott', 46))]],
+  ['Il le relit', 'nuit', [o.pop('Il le relit', 960, 300, pb('Il le relit à chaque fois…', 62)), o.mots('donc il revient', 960, 540, '… donc il *revient*', { s: 140, c: P.blanc, acc: P.jaune })]]));
+vue('singularite', null, (o, s) => o.suite([0, 'nuit', [o.duel(.1, P.jaune, 'La médecine cherche', P.turquoise), o.pop('la singularité', 960, 120, pn('2. La singularité', 58)), o.pop('cherche l’unique', 480, 430, medaillon('plume', 150, P.corail, 'La littérature', { s: 54 })), o.pop('l’unique', 480, 760, pb('l’unique', 52)), o.pop('La médecine cherche', 1440, 430, medaillon('steto', 150, P.corail, 'La médecine', { s: 54 })), o.pop('des régularités', 1440, 760, pb('des régularités', 52))]],
+  ['Le risque', 'corail', [o.pop('le cancer du', 960, 310, fait('« Le cancer du pancréas »', 0, { s: 70 })), o.pop('de monsieur X', 960, 540, fait('« Monsieur X »', 1, { s: 86 }))]]));
+vue('causalite', null, (o, s) => o.suite([0, 'turquoise', [o.pop('Trois', 960, 120, pn('3. Causalité et contingence', 58)), o.pop('la causalité', 480, 400, medaillon('chaine', 145, P.jaune, 'Causalité', { s: 56 })), o.pop('une cause', 480, 730, pb('cause → conséquence', 46)), o.pop('la contingence', 1440, 400, medaillon('question', 145, P.corail, 'Contingence', { s: 56 })), o.pop('la part du', 1440, 730, pb('la part du hasard', 46))]],
+  ['Lançon s’attarde', 'jaune', [o.pop('livre de jazz', 480, 420, medaillon('note2', 165, P.turquoise, 'Un livre de jazz', { s: 54 })), o.pop('Ce détail le', 1300, 420, pc('Ce détail le sauve sans doute', 54))]],
+  ['Une maladie', 'nuit', [o.pop('due au hasard', 960, 240, noeud('Le pur hasard', P.corail, 66, 800)), o.pop('c’est presque insupportable', 960, 400, pb('presque insupportable', 54)), o.mots('on met en', 960, 620, 'On met en *ordre*', { s: 140, c: P.blanc, acc: P.jaune })]]));
+vue('intersubjectivite', 'menthe', (o, s) => [o.sol('menthe'), o.pop('l’intersubjectivité', 960, 125, pn('4. L’intersubjectivité', 58)), o.mon(.2, 360, 890, doc('in1', 0, 0, .8)), o.mon(.4, 1560, 890, qui('in2', 0, 0, .78, 'paul', {})), o.pop('par les mots', 960, 300, pj('Le soin passe par les mots', 52)), o.pop('C’est vrai', 1040, 480, dit('« C’est vrai,\nmaintenant que j’y pense »', { s: 46, d: 1 })), o.pop('chacun a besoin', 960, 720, pt('Chacun a besoin de l’autre', 52))]);
+vue('ethique', null, (o, s) => o.suite([0, 'corail', [o.pop('l’éthique', 960, 125, pn('5. L’éthique', 58)), o.pop('engage l’auteur', 480, 420, medaillon('plume', 150, P.jaune, 'L’auteur', { s: 58 })), o.pop('aussi le lecteur', 1440, 420, medaillon('oeil', 150, P.turquoise, 'Le lecteur', { s: 58 })), o.pop('une lettre morte', 960, 760, pj('Sans lecteur : une lettre morte', 52))]],
+  ['Et choisir ses', 'turquoise', [o.mots('Et choisir ses', 960, 180, 'Choisir ses *métaphores*', { s: 112, acc: P.blanc }), o.pop('une anémone', 560, 450, medaillon('anemone', 130, P.jaune, 'Une anémone', { s: 52 })), o.pop('d’une escalope', 1360, 450, medaillon('assiette', 130, P.corail, 'Une escalope', { s: 52 })), o.pop('comment il le', 960, 770, pj('Il maîtrise comment il le raconte', 52))]]));
+I.assiette = () => rond(0, 0, 72, P.pur, `stroke="${P.gris}" stroke-width="6"`) + forme('M-40 -10C-36 -40 10 -36 30 -20C52 -4 44 32 10 34C-20 36 -44 20 -40 -10Z', '#E9A08C') + ligne('M-20 -8C-4 -16 12 -12 22 -2', P.pur, 6);
+vue('connais', null, (o, s) => o.suite([0, 'jaune', [o.mots('Connais-toi toi-même', 960, 270, '« Connais-toi\n*toi-même* »', { s: 150, acc: RG }), o.pop('maxime de Delphes', 960, 580, pn('la maxime de Delphes', 58))]],
+  ['On repère', 'nuit', [[['ses réflexes', 'Ses réflexes', P.turquoise], ['ses œillères', 'Ses œillères', P.jaune], ['ses biais', 'Ses biais', P.corail]].map((l, i) => o.pop(l[0], 960, 220 + i * 155, noeud(l[1], l[2], 66, 760))), o.pop('on écoute mieux', 960, 720, pb('… et on écoute mieux', 58))]]));
+vue('competences', null, (o, s) => o.suite([0, 'turquoise', [o.pop('trois compétences', 960, 135, pn('Les 3 compétences du médecin', 58)), cartes(o, [['L’attention', 'oreille', 'Attention', P.corail, 'une présence totale', 'présence totale'], ['La représentation', 'argile', 'Représentation', P.jaune, 'donner une forme', 'donner une forme'], ['l’affiliation', 'mains', 'Affiliation', '#7C6BD6', 'créer un lien', 'créer un lien']], { y: 415, h: 390, s: 52, ds: 38 }), o.pop('et de l’action', 960, 800, pj('… qui mène à l’action', 46))]],
+  ['Un patient qui', 'jaune', [o.pop('refusait un traitement', 520, 400, noeud('Il refusait', P.corail, 72, 620)), fleche2(o, 'peut alors l’accepter', 880, 1010, 400), o.pop('peut alors l’accepter', 1400, 400, noeud('Il accepte', P.turquoise, 72, 620))]]));
+VUES.retenir3 = s => retenir(s, [['Temporalité, singularité, causalité', 'cinq caractéristiques'], ['Intersubjectivité, éthique', 'intersubjectivité'], ['Attention, représentation, affiliation', 'Trois compétences'], ['Patient : un éternel présent', 'Le patient vit', P.corail], ['Le récit : une direction', 'Et le récit']], 'plume');
+
+/* ---------- 4. LA SUTURE ---------- */
+vue('victime', null, (o, s) => o.suite([0, 'jaune', [o.pop('Le mot victime', 960, 135, pn('Le mot « victime »', 60)), cartes(o, [['Dans l’Antiquité', 'mouton', 'Sacrifié', P.corail, 'à un dieu', 'Antiquité'], ['Au dix-septième', 'masques', 'Jouet des passions', '#7C6BD6', 'comme Phèdre', 'XVIIᵉ siècle : Phèdre'], ['Aujourd’hui', 'balance', 'Un statut', P.turquoise, 'droit à réparation', 'droit à réparation']], { y: 450, h: 430, s: 50, ds: 36 })]],
+  ['Lançon l’emploie', 'nuit', [o.pop('pour lui-même', 960, 420, fait('« Je suis une victime »', 0, { s: 74 }))]]));
+vue('solution', null, (o, s) => o.suite([0, 'corail', [o.mots('la solution de', 960, 180, 'Solution de *continuité*', { s: 116, acc: P.blanc }), o.pop('Ça veut dire', 960, 400, fait('Une rupture', 1, { s: 78 })), o.pop('pas continuité retrouvée', 960, 570, fait('La continuité retrouvée', 0, { s: 62 })), o.pop('du latin solvere', 960, 730, pj('latin « solvere » : délier', 54))]],
+  ['Une plaie', 'menthe', [o.pop('Une plaie', 480, 420, medaillon('pansement', 160, P.corail, 'Une plaie', { s: 58 })), o.pop('Et l’attentat', 1440, 280, pn('L’attentat', 60)), o.pop('entre l’avant', 1200, 470, noeud('L’avant', P.turquoise, 58, 380)), o.pop('et l’après', 1680, 470, noeud('L’après', P.jaune, 58, 380)), o.pop('entre l’avant@+.3', 1440, 470, ligne('M10 -90L-18 -30L18 10L-14 90', RG, 14))]]));
+vue('suture', null, (o, s) => o.suite([0, 'turquoise', [o.pop('celle des tissus', 480, 420, medaillon('os', 160, P.jaune, 'Un os de sa jambe', { s: 50 })), fleche2(o, 'reconstruit le visage', 740, 1130, 420), o.pop('le visage', 1420, 420, medaillon('machoire', 160, P.corail, 'Son visage', { s: 54 })), o.pop('celle des tissus', 960, 140, pn('La suture des tissus', 60))]],
+  ['Un lambeau est', 'nuit', [o.duel(.1, P.jaune, 'Une greffe', P.corail), o.pop('Un lambeau est', 480, 220, pn('Lambeau', 72)), o.pop('avec ses vaisseaux', 480, 480, fait('Avec ses vaisseaux', 1, { s: 56 })), o.pop('Une greffe', 1440, 220, pn('Greffe', 72)), o.pop('déplacée sans', 1440, 480, fait('Avec ses vaisseaux', 0, { s: 56 }))]],
+  ['Et il y a', 'menthe', [o.pop('la suture des', 960, 140, pn('La suture des textes', 60)), o.pop('par l’écrivain', 960, 390, cercle('aiguille', 140, P.jaune)), o.pop('reste visible', 960, 660, pc('La cicatrice reste visible… mais elle relie', 54))]]));
+vue('intertextualite', null, (o, s) => o.suite([0, 'jaune', [o.mots('s’appelle l’intertextualité', 960, 230, 'L’*intertextualité*', { s: 140, acc: RG }), o.pop('un livre dialogue', 560, 540, cercle('livre', 130, P.turquoise)), o.pop('un livre dialogue@+.2', 960, 540, cercle('bulle', 90)), o.pop('avec d’autres livres', 1360, 540, cercle('livre', 130, P.corail))]],
+  ['Trois œuvres', 'nuit', [[['Proust', 'Proust', 'À la recherche du temps perdu', P.turquoise], ['Thomas Mann', 'Thomas Mann', 'La Montagne magique', P.jaune], ['et Kafka', 'Kafka', 'Lettres à Milena', P.corail]].map((l, i) => o.gd(l[0], 960, 240 + i * 190, rect(-640, -78, 1280, 156, l[3], 26) + texte(-590, 0, l[1], { s: 64, a: 'start' }) + texte(590, 0, l[2], { s: 42, a: 'end' })))]]));
+VUES.retenir4 = s => retenir(s, [['Victime : 3 sens', 'victime sacrifié'], ['Solution de continuité : rupture', 'Solution de continuité', P.corail], ['Suture des tissus', 'La suture relie'], ['Suture des textes', 'et les textes'], ['Proust, Mann, Kafka', 'L’intertextualité']], 'aiguille');
+/* ---------- 5. LE PATIENT À L’HÔPITAL ---------- */
+vue('journaliste', null, (o, s) => o.suite([0, 'jaune', [o.pop('réagit en journaliste', 480, 420, medaillon('journal', 160, P.corail, 'Le journaliste', { s: 54 })), o.pop('sont des censeurs', 1320, 350, dit('Des censeurs qui\nn’ont rien lu', { s: 66 }))]],
+  ['Mais il refuse', 'turquoise', [o.pop('refuse la polémique', 960, 200, fait('La polémique', 0, { s: 70 })), o.pop('protéger sa guérison', 960, 380, fait('Protéger sa guérison', 1, { s: 62 })), o.mots('vision est œcuménique', 960, 600, 'Une vision *œcuménique*', { s: 110, acc: P.blanc }), o.pop('rassembler par la', 960, 750, pj('rassembler, par la culture', 52))]]));
+vue('temoin', null, (o, s) => [o.duel(.1, P.turquoise, 'Mais témoigner', P.corail), o.pop('une injonction paradoxale', 960, 135, pn('L’injonction paradoxale', 60)), o.pop('je dois témoigner', 480, 400, dit('« Je dois témoigner »', { s: 60 })), o.pop('toujours trahir', 1440, 400, dit('« Je vais trahir »', { s: 60, d: 1 })), o.pop('deux ordres incompatibles', 960, 600, pj('2 ordres incompatibles', 54)), o.pop('qu’une facette', 1440, 740, pb('une seule facette', 50))]);
+vue('survivre', null, (o, s) => o.suite([0, 'corail', [o.pop('touche la parole', 560, 330, noeud('La parole', P.jaune, 72, 580)), o.pop('donc l’identité', 1360, 330, noeud('L’identité', P.jaune, 72, 580)), o.mots('une bouée de', 960, 590, 'Une *bouée* de sauvetage', { s: 118, acc: P.blanc })]],
+  ['Au début c’est', 'menthe', [o.pop('Au début c’est', 960, 140, pn('Écrire, par étapes', 60)), ligne('M230 470H1690', P.nuit, 10), [['une tablette', 'ardoise', 'Tablette'], ['des chroniques', 'journal', 'Chroniques'], ['un récit', 'plume', 'Récit'], ['un livre', 'livre', 'Livre']].map((l, i) => o.pop(l[0], 260 + i * 467, 470, medaillon(l[1], 125, [P.corail, P.jaune, P.turquoise, '#7C6BD6'][i], l[2], { s: 48 })))]]));
+I.ardoise = () => rect(-64, -48, 128, 96, P.pur, 10, `stroke="${P.nuit}" stroke-width="10"`) + ligne('M-40 -14C-24 -30 -14 8 4 -10S26 -4 38 -14M-40 18H10', P.turquoise, 7);
+vue('migrant', 'jaune', (o, s) => [o.pop('est un migrant', 480, 380, medaillon('valise', 155, P.corail, 'Un migrant', { s: 58 })), o.pop('une acculturation', 1300, 170, pn('L’acculturation', 64)), o.pop('le jargon', 1300, 340, rang(820, 'bulle', 'Une langue : le jargon', { h: 140, s: 52 })), o.pop('et des rites', 1300, 510, rang(820, 'douche', 'Des rites : toilette, visites', { h: 140, s: 48 })), o.pop('à Louis XIV', 1300, 720, pt('Son ironie : « Louis XIV »', 52))]);
+I.douche = () => ligne('M-50 66V-40C-50 -76 14 -76 14 -40', P.nuit, 10) + forme('M-22 -40H50L62 -14H-34Z', P.turquoise) + ligne('M-16 6V26M14 6V26M44 6V26M-2 40V60M30 40V60', '#4E9BE6', 8);
+vue('domination', null, (o, s) => o.suite([0, 'corail', [o.pop('c’est une domination', 960, 140, pn('Au départ : une domination', 58)), o.pop('le médecin sait', 560, 350, noeud('Le médecin sait', P.turquoise, 60, 680)), o.pop('le patient subit', 1360, 350, noeud('Le patient subit', P.jaune, 60, 680)), o.pop('accepter', 560, 600, pb('1. accepter', 56)), o.pop('sur son terrain', 1330, 600, pj('2. l’amener sur son terrain', 56))]],
+  ['Lançon offre', 'turquoise', [o.pop('offre des livres', 540, 330, cercle('livre', 125, P.jaune)), o.pop('parle de musique', 1380, 330, cercle('note2', 125, P.jaune)), o.pop('capital culturel', 960, 330, pn('Capital culturel', 48)), o.pop('à se vanter', 960, 560, fait('Se vanter', 0, { s: 58 })), o.pop('un entre-deux', 960, 720, fait('Créer un entre-deux', 1, { s: 58 }))]]));
+vue('analgesique', 'menthe', (o, s) => [o.pop('La culture calme', 960, 130, pn('La culture calme la douleur', 58)), cartes(o, [['Bach', 'note2', 'Bach', P.corail, 'pendant les soins', 'pendant les soins'], ['Baudelaire', 'plume', 'Baudelaire', P.jaune, 'récité en boucle', 'récité en boucle'], ['Kafka', 'livre', 'Kafka', P.turquoise, 'sous le drap', 'sous le drap'], ['et Proust', 'doudou', 'Proust', '#7C6BD6', 'avant chaque opération', 'avant le bloc']], { y: 460, h: 430, s: 52, ds: 34 })]);
+vue('patientexpert', 'nuit', (o, s) => [o.pop('patient expert', 960, 180, pj('Presque un patient expert', 62)), o.mots('À elle l’action', 960, 420, '« À elle *l’action*,\nà moi *le récit*. »', { s: 140, c: P.blanc, acc: P.jaune }), o.pop('une guérison commune', 960, 720, pt('une guérison commune', 56))]);
+vue('interculturalite', null, (o, s) => o.suite([0, 'jaune', [o.pop('c’est l’interculturalité', 960, 135, pn('L’interculturalité : dans les 2 sens', 54)), cartes(o, [['Chloé a cité', 'livre', 'Sophocle', P.corail, 'dans sa thèse', 'la thèse de Chloé'], ['Ils visitent', 'fresque', 'Une exposition', P.turquoise, 'une exposition ensemble', 'ensemble'], ['Denise la kiné', 'masques', 'Denise, kiné', '#7C6BD6', 'exercices de comédien', 'exercices de comédien']], { y: 450, h: 430, s: 50, ds: 38 })]],
+  ['Les soignants aussi', 'nuit', [o.pop('une histoire', 560, 270, noeud('Une histoire', P.turquoise, 66, 640)), o.pop('et une fatigue', 1360, 270, noeud('Une fatigue', P.jaune, 66, 640)), o.mots('savoir partir', 960, 560, 'Il faut savoir *partir*', { s: 130, c: P.blanc, acc: P.corail })]]));
+VUES.retenir5 = s => retenir(s, [['Écrire pour survivre', 'écrire pour'], ['Témoigner, sans trahir', 'L’injonction paradoxale'], ['Acculturation : s’adapter', 'Acculturation'], ['Interculturalité : dans les 2 sens', 'Interculturalité'], ['La culture calme la douleur', 'Et la culture', P.corail]], 'hopital');
+
+/* ---------- 6. CITATION ET FICTION ---------- */
+vue('citation', null, (o, s) => o.suite([0, 'corail', [o.mots('Une citation', 960, 260, 'Une *citation*', { s: 170, acc: P.blanc }), o.pop('morceau détaché d’un', 960, 480, pb('un morceau détaché d’un tout', 58)), o.pop('déjà un lambeau', 960, 650, pj('déjà un lambeau !', 64))]],
+  ['D’abord elle', 'turquoise', [o.pop(.1, 960, 140, pn('À quoi ça sert ?', 58)), cartes(o, [['sert de doudou', 'doudou', 'Un doudou', P.jaune], ['organise la mémoire', 'cerveau', 'La mémoire', P.corail], ['elle adoucit', 'plume', 'Adoucir', '#7C6BD6', 'abstrait qu’une image', 'plus doux qu’une image']], { y: 470, h: 430, s: 60, ds: 36 })]]));
+vue('exclure', null, (o, s) => o.suite([0, 'jaune', [o.pop('peut exclure', 960, 180, pc('Une citation peut exclure', 62)), o.pop('Lançon s’adapte', 960, 370, fait('Il s’adapte', 1, { s: 66 })), o.pop('il explique', 720, 560, pb('il explique', 54)), o.pop('il plaisante', 1200, 560, pb('il plaisante', 54))]],
+  ['Il ne classe', 'menthe', [o.pop('Il ne classe', 960, 160, fait('Classer les cultures', 0, { s: 58 })), o.pop('il cite Racine', 560, 360, noeud('Racine', P.jaune, 72, 560)), o.pop('aussi Docteur House', 1360, 360, noeud('Dr House', P.corail, 72, 560)), o.pop('faire des différences', 960, 640, pn('La culture : faire des différences', 58))]]));
+vue('poetique', null, (o, s) => o.suite([0, 'turquoise', [o.mots('surtout poétique', 960, 330, 'Une citation *poétique*', { s: 130, acc: P.blanc }), o.pop('l’attention sur elle-même', 960, 570, pj('elle attire l’attention sur elle-même', 54))]],
+  ['Pour trois raisons', 'nuit', [o.pop(.1, 960, 120, pj('3 raisons', 58)), [['La saturation', 'Saturation', 'des citations partout', 'des citations partout', P.turquoise], ['L’auto-réflexivité', 'Auto-réflexivité', 'il se cite', 'il se cite : « Le yaourt »', P.jaune], ['la déconstruction', 'Déconstruction', 'au mauvais auteur', 'le mauvais auteur, exprès', P.corail]].map((l, i) => [o.gd(l[0], 560, 290 + i * 180, noeud(l[1], l[4], 60, 700)), o.pop(l[2], 1370, 290 + i * 180, pb(l[3], 50))]), o.pop('C’est un jeu', 960, 785, pb('un jeu, pas une erreur', 46))]]));
+vue('rhapsodie', 'jaune', (o, s) => [o.pop('coud l’avant', 480, 270, noeud('L’avant', P.turquoise, 66, 520)), o.pop('et l’après', 1440, 270, noeud('L’après', P.corail, 66, 520)), o.pop('coud l’avant@+.4', 960, 270, cercle('aiguille', 125)), o.mots('une rhapsodie', 960, 510, 'Une *rhapsodie*', { s: 140, acc: RG }), o.pop('en grec', 700, 710, pn('coudre', 60)), o.pop('et chant', 960, 710, texte(0, 0, '+', { s: 100 })), o.pop('et chant', 1200, 710, pn('chant', 60))]);
+vue('mediateur', null, (o, s) => [o.duel(.1, P.turquoise, 'Lui c’est un', P.corail), o.pop('des médecins poètes', 480, 400, medaillon('plume', 155, P.jaune, 'Les médecins poètes', { s: 50 })), o.pop('du dix-neuvième', 480, 740, pb('XIXᵉ et XXᵉ siècles', 48)), o.pop('un médiateur', 1440, 400, medaillon('mains', 155, P.jaune, 'Un médiateur', { s: 52 })), o.pop('écoute aussi ses', 1440, 740, pb('il écoute ses soignants', 48))]);
+vue('fictionroles', null, (o, s) => o.suite([0, 'menthe', [o.pop('Shakespeare au début', 500, 250, noeud('Début : Shakespeare', P.jaune, 56, 760)), o.pop('trois romanciers à', 1420, 250, noeud('Fin : 3 romanciers', P.turquoise, 56, 760)), o.mots('la fiction encadre', 960, 530, 'La *fiction* encadre le livre', { s: 110, acc: RG })]],
+  ['Elle a trois', 'corail', [o.pop(.1, 960, 135, pn('3 rôles', 60)), cartes(o, [['Un refuge', 'maison', 'Un refuge', P.jaune], ['une dissociation', 'masques', 'Une dissociation', '#7C6BD6', 'il paraît faux', 'le réel paraît faux'], ['outil de continuité', 'aiguille', 'La continuité', P.turquoise]], { y: 460, h: 430, s: 52, ds: 38 })]],
+  ['Pourtant', 'nuit', [o.mots('la réalité a', 960, 330, 'La *réalité* dépasse la fiction', { s: 108, c: P.blanc, acc: P.corail }), o.pop('même Soumission', 960, 580, pj('même « Soumission », de Houellebecq', 56))]]));
+vue('pratique', 'turquoise', (o, s) => [o.pop('cinq gestes', 960, 115, pn('Devant un patient : 5 gestes', 54)), [['Prends le temps', 'horloge', 'Prends le temps'], ['Écoute ses images', 'oreille', 'Écoute ses images'], ['Ne réduis pas', 'visage', 'La personne, pas la maladie'], ['Traduis ton jargon', 'bulle', 'Traduis ton jargon'], ['connais tes biais', 'boussole', 'Connais tes biais']].map((l, i) => o.gd(l[0], 960, 245 + i * 130, rang(1160, l[1], l[2], { h: 118, s: 54 })))]);
+VUES.retenir6 = s => retenir(s, [['Citation : un lambeau', 'la citation est'], ['Elle peut exclure', 'Elle peut exclure', P.corail], ['3 facteurs de poétisation', 'Trois facteurs'], ['Rhapsodie : coudre l’avant et l’après', 'La rhapsodie'], ['Fiction : refuge, dissociation, continuité', 'Et la fiction']], 'bulle');
+
+/* ---------- QUESTIONS ---------- */
+ouvertes([
+  ['*Tout est fiction*, et rien ne l’est ?', [['Des faits vrais', 'Les faits sont'], ['Un récit façonné', 'Mais le récit'], ['Du latin « fingo »', 'du latin']]],
+  ['La *médecine narrative* ?', [['Rita Charon', 'Une pratique'], ['Lecture et écriture', 'Elle utilise'], ['Mieux écouter le récit du patient', 'pour mieux']]],
+  ['Les *5 caractéristiques* communes ?', [['Temporalité, singularité', 'La temporalité'], ['Causalité et contingence', 'La causalité'], ['Intersubjectivité', 'L’intersubjectivité'], ['Éthique', 'Et l’éthique']]],
+  ['Les *3 compétences* du médecin ?', [['Attention', 'L’attention'], ['Représentation', 'La représentation'], ['Affiliation', 'Et l’affiliation']]],
+  ['« *Solution de continuité* » ?', [['Une rupture', 'Une rupture'], ['Latin « solvere », délier', 'Ça vient'], ['La plaie, l’attentat', 'Une plaie']]],
+  ['*Acculturation* ou *interculturalité* ?', [['S’adapter à une autre culture', 'L’acculturation'], ['Un échange dans les deux sens', 'L’interculturalité']]],
+  ['La *double suture* ?', [['Chirurgienne : les tissus', 'La chirurgienne'], ['Écrivain : les textes', 'L’écrivain'], ['La cicatrice relie', 'La cicatrice']]],
+  ['Les *3 rôles* de la fiction ?', [['Un refuge', 'Un refuge'], ['Traduire une dissociation', 'La traduction'], ['Un outil de continuité', 'Et un outil']]],
+]);
+
+/* ============================================================
+   5. LECTEUR : lecture, barre, son, recalage, plein écran
+   ============================================================ */
+const $ = i => document.getElementById(i);
+const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const memo = { lire: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, ecrire: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } } };
+const FILM = { t: 0, joue: false, vitesse: 1, st: true, calage: memo.lire(EPISODE.cle) || {}, duree: REGLAGES.duree };
+let cartons = [];
+
+function construire() {
+  const svg = $('scene'); let defs = '', corpsSvg = '';
+  for (const d of SCENES) {
+    S = d.o = new Scene(d); const c = VUES[d.id](S); S.svg = c;
+    defs += `<clipPath id="iris-${d.id}"><circle cx="960" cy="540" r="1200"/></clipPath>`;
+    corpsSvg += `<g id="s-${d.id}" visibility="hidden"><g class="cadre">${c}</g></g>`;
+  }
+  SCENES.forEach((d, i) => {
+    const a = SCENES[i - 1], P1 = PARTIES[d.p]; if (!a || a.p === d.p || !P1.titre ) return;
+    cartons.push({ t0: a.pause ? d.t0 - a.pause - .1 : d.t0 - .3, t1: d.t0 + (a.pause ? .8 : 1.6), P1 });
+  });
+  svg.innerHTML = `<defs>${defs}</defs>${corpsSvg}<g id="carton" visibility="hidden">${[PALETTE.corail, PALETTE.jaune, PALETTE.turquoise].map(c => `<path fill="${c}" d="M-300 -20H2220V1100H-300Z"/>`).join('')}<g id="carton-t"></g></g><g id="etiq"></g>`;
+  SCENES.forEach(d => { d.g = $('s-' + d.id); d.cadre = d.g.firstChild; d.iris = $('iris-' + d.id).firstChild; d.o.prepare(d.g); });
+}
+const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+
+let etiqP = -1, cueC = null, cartonC = null;
+function rendre(t) {
+  const T = REGLAGES.transition; let idx = SCENES.findIndex(s => t < s.t1); if (idx < 0) idx = SCENES.length - 1;
+  SCENES.forEach((s, i) => {
+    const vis = i === idx || (i === idx - 1 && t < SCENES[idx].t0 + T);
+    if (s.vis !== vis) { s.vis = vis; s.g.setAttribute('visibility', vis ? 'visible' : 'hidden'); s.g.style.display = vis ? '' : 'none'; }
+    if (!vis) return;
+    s.o.rendre(t - s.t0);
+    let tr = '', op = 1, clip = '';
+    if (i === idx && i > 0 && t - s.t0 < T) {
+      const p = E.io(borne((t - s.t0) / T));
+      if (/^quiz/.test(s.id)) tr = `translate(0 ${1080 * (1 - p)})`;
+      else if (i % 4 === 0) { clip = `url(#iris-${s.id})`; s.iris.setAttribute('r', 1160 * p); }
+      else if (i % 4 === 1) tr = `translate(${1920 * (1 - p)} 0)`;
+      else if (i % 4 === 2) { op = p; tr = `translate(960 540) scale(${1.25 - .25 * p}) translate(-960 -540)`; }
+      else tr = `translate(${-1920 * (1 - p)} 0)`;
+    } else if (i === idx - 1) { const p = E.io(borne((t - SCENES[idx].t0) / T)); tr = `translate(960 540) scale(${1 - .07 * p}) translate(-960 -540)`; }
+    if (s.tr !== tr) s.cadre.setAttribute('transform', s.tr = tr);
+    if (s.op !== op) s.cadre.setAttribute('opacity', s.op = op);
+    if (s.clip !== clip) { s.clip = clip; clip ? s.g.setAttribute('clip-path', clip) : s.g.removeAttribute('clip-path'); }
+  });
+  // carton de partie
+  const c = cartons.find(k => t >= k.t0 && t < k.t1), G = $('carton');
+  if (c !== cartonC) { cartonC = c; G.setAttribute('visibility', c ? 'visible' : 'hidden'); if (c) $('carton-t').innerHTML = `<g transform="translate(960 420)"><g id="c-num">${rond(0, 0, 175, P.nuit)}${texte(0, 0, c.P1.num + (c.P1.num === '30' ? ' s' : ''), { s: c.P1.num.length > 1 ? 120 : 210, c: P.jaune })}</g></g><g id="c-tit">${texte(960, 740, c.P1.titre, { s: 104, max: 1700, n: 1 })}</g>`; }
+  if (c) {
+    const a = t - c.t0, z = c.t1 - t;
+    [...G.children].slice(0, 3).forEach((b, i) => { const p = E.io(borne((a - i * .09) / .5)), q = E.io(borne((z - (2 - i) * .09) / .45)); b.setAttribute('transform', `translate(${-2600 * (1 - p) + 2600 * (1 - q)} 0) skewX(-7)`); });
+    const p = borne((a - .4) / .5), q = borne((z - .25) / .25);
+    $('c-num').setAttribute('transform', `scale(${Math.max(0, E.back(p)) * q})`); $('c-tit').setAttribute('opacity', borne((a - .55) / .3) * q); $('c-tit').setAttribute('transform', `translate(0 ${40 * (1 - E.out(borne((a - .55) / .5)))})`);
+  }
+  // étiquette de partie
+  const p = SCENES[idx].p, montre = p > 0 && idx < SCENES.length - 1;
+  if (etiqP !== (montre ? p : -1)) { etiqP = montre ? p : -1; $('etiq').innerHTML = montre ? `<g transform="translate(50 62)">${(l => rect(0, -31, l + 52, 62, P.nuit, 31, `stroke="${P.gris}" stroke-width="2"`) + texte(26, 0, PARTIES[p].court, { s: 30, a: 'start', c: P.blanc, w: 600 }))(larg(PARTIES[p].court, 30, 600))}</g>` : ''; }
+  $('etiq').setAttribute('visibility', c ? 'hidden' : 'visible');
+  // sous-titres
+  const q = FILM.st ? CUES.find(k => t >= k.t0 && t < k.t1) : null, B = $('st');
+  if (q !== cueC) { cueC = q; B.hidden = !q; if (q) B.firstElementChild.innerHTML = q.mots.map(m => { const n = m.brut.split('**'); if (!m.g) return `<span>${m.txt}</span>`; const x = m.txt.match(/^(.*?)([.,;:?!]*)$/); return `<span><b>${x[1]}</b>${x[2]}</span>`; }).join(' ').replace(/ (<span>[?!:;»])/g, '\u00a0$1'); }
+  if (q) { const L = B.firstElementChild.children, s0 = SCENES[idx].t0; q.mots.forEach((m, i) => { const base = SCENES.find(s => s.mots.includes(m)).t0; L[i].className = t >= base + m.t ? 'dit' : ''; }); }
+}
+
+/* --- temps : vitesse, son et recalage --- */
+const son = $('son');
+const SON = 'ep-lambeau.mp4';
+/* le son est un fichier à part ; s'il ne se lit pas en direct, il est téléchargé en entier */
+function voixIntegree() {
+  FILM.audio = true; son.src = SON; let essai = 0;
+  son.onerror = async () => {
+    if (essai++) { FILM.audio = false; $('nomson').textContent = 'Le son n’a pas pu être chargé : vérifie ta connexion puis recharge la page. Les sous-titres restent disponibles.'; return; }
+    const joue = FILM.joue; pause(); $('nomson').textContent = 'Chargement du son…';
+    try { const x = await fetch(SON); if (!x.ok) throw 0; son.src = FILM.url = URL.createObjectURL(new Blob([await x.arrayBuffer()], { type: 'audio/mp4' })); $('nomson').textContent = ''; aller(FILM.t); if (joue) lire(); } catch { son.onerror(); }
+  };
+  const cle = 'vid-ep-' + EPISODE.cle, t0 = +memo.lire(cle) || 0; if (t0 > 5 && t0 < REGLAGES.duree - 15) { FILM.t = t0; $('depart').hidden = true; }
+  setInterval(() => FILM.joue && memo.ecrire(cle, Math.floor(FILM.t)), 5000);
+}
+if (parent !== self) {
+  document.body.classList.add('app'); const dit = m => parent.postMessage(m, '*');
+  const taille = () => document.body.classList.contains('large') || document.fullscreenElement || dit({ eph: Math.ceil($('film').offsetHeight + $('infos').offsetHeight + 12) });
+  new ResizeObserver(taille).observe($('film')); new ResizeObserver(taille).observe($('infos'));
+  let grand = false; new MutationObserver(() => { const g = document.body.classList.contains('large'); if (g !== grand) { grand = g; dit({ epl: g }); if (!g) setTimeout(taille, 60); } }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+}
+function points() { // [temps du son, temps du film]
+  const fin = FILM.audio && son.duration ? son.duration : REGLAGES.duree, l = Object.entries(FILM.perso ? FILM.calage : {}).map(([id, t]) => [t, SCENES.find(s => s.id === id)?.t0]).filter(x => x[1] != null && x[0] > 0 && x[0] < fin).sort((a, b) => a[1] - b[1]);
+  const r = [[0, 0]]; for (const x of l) if (x[0] > r.at(-1)[0] && x[1] > r.at(-1)[1]) r.push(x); r.push([fin, REGLAGES.duree]); return r;
+}
+const conv = (v, a, b) => { const l = points(); let i = 1; while (i < l.length - 1 && v > l[i][a]) i++; const p = l[i - 1], q = l[i]; return p[b] + (v - p[a]) / (q[a] - p[a] || 1) * (q[b] - p[b]); };
+const versFilm = v => FILM.audio ? conv(v, 0, 1) : v, versSon = v => FILM.audio ? conv(v, 1, 0) : v;
+
+function affiche() {
+  rendre(FILM.t); const p = FILM.t / REGLAGES.duree * 100; $('fait').style.width = p + '%'; $('barre').setAttribute('aria-valuenow', Math.round(FILM.t)); $('barre').setAttribute('aria-valuetext', mmss(FILM.t));
+  const h = `${mmss(versSon(FILM.t))} / ${mmss(FILM.audio && son.duration ? son.duration : REGLAGES.duree)}`; if ($('heure').textContent !== h) $('heure').textContent = h;
+  const i = SCENES.findIndex(s => FILM.t < s.t1), v = PARTIES[(SCENES[i] || SCENES.at(-1)).p]; if (FILM.pv !== v) { FILM.pv = v; $('partie').value = PARTIES.indexOf(v); }
+}
+let avant = 0, lisse = 0;
+function boucle(n) {
+  if (!FILM.joue) return; const dt = Math.min(.25, (n - avant) / 1000); avant = n;
+  if (FILM.audio) { lisse += dt * FILM.vitesse; if (Math.abs(lisse - son.currentTime) > .12) lisse = son.currentTime; FILM.t = versFilm(lisse); if (son.ended) FILM.t = REGLAGES.duree; }
+  else FILM.t += dt * FILM.vitesse;
+  if (FILM.t >= REGLAGES.duree) { FILM.t = REGLAGES.duree - .001; affiche(); return pause(); }
+  affiche(); requestAnimationFrame(boucle);
+}
+function lire() {
+  if (FILM.joue) return; if (FILM.t > REGLAGES.duree - .5) aller(0);
+  FILM.joue = true; avant = performance.now(); $('depart').hidden = true; maj();
+  if (FILM.audio) { son.currentTime = lisse = versSon(FILM.t); son.playbackRate = FILM.vitesse; son.play().catch(() => pause()); }
+  requestAnimationFrame(boucle);
+}
+function pause() { FILM.joue = false; son.pause(); maj(); }
+function aller(t) { FILM.t = borne(t, 0, REGLAGES.duree - .001); if (FILM.audio) son.currentTime = lisse = versSon(FILM.t); if (FILM.t > 0) $('depart').hidden = true; affiche(); }
+function maj() { $('jouer').innerHTML = FILM.joue ? '<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>' : '<svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>'; $('jouer').setAttribute('aria-label', FILM.joue ? 'Pause' : 'Lecture'); document.body.classList.toggle('joue', FILM.joue); }
+
+function brancher() {
+  $('jouer').onclick = $('cadre').onclick = () => FILM.joue ? pause() : lire();
+  $('moins').onclick = () => aller(FILM.t - 10); $('plus').onclick = () => aller(FILM.t + 10);
+  const b = $('barre'), pos = e => { const r = b.getBoundingClientRect(); aller((e.clientX - r.left) / r.width * REGLAGES.duree); }; let tire = false;
+  b.onpointerdown = e => { tire = true; try { b.setPointerCapture(e.pointerId); } catch { } pos(e); }; b.onpointermove = e => tire && pos(e); b.onpointerup = b.onpointercancel = () => tire = false;
+  const debuts = PARTIES.map((_, i) => SCENES.find(s => s.p === i).t0);
+  $('reperes').innerHTML = debuts.slice(1).map(t => `<i style="left:${t / REGLAGES.duree * 100}%"></i>`).join('');
+  $('partie').innerHTML = PARTIES.map((p, i) => `<option value="${i}">${mmss(debuts[i])} · ${p.court}</option>`).join(''); $('partie').onchange = e => aller(debuts[+e.target.value] + .01);
+  $('vit').onchange = e => { FILM.vitesse = +e.target.value; son.playbackRate = FILM.vitesse; };
+  $('sst').onclick = () => { FILM.st = !FILM.st; $('sst').setAttribute('aria-pressed', FILM.st); affiche(); };
+  $('plein').onclick = () => { const f = $('film'), d = document; if (d.fullscreenElement || d.webkitFullscreenElement) return (d.exitFullscreen || d.webkitExitFullscreen).call(d); const q = f.requestFullscreen || f.webkitRequestFullscreen, secours = () => { document.body.classList.toggle('large'); }; if (!q) return secours(); try { const r = q.call(f); r?.catch?.(secours); } catch { secours(); } };
+  $('fichier').onchange = e => { const f = e.target.files[0]; if (!f) return; pause(); if (FILM.url) URL.revokeObjectURL(FILM.url); son.src = FILM.url = URL.createObjectURL(f); $('nomson').textContent = 'Chargement du son…'; son.onloadedmetadata = () => { FILM.audio = FILM.perso = true; $('nomson').textContent = `${f.name} (${mmss(son.duration)}) : la vidéo suit maintenant ton son.`; $('calage').hidden = false; aller(0); }; son.onerror = () => { FILM.audio = false; $('nomson').textContent = 'Ce fichier ne peut pas être lu. Essaie avec un MP3, M4A ou WAV.'; }; };
+  son.onended = () => { FILM.t = REGLAGES.duree - .001; affiche(); pause(); };
+  $('cal-s').innerHTML = SCENES.slice(1).map(s => `<option value="${s.id}">${mmss(s.t0)} · ${PARTIES[s.p].court} · ${(s.txt.replace(/\*\*/g, '').slice(0, 42) || 'Générique')}…</option>`).join('');
+  $('cal-ok').onclick = () => { const id = $('cal-s').value, t = son.currentTime; FILM.calage[id] = t; memo.ecrire(EPISODE.cle, FILM.calage); const o = $('cal-s'); $('cal-m').textContent = `C’est calé à ${mmss(t)}.`; FILM.t = versFilm(t); affiche(); if (o.selectedIndex < o.options.length - 1) o.selectedIndex++; };
+  $('cal-non').onclick = () => { FILM.calage = {}; memo.ecrire(EPISODE.cle, {}); $('cal-m').textContent = 'Recalages effacés.'; FILM.t = versFilm(son.currentTime); affiche(); };
+  addEventListener('keydown', e => { if (/SELECT|INPUT|BUTTON/.test(e.target.tagName) && e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' || e.target.tagName === 'SELECT') return; if (e.key === ' ') { e.preventDefault(); FILM.joue ? pause() : lire(); } if (e.key === 'ArrowLeft') aller(FILM.t - 5); if (e.key === 'ArrowRight') aller(FILM.t + 5); if (e.key === 'f') $('plein').click(); });
+}
+function grain() { const c = document.createElement('canvas'); c.width = c.height = 180; const x = c.getContext('2d'), d = x.createImageData(180, 180); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } x.putImageData(d, 0, 0); $('grain').style.backgroundImage = `url(${c.toDataURL()})`; $('grain').style.opacity = REGLAGES.grain; }
+
+(async () => {
+  await Promise.all(['800 40px Poppins', '600 40px Poppins', '600 40px Inter'].map(f => document.fonts.load(f, 'Aé')));
+  construire(); brancher(); voixIntegree(); $('barre').setAttribute('aria-valuemax', Math.round(REGLAGES.duree)); grain(); maj(); affiche(); document.body.classList.add('pret'); window.FILM_SCENES = SCENES; window.FILM = Object.assign(FILM, { aller, lire, pause });
+})();
+
+}
+</script></body></html>
