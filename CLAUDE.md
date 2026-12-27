@@ -39,3 +39,8 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 ## Vidéos
 - `v/<nom>.mp4` + `v/<nom>.json` (titre, durée, chapitres, sous-titres) ; un cours affiche l'onglet « Vidéo » si son entrée de `data/courses.json` contient `"v":["<nom>"]`.
 - Rester sous 32 Mo par fichier. Sur Claude, le `.mp4` est un « asset » (l’artifact est limité à 256 Mo) et son adresse est dans `src` du `.json`. Les `.mp4` ne vont pas dans `files.json` : pas de téléchargement hors ligne, et `sw.js` les laisse passer sans cache.
+
+## PDF téléchargeables
+- `pdf/<id>.pdf` : un par cours (imagerie, biochimie, biologie cellulaire, parasitologie-mycologie, virologie, SSH) ; tailles en Mo dans `data/pdf.json`. Le bouton « ⤓ PDF » n'apparaît que pour les cours listés dans ce fichier ; « Tous les PDF » fabrique l'archive dans le navigateur.
+- **Après toute modification de `c/<id>.html`, refaire son PDF** : `node tools/pdf.js $PWD pdf <id>`, puis mettre à jour sa taille dans `data/pdf.json`.
+- Les PDF ne vont ni dans `files.json` ni sur l'artifact : la version Claude renvoie vers ceux du site.

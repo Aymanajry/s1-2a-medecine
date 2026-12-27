@@ -1,0 +1,10 @@
+// node tools/pdf.js $PWD pdf id... : un PDF par cours, une page PDF par page du cours, thème clair
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const [R,O,...ids]=process.argv.slice(2);const C=JSON.parse(fs.readFileSync(R+'/data/courses.json'));
+const b=await chromium.launch();for(const id of ids){const c=C.find(x=>x.id==id);const p=await b.newPage({viewport:{width:1000,height:1200}});
+await p.addInitScript(()=>{try{localStorage.setItem('theme','light')}catch(e){}});
+await p.goto('file://'+R+'/c/'+id+'.html');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);
+const n=await p.evaluate(t=>{document.documentElement.dataset.theme='light';document.title=t;
+const L=[...document.querySelectorAll('.pf,.addx')].filter(e=>e.matches('.pf')||!e.closest('.pf'));let css='';L.forEach((e,i)=>{const w=Math.ceil(e.offsetWidth),h=Math.ceil(e.offsetHeight);css+=`@page z${i}{size:${w}px ${h}px;margin:0}`;e.style.setProperty('page','z'+i);e.dataset.w=w;e.dataset.h=h});
+const s=document.createElement('style');s.textContent=css+`@media print{html,body{margin:0!important;padding:0!important;height:auto!important;width:auto!important;overflow:visible!important;background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}#page-container{transform:none!important;position:static!important;margin:0!important;padding:0!important;width:auto!important;height:auto!important;overflow:visible!important;background:none!important}.pf,.addx{margin:0!important;box-shadow:none!important;border-radius:0!important;border:0!important;break-after:page;break-inside:avoid;overflow:hidden!important}}`;
+document.head.appendChild(s);L.forEach(e=>{e.style.setProperty('width',e.dataset.w+'px','important');e.style.setProperty('height',e.dataset.h+'px','important')});return L.length},c.t);
+await p.pdf({path:O+'/'+id+'.pdf',printBackground:true,preferCSSPageSize:true});console.log(id,n,c.n,(fs.statSync(O+'/'+id+'.pdf').size/1e6).toFixed(1));await p.close()}await b.close()})()
