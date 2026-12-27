@@ -36,6 +36,9 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 - `data/rappels.json` : `{id: [titre, html]}`.
 - À chaque publication : augmenter `v` dans `files.json`, avec la liste des fichiers changés (`chg`, `changed`) et `bytes`. Indispensable : `sw.js` compare `v` à l'ouverture et ne recharge aussitôt que les fichiers listés dans `chg`.
 
+## Annales
+- Un sujet d'examen = un cours `an-<matière>-<année>` dans `data/courses.json` : l'identifiant en `an-` le place dans le groupe « Annales » de la matière. La fiche donne le sujet, puis la grille, puis le corrigé ; préciser si le corrigé n'est pas officiel. PDF, page `q/` et banque comme pour les autres.
+
 ## Vidéos
 - `v/<nom>.mp4` + `v/<nom>.json` (titre, durée, chapitres, sous-titres) ; un cours affiche l'onglet « Vidéo » si son entrée de `data/courses.json` contient `"v":["<nom>"]`.
 - Rester sous 32 Mo par fichier. Sur Claude, le `.mp4` est un « asset » (l’artifact est limité à 256 Mo) et son adresse est dans `src` du `.json`. Les `.mp4` ne vont pas dans `files.json` : pas de téléchargement hors ligne, et `sw.js` les laisse passer sans cache.
