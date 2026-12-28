@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Bases physiques, partie 2</title>
+<meta name="claude:search" content="Vidéo animée avec voix off sur le raisonnement médical, la décision et la médecine fondée sur les preuves. On la lance, on avance dans la barre, on choisit une partie et on peut charger un fichier audio pour la synchroniser. Dessins à plat, bleu nuit, turquoise, corail et jaune, avec sous-titres et quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ep.css"><style>
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#121212;color:#F5F2EA;font:600 16px/1.45 Inter,system-ui,sans-serif;min-height:100vh;overflow-x:clip}
+#film{display:flex;flex-direction:column;justify-content:center;background:#121212;max-width:min(100%,calc((100vh - 130px)*16/9));margin:auto}
+#cadre{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;container-type:inline-size;background:#121212;cursor:pointer;touch-action:manipulation}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-select:none}
+#grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay}
+#st{position:absolute;left:0;right:0;bottom:2.4%;display:flex;justify-content:center;pointer-events:none}
+#st[hidden],[hidden]{display:none!important}
+#st p{margin:0;max-width:84cqw;padding:.55em 1em;border-radius:.7em;background:rgba(7,21,41,.93);color:#121212;font-size:2.15cqw;line-height:1.35;text-align:center;text-wrap:balance}
+#st .dit{color:#fff}#st b{font-weight:700;color:#E7C873}#st .dit b{color:#E7C873;box-shadow:inset 0 -.14em #8A6B12}
+#depart{position:absolute;inset:0;border:0;border-radius:0;width:100%;background:#121212;color:#F5F2EA;display:grid;place-content:center;justify-items:center;gap:2.2cqw;cursor:pointer;font:800 5.2cqw/1.12 Poppins,sans-serif}
+#depart small{font:600 max(13px,2cqw)/1.4 Inter,sans-serif;color:#F3E7C8}
+#depart i{width:13cqw;height:13cqw;border-radius:50%;background:#8A6B12;display:grid;place-items:center}#depart svg{width:46%;fill:#121212;margin-left:8%}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px 14px}
+#barre{flex:1 0 100%;height:32px;display:flex;align-items:center;position:relative;cursor:pointer;touch-action:none}
+#barre div{position:absolute;inset:12px 0;border-radius:4px;background:#121212;overflow:hidden}#fait{height:100%;background:#C9A227}
+#reperes i{position:absolute;top:8px;width:3px;height:16px;background:#E7C873;border-radius:2px}
+button,select,.b{font:600 16px Inter,sans-serif;color:#F5F2EA;background:#1E1C18;border:0;border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+select{max-width:210px}nav button svg{width:22px;fill:currentColor}
+#jouer{background:#C9A227;color:#121212;width:56px}
+[aria-pressed=false]{opacity:.55}:focus-visible,.b:focus-within{outline:3px solid #E7C873;outline-offset:2px}
+#heure{font-variant-numeric:tabular-nums;margin-inline:4px auto}
+.b input{position:absolute;opacity:0;width:1px;height:1px}
+#infos{max-width:900px;margin:auto;padding:0 14px 22px;color:#F3E7C8}#infos p{margin:4px 0 10px}
+#calage{background:#121212;border-radius:16px;padding:14px}#calage select{max-width:100%;width:100%;margin-bottom:8px}#cal-ok{background:#E7C873;color:#121212}
+#film:fullscreen,#film:-webkit-full-screen{max-width:none;width:100%;height:100%}
+#film:fullscreen #cadre,#film:-webkit-full-screen #cadre{width:min(100vw,calc((100vh - 110px)*16/9));margin:auto}
+#film:fullscreen nav,#film:-webkit-full-screen nav{width:min(100vw,1300px);margin:auto}
+body.large #infos{display:none}body.large #film{position:fixed;inset:0;max-width:none;z-index:9}body.large #cadre{width:min(100vw,calc((100vh - 110px)*16/9));margin:auto 0;align-self:center}
+@media(max-width:600px){#st p{font-size:max(12px,2.6cqw);max-width:94cqw}#heure{font-size:14px}select{max-width:none}}
+body.app{min-height:0}body.app:not(.large) #film:not(:fullscreen){max-width:100%}
+</style></head><body>
+<div id="film">
+  <div id="cadre">
+    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : Éthique : donner la mort"></svg>
+    <div id="grain"></div><div id="st" hidden><p></p></div>
+    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>Éthique : donner la mort</span><small>S7ab Med 2 · SSH · Épisode 5</small></button>
+  </div>
+  <nav>
+    <div id="barre" role="slider" tabindex="0" aria-label="Avancement" aria-valuemin="0" aria-valuemax="900"><div><p id="fait" style="margin:0;width:0"></p></div><span id="reperes"></span></div>
+    <button id="jouer"></button><button id="moins" aria-label="Reculer de 10 secondes">−10 s</button><button id="plus" aria-label="Avancer de 10 secondes">+10 s</button><span id="heure"></span>
+    <select id="partie" aria-label="Aller à une partie"></select>
+    <select id="vit" aria-label="Vitesse"><option value=".75">× 0,75</option><option value="1" selected>× 1</option><option value="1.25">× 1,25</option><option value="1.5">× 1,5</option><option value="2">× 2</option></select>
+    <button id="sst" aria-pressed="true">Sous-titres</button><label class="b">Changer l’audio<input id="fichier" type="file" accept="audio/*,.mp3,.m4a,.wav"></label><button id="plein">Plein écran</button>
+  </nav>
+</div>
+<div id="infos"><p id="nomson"></p>
+  <div id="calage" hidden><p>Si une scène arrive trop tôt ou trop tard : choisis-la, lance le son, et touche le bouton jaune au moment exact où elle doit commencer.</p>
+  <select id="cal-s" aria-label="Scène à caler"></select><button id="cal-ok">Cette scène commence maintenant</button> <button id="cal-non">Effacer les recalages</button><p id="cal-m" role="status"></p></div></div>
+<audio id="son" preload="auto"></audio>
+
+<script>
+{
+/* 1. RÉGLAGES COMMUNS À TOUTE LA SÉRIE */
+const PALETTE = {"nuit": "#121212","turquoise": "#C9A227","corail": "#8A6B12","jaune": "#E7C873","blanc": "#F5F2EA","nuit2": "#1E1C18","turquoiseFonce": "#8A6F14","turquoiseClair": "#F3E7C8","corailClair": "#EFE3C2","jauneClair": "#FBF0D4","gris": "#6A665C","pur": "#FFFFFF","a1": "#262320","a2": "#B08A1E","a3": "#E0C063","a4": "#D9B33A","a5": "#F3E3B0","a6": "#6E5510","a7": "#C9A227","a8": "#E8DFC4"};
+const REGLAGES = {
+  duree: 0,              // calculée avec la voix
+  transition: 0.7,       // durée d'une transition entre deux scènes (s)
+  grain: 0.07,           // force du grain (0 = aucun)
+  motsParSousTitre: 13,  // longueur maximale d'un sous-titre
+};
+
+/* S7ab Med 2, ÉPISODE 5 */
+const EPISODE = {"matiere": "Imagerie", "cle": "imagerie-2", "num": "Épisode 3", "numero": "3", "titre": "Bases physiques, partie 2", "sousTitre": "Chaque technique est un compromis", "icone": "ondes", "fin": "S7ab Med 2 · Imagerie · Épisode 3"};
+const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "La caméra", "titre": "Les acquisitions de la gamma-caméra"}, {"num": "2", "court": "La TEP", "titre": "La TEP"}, {"num": "3", "court": "Les traceurs", "titre": "Les radiopharmaceutiques"}, {"num": "4", "court": "L'écho", "titre": "L'échographie"}, {"num": "5", "court": "L'IRM", "titre": "Le phénomène de RMN"}, {"num": "6", "court": "Les séquences", "titre": "Séquences et appareil"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
+const SCENES = [
+{ id:"generique", t:"0:00.00", p:0, pause:0, txt:"" },
+{ id:"accroche", t:"0:09.45", p:0, pause:0, txt:"Chaque technique est un **compromis**. Plus de **résolution** coûte du **temps**, plus de **sensibilité** coûte du **bruit**." },
+{ id:"question", t:"0:16.30", p:0, pause:0, txt:"Et c'est vrai partout : à la **gamma-caméra**, en **TEP**, en **échographie**, et en **IRM**." },
+{ id:"titre", t:"0:22.01", p:0, pause:1, txt:"Imagerie, épisode 3 : **bases physiques, deuxième partie**." },
+{ id:"planaires", t:"0:28.15", p:1, pause:0, txt:"La **gamma-caméra** fait plusieurs types d'acquisitions. Les **images planaires statiques** : la caméra est posée contre le patient, et on enregistre une **projection**." },
+{ id:"dynamiques", t:"0:38.62", p:1, pause:0, txt:"Les **images planaires dynamiques** : on **filme** la distribution du traceur **au cours du temps** — c'est ainsi qu'on étudie une **fonction**, par exemple **rénale**." },
+{ id:"ecg", t:"0:47.10", p:1, pause:0, txt:"L'**acquisition synchronisée à l'ECG**, la **ventriculographie** : on **découpe** le cycle cardiaque en phases et on additionne les battements **à la même phase** — on obtient un **cœur qui bat**, et une **fraction d'éjection**." },
+{ id:"czt", t:"0:59.35", p:1, pause:1, txt:"La **TEMP** est l'acquisition **en coupes** : la caméra **tourne** autour du patient. Et les **gamma-caméras à semi-conducteurs**, les **CZT**, remplacent le cristal et les photomultiplicateurs par une détection **directe** : plus **compacte**, plus **sensible**, meilleure **résolution en énergie**." },
+{ id:"retenir1", t:"1:17.26", p:1, pause:0, txt:"À retenir : **planaire statique** égale projection, **dynamique** égale fonction dans le temps, **synchronisée** égale cœur et **fraction d'éjection**, **TEMP** égale coupes. **CZT** : détection **directe**." },
+{ id:"tep", t:"1:29.87", p:2, pause:0, txt:"La **TEP**. Le traceur émet un **positon**, qui **s'annihile** avec un électron et donne **deux photons** de **511 kiloélectronvolts** partant à **180 degrés** l'un de l'autre. On les détecte **en coïncidence** : la ligne qui les joint contient le lieu de l'**annihilation**." },
+{ id:"coincidences", t:"1:45.51", p:2, pause:0, txt:"Mais toutes les coïncidences ne se valent pas. La **vraie**, celle qu'on veut. La **diffusée**, où un photon a **changé de direction** : elle **dégrade le contraste**. Et la **fortuite**, où deux photons **sans rapport** arrivent ensemble : elle **ajoute du bruit**." },
+{ id:"attenuation", t:"2:00.85", p:2, pause:0, txt:"L'**atténuation** est importante en TEP, parce que les photons doivent **traverser tout le corps** : elle est donc **corrigée**, et c'est le **scanner** de la machine hybride qui fournit la **carte** pour cela." },
+{ id:"tof", t:"2:10.44", p:2, pause:1, txt:"Le **temps de vol** ajoute une information : si l'annihilation n'a **pas** lieu au milieu, les deux photons n'arrivent **pas** en même temps. Cette **différence** permet de **localiser** l'événement sur la ligne, donc d'**améliorer** le rapport signal sur bruit. Enfin, on **quantifie** par le **SUV**, après **calibration** : activité par unité de volume, rapportée à l'activité injectée et au **poids**." },
+{ id:"retenir2", t:"2:33.80", p:2, pause:0, txt:"À retenir : **deux photons** de **511 keV** à **180 degrés**, en **coïncidence**. **Vraie**, **diffusée**, **fortuite**. **Atténuation corrigée** par le scanner. **Temps de vol**, et **SUV**." },
+{ id:"choix", t:"2:46.44", p:3, pause:0, txt:"Le **choix du radionucléide**. En **scintigraphie**, on veut un émetteur **gamma pur** — **pas** de rayonnement bêta, qui **irradierait** sans servir à l'image —, d'**énergie adaptée** au cristal, et de **demi-vie courte**." },
+{ id:"tc", t:"2:59.05", p:3, pause:0, txt:"Le traceur roi est le **technétium 99 métastable** : **six heures** de demi-vie, **140 kiloélectronvolts**, disponible au lit du malade grâce à un **générateur**, et **marquable** sur de nombreuses molécules." },
+{ id:"tep3", t:"3:12.61", p:3, pause:0, txt:"En **TEP**, les isotopes à retenir sont le **fluor 18**, dont la demi-vie est d'environ **110 minutes**, le **carbone 11**, le **gallium 68** et l'**azote 13**." },
+{ id:"fdg", t:"3:22.81", p:3, pause:1, txt:"Et le traceur principal est le **FDG**, le **fluorodésoxyglucose** : la cellule le **capte comme du glucose** et le **phosphoryle**, mais il ne peut **pas aller plus loin** dans la glycolyse — il reste **piégé** dans la cellule. D'où son intérêt dans les tumeurs, qui sont **avides de glucose** — et ses **faux positifs** en cas d'**inflammation** ou d'**infection**." },
+{ id:"retenir3", t:"3:43.18", p:3, pause:0, txt:"À retenir : **gamma pur**, énergie adaptée, demi-vie **courte**. **Technétium 99m** : **6 heures**, **140 keV**, **générateur**. **Fluor 18** : **110 minutes**. **FDG** **piégé** après phosphorylation." },
+{ id:"modes", t:"3:58.81", p:4, pause:0, txt:"L'**échographie** et ses **modes**. Le mode **A**, historique, montre des **pics** d'amplitude. Le mode **B** donne l'image **bidimensionnelle** habituelle. Le mode **TM** suit une **ligne au cours du temps** — utile en **cardiologie**. Et le **Doppler** mesure les **vitesses**." },
+{ id:"echo", t:"4:15.43", p:4, pause:0, txt:"L'**échogénicité** est la capacité à **renvoyer** les ultrasons. On parle de structure **anéchogène** — **noire**, comme un liquide pur —, **hypoéchogène**, **isoéchogène** ou **hyperéchogène** — **blanche**." },
+{ id:"artefacts", t:"4:27.89", p:4, pause:1, txt:"Et les **artefacts** sont à connaître, car ils **aident** au diagnostic. Le **renforcement postérieur** derrière un **liquide** : les ultrasons y perdent peu d'énergie. Le **cône d'ombre** derrière un **calcul** ou de l'**os** : ils y sont **arrêtés**. Enfin, il existe des **produits de contraste** échographiques : des **microbulles**, qui restent **strictement intravasculaires**." },
+{ id:"retenir4", t:"4:49.83", p:4, pause:0, txt:"À retenir : modes **A**, **B**, **TM**, **Doppler**. **Anéchogène** noir, **hyperéchogène** blanc. **Renforcement** derrière un liquide, **cône d'ombre** derrière un calcul. **Microbulles** intravasculaires." },
+{ id:"rmn", t:"5:03.04", p:5, pause:0, txt:"L'**IRM**, en trois temps. **Un**, la **précession** : dans le champ **B0**, les protons s'**alignent** et **tournent** à une fréquence qui dépend de la **force du champ**." },
+{ id:"resonance", t:"5:11.92", p:5, pause:0, txt:"**Deux**, la **résonance** : une impulsion **B1**, une onde radio à cette fréquence exacte, les **bascule**." },
+{ id:"relaxation", t:"5:18.50", p:5, pause:0, txt:"**Trois**, la **relaxation**, quand on arrête **B1** : deux phénomènes **spontanés et simultanés**. La **repousse** de l'aimantation **longitudinale**, c'est le **T1**. Et la **décroissance** de l'aimantation **transversale**, c'est le **T2**. Et il faut le retenir : **B0 est toujours là**, les **impulsions** viennent toutes de **B1**, et la **relaxation n'est pas une impulsion**." },
+{ id:"contraste", t:"5:39.58", p:5, pause:1, txt:"Les paramètres du contraste sont la **densité de protons**, le **T1** et le **T2**. Et le **temps de corrélation** explique pourquoi : les molécules **s'agitent**, et c'est quand leur **agitation** est **proche** de la fréquence de résonance que la relaxation est la plus **efficace**. D'où des **T1 courts** pour la **graisse** et **longs** pour l'**eau libre**." },
+{ id:"retenir5", t:"5:57.88", p:5, pause:0, txt:"À retenir : **précession**, **résonance**, **relaxation**. **T1** repousse **longitudinale**, **T2** décroissance **transversale**. **B0 toujours là**, impulsions de **B1**. **Temps de corrélation**." },
+{ id:"gradients", t:"6:11.56", p:6, pause:0, txt:"Comment **localiser** le signal ? Par les **gradients** : ils font **varier** le champ dans l'espace, donc la **fréquence** de résonance. Plus le gradient est **fort**, plus la **coupe** est **fine**. Et les gradients **ne sont pas** des impulsions radio." },
+{ id:"sequences", t:"6:24.74", p:6, pause:0, txt:"Les **séquences** et la **pondération**. Un **TE long** donne une forte pondération **T2** ; un **TE court**, une faible. Un **TR** et un **TE courts** donnent une séquence **T1**, anatomique, où le **LCS est noir**." },
+{ id:"appareil", t:"6:37.51", p:6, pause:1, txt:"L'**appareil** : l'**aimant principal** crée **B0** ; les **antennes** émettent **B1** et **reçoivent** ; les **gradients** localisent. Les **contre-indications absolues** : **pacemaker**, **implants cochléaires**, certains corps étrangers **métalliques**. Et le **gadolinium** s'élimine par les **reins**, avec des **allergies** beaucoup plus rares que l'iode." },
+{ id:"retenir6", t:"6:57.19", p:6, pause:0, txt:"À retenir : les **gradients** localisent — fort égale coupe **fine**. **TE long** égale **T2**, **TR et TE courts** égale **T1** avec **LCS noir**. **Pacemaker** contre-indiqué. **Gadolinium** par le **rein**." },
+{ id:"quiz0", t:"7:10.09", p:7, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête." },
+{ id:"quiz1", t:"7:15.94", p:7, pause:0, txt:"Question 1. À quoi sert l'acquisition **synchronisée à l'ECG** ? [5] À obtenir un **cœur qui bat** : on additionne les battements **à la même phase**, et on calcule la **fraction d'éjection**." },
+{ id:"quiz2", t:"7:31.06", p:7, pause:0, txt:"Question 2. Qu'est-ce qu'une **coïncidence** en TEP ? [5] Deux photons de **511 kiloélectronvolts** émis à **180 degrés** après l'**annihilation** d'un **positon**. La ligne qui les joint contient l'événement." },
+{ id:"quiz3", t:"7:47.85", p:7, pause:0, txt:"Question 3. **Diffusée** ou **fortuite** ? [5] La **diffusée** : un photon a **changé de direction** — elle **dégrade le contraste**. La **fortuite** : deux photons **sans rapport** — elle **ajoute du bruit**." },
+{ id:"quiz4", t:"8:05.18", p:7, pause:0, txt:"Question 4. Qu'apporte le **temps de vol** ? [5] La **différence d'arrivée** des deux photons **localise** l'annihilation sur la ligne : meilleur **rapport signal sur bruit**." },
+{ id:"quiz5", t:"8:19.39", p:7, pause:0, txt:"Question 5. Pourquoi le **technétium 99m** est-il le traceur roi ? [5] **Gamma pur**, **140 kiloélectronvolts**, **six heures** de demi-vie, disponible par **générateur**, et **marquable** sur beaucoup de molécules." },
+{ id:"quiz6", t:"8:38.14", p:7, pause:0, txt:"Question 6. Pourquoi le **FDG** reste-t-il dans la cellule ? [5] Parce qu'il est **phosphorylé** mais ne peut **pas poursuivre** la glycolyse : il est **piégé**. D'où les **faux positifs** inflammatoires." },
+{ id:"quiz7", t:"8:54.87", p:7, pause:0, txt:"Question 7. **Renforcement postérieur** ou **cône d'ombre** ? [5] Le **renforcement** est derrière un **liquide**, qui atténue peu. Le **cône d'ombre** est derrière un **calcul** ou de l'**os**, qui arrêtent les ultrasons." },
+{ id:"quiz8", t:"9:12.19", p:7, pause:0, txt:"Question 8. **T1** ou **T2** : lequel est la repousse ? [5] Le **T1** est la **repousse longitudinale**. Le **T2** est la **décroissance transversale**. Les deux sont **spontanés** et **simultanés**." },
+{ id:"fin", t:"9:30.03", p:7, pause:0, txt:"Voilà la deuxième partie. Bon courage pour tes partiels !" },
+];
+const VOIX = {};
+REGLAGES.duree = 574.37;
+/* ============================================================
+   2. MOTEUR : chaque image se calcule à partir du temps, donc on
+   peut avancer, reculer ou sauter n'importe où sans décalage.
+   ============================================================ */
+const sec = m => m.split(':').reduce((a, b) => a * 60 + +b, 0);
+SCENES.forEach((s, i) => { s.t0 = sec(s.t); s.t1 = i + 1 < SCENES.length ? sec(SCENES[i + 1].t) : REGLAGES.duree; s.d = s.t1 - s.t0; s.pause ??= 0; });
+const norm = m => m.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[^a-z0-9’'-]/g, '');
+
+/* Moment où chaque mot est prononcé (proportionnel à sa longueur + ponctuation) */
+SCENES.forEach(s => {
+  s.mots = []; let gras = false, poids = 0, fixe = 0;
+  for (const brut of s.txt.split(/\s+/).filter(Boolean)) {
+    const p = brut.match(/^\[(\d+)\]$/);
+    if (p) { const m = s.mots.at(-1); m.silence = +p[1]; fixe += +p[1]; continue; }
+    let g = gras, x = brut;
+    if (x.includes('**')) { const n = x.split('**').length - 1; g = true; if (n === 1) gras = !gras; }
+    const parts = x.split('**'), txt = parts.join('');
+    const seul = !norm(txt), w = seul ? 0 : 1.6 + norm(txt).length * .55;
+    const pt = /^[A-Z]\.$/.test(txt) ? 0 : /[.?!]$/.test(txt) ? 4 : /[:;]$/.test(txt) ? 2.2 : /[,)]$/.test(txt) ? 1.6 : 0;
+    s.mots.push({ brut: x, txt, g, p: w + pt }); poids += w + pt;
+  }
+  const u = (s.d - s.pause - fixe - .3) / (poids || 1); let t = .3;
+  for (const m of s.mots) { m.t = t; t += m.p * u; m.f = t; if (m.silence) t += m.silence; }
+  const v = VOIX[s.id]; if (v && v.length === s.mots.length) s.mots.forEach((m, i) => { m.t = v[i][0]; m.f = v[i][1]; }); // temps réels de la voix
+});
+
+/* Sous-titres */
+const CUES = [];
+SCENES.forEach(s => {
+  let c = [];
+  const pousse = () => { if (c.length) CUES.push({ t0: s.t0 + c[0].t, t1: s.t0 + c.at(-1).f, mots: c }); c = []; };
+  s.mots.forEach((m, i) => {
+    c.push(m);
+    const suite = s.mots[i + 1], n = c.length, reste = s.mots.slice(i + 1).findIndex(k => /[.?!:;,]$/.test(k.txt)) + 1;
+    const orphelin = suite && !norm(suite.txt);
+    if (orphelin) return;
+    if (/^[A-Z]\.$/.test(m.txt)) return;
+    if (m.silence || /[.?!]$/.test(m.txt) && (n > 1 || !suite || m.g)) return pousse();
+    if (/[.?!:;]$/.test(m.txt) && n >= 5) return pousse();
+    if (/[,]$/.test(m.txt) && (n + reste > REGLAGES.motsParSousTitre) && n >= 3) return pousse();
+    if (n >= REGLAGES.motsParSousTitre && reste > 2 && !(m.g && suite?.g)) pousse();
+  });
+  pousse();
+});
+CUES.forEach((c, i) => { const n = CUES[i + 1]; if (n && n.t0 - c.t1 < 1) c.t1 = n.t0; else c.t1 += .5; });
+
+const E = {
+  lin: p => p, out: p => 1 - (1 - p) ** 3, in: p => p ** 3, io: p => p < .5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2,
+  back: p => 1 + 2.4 * (p - 1) ** 3 + 1.4 * (p - 1) ** 2,
+  elas: p => p <= 0 ? 0 : p >= 1 ? 1 : 2 ** (-9 * p) * Math.sin((p * 8 - .75) * 2.1) + 1,
+};
+const DEF = { x: 0, y: 0, r: 0, s: 1, sx: 1, sy: 1, o: 1, trait: 1 };
+let S = null; // scène en cours de construction
+
+class Scene {
+  constructor(def) { Object.assign(this, def); this.pistes = {}; this.osc = {}; this.liens = []; this.ticks = []; this.nauto = 0; }
+  /* instant où une expression est prononcée */
+  a(expr, n = 1) {
+    const q = expr.split(/\s+/).map(norm).filter(Boolean), ms = this.mots.filter(m => norm(m.txt));
+    for (let i = 0, k = 0; i <= ms.length - q.length; i++)
+      if (q.every((w, j) => norm(ms[i + j].txt).replace(/^(l|d|c|s|n|qu)[’']/, '') === w.replace(/^(l|d|c|s|n|qu)[’']/, '')) && ++k === n) return Math.max(0, ms[i].t - .12);
+    console.error(`[${this.id}] expression introuvable : ${expr}`); return 0;
+  }
+  anim(n, prop, t, d, de, vers, ease = 'out') {
+    const l = ((this.pistes[n] ??= {})[prop] ??= []);
+    if (de == null) de = l.length ? l.at(-1).vers : DEF[prop];
+    l.push({ t, d: Math.max(d, .001), de, vers, e: E[ease] }); return this;
+  }
+  oscille(n, prop, amp, per, ph = 0) { ((this.osc[n] ??= {})[prop] = { amp, per, ph }); return this; }
+  lie(n, prop, src, sp, k) { this.liens.push({ n, prop, src, sp, k }); }
+  pop(n, t, d = .55) { this.anim(n, 's', t, d, 0, 1, 'back'); return this.anim(n, 'o', t, .15, 0, 1); }
+  fondu(n, t, d = .5) { return this.anim(n, 'o', t, d, 0, 1); }
+  monte(n, t, dy = 70, d = .6) { this.anim(n, 'y', t, d, dy, 0); return this.anim(n, 'o', t, d * .7, 0, 1); }
+  glisse(n, t, dx = 200, d = .7) { this.anim(n, 'x', t, d, dx, 0); return this.anim(n, 'o', t, d * .6, 0, 1); }
+  trace(n, t, d = .8) { return this.anim(n, 'trait', t, d, 0, 1, 'io'); }
+  sort(n, t, d = .4) { this.anim(n, 's', t, d, null, .8, 'in'); return this.anim(n, 'o', t, d, null, 0); }
+  bat(n, t, k = 1.14) { this.anim(n, 's', t, .16, null, k); return this.anim(n, 's', t + .16, .35, null, 1); }
+  serie(p, n, t, pas = .12, m = 'pop') { for (let i = 0; i < n; i++) this[m](p + i, t + i * pas); return this; }
+  plan(n, t0, t1) {
+    if (t0 > 0) { this.anim(n, 'x', t0, .7, 260, 0); this.anim(n, 'o', t0, .4, 0, 1); }
+    if (t1 != null) { this.anim(n, 'x', t1 - .1, .45, null, -260, 'in'); this.anim(n, 'o', t1 - .05, .4, null, 0); }
+    return this;
+  }
+  prepare(racine) {
+    this.g = racine; this.n = {};
+    racine.querySelectorAll('[data-n]').forEach(el => { this.n[el.dataset.n] = { el, traits: el.querySelectorAll('.trait'), v: {} }; });
+    for (const n of new Set([...Object.keys(this.pistes), ...Object.keys(this.osc), ...this.liens.map(l => l.n)]))
+      if (!this.n[n]) console.error(`[${this.id}] élément introuvable : ${n}`);
+    this.actifs = [...new Set([...Object.keys(this.pistes), ...Object.keys(this.osc), ...this.liens.map(l => l.n)])].filter(n => this.n[n]);
+    for (const n of this.aVoir || []) if (!this.pistes[n]) console.error(`[${this.id}] mot jamais animé : ${n}`);
+    this.yeux = racine.querySelectorAll('.yeux');
+  }
+  val(n, prop, t) {
+    let v = DEF[prop]; const l = this.pistes[n]?.[prop];
+    if (l) {
+      let k = l[0]; for (const q of l) if (q.t <= t) k = q;
+      const p = Math.min(1, Math.max(0, (t - k.t) / k.d)); v = k.de + (k.vers - k.de) * k.e(p);
+    }
+    const o = this.osc[n]?.[prop]; if (o) v += o.amp * Math.sin((t / o.per + o.ph) * 2 * Math.PI);
+    return v;
+  }
+  rendre(t) {
+    for (const n of this.actifs) {
+      const N = this.n[n], v = {}; for (const p in DEF) v[p] = this.val(n, p, t);
+      for (const l of this.liens) if (l.n === n) v[l.prop] += this.val(l.src, l.sp, t) * l.k;
+      const f = x => Math.round(x * 1000) / 1000;
+      const sx = Math.max(0, v.s * v.sx), sy = Math.max(0, v.s * v.sy);
+      const tr = `translate(${f(v.x)} ${f(v.y)}) rotate(${f(v.r)}) scale(${f(sx)} ${f(sy)})`;
+      if (N.v.tr !== tr) N.el.setAttribute('transform', N.v.tr = tr);
+      const o = f(Math.max(0, Math.min(1, v.o))); if (N.v.o !== o) { N.el.setAttribute('opacity', N.v.o = o); N.el.style.visibility = o === 0 ? 'hidden' : ''; }
+      if (this.pistes[n]?.trait && N.v.d !== v.trait) { N.v.d = v.trait; N.traits.forEach(e => { e.setAttribute('stroke-dasharray', v.trait >= 1 ? 'none' : `${v.trait} 2`); e.setAttribute('opacity', v.trait <= .001 ? 0 : 1); }); }
+    }
+    const cl = (t + 1.3) % 3.7 < .13 ? .1 : 1;
+    this.yeux.forEach(y => y.setAttribute('transform', `scale(1 ${cl})`));
+    for (const f of this.ticks) f(t, this.n);
+  }
+}
+
+/* ============================================================
+   3. DESSINS : textes, icônes, personnages, décors
+   ============================================================ */
+const P = PALETTE;
+const _ctx = document.createElement('canvas').getContext('2d');
+const larg = (t, s, w = 800, f = 'Poppins') => { _ctx.font = `${w} ${s}px ${f}`; return _ctx.measureText(t).width; };
+const g = (n, x, y, c, x2 = '') => `<g transform="translate(${x} ${y})"${x2}><g data-n="${n}">${c}</g></g>`;
+const at = (x, y, c, s = 1, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${c}</g>`;
+const rect = (x, y, w, h, f, r = 0, x2 = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${x2}/>`;
+const rond = (x, y, r, f, x2 = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${x2}/>`;
+const forme = (d, f, x2 = '') => `<path d="${d}" fill="${f}" ${x2}/>`;
+const trait = (d, c, w = 8, x2 = '') => `<path class="trait" pathLength="1" d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x2}/>`;
+const ligne = (d, c, w = 8, x2 = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x2}/>`;
+const fleche = (d, c, w, x, y, r) => trait(d, c, w) + `<g transform="translate(${x} ${y}) rotate(${r})">${trait('M-22 -20L0 0L-22 20', c, w)}</g>`;
+
+/* texte : { s taille, w graisse, c couleur, a ancrage, f police, max largeur, lh, n lignes max } */
+const insec = t => t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+function couper(t, o) {
+  t = insec(t);
+  const lignes = []; for (const par of t.split('\n')) {
+    let l = ''; for (const m of par.split(' ')) { const e = l ? l + ' ' + m : m; if (o.max && l && larg(e, o.s, o.w, o.f) > o.max) { lignes.push(l); l = m; } else l = e; } lignes.push(l);
+  } return lignes;
+}
+function opt(o) { return { s: 40, w: 800, c: P.nuit, a: 'middle', f: 'Poppins', lh: 1.18, ...o }; }
+function texte(x, y, t, o = {}) {
+  o = opt(o); let l = couper(t, o);
+  while (o.max && (l.length > (o.n || 9) || l.some(k => larg(k, o.s, o.w, o.f) > o.max)) && o.s > 20) { o.s -= 2; l = couper(t, o); }
+  const h = (l.length - 1) * o.s * o.lh, y0 = o.haut ? y + o.s * .8 : y - h / 2 + o.s * .35;
+  return `<text font-family="${o.f}" font-weight="${o.w}" font-size="${o.s}" fill="${o.c}" text-anchor="${o.a}">${l.map((k, i) => `<tspan x="${x}" y="${y0 + i * o.s * o.lh}">${k}</tspan>`).join('')}</text>`;
+}
+const corps = (x, y, t, o = {}) => texte(x, y, t, { f: 'Inter', w: 600, s: 34, lh: 1.3, ...o });
+/* texte cinétique : un élément animable par mot (p0, p1, p2…) ; *mot* = couleur d'accent */
+function mots(p, x, y, t, o = {}) {
+  o = opt(o); const net = insec(t).replace(/\*/g, ''); let l = couper(net, o);
+  while (o.max && l.length > (o.n || 9) && o.s > 24) { o.s -= 3; l = couper(net, o); }
+  const flags = []; let on = false; insec(t).split(/ |\n/).forEach(m => { const c = m.split('*').length - 1; flags.push(on || c > 0); if (c % 2) on = !on; });
+  let i = 0, r = ''; const h = (l.length - 1) * o.s * o.lh;
+  l.forEach((k, j) => {
+    const L = larg(k, o.s, o.w, o.f); let cx = o.a === 'middle' ? x - L / 2 : x; const sp = larg(' ', o.s, o.w, o.f);
+    for (const m of k.split(' ')) { const w = larg(m, o.s, o.w, o.f); S.aVoir = [...(S.aVoir || []), p + i]; r += g(p + i, cx + w / 2, y - h / 2 + j * o.s * o.lh, `<text font-family="${o.f}" font-weight="${o.w}" font-size="${o.s}" text-anchor="middle" y="${o.s * .35}" fill="${flags[i] ? (o.acc || P.corail) : o.c}">${m}</text>`); cx += w + sp; i++; }
+  });
+  return r;
+}
+/* pastille centrée sur 0,0 */
+const pastille = (t, o = {}) => { const s = o.s || 40, w = larg(t, s) + s * 1.5, h = s * 1.9; return rect(-w / 2, -h / 2 + 7, w, h, P.nuit, h / 2, 'opacity=".16"') + rect(-w / 2, -h / 2, w, h, o.f || P.nuit, h / 2) + texte(0, 0, t, { s, c: o.c || P.pur }); };
+const carte = (w, h, f = P.pur, r = 34) => rect(-w / 2, -h / 2 + 12, w, h, P.nuit, r, 'opacity=".14"') + rect(-w / 2, -h / 2, w, h, f, r);
+const ok = (c = P.turquoise, s = 1) => at(0, 0, rond(0, 0, 40, c) + ligne('M-18 2L-5 15L19 -13', P.pur, 10), s);
+const non = (c = P.corail, s = 1) => at(0, 0, rond(0, 0, 40, c) + ligne('M-15 -15L15 15M15 -15L-15 15', P.pur, 10), s);
+
+/* Icônes : environ 160 px de large, centrées */
+const I = {
+  coeur: (c = P.corail) => forme('M0 66C-90 6 -78 -62 -36 -62C-14 -62 -4 -48 0 -36C4 -48 14 -62 36 -62C78 -62 90 6 0 66Z', c) + ligne('M-46 -20Q-44 -40 -28 -42', '#fff', 8, 'opacity=".6"'),
+  steto: (c = P.nuit, d = P.turquoise) => ligne('M-52 -66V-20C-52 24 8 24 8 -20V-66M-22 13V34C-22 78 50 78 50 34V18', c, 13) + rond(-52, -68, 9, d) + rond(8, -68, 9, d) + rond(50, 2, 22, d) + rond(50, 2, 9, P.pur),
+  loupe: (c = P.nuit, v = P.turquoiseClair) => ligne('M30 30L68 68', c, 22) + rond(-10, -10, 52, v, `stroke="${c}" stroke-width="13"`) + ligne('M-38 -14Q-34 -36 -14 -40', '#fff', 8),
+  courbe: (c = P.nuit) => ligne('M-64 -60V60H68', c, 11) + ligne('M-44 34L-14 0L12 16L56 -44', P.corail, 12) + ligne('M28 -46H58V-16', P.corail, 12),
+  pilule: (c = P.corail) => `<g transform="rotate(-40)">` + forme('M0 -32H-40A32 32 0 0 0 -40 32H0Z', c) + forme('M0 -32H40A32 32 0 0 1 40 32H0Z', P.pur, `stroke="${c}" stroke-width="5"`) + ligne('M-42 -16H-14', '#fff', 7, 'opacity=".6"') + `</g>`,
+  hopital: () => rect(-70, -40, 140, 110, P.pur, 8) + rect(-34, -76, 68, 146, P.turquoise, 8) + rect(-7, -62, 14, 40, P.pur, 3) + rect(-20, -49, 40, 14, P.pur, 3) + [-60, 42].map(x => rect(x, -22, 18, 18, P.nuit2, 3) + rect(x, 12, 18, 18, P.nuit2, 3)).join('') + rect(-15, 26, 30, 44, P.nuit, 4),
+  maison: () => rect(-54, -14, 108, 82, P.pur, 6) + forme('M-78 -8L0 -76L78 -8Z', P.corail, `stroke="${P.corail}" stroke-width="10" stroke-linejoin="round"`) + rect(-15, 20, 30, 48, P.nuit, 4) + rect(-42, 6, 20, 20, P.jaune, 3) + rect(22, 6, 20, 20, P.jaune, 3),
+  sang: () => rect(-20, -72, 40, 18, P.nuit, 5) + forme('M-15 -54H15V44A15 15 0 0 1 -15 44Z', P.pur, `stroke="${P.nuit}" stroke-width="6"`) + forme('M-12 -10H12V43A12 12 0 0 1 -12 43Z', P.corail),
+  ecg: (c = P.turquoise) => rect(-74, -54, 148, 104, P.nuit, 14) + ligne('M-58 4H-24L-12 -30L6 32L18 4H58', c, 8) + rect(-24, 50, 48, 14, P.nuit, 4),
+  scanner: () => rect(-74, -60, 148, 120, P.nuit, 14) + ligne('M0 -44V44M0 -26C-34 -34 -46 -10 -46 18M0 -26C34 -34 46 -10 46 18M0 -2C-20 -8 -30 8 -30 30M0 -2C20 -8 30 8 30 30', P.turquoiseClair, 7),
+  cible: () => rond(0, 0, 66, P.corail) + rond(0, 0, 46, P.pur) + rond(0, 0, 27, P.corail) + rond(0, 0, 10, P.pur),
+  sirene: () => forme('M-46 34V-4A46 46 0 0 1 46 -4V34Z', P.corail) + rect(-62, 32, 124, 24, P.nuit, 8) + ligne('M0 -76V-62M-54 -56L-44 -46M54 -56L44 -46', P.jaune, 10) + ligne('M-22 4A24 24 0 0 1 -4 -24', '#fff', 8, 'opacity=".7"'),
+  cerveau: (c = P.corail) => forme('M-6 -56C-30 -72 -56 -52 -54 -32C-78 -24 -78 6 -60 14C-64 40 -34 58 -6 44Z', c) + forme('M6 -56C30 -72 56 -52 54 -32C78 -24 78 6 60 14C64 40 34 58 6 44Z', c) + ligne('M-28 -30Q-40 -18 -26 -8M-44 14Q-28 6 -22 24M28 -30Q40 -18 26 -8M44 14Q28 6 22 24', '#fff', 6, 'opacity=".75"'),
+  livre: (c = P.turquoise) => forme('M0 -36C-20 -54 -54 -54 -74 -46V46C-54 38 -20 38 0 56C20 38 54 38 74 46V-46C54 -54 20 -54 0 -36Z', P.pur, `stroke="${c}" stroke-width="9" stroke-linejoin="round"`) + ligne('M0 -34V52M-54 -20Q-34 -24 -18 -14M-54 6Q-34 2 -18 12M54 -20Q34 -24 18 -14M54 6Q34 2 18 12', c, 6),
+  feuille: (c = P.turquoise) => forme('M-46 -64H22L48 -38V64H-46Z', P.pur, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + ligne('M-26 -26H14M-26 0H28M-26 26H20', c, 8),
+  usine: () => forme('M-72 60V-6L-32 -30V-6L8 -30V-6L30 -20V60Z', P.nuit) + rect(36, -66, 26, 126, P.corail, 4) + [-52, -14, 12].map(x => rect(x, 16, 16, 18, P.jaune, 2)).join('') + ligne('M50 -84Q66 -92 60 -106', P.gris, 9),
+  sablier: () => ligne('M-42 -64H42M-42 64H42', P.nuit, 14) + forme('M-32 -58H32C32 -20 8 -12 8 0C8 12 32 20 32 58H-32C-32 20 -8 12 -8 0C-8 -12 -32 -20 -32 -58Z', P.turquoiseClair) + forme('M-22 -34H22C18 -16 4 -10 0 0C-4 -10 -18 -16 -22 -34ZM-26 54C-22 34 -8 30 0 26C8 30 22 34 26 54Z', P.jaune),
+  bulle: (c = P.turquoise) => forme('M-60 -50H60A18 18 0 0 1 78 -32V14A18 18 0 0 1 60 32H0L-32 62V32H-60A18 18 0 0 1 -78 14V-32A18 18 0 0 1 -60 -50Z', c) + rond(-34, -9, 9, P.pur) + rond(0, -9, 9, P.pur) + rond(34, -9, 9, P.pur),
+  mains: () => ligne('M-70 26L-20 -14L10 6', P.nuit2, 30) + ligne('M70 26L22 -18L-14 12', P.turquoise, 30) + rond(-4, 0, 18, '#E8B48C') + rond(12, 6, 15, '#A9714B'),
+  virus: (c = P.corail) => [0, 45, 90, 135, 180, 225, 270, 315].map(r => `<g transform="rotate(${r})">${ligne('M0 -40V-62', c, 9)}${rond(0, -66, 10, c)}</g>`).join('') + rond(0, 0, 44, c) + rond(-14, -10, 9, '#fff', 'opacity=".55"') + rond(14, 8, 7, '#fff', 'opacity=".55"') + rond(8, -20, 5, '#fff', 'opacity=".55"'),
+  boucle: (c = P.turquoise) => ligne('M46 -32A56 56 0 1 0 56 8', c, 15) + forme('M66 -56L58 -6L16 -30Z', c),
+  puzzle: (c = P.jaune) => forme('M-50 -34H-16C-30 -62 24 -62 10 -34H50V0C78 -14 78 40 50 26V60H-50Z', c),
+  question: (c = P.jaune, i = P.nuit) => rond(0, 0, 58, c) + texte(0, 0, '?', { s: 82, c: i }),
+  personne: (c = P.turquoise) => rond(0, -34, 28, c) + forme('M-50 58C-50 -14 50 -14 50 58Z', c),
+  eclair: (c = P.jaune) => forme('M10 -72L-40 10H-6L-14 72L42 -16H6Z', c),
+};
+const ico = (n, x, y, s = 1, ...a) => at(x, y, I[n](...a), s);
+
+/* Personnage : origine aux pieds, environ 620 px de haut */
+const BRAS = {
+  bas: 'M0 0L-14 100L-6 190', hanche: 'M0 0L-52 86L4 150', leve: 'M0 0L-58 70L-86 -30', montre: 'M0 0L-52 76L-150 50',
+  poitrine: 'M0 0L-40 104L62 74', menton: 'M0 0L-34 116L48 -4', tend: 'M0 0L-60 80L-140 96', carnet: 'M0 0L-30 110L58 120', tempe: 'M0 0L-84 -6L-4 -108', haut: 'M0 0L-62 -58L-44 -170',
+};
+const MAIN = { bas: [-6, 200], hanche: [4, 150], leve: [-88, -42], montre: [-162, 47], poitrine: [70, 72], menton: [54, -14], tend: [-152, 98], carnet: [68, 122], tempe: [4, -116], haut: [-43, -182] };
+function perso(n, x, y, s, o = {}) {
+  o = { peau: '#E8B48C', ombre: '#D39A70', cheveux: '#3A2A22', coupe: 'court', haut: P.turquoise, bas: P.nuit2, gauche: 'bas', droite: 'bas', humeur: 'neutre', ...o };
+  const manche = o.blouse ? P.pur : o.haut, bord = o.blouse ? '#C9D8E2' : 'none';
+  const bras = (cote, pose) => {
+    const [mx, my] = MAIN[pose];
+    return `<g transform="translate(${cote === 'g' ? -70 : 70} -432) scale(${cote === 'g' ? 1 : -1} 1)"><g data-n="${n}-bras${cote}">${o.blouse ? ligne(BRAS[pose], bord, 50) : ''}${ligne(BRAS[pose], manche, 44)}${rond(mx, my, 23, o.peau)}</g></g>`;
+  };
+  const coupe = {
+    court: forme('M-60 -552C-68 -628 -20 -640 6 -632C48 -640 68 -606 60 -552C54 -574 44 -588 28 -592C0 -584 -34 -586 -44 -590C-54 -580 -58 -566 -60 -552Z', o.cheveux),
+    degarni: forme('M-62 -536C-72 -580 -62 -606 -48 -614C-52 -590 -52 -566 -54 -536ZM62 -536C72 -580 62 -606 48 -614C52 -590 52 -566 54 -536Z', o.cheveux) + ligne('M-46 -606Q0 -634 46 -606', o.cheveux, 13),
+    long: forme('M-64 -470C-86 -560 -72 -640 0 -640C72 -640 86 -560 64 -470C54 -500 56 -550 48 -580C20 -576 -10 -590 -24 -604C-34 -590 -46 -580 -50 -560C-52 -530 -52 -500 -64 -470Z', o.cheveux),
+    chignon: rond(0, -642, 28, o.cheveux) + forme('M-60 -546C-70 -626 -24 -632 0 -632C24 -632 70 -626 60 -546C54 -580 34 -596 0 -596C-34 -596 -54 -580 -60 -546Z', o.cheveux),
+    boucles: [[-46, -590], [-26, -616], [2, -624], [30, -614], [48, -588], [-56, -562], [56, -562]].map(([a, b]) => rond(a, b, 24, o.cheveux)).join(''),
+    aucun: '',
+  }[o.coupe];
+  const bouche = { neutre: 'M-14 -510H14', content: 'M-18 -516Q0 -496 18 -516', inquiet: 'M-15 -506Q0 -520 15 -506', mal: 'M-18 -508L-8 -514L2 -506L14 -514', }[o.humeur];
+  const sc = { neutre: 0, content: -3, inquiet: 6, mal: 9 }[o.humeur];
+  return at(x, y, `<ellipse cx="0" cy="2" rx="110" ry="14" fill="${P.nuit}" opacity=".14"/>` + g(n, 0, 0,
+    (o.assis ? '' : ligne('M-32 -250L-36 -24', o.bas, 52) + ligne('M32 -250L36 -24', o.bas, 52) + forme('M-72 0C-72 -30 -14 -30 -12 0ZM72 0C72 -30 14 -30 12 0Z', P.nuit)) +
+    (o.coupe === 'long' ? forme('M-66 -440C-86 -560 -72 -640 0 -640C72 -640 86 -560 66 -440Z', o.cheveux) : '') +
+    rect(-21, -506, 42, 50, o.ombre) +
+    forme('M-88 -424C-86 -466 -60 -474 -24 -476Q0 -456 24 -476C60 -474 86 -466 88 -424L78 -226H-78Z', o.haut) +
+    (o.blouse ? forme('M-92 -424C-90 -468 -60 -476 -26 -478L-6 -360L-10 -140H-96Z', P.pur) + forme('M92 -424C90 -468 60 -476 26 -478L6 -360L10 -140H96Z', '#E9F1F5') +
+      ligne('M-26 -476L-44 -420L-8 -360M26 -476L44 -420L8 -360', '#C9D8E2', 5) + ligne('M-66 -262H-34M34 -262H66', '#C9D8E2', 6) +
+      ligne('M-40 -470C-44 -400 -34 -380 -22 -372M40 -470C44 -410 40 -390 38 -376', P.nuit, 7) + rond(38, -364, 13, P.corail) + rond(-22, -366, 7, P.nuit) : '') +
+    bras('g', o.gauche) + bras('d', o.droite) +
+    g(n + '-tete', 0, -480, `<g transform="translate(0 480)">` +
+      rond(-58, -546, 14, o.ombre) + rond(58, -546, 14, o.ombre) + `<ellipse cx="0" cy="-550" rx="58" ry="66" fill="${o.peau}"/>` + coupe +
+      `<g transform="translate(0 -548)"><g class="yeux">${rond(-21, 0, 6.5, P.nuit)}${rond(21, 0, 6.5, P.nuit)}</g></g>` +
+      ligne(`M-32 ${-566 + sc}L-12 ${-568 - sc}M32 ${-566 + sc}L12 ${-568 - sc}`, o.cheveux === 'none' ? P.gris : o.cheveux, 6) +
+      ligne('M0 -544Q8 -530 -2 -530', o.ombre, 5) + ligne(bouche, '#7A3B34', 6) +
+      rond(-36, -526, 9, P.corail, 'opacity=".25"') + rond(36, -526, 9, P.corail, 'opacity=".25"') +
+      (o.lunettes ? `<g fill="none" stroke="${P.nuit}" stroke-width="5"><circle cx="-21" cy="-548" r="17"/><circle cx="21" cy="-548" r="17"/><path d="M-4 -548H4"/></g>` : '') +
+      (o.moustache ? ligne('M-16 -522Q0 -530 16 -522', o.cheveux, 9) : '') + `</g>`)), s);
+}
+const DOC = { peau: '#A9714B', ombre: '#8E5B39', cheveux: '#1E1A1C', coupe: 'court', blouse: 1, haut: P.turquoise, lunettes: 1 };
+const PAT = { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#8B8F98', coupe: 'degarni', moustache: 1, haut: P.jaune, bas: '#33507A' };
+const doc = (n, x, y, s, o) => { S.oscille(n, 'sy', .006, 3.2); S.oscille(n + '-tete', 'r', 1.6, 4.7); return perso(n, x, y, s, { ...DOC, ...o }); };
+const pat = (n, x, y, s, o) => { S.oscille(n, 'sy', .007, 2.7, .3); S.oscille(n + '-tete', 'r', 1.8, 4.1, .4); return perso(n, x, y, s, { ...PAT, ...o }); };
+
+/* Balance « probabilités », le fil rouge */
+function balance(n, x, y, s = 1, o = {}) {
+  const c = o.c || P.nuit, plat = (k, xx, col, cont) => `<g transform="translate(${xx} 0)"><g data-n="${n}-${k}">${ligne('M0 0L-52 120M0 0L52 120', c, 4)}${forme('M-66 120H66C60 156 -60 156 -66 120Z', col)}${cont || ''}</g></g>`;
+  S.lie(`${n}-g`, 'r', `${n}-fleau`, 'r', -1); S.lie(`${n}-d`, 'r', `${n}-fleau`, 'r', -1);
+  if (!o.fixe) S.oscille(`${n}-fleau`, 'r', o.amp ?? 5, o.per ?? 3.4);
+  return at(x, y, g(n, 0, 0, ligne('M0 0V-300', c, 15) + forme('M-78 8C-74 -26 74 -26 78 8Z', c) + g(`${n}-fleau`, 0, -300, ligne('M-150 0H150', c, 13) + plat('g', -150, P.turquoise, o.g) + plat('d', 150, P.corail, o.d) + rond(0, 0, 17, P.jaune)) +
+    (o.sans ? '' : texte(0, 48, o.label || 'Probabilités', { s: 30, c: o.ct || c }))), s);
+}
+
+/* Cheval ou zèbre au galop : origine aux sabots */
+function cheval(n, x, y, s, zebre) {
+  const c = zebre ? '#FDFDFB' : '#A5673F', c2 = zebre ? '#E3E3DF' : '#8A5231', cr = zebre ? P.nuit : '#4A2A1B', per = .62;
+  const corps_ = 'M-150 -206C-158 -254 -112 -270 -60 -262C-10 -256 40 -256 72 -276C104 -298 118 -346 148 -378L152 -408L172 -386C198 -376 226 -338 238 -318C242 -300 226 -290 208 -296C194 -300 184 -304 172 -302C166 -268 156 -214 126 -180C90 -152 40 -164 0 -160C-50 -156 -80 -140 -115 -150C-140 -158 -148 -180 -150 -206Z';
+  const jambe = (k, xx, yy, col, ph) => { S.oscille(`${n}-j${k}`, 'r', 34, per, ph); S.oscille(`${n}-g${k}`, 'r', 30, per, ph + .28); return `<g transform="translate(${xx} ${yy})"><g data-n="${n}-j${k}">${ligne('M0 0V74', col, 30)}<g transform="translate(0 78)"><g data-n="${n}-g${k}">${ligne('M0 0V66', col, 19)}${rect(-13, 62, 28, 18, cr, 5)}${zebre ? ligne('M-8 14H8M-8 32H8M-8 50H8', cr, 6) : ''}</g></g></g></g>`; };
+  S.oscille(n, 'y', 13, per / 1, .1); S.oscille(n, 'r', 2.2, per, .4); S.oscille(n + '-queue', 'r', 12, per * 1.5);
+  return at(x, y, g(n, 0, 0, jambe(0, -98, -180, c2, .15) + jambe(1, 100, -190, c2, .6) +
+    g(n + '-queue', -148, -232, forme('M4 -12C-50 -34 -92 -8 -112 42C-78 22 -46 22 0 18Z', cr)) +
+    forme(corps_, c, zebre ? `stroke="${P.nuit}" stroke-width="5"` : '') +
+    (zebre ? `<clipPath id="cz-${S.id}"><path d="${corps_}"/></clipPath><g clip-path="url(#cz-${S.id})">${ligne('M-130 -280Q-112 -210 -136 -150M-96 -280Q-76 -210 -98 -140M-58 -280Q-40 -210 -60 -140M-18 -280Q0 -210 -18 -140M22 -280Q42 -210 24 -140M62 -300Q84 -220 66 -140M92 -320Q124 -250 110 -160M108 -336L172 -290M124 -362L186 -318M150 -384L190 -346M202 -352L190 -300', P.nuit, 13)}</g>` : '') +
+    forme('M74 -280C92 -312 108 -356 146 -388C132 -396 116 -384 104 -366C84 -340 72 -312 58 -286Z', cr) +
+    rond(184, -350, 6, P.nuit) + rond(226, -308, 4, P.nuit) +
+    jambe(2, -122, -176, c, .02) + jambe(3, 118, -196, c, .48)), s);
+}
+
+/* Fonds : aplats de couleur avec de grandes formes qui dérivent */
+function fond(k) {
+  const F = { nuit: [P.nuit, P.nuit2, P.a1], clair: [P.blanc, P.turquoiseClair, P.corailClair], turquoise: [P.turquoise, P.a2, P.a3], jaune: [P.jaune, P.a4, P.a5], corail: [P.corail, P.a6, P.a7], menthe: [P.turquoiseClair, P.a8, P.blanc] }[k];
+  S.oscille('fa', 'x', 40, 17); S.oscille('fb', 'y', 34, 13, .3); S.oscille('fc', 'x', 30, 11, .6);
+  const pts = Array.from({ length: 24 }, (_, i) => rond((i % 6) * 34, (i / 6 | 0) * 34, 5, k === 'nuit' ? P.turquoise : P.nuit)).join('');
+  return rect(-60, -60, 2040, 1200, F[0]) + g('fa', 250, 170, rond(0, 0, 330, F[1])) + g('fb', 1700, 900, rond(0, 0, 420, F[2])) +
+    g('fc', 1500, 90, at(0, 0, pts, 1) , ' opacity=".16"') + at(90, 760, pts, 1).replace('<g', '<g opacity=".12"') + (k === 'nuit' ? '' : '');
+}
+const sol = (c, y = 860) => rect(-60, y, 2040, 400, c);
+const ECG = (x0, y, n, pas = 260, a = 1) => { let d = `M${x0} ${y}`; for (let i = 0; i < n; i++) d += `h${pas * .3}l${pas * .05} ${-18 * a}l${pas * .05} ${18 * a}h${pas * .08}l${pas * .04} ${22 * a}l${pas * .07} ${-150 * a}l${pas * .08} ${190 * a}l${pas * .05} ${-62 * a}h${pas * .08}q${pas * .05} ${-34 * a} ${pas * .1} 0h${pas * .1}`; return d; };
+
+/* ---- Ajouts pour la série ---- */
+Object.assign(I, {
+  micro: (c = P.nuit) => rect(-58, 58, 116, 16, c, 8) + ligne('M20 58C66 40 66 -26 14 -34', c, 15) + rect(-40, 24, 62, 12, c, 5) + `<g transform="rotate(-22)">` + rect(-22, -76, 34, 78, P.turquoise, 8) + rect(-15, -92, 20, 18, c, 4) + rect(-14, 2, 18, 18, c, 4) + '</g>',
+  euro: () => rond(0, 0, 64, '#EDB73B') + rond(0, -4, 60, P.jaune) + texte(0, -4, '€', { s: 84 }),
+  marteau: () => rect(-66, 48, 96, 18, P.nuit, 6) + `<g transform="rotate(-32)">` + rect(-10, -6, 20, 96, '#B9773F', 8) + rect(-52, -46, 104, 46, P.nuit2, 8) + rect(-60, -52, 16, 58, P.jaune, 4) + rect(44, -52, 16, 58, P.jaune, 4) + '</g>',
+  ondes: (c = P.corail) => rond(0, 44, 13, c) + ligne('M-26 16A38 38 0 0 1 26 16M-50 -10A72 72 0 0 1 50 -10M-74 -36A106 106 0 0 1 74 -36', c, 13),
+  terre: () => rond(0, 0, 66, '#3BA7D6') + forme('M-50 -42C-30 -66 4 -62 8 -46C12 -30 -12 -30 -14 -12C-16 6 -40 2 -46 -8C-52 -18 -58 -30 -50 -42ZM10 0C30 -10 58 0 58 14C52 42 26 62 14 58C4 50 14 36 4 26C-4 16 0 6 10 0ZM30 -48C44 -42 56 -30 60 -18C48 -16 34 -26 30 -48Z', '#3E9B62'),
+  os: (c = '#F3EAD6') => `<g transform="rotate(-38)">` + rond(-62, -15, 19, c) + rond(-62, 15, 19, c) + rond(62, -15, 19, c) + rond(62, 15, 19, c) + rect(-62, -15, 124, 30, c) + '</g>',
+  oeil: (c = P.turquoise) => forme('M-74 0C-40 -52 40 -52 74 0C40 52 -40 52 -74 0Z', P.pur, `stroke="${P.nuit}" stroke-width="9" stroke-linejoin="round"`) + rond(0, 0, 27, c) + rond(0, 0, 12, P.nuit) + rond(8, -9, 5, '#fff'),
+  lit: () => rect(-78, 6, 156, 30, P.turquoise, 8) + rect(-78, -40, 14, 104, P.nuit, 5) + rect(64, -10, 14, 74, P.nuit, 5) + rect(-58, -16, 44, 24, P.pur, 9) + rect(-78, 32, 156, 12, P.nuit),
+  mega: (c = P.corail) => `<g transform="rotate(-14)">` + forme('M-46 -20H-8L52 -54V54L-8 20H-46Z', c) + rect(-60, -22, 20, 44, P.nuit, 7) + forme('M-34 20H-10L-2 60H-26Z', P.nuit) + ligne('M68 -26L84 -34M72 0H92M68 26L84 34', P.jaune, 9) + '</g>',
+  pile: (n = 1, c = P.corail) => rect(-66, -34, 122, 68, P.pur, 14, `stroke="${P.nuit}" stroke-width="9"`) + rect(62, -14, 14, 28, P.nuit, 5) + [0, 1, 2, 3].slice(0, n).map(i => rect(-54 + i * 26, -22, 20, 44, c, 5)).join(''),
+  adn: () => [-52, -30, -8, 14, 36, 56].map((y, i) => ligne(`M${-34 * Math.cos(i * .85)} ${y}H${34 * Math.cos(i * .85)}`, P.jaune, 7)).join('') + ligne('M-36 -66C-36 -30 36 -30 36 4C36 38 -36 38 -36 70', P.turquoise, 11) + ligne('M36 -66C36 -30 -36 -30 -36 4C-36 38 36 38 36 70', P.corail, 11),
+  poumons: (c = P.corail) => ligne('M0 -70V-22M0 -24L-22 -2M0 -24L22 -2', P.nuit, 11) + forme('M-14 -16C-34 -44 -66 6 -66 44C-66 66 -34 58 -14 46Z', c) + forme('M14 -16C34 -44 66 6 66 44C66 66 34 58 14 46Z', c),
+  cellule: (c = P.corail) => forme('M-60 0C-70 -40 -30 -40 -24 -58C0 -72 24 -56 34 -44C66 -44 74 -6 58 12C70 44 34 64 10 54C-10 74 -46 62 -46 38C-66 34 -68 14 -60 0Z', c) + rond(2, 2, 26, P.nuit2) + rond(-34, -14, 6, '#fff', 'opacity=".6"') + rond(38, 30, 6, '#fff', 'opacity=".6"'),
+  ordi: (e = P.turquoiseClair) => rect(-64, -52, 128, 88, P.nuit, 9) + rect(-54, -43, 108, 69, e, 3) + forme('M-84 40H84L74 58H-74Z', P.gris),
+  dossier: (c = P.jaune) => forme('M-70 -44H-20L-6 -28H70V54H-70Z', '#E8B443') + rect(-58, -34, 116, 70, P.pur, 4) + forme('M-70 -10H70V54H-70Z', c),
+  fiole: (c = P.turquoise) => forme('M-16 -66V-20L-54 48C-60 60 -52 66 -44 66H44C52 66 60 60 54 48L16 -20V-66Z', P.pur, `stroke="${P.nuit}" stroke-width="8" stroke-linejoin="round"`) + forme('M-30 14L-46 46C-50 56 -46 58 -40 58H40C46 58 50 56 46 46L30 14Z', c) + ligne('M-24 -66H24', P.nuit, 12) + rond(-8, 38, 7, '#fff', 'opacity=".7"') + rond(14, 26, 5, '#fff', 'opacity=".7"'),
+  palette: () => forme('M0 -60C-46 -60 -74 -30 -74 4C-74 40 -44 62 -10 62C10 62 6 40 14 30C24 18 74 34 74 -4C74 -36 44 -60 0 -60Z', '#C98B55') + rond(-42, -8, 13, P.corail) + rond(-18, -36, 13, P.jaune) + rond(20, -36, 13, P.turquoise) + rond(46, -10, 13, P.nuit2) + rond(-34, 28, 13, P.pur),
+  papier: (c = P.turquoise) => rect(-48, -64, 96, 128, P.pur, 10, `stroke="${P.nuit}" stroke-width="6"`) + rect(-34, -48, 68, 18, c, 5) + ligne('M-30 -10H30M-30 12H30M-30 34H8', P.gris, 7),
+  alerte: (c = P.jaune) => forme('M0 -62L70 56H-70Z', c, `stroke="${c}" stroke-width="16" stroke-linejoin="round"`) + ligne('M0 -24V16', P.nuit, 14) + rond(0, 40, 8, P.nuit),
+  visage: (h = -1, c = P.jaune) => rond(0, 0, 62, c) + rond(-21, -12, 8, P.nuit) + rond(21, -12, 8, P.nuit) + ligne(h < 0 ? 'M-26 32Q0 8 26 32' : h ? 'M-28 14Q0 42 28 14' : 'M-24 24H24', P.nuit, 9),
+  engrenage: (c = P.gris, f = P.nuit) => Array.from({ length: 8 }, (_, i) => `<g transform="rotate(${i * 45})">${rect(-13, -72, 26, 26, c, 5)}</g>`).join('') + rond(0, 0, 54, c) + rond(0, 0, 22, f),
+});
+/* Autres personnages */
+const GENS = {
+  lea: { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#6B3A22', coupe: 'long', haut: P.corail, bas: P.nuit2 },
+  sam: { peau: '#8E5B39', ombre: '#754929', cheveux: '#1E1A1C', coupe: 'boucles', haut: P.jaune, bas: '#33507A' },
+  ines: { peau: '#C98F66', ombre: '#B07A53', cheveux: '#2A1D18', coupe: 'chignon', haut: '#7C6BD6', bas: P.nuit2 },
+  paul: { peau: '#F0C7A6', ombre: '#D9A983', cheveux: '#A8562B', coupe: 'court', haut: '#4C9BE8', bas: '#33507A' },
+  odile: { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#C9CDD3', coupe: 'chignon', haut: '#7C6BD6', bas: '#33507A', lunettes: 1 },
+  ancien: { peau: '#EDBE9A', ombre: '#D8A27C', cheveux: '#C9CDD3', coupe: 'degarni', moustache: 1, blouse: 1, haut: P.nuit2, lunettes: 1 },
+  gris: { peau: '#B8C2CC', ombre: '#A3AEB9', cheveux: '#7D8995', coupe: 'court', haut: '#93A0AD', bas: '#7D8995' },
+};
+const qui = (n, x, y, s, k, o) => { const i = n.length % 5; S.oscille(n, 'sy', .007, 2.6 + i * .2, i / 5); S.oscille(n + '-tete', 'r', 1.7, 4 + i * .3, i / 5); return perso(n, x, y, s, { ...GENS[k], ...o }); };
+/* Tampon à l'encre ; s.tamp(nom, t) le fait claquer */
+const tampon = (t, o = {}) => { const s = o.s || 58, c = o.c || P.corail, L = t.split('\n'), w = Math.max(...L.map(k => larg(k, s))) + s * 1.3, h = L.length * s * 1.15 + s * .75; return `<g transform="rotate(${o.r ?? -8})">${rect(-w / 2, -h / 2, w, h, o.f || P.pur, 18, `stroke="${c}" stroke-width="11"`)}${rect(-w / 2 + 13, -h / 2 + 13, w - 26, h - 26, 'none', 9, `stroke="${c}" stroke-width="3"`)}${texte(0, 0, t, { s, c, lh: 1.15 })}</g>`; };
+Scene.prototype.tamp = function (n, t) { this.anim(n, 's', t, .28, 2.4, 1, 'in'); this.anim(n, 'o', t, .12, 0, 1); this.anim(n, 's', t + .28, .1, 1, .95); return this.anim(n, 's', t + .38, .2, .95, 1); };
+Scene.prototype.tombe = function (n, t, d = .6) { this.anim(n, 'y', t, d, -900, 0, 'in'); this.anim(n, 'o', t, .05, 0, 1); this.anim(n, 'y', t + d, .12, 0, -26); return this.anim(n, 'y', t + d + .12, .12, -26, 0, 'in'); };
+Scene.prototype.deborde = function (n, t, k = 1.1, pas = 2.6, fin) { for (let u = t; u < (fin ?? this.d - .8); u += pas) this.bat(n, u, k); return this; };
+/* Bulle de dialogue, pointe en bas à gauche (d=-1) ou à droite (d=1) */
+const dit = (t, o = {}) => { const s = o.s || 46, L = t.split('\n'), w = Math.max(...L.map(k => larg(k, s))) + s * 1.5, h = L.length * s * 1.2 + s * .9, d = o.d ?? -1, f = o.f || P.pur; return rect(-w / 2, -h / 2 + 9, w, h, P.nuit, 34, 'opacity=".14"') + forme(`M${d * w * .18} ${h / 2 - 6}L${d * w * .34} ${h / 2 + 46}L${d * w * .36} ${h / 2 - 6}Z`, f) + rect(-w / 2, -h / 2, w, h, f, 34) + texte(0, 0, t, { s, c: o.c || P.nuit, lh: 1.2 }); };
+/* Étiquette avec coche, croix ou « ? » : e = 1, 0 ou 2 */
+const fait = (t, e, o = {}) => { const s = o.s || 44, w = larg(t, s) + 170, c = [P.corail, P.turquoiseFonce, P.jaune][e]; return carte(w, 104, o.f || P.pur, 52) + at(-w / 2 + 56, 0, e === 2 ? ico('question', 0, 0, .62) : e ? ok(c, .85) : non(c, .85)) + texte(-w / 2 + 116, 0, t, { s, a: 'start', c: o.c || P.nuit }); };
+
+/* ============================================================
+   5. SCÈNES COMMUNES À TOUS LES ÉPISODES
+   ============================================================ */
+Object.assign(I, {
+  champignon: (c = P.corail) => forme('M-78 -6C-78 -62 -36 -92 0 -92C36 -92 78 -62 78 -6C78 4 70 10 58 10H-58C-70 10 -78 4 -78 -6Z', c) + rond(-34, -40, 11, P.pur) + rond(22, -52, 9, P.pur) + rond(44, -24, 8, P.pur) + forme('M-26 10H26C26 44 20 70 14 86H-14C-20 70 -26 44 -26 10Z', '#EBE3D2', `stroke="${P.nuit}" stroke-width="6"`),
+  ver: (c = P.turquoise) => ligne('M-86 36C-60 -22 -34 54 -6 0C20 -50 46 34 76 -16', c, 26, 'stroke-linecap="round"') + rond(76, -16, 17, c) + rond(82, -22, 5, P.nuit) + rond(70, -22, 5, P.nuit),
+  amibe: (c = P.turquoise) => forme('M-58 -34C-74 -66 -30 -84 -4 -70C18 -58 42 -92 62 -66C80 -42 56 -24 68 2C80 28 50 60 22 52C-2 44 -14 76 -42 62C-70 48 -56 18 -64 2C-70 -10 -68 -22 -58 -34Z', c) + rond(10, -6, 22, P.nuit, 'opacity=".55"') + rond(-24, 20, 10, P.pur, 'opacity=".6"'),
+  flagelle: (c = P.turquoise) => forme('M-18 0C-18 -34 4 -56 30 -56C56 -56 74 -34 74 0C74 34 56 56 30 56C4 56 -18 34 -18 0Z', c) + rond(34, 0, 18, P.nuit, 'opacity=".5"') + ligne('M-18 0C-44 -28 -62 24 -92 -10', c, 11, 'stroke-linecap="round"'),
+  parasite: (c = P.corail) => forme('M-52 10C-52 -40 -22 -74 10 -74C44 -74 72 -42 72 -2C72 36 44 64 8 64C-26 64 -52 44 -52 10Z', c) + rond(-6, -14, 20, P.pur, 'opacity=".85"') + ligne('M-52 -4L-92 -26M-46 32L-88 40M14 64L4 100M60 44L88 72', c, 12, 'stroke-linecap="round"'),
+});
+
+const VUES = {}, MARQUE = 'S7ab Med 2';
+const nbMots = t => insec(t).replace(/\*/g, '').split(/ |\n/).length;
+/* texte cinétique qui apparaît mot par mot */
+const cin = (s, p, x, y, t, quand, o = {}) => { s.serie(p, nbMots(t), quand, o.pas ?? .1, o.m || 'pop'); return mots(p, x, y, t, o); };
+const plan = (n, c) => g(n, 960, 520, `<g transform="translate(-960 -520)">${c}</g>`);
+const lettres = (n, s, y) => { let x = 0; const L = [...MARQUE].map(c => { const w = larg(c, s), r = [c, x + w / 2]; x += w + s * .025; return r; }); return L.map(([c, cx], i) => g(n + i, cx - x / 2, y, texte(0, 0, c, { s, c: i < 4 ? P.turquoise : P.blanc }))).join(''); };
+
+VUES.generique = s => {
+  /* Calé sur le son d'intro : 4 bips, 3 battements de cœur (« poum-poum »), 1 bip long */
+  const BIP = [.6, 1.6, 2.6, 3.6], COEUR = [4.7, 5.75, 6.8], LONG = 7.85, X = i => -630 + i * 420;
+  s.ticks.push((t, n) => { const x = X(0) + (t - BIP[0]) * 420; n.rid.el.querySelector('rect').setAttribute('width', Math.max(0, x + 1100)); n.tete.el.setAttribute('transform', `translate(${Math.min(x, 1100)} 0)`); });
+  BIP.forEach((t, i) => { s.anim('b' + i, 's', t, .8, .2, 1.6, 'out'); s.anim('b' + i, 'o', t, .05, 0, .9); s.anim('b' + i, 'o', t + .05, .75, .9, 0); });
+  s.anim('ecg', 'y', 4, .7, 0, 215, 'io'); s.anim('ecg', 'sy', 4, .7, 1, .32, 'io');
+  [...MARQUE].forEach((_, i) => s.pop('l' + i, COEUR[0] - .04 + (i < 4 ? i * .035 : .3 + (i - 4) * .035), .55));
+  s.pop('ssh', COEUR[1] - .03, .5); s.pop('ep', COEUR[1] + .27, .5); s.monte('sous', COEUR[2] - .05);
+  COEUR.slice(1).forEach(t => { s.anim('logo', 's', t, .09, 1, 1.07, 'out'); s.anim('logo', 's', t + .09, .19, 1.07, 1); s.anim('logo', 's', t + .3, .09, 1, 1.045, 'out'); s.anim('logo', 's', t + .39, .3, 1.045, 1); });
+  [0, 1].forEach(i => { s.anim('w' + i, 's', LONG + i * .16, 1.3, .2, 3.6, 'out'); s.anim('w' + i, 'o', LONG + i * .16, .06, 0, .55); s.anim('w' + i, 'o', LONG + i * .16 + .06, 1.1, .55, 0); });
+  let x = 0; const L = [...MARQUE].map(c => { const w = larg(c, 235), r = [c, x + w / 2]; x += w + 5; return r; });
+  return fond('nuit') + g('tout', 960, 500, [0, 1].map(i => g('w' + i, 0, 0, `<circle r="330" fill="none" stroke="${P.turquoise}" stroke-width="9"/>`)).join('') +
+    g('ecg', 0, 0, g('rid', 0, 0, '<clipPath id="cecg"><rect x="-1100" y="-400" width="0" height="800"/></clipPath><g clip-path="url(#cecg)">' + ligne('M-1000 0' + ECG(X(0) - 248, 0, 4, 420, 1.1).replace('M', 'L') + 'H1000', P.turquoise, 13) + '</g>') + BIP.map((_, i) => g('b' + i, X(i), -110, rond(0, 0, 70, P.turquoise, 'opacity=".55"') + rond(0, 0, 26, P.blanc))).join('') + g('tete', 0, 0, rond(0, 0, 13, P.blanc))) +
+    g('logo', 0, 0, L.map(([c, cx], i) => g('l' + i, cx - x / 2, -70, texte(0, 0, c, { s: 235, c: i < 4 ? P.turquoise : P.blanc }))).join('')) +
+    g('ssh', -230, 130, pastille(EPISODE.matiere || 'SSH', { s: 56, f: P.corail, c: P.nuit })) + g('ep', 230, 130, pastille(EPISODE.num, { s: 56, f: P.jaune, c: P.nuit })) + g('sous', 0, 330, corps(0, 0, EPISODE.titre, { s: 46, c: P.blanc })));
+};
+/* Titre de l'épisode : lignes = [[texte, taille, couleur, expression dite], …] */
+function vueTitre(s, lignes) {
+  s.pop('p', .4); s.pop('b', 1); s.anim('doc', 'x', .2, .8, 400, 0); const H = lignes.reduce((a, l) => a + l[1] * 1.18, 0); let y = 540 - H / 2;
+  return fond('turquoise') + g('p', 330, 200, pastille((EPISODE.matiere || 'SSH') + ' · ' + EPISODE.num, { s: 44 })) + lignes.map((l, i) => { y += l[1] * 1.18; return cin(s, 'k' + i + '_', 120, y - l[1] * .6, l[0], s.a(l[3]), { s: l[1], a: 'start', c: l[2] || P.nuit, pas: .22 }); }).join('') +
+    g('doc', 1450, 900, doc('m', 0, 0, 1.12, { gauche: 'leve', humeur: 'content' })) + g('b', 1090, 210, rond(0, 0, 118, P.blanc) + ico(EPISODE.icone || 'question', 0, 0, .95));
+}
+/* Frise des étapes : [court, icône, début, texte1, dit1, texte2, dit2] */
+function vueFrise(s, E5) {
+  const n = E5.length, pas = 1440 / (n - 1), X = i => 240 + i * pas, T = E5.map(e => s.a(...[].concat(e[2]))), fin = s.d - s.pause - .4;
+  s.anim('fil', 'trait', .4, 1, 0, .001); E5.forEach((e, i) => {
+    s.pop('st' + i, .5 + i * .18); s.pop('on' + i, T[i]); s.anim('m', 'x', T[i] - .3, .9, i ? null : -300, X(i) - 240, 'io'); s.anim('fil', 'trait', T[i] - .3, .9, null, Math.max(.001, i / (n - 1)), 'io');
+    s.monte('gr' + i, T[i]); s.pop('x' + i, s.a(...[].concat(e[4]))); s.pop('y' + i, s.a(...[].concat(e[6]))); s.oscille('ic' + i, 'r', 6, 2.7); if (i < n - 1) s.sort('gr' + i, T[i + 1] - .35, .3); });
+  s.sort('tt', T[0] - .3);
+  return fond('nuit') + g('tt', 960, 300, `<g transform="translate(-960 -300)">${cin(s, 't', 960, 300, `On avance en\n*${n} étapes*`, .3, { s: 130, c: P.blanc, acc: P.jaune, pas: .12 })}</g>`) + ligne('M240 760H1680', P.nuit2, 16) + g('fil', 0, 0, trait('M240 760H1680', P.turquoise, 16)) +
+    E5.map((e, i) => g('st' + i, X(i), 760, rond(0, 0, 44, P.nuit2, `stroke="${P.gris}" stroke-width="6"`) + texte(0, 0, '' + (i + 1), { s: 42, c: P.blanc })) + g('on' + i, X(i), 760, rond(0, 0, 54, P.jaune) + texte(0, 0, '' + (i + 1), { s: 52 }) + texte(0, 98, e[0], { s: 40, c: P.jaune })) +
+      g('gr' + i, 960, 350, rond(-470, 0, 190, P.nuit2) + rond(-470, 0, 150, P.blanc) + g('ic' + i, -470, 0, ico(e[1], 0, 0, 1.3)) + g('x' + i, 0, 0, texte(-230, -60, e[3], { s: 78, a: 'start', c: P.blanc, max: 960, n: 1 })) + g('y' + i, 0, 0, texte(-230, 55, e[5], { s: 78, a: 'start', c: P.turquoise, max: 960, n: 1 })))).join('') + g('m', 240, 716, doc('pm', 0, 0, .3));
+}
+/* Encadré « À retenir » : le même style partout */
+function retenir(s, lignes, icone) {
+  s.anim('fiche', 'y', .1, .8, 900, 0, 'back'); s.pop('sceau', .7); s.serie('t', 2, .5, .15); s.pop('bb', .9); s.deborde('bb', 4, 1.12, 3.6, s.d - 3); s.oscille('ico', 'r', 7, 3.3);
+  const n = lignes.length, h = Math.min(140, 570 / n), y0 = 565 - (n - 1) * h / 2;
+  return fond('jaune') + g('fiche', 0, 0, rect(120, 158, 1270, 730, P.nuit, 44, 'opacity=".16"') + rect(120, 140, 1270, 730, P.pur, 44) + forme('M120 184A44 44 0 0 1 164 140H1346A44 44 0 0 1 1390 184V270H120Z', P.nuit)) +
+    mots('t', 290, 205, 'À retenir', { s: 74, a: 'start', c: P.jaune }) + g('sceau', 205, 205, rond(0, 0, 46, P.jaune) + forme('M-20 -26H20V28L0 12L-20 28Z', P.nuit)) +
+    lignes.map(([t, q, c], i) => { const d = s.a(...[].concat(q)); s.glisse('l' + i, d, -90, .5); s.pop('v' + i, d + .25); return g('l' + i, 0, y0 + i * h, texte(275, 0, t, { s: 48, w: 600, a: 'start', max: 1050, n: h > 118 ? 2 : 1, lh: 1.12 })) + g('v' + i, 205, y0 + i * h, ok(c || P.turquoiseFonce, .72)); }).join('') +
+    doc('m', 1600, 900, .98, { gauche: 'montre', humeur: 'content' }) + g('bb', 1772, 200, rond(0, 0, 108, P.pur) + g('ico', 0, 0, ico(icone, 0, 0, .95)));
+}
+/* Récapitulatif : [titre, icône, dit, x, y, couleur, détail, dit du détail] ; les flèches se calculent seules */
+function vueRecap(s, N) {
+  const R = 118, fl = N.slice(1).map((b, i) => { const a = N[i], L = Math.hypot(b[3] - a[3], b[4] - a[4]), u = (b[3] - a[3]) / L, v = (b[4] - a[4]) / L, vert = Math.abs(v) > .5, d0 = vert && v > 0 ? 205 : R, d1 = R; return [a[3] + u * d0, a[4] + v * d0, b[3] - u * d1, b[4] - v * d1, Math.atan2(v, u) * 57.3]; });
+  N.forEach((n, i) => { const t = s.a(...[].concat(n[2])); s.pop('n' + i, t); s.monte('d' + i, s.a(...[].concat(n[7])), 24, .4); if (i) s.trace('v' + i, t - .45, .55); s.oscille('i' + i, 'r', 6, 2.8, i / 5); s.anim('n' + i, 's', s.d - s.pause - 1.6 + i * .07, .2, null, 1.07); s.anim('n' + i, 's', s.d - s.pause - 1.4 + i * .07, .3, null, 1); });
+  return fond('nuit') + fl.map((f, i) => g('v' + (i + 1), 0, 0, fleche(`M${f[0]} ${f[1]}L${f[2]} ${f[3]}`, P.gris, 11, f[2], f[3], f[4]))).join('') + N.map((n, i) => g('n' + i, n[3], n[4], rond(0, 0, 96, n[5]) + rond(0, 0, 79, P.blanc) + g('i' + i, 0, 0, ico(n[1], 0, 0, .7)) + texte(0, 134, n[0], { s: 42, c: n[5], max: 440 })) + g('d' + i, n[3], n[4] + 172, corps(0, 0, n[6], { s: 31, c: P.blanc, max: 400, haut: 1, lh: 1.2 }))).join('');
+}
+/* Quiz : [question avec *accents*, vrai (1/0), explication] */
+VUES.quiz0 = s => {
+  const q = s.a('passons au quiz'), n = s.a('Sept questions'), v = s.a('vrai ou'), f = s.a('faux'), r = s.a('réponds');
+  s.serie('m', 2, .45, .3); s.anim('mm', 'y', q - .05, .5, 0, -190, 'io'); s.anim('mm', 's', q - .05, .5, 1, .5, 'io');
+  s.anim('t', 's', q + .25, .55, .3, 1, 'back'); s.anim('t', 'o', q + .25, .15, 0, 1); s.pop('i', q + .5); s.oscille('i', 'r', 9, 1.4); s.pop('n', n); s.pop('v', v); s.pop('f', f);
+  s.anim('d', 'x', .5, .8, -700, 0, 'back'); s.anim('p', 'x', .7, .8, 700, 0, 'back'); s.pop('b', r); s.bat('v', r + .5, 1.12); s.bat('f', r + .7, 1.12);
+  return fond('turquoise') + sol(P.turquoiseFonce, 890) + g('mm', 960, 420, `<g transform="translate(-960 -420)">${mots('m', 960, 420, 'Et maintenant…', { s: 108, c: P.blanc })}</g>`) +
+    g('t', 960, 420, texte(0, 0, 'Quiz express', { s: 142 })) + g('i', 960, 110, ico('question', 0, 0, .95)) + g('n', 960, 580, pastille('7 questions', { s: 50 })) +
+    g('v', 790, 730, pastille('Vrai', { s: 72, f: P.blanc, c: P.turquoiseFonce })) + g('f', 1130, 730, pastille('Faux', { s: 72, f: P.corail, c: P.nuit })) +
+    g('d', 290, 900, doc('dq', 0, 0, .8, { droite: 'menton' })) + g('p', 1630, 900, pat('pq', 0, 0, .78, { gauche: 'leve', humeur: 'content' })) + g('b', 330, 250, dit('Réponds dans ta tête', { s: 46 }));
+};
+const quiz = L => L.forEach(([q, vrai, ex], i) => VUES['quiz' + (i + 1)] = s => {
+  const m = s.mots.find(m => m.silence), t0 = m.f, d = m.silence, t1 = t0 + d, C = vrai ? P.turquoise : P.corail;
+  s.pop('num', .1); s.anim('ca', 'y', .1, .6, 500, 0, 'back'); s.serie('q', nbMots(q), .4, .1); s.pop('vf0', 1.4); s.pop('vf1', 1.6); s.pop('ch', t0 - .1); s.trace('arc', t0, d); s.pistes.arc.trait[0] = { t: t0, d, de: 1, vers: .001, e: E.lin }; for (let k = 1; k < d; k++) s.bat('ch', t0 + k, 1.09); s.sort('ch', t1 - .15, .2);
+  s.anim(vrai ? 'vf1' : 'vf0', 'o', t1, .3, null, .18); s.anim(vrai ? 'vf0' : 'vf1', 's', t1, .5, null, 1.35, 'back'); s.anim(vrai ? 'vf0' : 'vf1', 'x', t1, .5, 0, vrai ? 90 : -90, 'back'); s.fondu('fl', t1, .1); s.anim('fl', 'o', t1 + .1, .7, null, 0); s.monte('ex', t1 + .5, 40);
+  for (let k = 0; k < 18; k++) { const a = k * .35, r = 340 + k % 4 * 90; s.anim('cf' + k, 'x', t1, 1.2, 0, Math.cos(a) * r); s.anim('cf' + k, 'y', t1, 1.2, 0, Math.sin(a) * r * .6); s.anim('cf' + k, 'r', t1, 1.4, 0, 300); s.anim('cf' + k, 'o', t1, .05, 0, 1); s.anim('cf' + k, 'o', t1 + .7, .5, null, 0); }
+  s.ticks.push((t, n) => { const k = Math.max(1, Math.min(d, Math.ceil(t1 - t))), T = n.cpt.el.querySelector('tspan'); if (T.textContent !== '' + k) T.textContent = k; });
+  return fond(i % 2 ? 'nuit' : 'menthe') + g('fl', 0, 0, rect(-60, -60, 2040, 1200, C)) + g('ca', 960, 370, carte(1560, 420)) + mots('q', 980, 380, q, { s: 74, max: 1230, n: 3, acc: '#C93A2D' }) + g('num', 240, 190, rond(0, 0, 86, P.jaune, `stroke="${P.nuit}" stroke-width="10"`) + texte(0, 0, `${i + 1}/${L.length}`, { s: 58 })) +
+    [...Array(18)].map((_, k) => g('cf' + k, vrai ? 740 : 1180, 700, k % 2 ? rect(-13, -13, 26, 26, [P.jaune, P.corail, P.turquoise][k % 3], 5) : rond(0, 0, 13, [P.jaune, P.corail, P.turquoise][k % 3]))).join('') +
+    g('vf0', 650, 700, pastille('Vrai', { s: 66, f: P.turquoise, c: P.nuit })) + g('vf1', 1270, 700, pastille('Faux', { s: 66, f: P.corail, c: P.nuit })) +
+    g('ch', 960, 700, rond(0, 0, 88, P.nuit) + `<circle r="70" fill="none" stroke="${P.nuit2}" stroke-width="15"/>` + g('arc', 0, 0, trait('M0 -70A70 70 0 1 1 -.1 -70', P.jaune, 15)) + g('cpt', 0, 0, texte(0, 0, '' + d, { s: 72, c: P.blanc }))) +
+    g('ex', 960, 852, `<g>${rect(-larg(ex, 44, 600) / 2 - 45, -44, larg(ex, 44, 600) + 90, 88, P.nuit, 44, `stroke="${C}" stroke-width="5"`)}${texte(0, 0, ex, { s: 44, w: 600, c: P.blanc })}</g>`);
+});
+/* Trois idées : [titre, détail, icône, dit, dit du détail, couleur] */
+function vueTrois(s, L) {
+  L.forEach((l, i) => { const t = s.a(...[].concat(l[3])); s.anim('c' + i, 'y', t, .7, 900, 0, 'back'); s.monte('d' + i, s.a(...[].concat(l[4])) + .1, 30); s.oscille('i' + i, 'r', 6, 2.8, i / 3); });
+  return fond('nuit') + cin(s, 't', 960, 180, 'Trois *choses* à garder', .3, { s: 88, c: P.blanc, acc: P.jaune, pas: .2 }) + L.map((l, i) => g('c' + i, 400 + i * 560, 570, carte(510, 600, P.blanc) + rect(-255, -300, 510, 200, l[5], 34) + rect(-255, -150, 510, 50, l[5]) + texte(-150, -200, '' + (i + 1), { s: 170 }) + rond(120, -195, 82, P.blanc) + g('i' + i, 120, -195, ico(l[2], 0, 0, .75)) + texte(0, -5, l[0], { s: 50, max: 440 }) + g('d' + i, 0, 170, corps(0, 0, l[1], { s: 36, c: P.gris, max: 430 })))).join('');
+}
+VUES.fin = s => {
+  s.trace('ecg', .3, 1.8); s.anim('ecg', 'y', 2.1, .6, 0, 170, 'io'); s.anim('ecg', 'sy', 2.1, .6, 1, .3, 'io'); [...MARQUE].forEach((_, i) => s.pop('l' + i, 2 + i * .08)); s.pop('ab', 3.6); s.oscille('ab', 's', .03, 1.1); s.monte('me', 4.6); s.anim('m', 'x', 2.6, .9, -500, 0); s.anim('p', 'x', 2.8, .9, 500, 0); s.fondu('noir', s.d - 1.3, 1.1);
+  return fond('nuit') + g('ecg', 960, 330, trait(ECG(-1000, 0, 7, 290, 1), P.turquoise, 12)) + at(960, 0, lettres('l', 200, 330)) + g('ab', 960, 660, pastille('Abonne-toi', { s: 84, f: P.corail, c: P.nuit })) + g('me', 960, 830, corps(0, 0, EPISODE.fin, { s: 40, c: P.blanc })) + g('m', 330, 930, doc('md', 0, 0, .8, { gauche: 'leve', humeur: 'content' })) + g('p', 1590, 930, pat('pd', 0, 0, .78, { droite: 'leve', humeur: 'content' })) + g('noir', 0, 0, rect(-60, -60, 2040, 1200, P.nuit));
+};
+
+/* ============================================================
+   6. OUTILS D'ÉCRITURE : vue('id','fond',(o,s)=>[…]) ; le 1er argument de
+   chaque élément = quand il entre : 'expression dite', 'expression#2@+.3', secondes
+   ============================================================ */
+const FONDS = { nuit: [P.nuit, P.nuit2, P.a1], clair: [P.blanc, P.turquoiseClair, P.corailClair], turquoise: [P.turquoise, P.a2, P.a3], jaune: [P.jaune, P.a4, P.a5], corail: [P.corail, P.a6, P.a7], menthe: [P.turquoiseClair, P.a8, P.blanc] };
+const SOLS = { nuit: '#081830', clair: '#E8E4D9', turquoise: P.a2, jaune: '#F0BD4B', corail: '#D94F43', menthe: '#BCE2D3' };
+const aplat = k => rect(-400, -60, 2720, 1200, FONDS[k][0]) + rond(250, 170, 330, FONDS[k][1]) + rond(1700, 900, 420, FONDS[k][2]);
+const VIE = { r: ['r', 6, 2.8], y: ['y', 10, 3], s: ['s', .05, 1.4], x: ['x', 9, 2.6] };
+const outils = s => {
+  let k = 0, np = 0; const o = { s };
+  const T = o.T = q => { if (q == null) return .3; if (typeof q === 'number') return q < 0 ? s.d + q : q; const m = q.match(/^(.*?)(?:#(\d+))?(?:@([-+.\d]+))?$/); return s.a(m[1], +(m[2] || 1)) + +(m[3] || 0); };
+  const plus = (n, x) => { if (x.v) { const v = [].concat(VIE[x.v] || x.v); s.oscille(n + 'v', v[0], v[1], v[2], (k * .37) % 1); }
+    [].concat(x.b ?? []).forEach(q => s.bat(n, T(q), x.kb || 1.1)); (x.va || []).forEach(([q, dx, dy, e, d]) => { const t = T(q); d ??= .7; if (dx != null) s.anim(n, 'x', t, d, null, dx, 'io'); if (dy != null) s.anim(n, 'y', t, d, null, dy, 'io'); if (e != null) s.anim(n, 's', t, d, null, e, 'io'); });
+    (x.op || []).forEach(([q, v]) => s.anim(n, 'o', T(q), .35, null, v)); if (x.f != null) s.sort(n, T(x.f) - .32, .28); };
+  const mk = f => (q, x, y, c, x2 = {}) => { const n = 'e' + k++; f(n, T(q), x2); plus(n, x2); return g(n, x, y, x2.v ? g(n + 'v', 0, 0, c) : c); };
+  Object.assign(o, { pop: mk((n, t) => s.pop(n, t)), mon: mk((n, t) => s.monte(n, t, 90)), gd: mk((n, t) => s.glisse(n, t, 300)), gg: mk((n, t) => s.glisse(n, t, -300)), bas: mk((n, t) => s.anim(n, 'y', t, .7, 1050, 0, 'back')), hau: mk((n, t) => s.tombe(n, t)), tam: mk((n, t) => s.tamp(n, t)), tra: mk((n, t, x) => s.trace(n, t, x.d || .7)), fon: mk((n, t) => s.fondu(n, t)), la: mk(() => {}), ex: mk((n, t, x) => { s.anim(n, 's', t, x.d || .7, 0, 1, 'out'); s.anim(n, 'o', t, .1, 0, 1); }), hy: mk((n, t, x) => { s.anim(n, 'sy', t, x.d || .8, .001, 1, 'io'); }), hx: mk((n, t, x) => { s.anim(n, 'sx', t, x.d || .8, .001, 1, 'io'); }) });
+  o.mots = (q, x, y, t, x2 = {}) => { const n = 'e' + k++, r = cin(s, n + 'm', x, y, t, T(q), x2); plus(n, x2); if (!s.pistes[n]) s.fondu(n, 0, .01); return g(n, x, y, `<g transform="translate(${-x} ${-y})">${r}</g>`); };
+  o.fl = (q, d, c, w, x, y, r, x2 = {}) => o.tra(q, 0, 0, fleche(d, c, w, x, y, r), x2);
+  /* écrans successifs : [quand, fond, [éléments]] */
+  o.suite = (...L) => L.map((l, i) => { const n = 'P' + np++; s.plan(n, i ? T(l[0]) - .15 : 0, L[i + 1] ? T(L[i + 1][0]) - .15 : null); return plan(n, (l[1] ? aplat(l[1]) : '') + l[2].flat(9).join('')); }).join('');
+  o.duel = (q0, c0, q1, c1) => { const a = 'e' + k++, b = 'e' + k++; s.anim(a, 'x', T(q0), .6, -1100, 0); s.anim(b, 'x', T(q1), .6, 1100, 0); return g(a, 0, 0, rect(-60, -60, 1020, 1200, c0)) + g(b, 0, 0, rect(960, -60, 1100, 1200, c1)); };
+  o.sol = (k2, y) => rect(-400, y || 890, 2720, 400, SOLS[k2] || k2);
+  return o;
+};
+const vue = (id, f, c) => { VUES[id] = s => (f ? fond(f) : '') + [c(outils(s), s)].flat(9).join(''); };
+/* petites formes toutes prêtes */
+const pj = (t, s = 46) => pastille(t, { s, f: P.jaune, c: P.nuit }), pc = (t, s = 46) => pastille(t, { s, f: P.corail, c: P.nuit }), pt = (t, s = 46) => pastille(t, { s, f: P.turquoise, c: P.nuit }), pn = (t, s = 46) => pastille(t, { s }), pb = (t, s = 46) => pastille(t, { s, f: P.pur, c: P.nuit });
+const fiche = (w, h, x = {}) => { const c = x.c || P.turquoise, e = Math.min(h * .5, 280); return carte(w, h, x.f || P.pur) + (x.i ? rond(0, -h / 2 + e * .5 + 22, e * .42, c) + rond(0, -h / 2 + e * .5 + 22, e * .35, P.pur) + ico(x.i, 0, -h / 2 + e * .5 + 22, e / 270) : rect(-w / 2, -h / 2, w, 26, c, 13)) + texte(0, x.i ? (x.d ? h * .14 : h * .25) : (x.d ? -h * .16 : 8), x.t, { s: x.s || 56, max: w - 50, n: x.n || 2 }) + (x.d ? corps(0, x.i ? h * .345 : h * .2, x.d, { s: x.ds || 36, max: w - 60, c: P.gris }) : ''); };
+const rang = (w, i, t, x = {}) => carte(w, x.h || 120, x.f || P.pur) + ico(i, -w / 2 + 75, 0, (x.h || 120) / 195) + texte(-w / 2 + 150, 0, t, { s: x.s || 46, a: 'start', max: w - 180, n: x.n || 1, c: x.c || P.nuit });
+const medaillon = (i, r, c, l, x = {}) => rond(0, 0, r, c) + rond(0, 0, r * .84, P.pur) + ico(i, 0, 0, r / 112) + (l ? at(0, r + (x.s || 42) * 1.05, pastille(l, { s: x.s || 42, f: x.f || P.nuit, c: x.c || P.pur })) : '');
+const sable = (t, W, H, c) => rect(-W / 2, -H / 2, W, H, c, 20) + t;
+Object.assign(I, {
+  temple: (c = P.pur) => forme('M-78 -34L0 -76L78 -34Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + [-54, -18, 18, 54].map(x => rect(x - 9, -30, 18, 74, c, 2, `stroke="${P.nuit}" stroke-width="5"`)).join('') + rect(-76, 44, 152, 18, c, 3, `stroke="${P.nuit}" stroke-width="6"`),
+  rouleau: (c = '#F0DDB4') => rect(-46, -56, 92, 112, c) + rect(-62, -70, 124, 22, '#D9BE84', 11) + rect(-62, 48, 124, 22, '#D9BE84', 11) + ligne('M-28 -30H28M-28 -8H28M-28 14H28M-28 34H6', '#8A6B3A', 6),
+  triangle: (c = P.turquoise) => forme('M-70 52L-20 -58L74 52Z', P.pur, `stroke="${c}" stroke-width="13" stroke-linejoin="round"`) + ligne('M-52 52A26 26 0 0 0 -58 28', P.corail, 7),
+  canon: () => `<g transform="rotate(-28)">` + rect(-50, -24, 122, 48, P.nuit, 20) + rect(58, -30, 18, 60, P.gris, 6) + '</g>' + rond(-22, 34, 34, '#8A5A33') + rond(-22, 34, 22, '#C98B55') + rond(-22, 34, 7, P.nuit) + rond(70, -72, 14, P.corail),
+  de: (c = P.pur) => `<g transform="rotate(-12)">` + rect(-52, -52, 104, 104, c, 20, `stroke="${P.nuit}" stroke-width="7"`) + [[-26, -26], [26, 26], [0, 0], [26, -26], [-26, 26]].map(([x, y]) => rond(x, y, 10, P.nuit)).join('') + '</g>',
+  bandeau: () => rond(0, 0, 62, '#EDBE9A') + rect(-68, -28, 136, 38, P.nuit, 8) + ligne('M64 -12L88 -24M64 -6L90 6', P.nuit, 10) + ligne('M-18 32Q0 42 18 32', '#7A3B34', 7),
+  parachute: () => forme('M-76 -10A76 70 0 0 1 76 -10Q50 -30 26 -10Q0 -30 -26 -10Q-50 -30 -76 -10Z', P.corail) + forme('M-26 -10Q0 -30 26 -10C24 -50 14 -72 0 -80C-14 -72 -24 -50 -26 -10Z', P.jaune) + ligne('M-74 -8L0 50M-26 -8L0 50M26 -8L0 50M74 -8L0 50', P.nuit, 4) + rond(0, 50, 11, '#EDBE9A') + rect(-9, 60, 18, 24, P.turquoise, 6),
+  boite: (c = P.turquoise) => rect(-70, -46, 140, 92, P.pur, 8, `stroke="${P.nuit}" stroke-width="6"`) + rect(-70, -46, 140, 30, c, 6) + rect(-9, -4, 18, 40, P.corail, 3) + rect(-20, 7, 40, 18, P.corail, 3),
+  journal: () => rect(-66, -54, 132, 112, P.pur, 6, `stroke="${P.nuit}" stroke-width="6"`) + rect(-54, -42, 108, 24, P.nuit, 3) + rect(-54, -8, 50, 52, P.turquoise, 3) + ligne('M8 -4H52M8 14H52M8 32H40', P.gris, 7),
+  robot: (c = P.turquoise) => ligne('M0 -52V-76', P.nuit, 7) + rond(0, -78, 9, P.corail) + rect(-58, -52, 116, 92, c, 22) + rect(-42, -34, 84, 50, P.nuit, 14) + rond(-20, -10, 9, P.jaune) + rond(20, -10, 9, P.jaune) + ligne('M-20 28H20', P.nuit, 6) + rect(-76, -24, 14, 36, P.nuit, 6) + rect(62, -24, 14, 36, P.nuit, 6) + rect(-34, 46, 68, 22, c, 8),
+  calendrier: (t = '', c = P.corail) => rect(-60, -52, 120, 116, P.pur, 12, `stroke="${P.nuit}" stroke-width="6"`) + rect(-60, -52, 120, 34, c, 10) + ligne('M-30 -66V-40M30 -66V-40', P.nuit, 9) + (t ? texte(0, 26, t, { s: 50 }) : [-34, 0, 34].map(x => [4, 34].map(y => rect(x - 11, y - 9, 22, 18, P.gris, 4)).join('')).join('')),
+  horloge: (c = P.pur) => rond(0, 0, 64, P.nuit) + rond(0, 0, 52, c) + ligne('M0 -34V0L24 14', P.nuit, 9) + rond(0, 0, 7, P.corail),
+  montre: () => rect(-26, -78, 52, 156, P.nuit, 14) + rect(-44, -46, 88, 92, P.nuit, 24) + rect(-34, -36, 68, 72, '#123', 16) + ligne('M-26 2H-10L-2 -18L8 18L14 2H26', P.turquoise, 6),
+  telephone: (c = P.turquoiseClair) => rect(-42, -74, 84, 148, P.nuit, 16) + rect(-34, -58, 68, 110, c, 5) + rond(0, 62, 6, P.gris),
+  cadenas: (c = P.jaune) => ligne('M-30 -8V-34A30 30 0 0 1 30 -34V-8', P.nuit, 14) + rect(-50, -12, 100, 80, c, 14) + rond(0, 20, 12, P.nuit) + rect(-5, 22, 10, 28, P.nuit, 4),
+  ouvert: (c = P.jaune) => ligne('M-30 -8V-38A30 30 0 0 1 28 -48', P.nuit, 14) + rect(-50, -12, 100, 80, c, 14) + rond(0, 20, 12, P.nuit) + rect(-5, 22, 10, 28, P.nuit, 4),
+  enveloppe: (c = P.pur) => rect(-74, -48, 148, 100, c, 8, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M-70 -42L0 14L70 -42', P.nuit, 7) + rond(0, 18, 15, P.corail),
+  balance: (c = P.nuit) => ligne('M0 -62V50M-60 -46H60M-34 58H34', c, 9) + ligne('M-60 -46L-80 8M-60 -46L-40 8M60 -46L40 8M60 -46L80 8', c, 4) + forme('M-86 8H-34C-38 34 -82 34 -86 8Z', P.turquoise) + forme('M34 8H86C82 34 38 34 34 8Z', P.corail) + rond(0, -62, 10, P.jaune),
+  bouclier: (c = P.turquoise) => forme('M0 -72L60 -50V-4C60 38 30 60 0 74C-30 60 -60 38 -60 -4V-50Z', c) + forme('M0 -56V58C-24 46 -46 28 -46 -4V-40Z', '#fff', 'opacity=".3"') + ligne('M-22 0L-6 18L24 -18', P.pur, 11),
+  bebe: () => forme('M-34 0C-50 70 50 70 34 0Z', P.pur, `stroke="${P.turquoise}" stroke-width="6"`) + rond(0, -22, 38, '#EDBE9A') + rond(-13, -22, 5, P.nuit) + rond(13, -22, 5, P.nuit) + ligne('M-9 -6Q0 2 9 -6', '#7A3B34', 5) + ligne('M0 -58Q12 -68 4 -76', '#6B3A22', 6),
+  famille: () => at(-42, 0, I.personne(P.turquoise), .8) + at(42, 0, I.personne(P.corail), .8) + at(0, 30, I.personne(P.jaune), .6),
+  voiture: (c = P.corail) => forme('M-46 -8L-28 -42H28L48 -8Z', P.turquoiseClair, `stroke="${c}" stroke-width="9" stroke-linejoin="round"`) + rect(-78, -10, 156, 40, c, 14) + rond(-42, 32, 20, P.nuit) + rond(42, 32, 20, P.nuit) + rond(-42, 32, 8, P.pur) + rond(42, 32, 8, P.pur),
+  cle: (c = P.jaune) => rond(-40, 0, 32, c) + rond(-40, 0, 13, P.nuit) + rect(-12, -9, 88, 18, c, 5) + rect(44, 4, 14, 26, c, 3) + rect(64, 4, 12, 20, c, 3),
+  soleil: (c = P.jaune) => Array.from({ length: 8 }, (_, i) => `<g transform="rotate(${i * 45})">${ligne('M0 -54V-74', c, 10)}</g>`).join('') + rond(0, 0, 42, c),
+  lune: () => rond(0, 0, 58, '#D9DEE4') + rond(-18, -16, 13, '#B8C2CC') + rond(22, 8, 17, '#B8C2CC') + rond(-10, 28, 9, '#B8C2CC'),
+  goutte: (c = '#3BA7D6') => forme('M0 -72C30 -30 50 -4 50 22A50 50 0 0 1 -50 22C-50 -4 -30 -30 0 -72Z', c) + ligne('M-28 22A28 28 0 0 0 -6 48', '#fff', 8, 'opacity=".6"'),
+  flamme: () => forme('M0 72C-56 72 -62 18 -30 -14C-26 6 -8 2 -10 -20C-12 -44 0 -62 14 -76C12 -46 58 -20 54 26C52 56 28 72 0 72Z', P.corail) + forme('M2 68C-26 66 -28 34 -4 10C4 28 30 30 28 48C26 60 16 68 2 68Z', P.jaune),
+  volcan: () => forme('M-80 60L-26 -34H26L80 60Z', '#8A5A33') + forme('M-26 -34H26L36 -14L18 -2L6 -18L-10 6L-24 -12L-36 -16Z', P.corail) + rond(0, -56, 12, P.corail) + rond(-22, -66, 8, P.jaune) + rond(24, -70, 9, P.jaune),
+  montagne: () => forme('M-80 56L-22 -56L16 14L36 -20L80 56Z', '#7D8995') + forme('M-22 -56L-42 -16L-26 -24L-14 -10L-2 -20Z', P.pur),
+  caillou: (c = '#8C7F76') => forme('M-64 30L-52 -24L-10 -50L40 -36L66 6L52 42L-30 50Z', c) + forme('M-52 -24L-10 -50L-4 -10L-30 16Z', '#fff', 'opacity=".18"') + forme('M66 6L52 42L-30 50L20 10Z', P.nuit, 'opacity=".16"'),
+  meteorite: () => ligne('M20 -20L84 -76M34 6L90 -36M-2 -34L44 -84', P.jaune, 11) + at(-18, 18, I.caillou('#6E5C55'), .86) + rond(-34, 12, 8, '#4B3E39') + rond(-4, 30, 11, '#4B3E39'),
+  bacterie: (c = P.turquoise) => ligne('M56 8C78 26 74 -14 94 2M-50 -24L-62 -40M-14 -36L-18 -54M24 -36L30 -54M-50 24L-62 40M-14 36L-18 54M24 36L30 54', c, 6) + rect(-66, -36, 130, 72, c, 36) + ligne('M-34 4C-20 -18 -8 18 8 -2S30 -8 36 6', P.pur, 7),
+  poisson: (c = P.turquoise) => forme('M-60 0C-34 -44 26 -40 48 0C26 40 -34 44 -60 0Z', c) + forme('M40 0L82 -34V34Z', c) + rond(-32, -8, 7, P.nuit) + ligne('M-6 -20Q8 0 -6 20', '#fff', 6, 'opacity=".5"'),
+  arbre: () => rect(-11, 4, 22, 66, '#8A5A33', 5) + rond(0, -28, 44, '#3E9B62') + rond(-32, 0, 28, '#52B177') + rond(32, 0, 28, '#52B177'),
+  fleur: (c = P.corail) => ligne('M0 10V72M0 46Q24 40 32 22', '#3E9B62', 8) + [0, 72, 144, 216, 288].map(a => `<g transform="translate(0 -20) rotate(${a})">${rond(0, -28, 20, c)}</g>`).join('') + rond(0, -20, 17, P.jaune),
+  dino: (c = '#3E9B62') => forme('M-86 34C-66 34 -52 22 -44 2C-34 -22 0 -34 24 -22C34 -46 34 -66 50 -72C70 -78 86 -66 84 -56C82 -48 66 -50 60 -50C56 -30 54 0 40 18V58H22V30H-10V58H-28V28C-44 40 -66 42 -86 34Z', c) + rond(60, -62, 5, P.nuit),
+  oiseau: (c = P.jaune) => forme('M-70 -10C-40 -50 -6 -30 0 -8C6 -30 40 -50 70 -10C40 -24 18 -10 0 20C-18 -10 -40 -24 -70 -10Z', c),
+  oeuf: () => forme('M0 -66C34 -66 54 -8 54 20A54 48 0 0 1 -54 20C-54 -8 -34 -66 0 -66Z', '#F3EAD6', `stroke="${P.nuit}" stroke-width="6"`) + rond(-14, 0, 6, '#D8C9A6') + rond(16, 24, 8, '#D8C9A6') + rond(12, -26, 5, '#D8C9A6'),
+  singe: () => rond(-52, -6, 20, '#8A5A33') + rond(52, -6, 20, '#8A5A33') + rond(0, -6, 52, '#8A5A33') + rond(-18, -14, 23, '#E8C49A') + rond(18, -14, 23, '#E8C49A') + `<ellipse cx="0" cy="18" rx="34" ry="25" fill="#E8C49A"/>` + rond(-16, -14, 7, P.nuit) + rond(16, -14, 7, P.nuit) + ligne('M-16 24Q0 34 16 24', P.nuit, 5),
+  girafe: (c = P.jaune) => ligne('M-34 66V22M30 66V22', c, 13) + forme('M-46 26C-50 -6 20 -8 26 -14L44 -84L60 -78L46 26Z', c) + forme('M40 -92C52 -100 84 -84 84 -72C74 -64 50 -68 44 -72Z', c) + ligne('M50 -90L48 -106', c, 5) + [[-22, 8], [6, 12], [30, -4], [44, -36], [50, -58]].map(([x, y]) => rond(x, y, 8, '#B9773F')).join('') + rond(64, -82, 4, P.nuit),
+  mouche: (c = P.nuit2) => `<ellipse cx="-34" cy="-6" rx="42" ry="17" fill="${P.turquoiseClair}" transform="rotate(24 -34 -6)" stroke="${c}" stroke-width="4"/><ellipse cx="34" cy="-6" rx="42" ry="17" fill="${P.turquoiseClair}" transform="rotate(-24 34 -6)" stroke="${c}" stroke-width="4"/><ellipse cx="0" cy="16" rx="19" ry="38" fill="${c}"/>` + rond(0, -32, 20, c) + rond(-13, -38, 9, P.corail) + rond(13, -38, 9, P.corail),
+  crane: (c = '#F3EAD6') => forme('M-52 -6C-56 -72 56 -72 52 -6C52 12 40 20 34 24V48H-34V24C-40 20 -52 12 -52 -6Z', c, `stroke="${P.nuit}" stroke-width="5"`) + rond(-21, -4, 15, P.nuit) + rond(21, -4, 15, P.nuit) + forme('M0 10L-8 26H8Z', P.nuit) + ligne('M-12 36V48M0 36V48M12 36V48', P.nuit, 5),
+  pansement: () => `<g transform="rotate(-32)">` + rect(-76, -24, 152, 48, '#E8B48C', 24) + rect(-26, -24, 52, 48, '#F3D3B6') + [[-10, -8], [10, -8], [-10, 9], [10, 9]].map(([x, y]) => rond(x, y, 4, '#B07A53')).join('') + '</g>',
+  croix: (c = P.corail) => rect(-20, -60, 40, 120, c, 8) + rect(-60, -20, 120, 40, c, 8),
+  plume: (c = P.turquoise) => forme('M60 -76C-10 -70 -50 -10 -40 42C10 40 60 0 60 -76Z', c) + ligne('M44 -52C10 -20 -30 30 -58 74', P.nuit, 7),
+  podium: () => rect(-30, -34, 60, 94, P.jaune, 4) + rect(-84, -4, 54, 64, P.turquoise, 4) + rect(30, 14, 54, 46, P.corail, 4) + texte(0, 0, '1', { s: 42 }),
+  drapeau: (c = P.corail) => ligne('M-44 72V-68', P.nuit, 10) + forme('M-40 -64C-10 -80 24 -44 62 -60V4C24 20 -10 -16 -40 0Z', c),
+  trophee: () => forme('M-36 -62H36C36 -10 22 14 0 18C-22 14 -36 -10 -36 -62Z', P.jaune) + ligne('M-38 -50C-70 -50 -62 -10 -30 -8M38 -50C70 -50 62 -10 30 -8', P.jaune, 9) + rect(-8, 14, 16, 26, P.jaune) + rect(-36, 38, 72, 22, P.nuit, 5),
+  chaine: (c = P.gris) => [-46, 0, 46].map(x => `<rect x="${x - 31}" y="-19" width="62" height="38" rx="19" fill="none" stroke="${c}" stroke-width="13"/>`).join(''),
+  ville: () => rect(-74, -20, 38, 84, P.nuit2, 3) + rect(-32, -64, 44, 128, P.nuit, 3) + rect(16, -36, 32, 100, P.turquoiseFonce, 3) + rect(52, 0, 26, 64, P.nuit2, 3) + [[-64, -6], [-50, 14], [-20, -48], [-4, -28], [-20, -8], [-4, 14], [26, -20], [26, 6], [60, 14]].map(([x, y]) => rect(x, y, 10, 12, P.jaune, 2)).join(''),
+  ampoule: (c = P.jaune) => forme('M-20 34C-20 14 -46 2 -46 -26A46 46 0 0 1 46 -26C46 2 20 14 20 34Z', c) + rect(-20, 36, 40, 12, P.nuit, 4) + rect(-14, 52, 28, 12, P.nuit, 5) + ligne('M-14 -20L0 -6L14 -20M0 -6V30', P.nuit, 5),
+  cercueil: () => forme('M-22 -74H22L42 -30L22 74H-22L-42 -30Z', '#8A5A33', `stroke="${P.nuit}" stroke-width="6"`) + rect(-5, -50, 10, 56, P.jaune) + rect(-18, -34, 36, 10, P.jaune),
+  menottes: () => `<circle cx="-40" cy="10" r="30" fill="none" stroke="${P.gris}" stroke-width="13"/><circle cx="40" cy="10" r="30" fill="none" stroke="${P.gris}" stroke-width="13"/>` + ligne('M-14 -12L0 -22L14 -12', P.gris, 9),
+  seringue: (c = P.turquoise) => `<g transform="rotate(45)">` + rect(-16, -36, 32, 78, P.pur, 5, `stroke="${P.nuit}" stroke-width="6"`) + rect(-12, 0, 24, 38, c) + ligne('M0 44V78', P.gris, 5) + ligne('M0 -36V-64M-20 -66H20M-24 -38H24', P.nuit, 8) + '</g>',
+  coche: (c = P.turquoiseFonce) => ok(c, 1.4), croixr: (c = P.corail) => non(c, 1.4),
+});
+/* Savant antique : toge, barbe, couronne */
+const grec = (n, x, y, s, nom, o = {}) => { const h = o.haut || P.pur; S.oscille(n + '-tete', 'r', 1.4, 4.4); return at(x, y, `<ellipse cx="0" cy="2" rx="120" ry="14" fill="${P.nuit}" opacity=".14"/>` + g(n, 0, 0, forme('M-88 -424C-86 -466 -60 -474 -24 -476Q0 -456 24 -476C60 -474 86 -466 88 -424L108 -6H-108Z', h) + ligne('M-60 -440C-20 -360 50 -300 90 -270M-70 -330C-40 -230 -50 -100 -70 -20M10 -300C30 -200 20 -100 10 -20M60 -240C70 -160 70 -80 70 -20', '#C9C0A8', 7) + ligne('M-66 -430L-104 -330L-20 -290', h, 46) + rond(-8, -288, 23, '#E8B48C') + at(26, -300, I.rouleau(), .55, 14) + rect(-21, -506, 42, 50, '#D39A70') +
+  g(n + '-tete', 0, -480, `<g transform="translate(0 480)">` + `<ellipse cx="0" cy="-550" rx="58" ry="66" fill="#E8B48C"/>` + forme('M-58 -540C-66 -470 -30 -430 0 -430C30 -430 66 -470 58 -540C44 -500 26 -512 0 -512C-26 -512 -44 -500 -58 -540Z', o.barbe || '#C9CDD3') + forme('M-60 -552C-68 -628 -20 -640 6 -632C48 -640 68 -606 60 -552C54 -574 44 -588 28 -592C0 -584 -34 -586 -44 -590C-54 -580 -58 -566 -60 -552Z', o.barbe || '#C9CDD3') + `<g transform="translate(0 -548)"><g class="yeux">${rond(-21, 0, 6.5, P.nuit)}${rond(21, 0, 6.5, P.nuit)}</g></g>` + ligne('M-32 -566L-12 -568M32 -566L12 -568', '#8B8F98', 6) + ligne('M-14 -500H14', '#7A3B34', 6) + ligne('M-58 -580C-30 -606 30 -606 58 -580', '#3E9B62', 11) + '</g>')) + (nom ? at(0, -700, pastille(nom, { s: 46 })) : ''), s); };
+/* Étoiles, Terre, savants et portraits ronds */
+const etoiles = (o, n = 16) => Array.from({ length: n }, (_, i) => o.la(0, 90 + (i * 397) % 1780, 90 + (i * 233) % 620, rond(0, 0, 3 + i % 3 * 2, i % 4 ? P.blanc : P.jaune), { v: ['s', .4, 1.5 + (i % 5) * .3] }));
+const terre = (n, r, ph = 14) => { const k = r / 66; S.oscille(n, 'r', 5, ph); return rond(0, 0, r * 1.12, '#3BA7D6', 'opacity=".25"') + g(n, 0, 0, at(0, 0, I.terre(), k)); };
+const braise = r => rond(0, 0, r * 1.2, P.corail, 'opacity=".25"') + rond(0, 0, r, '#7A2E22') + forme(`M${-r * .7} ${-r * .3}Q${-r * .2} ${-r * .1} ${-r * .3} ${r * .4}T${r * .1} ${r * .8}M0 ${-r * .9}Q${r * .2} ${-r * .3} ${r * .6} ${-r * .2}T${r * .8} ${r * .4}M${-r * .1} 0Q${r * .3} ${r * .2} ${r * .3} ${r * .6}`, 'none', `stroke="${P.jaune}" stroke-width="${r * .1}" stroke-linecap="round"`) + rond(-r * .45, -r * .4, r * .12, P.corail) + rond(r * .3, r * .1, r * .15, P.corail);
+const eveque = (n, x, y, s, o = {}) => qui(n, x, y, s, 'ancien', { blouse: 0, haut: '#7C2F3A', bas: '#7C2F3A', droite: 'leve', ...o }) + at(x, y - 545 * s, forme('M-46 0C-60 -70 -20 -120 0 -140C20 -120 60 -70 46 0Z', P.pur, `stroke="${P.jaune}" stroke-width="7"`) + ligne('M0 -112V-20M-24 -66H24', P.jaune, 8), s);
+const savant = (n, x, y, s, o = {}) => qui(n, x, y, s, 'ancien', { blouse: 0, haut: o.h || '#4B3A5E', bas: P.nuit2, lunettes: 0, ...o });
+/* Portrait rond avec nom */
+const portrait = (n, nom, c, k, x = {}) => rond(0, 0, 150, c) + `<clipPath id="cp-${n}"><circle r="136"/></clipPath><g clip-path="url(#cp-${n})">${rond(0, 0, 136, x.f || P.turquoiseClair)}${qui(n, 0, 640, 1.18, k, x)}</g>` + at(0, 190, pastille(nom, { s: x.s || 46 }));
+
+/* ---------- compositions toutes prêtes (épisodes 11 à 19) ---------- */
+const tit = (o, q, t, f = pn, s = 58, y = 140) => o.pop(q, 960, y, f(t, s));
+const PX = [[], [960], [500, 1420], [400, 960, 1520], [270, 730, 1190, 1650], [220, 590, 960, 1330, 1700]], PW = [0, 760, 700, 520, 430, 350];
+/* cartes(o, [[quand, icône, titre, couleur, quand2, détail]…], {y,h,s,ds}) */
+const cartes = (o, L, x = {}) => { const n = L.length, w = x.w || PW[n], h = x.h || 440, y = x.y || 470; return L.map((l, i) => [o.bas(l[0], (x.X || PX[n])[i], y, fiche(w, h, { i: l[1], c: l[3] || [P.turquoise, P.corail, P.jaune, '#7C6BD6', '#4E9BE6'][i], t: l[2], s: x.s || [0, 72, 62, 52, 44, 38][n], n: x.n || 2 })), l[5] ? o.pop(l[4], (x.X || PX[n])[i], y + h / 2 + 70, pb(l[5], x.ds || [0, 54, 50, 42, 36, 32][n])) : '']); };
+/* lignes(o, x, [[quand, icône, texte, fond]…], {w,h,s,y,pas}) : l'ensemble est centré sur y */
+const lignes = (o, X, L, x = {}) => { const h = x.h || 130, p = x.pas || h + 36, y = (x.y || 500) - (L.length - 1) * p / 2; return L.map((l, i) => o[x.m || 'gd'](l[0], X, y + i * p, rang(x.w || 980, l[1], l[2], { h, s: x.s || 54, f: l[3], n: x.n }))); };
+const cercle = (i, r, c = P.blanc, k = 1) => rond(0, 0, r, c) + ico(i, 0, 0, r / 100 * k);
+const chiffre = (t, l, c = '#C93A2D', s = 170, s2 = 48, c2 = P.nuit) => texte(0, -s * .22, t, { s, c }) + corps(0, s * .58, l, { s: s2, c: c2 });
+const groupe = (o, q, L, y = 900, k = .72, x0 = 300, pas = 440, d = .14) => L.map((l, i) => o.mon(typeof q === 'number' ? q + i * d : q.split('@')[0] + '@+' + (+(q.split('@')[1] || 0) + i * d).toFixed(2), x0 + i * pas, y, qui('gr' + (o.ng = (o.ng || 0) + 1), 0, 0, k, l[0], l[1] || {})));
+Object.assign(I, {
+  os: (c = '#F3EAD6') => { const b = (k, e) => ligne('M-38 34L38 -34', k, 26 + e) + rond(-52, 30, 17 + e / 2, k) + rond(-36, 50, 17 + e / 2, k) + rond(52, -30, 17 + e / 2, k) + rond(36, -50, 17 + e / 2, k); return b(P.nuit, 12) + b(c, 0); },
+  verre: (c = P.jaune) => forme('M-44 -66H44L32 66H-32Z', P.pur, `stroke="${P.nuit}" stroke-width="7" stroke-linejoin="round"`) + forme('M-38 -22H38L29 60H-29Z', c) + rond(-10, 10, 6, P.pur) + rond(12, 34, 5, P.pur) + rond(8, -6, 4, P.pur),
+  biere: () => ligne('M40 -20H66V34H40', P.nuit, 12) + rect(-46, -44, 90, 112, P.jaune, 8, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M-20 -10V44M0 -10V44M20 -10V44', '#E0A83A', 7) + [-36, -12, 12, 36].map((x, i) => rond(x, -48 - i % 2 * 8, 21, P.pur)).join(''),
+  bouteille: (c = '#3E9B62') => rect(-13, -78, 26, 44, c, 4) + rect(-16, -80, 32, 16, P.corail, 4) + forme('M-13 -38C-34 -20 -34 -6 -34 6V68H34V6C34 -6 34 -20 13 -38Z', c) + rect(-34, 8, 68, 36, P.pur),
+  cigarette: () => rect(-78, 8, 120, 26, P.pur, 5, `stroke="${P.nuit}" stroke-width="5"`) + rect(-78, 8, 44, 26, '#E0A25A', 5, `stroke="${P.nuit}" stroke-width="5"`) + rect(40, 9, 16, 24, P.corail, 4) + ligne('M62 -4C44 -22 78 -34 58 -58', P.gris, 8),
+  note: (c = P.nuit) => ligne('M-24 40V-50L44 -64V24', c, 12) + `<ellipse cx="-42" cy="44" rx="25" ry="19" fill="${c}" transform="rotate(-18 -42 44)"/><ellipse cx="26" cy="28" rx="25" ry="19" fill="${c}" transform="rotate(-18 26 28)"/>`,
+  faluche: () => `<ellipse cx="6" cy="-10" rx="78" ry="42" fill="${P.nuit}"/>` + forme('M-58 8H54V40Q-2 58 -58 40Z', P.corail) + rond(-20, -22, 9, P.jaune) + rond(14, -30, 9, P.turquoise) + rond(44, -14, 9, P.pur),
+  fresque: () => rect(-78, -58, 156, 116, '#8A5A33', 6) + rect(-66, -46, 132, 92, P.turquoiseClair) + rond(-30, -14, 18, P.corail) + forme('M-66 46L-20 6L10 30L36 0L66 34V46Z', P.turquoise) + rond(38, -24, 11, P.jaune),
+  groupe: () => at(-46, 6, I.personne(P.turquoise), .72) + at(46, 6, I.personne(P.corail), .72) + at(0, 14, I.personne(P.nuit2), .85),
+  loi: () => rect(-52, -66, 104, 132, P.corail, 8) + rect(-52, -66, 18, 132, '#C93A2D', 6) + texte(10, 0, '§', { s: 84, c: P.pur }),
+  stop: () => forme('M-28 -68H28L68 -28V28L28 68H-28L-68 28V-28Z', P.corail) + rect(-42, -13, 84, 26, P.pur, 5),
+  serveur: (c = P.turquoise) => [-46, 0, 46].map((y, i) => rect(-62, y - 19, 124, 38, P.nuit, 8) + rond(-42, y, 7, i === 1 ? P.corail : c) + rond(-22, y, 7, P.jaune) + ligne(`M8 ${y}H44`, P.gris, 6)).join(''),
+  usb: (c = P.turquoise) => rect(-26, -20, 52, 90, c, 12) + rect(-20, -62, 40, 44, '#C9D1D9', 3, `stroke="${P.nuit}" stroke-width="5"`) + rect(-11, -48, 7, 12, P.nuit) + rect(5, -48, 7, 12, P.nuit) + rond(0, 28, 9, P.pur),
+  qr: () => rect(-66, -66, 132, 132, P.pur, 8, `stroke="${P.nuit}" stroke-width="6"`) + [[-50, -50], [16, -50], [-50, 16]].map(([x, y]) => rect(x, y, 34, 34, P.nuit, 4) + rect(x + 7, y + 7, 20, 20, P.pur, 2) + rect(x + 12, y + 12, 10, 10, P.nuit)).join('') + [[18, 18], [36, 18], [26, 32], [44, 40], [18, 46], [34, 48], [-6, -44], [-6, -20], [-44, -6], [-20, -6], [4, 0], [-6, 22], [30, -4], [46, 4]].map(([x, y]) => rect(x - 5, y - 5, 10, 10, P.nuit)).join(''),
+  neurone: (c = '#7C6BD6') => ligne('M-34 -10L-74 -44M-34 -10L-80 0M-34 -10L-66 40M-34 -10L-20 -60M-34 -10L-28 48', c, 9) + rond(-34, -6, 27, c) + rond(-34, -6, 10, P.pur) + ligne('M-10 -4C16 6 20 -16 46 -6M46 -6L76 -34M46 -6L82 2M46 -6L70 32', c, 9),
+  biface: () => forme('M0 -76C26 -50 50 0 44 34C36 70 -36 70 -44 34C-50 0 -26 -50 0 -76Z', '#8C7F76', `stroke="${P.nuit}" stroke-width="6"`) + ligne('M0 -60L-14 -10L-34 20M-14 -10L10 26L-6 58M10 26L38 10', '#5D534C', 6),
+  bassin: (c = '#F3EAD6') => forme('M-74 -44C-50 -70 -22 -50 -12 -30H12C22 -50 50 -70 74 -44C84 -8 58 18 34 24L22 54H-22L-34 24C-58 18 -84 -8 -74 -44Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + `<ellipse cx="0" cy="12" rx="22" ry="17" fill="${P.nuit}"/>`,
+  pied: (c = '#EDBE9A') => forme('M-52 -70H-14V0C10 6 60 14 72 32C78 44 70 52 58 52H20C10 42 -10 42 -18 52H-46C-60 52 -58 20 -52 0Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`),
+  feu: () => I.flamme() + ligne('M-58 74L58 58M-58 58L58 74', '#8A5A33', 14),
+  herbes: () => [-60, -36, -12, 12, 36, 60].map((x, i) => ligne(`M${x} 56Q${x + 4} 10 ${x + (i % 2 ? 16 : -14)} ${-30 - i % 3 * 14}`, i % 2 ? '#D9A72E' : '#B98A1E', 9)).join(''),
+  valise: (c = '#A9714B') => ligne('M-24 -40V-60H24V-40', P.nuit, 10) + rect(-70, -40, 140, 96, c, 12) + rect(-46, -40, 12, 96, '#8A5A33') + rect(34, -40, 12, 96, '#8A5A33'),
+  cible2: () => rond(0, 0, 66, P.corail) + rond(0, 0, 46, P.pur) + rond(0, 0, 26, P.corail) + rond(0, 0, 9, P.pur),
+  balancier: () => I.balance(), liste: () => rect(-54, -66, 108, 132, P.pur, 10, `stroke="${P.nuit}" stroke-width="6"`) + [-34, 0, 34].map(y => ligne(`M-38 ${y}L-30 ${y + 9}L-16 ${y - 9}`, P.turquoiseFonce, 7) + ligne(`M0 ${y}H36`, P.gris, 8)).join(''),
+  signature: () => rect(-54, -66, 108, 132, P.pur, 8, `stroke="${P.nuit}" stroke-width="6"`) + ligne('M-34 -40H34M-34 -18H34M-34 4H10', P.gris, 7) + ligne('M-32 40C-16 16 -10 52 2 34S20 30 36 38', '#2A4F9A', 6),
+  camion: (c = P.pur) => rect(-78, -38, 96, 72, c, 8, `stroke="${P.nuit}" stroke-width="6"`) + forme('M18 -14H52L76 10V34H18Z', c, `stroke="${P.nuit}" stroke-width="6"`) + rect(-40, -24, 14, 40, P.corail) + rect(-53, -11, 40, 14, P.corail) + rond(-44, 40, 17, P.nuit) + rond(46, 40, 17, P.nuit) + rect(-10, -52, 22, 13, '#4E9BE6', 4),
+  tension: () => rect(-70, -34, 84, 68, P.nuit, 14) + rect(-58, -22, 60, 34, P.turquoiseClair, 5) + ligne('M14 0H44Q66 0 66 24V40', P.nuit, 7) + `<ellipse cx="66" cy="54" rx="15" ry="20" fill="${P.corail}"/>`,
+  poubelle: (c = P.gris) => rect(-46, -40, 92, 110, c, 10) + rect(-60, -56, 120, 18, P.nuit, 6) + rect(-18, -70, 36, 16, P.nuit, 6) + ligne('M-20 -18V48M0 -18V48M20 -18V48', P.pur, 7),
+});
+I.coffre = () => rect(-70, -62, 140, 124, '#8FA0B5', 14, `stroke="${P.nuit}" stroke-width="7"`) + rect(-52, -44, 104, 88, '#B9C6D6', 8) + rond(0, 0, 28, P.jaune, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M0 -18V18M-18 0H18', P.nuit, 6) + rect(-56, 62, 22, 12, P.nuit, 3) + rect(34, 62, 22, 12, P.nuit, 3);
+
+/* ===== outils communs S7ab Med 2 (épisodes 2 et suivants) ===== */
+const RG = '#C93A2D', SOMBRE = '#7E1F2E', VIF = '#E8443A', OCRE = '#D9BE84';
+const halo = r => `<circle r="${r}" fill="none" stroke="${P.corail}" stroke-width="10"/>`;
+const port = (n, nom, c, k, x) => portrait('po' + n, nom, c, k, { blouse: 0, ...x });
+Object.assign(I, {
+  mouton: () => ligne('M-26 34V66M22 34V66', P.nuit, 11) + [[-34, 4], [-12, -20], [16, -20], [36, 4], [14, 22], [-14, 22], [0, 0]].map(([x, y]) => rond(x, y, 27, P.pur)).join('') + `<ellipse cx="-62" cy="-8" rx="21" ry="26" fill="${P.nuit}"/>` + rond(-68, -12, 4, P.pur) + ligne('M-46 -24L-34 -30', P.nuit, 9),
+  cochon: () => ligne('M-30 30V62M28 30V62', '#D98B86', 14) + `<ellipse cx="2" cy="6" rx="60" ry="38" fill="#F4A9A4"/>` + rond(-54, -8, 27, '#F4A9A4') + `<ellipse cx="-74" cy="-2" rx="11" ry="14" fill="#D98B86"/>` + rond(-52, -16, 4, P.nuit) + forme('M-50 -34L-34 -46L-32 -22Z', '#D98B86') + ligne('M60 -6Q78 -14 70 -26', '#D98B86', 6),
+  elephant: () => ligne('M-8 30V64M44 30V64', '#7D8995', 24) + `<ellipse cx="20" cy="4" rx="56" ry="42" fill="#93A0AD"/>` + rond(-34, -18, 34, '#93A0AD') + `<ellipse cx="-16" cy="-16" rx="20" ry="28" fill="#7D8995"/>` + ligne('M-60 -10C-78 14 -70 44 -78 56Q-90 62 -92 48', '#93A0AD', 17) + rond(-46, -24, 5, P.nuit),
+  foie: (c = '#9C4636') => forme('M-74 -8C-70 -50 -10 -50 24 -40C54 -36 84 -30 76 -10C62 22 22 14 0 34C-26 56 -78 40 -74 -8Z', c) + ligne('M10 -38C14 -16 10 6 2 26', '#6E2C22', 6) + forme('M-10 34C-2 58 20 56 16 32Z', '#6FA85A'),
+  estomac: () => forme('M-24 -66H-2C-4 -30 10 -40 34 -34C70 -24 62 40 20 48C-10 54 -30 40 -52 56L-62 34C-40 18 -16 20 -20 -10Z', '#F0A79C', `stroke="${SOMBRE}" stroke-width="6"`),
+  uterus: (c = P.corail) => forme('M-30 -40C-14 -52 14 -52 30 -40C38 -20 16 10 14 44H-14C-16 10 -38 -20 -30 -40Z', c) + ligne('M-28 -38C-58 -56 -72 -30 -66 -8M28 -38C58 -56 72 -30 66 -8', c, 10) + rond(-66, 2, 13, P.jaune) + rond(66, 2, 13, P.jaune),
+  serpent: (c = '#3E9B62') => ligne('M-70 40C-40 70 -20 10 6 34S60 40 50 0S-10 -6 -6 -36S40 -60 60 -46', c, 22) + rond(60, -48, 15, c) + rond(66, -52, 4, P.nuit) + ligne('M74 -46L90 -44', P.corail, 5),
+  soufflet: () => forme('M-70 0L20 -46V46Z', '#8A5A33') + forme('M20 -46L44 -34V34L20 46Z', OCRE) + ligne('M-44 -12V12M-20 -24V24M4 -36V36', '#6E4527', 6) + ligne('M44 -26L78 -38M44 26L78 38', P.nuit, 12) + rect(-86, -6, 22, 12, P.nuit, 4),
+  pompe: () => rect(-24, -20, 48, 88, P.turquoise, 8, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M0 -20V-56M-34 -58H34', P.nuit, 11) + ligne('M24 40H60V60', P.nuit, 12) + rect(-46, 64, 92, 12, P.nuit, 5),
+  brique: () => [[-68, -40], [4, -40], [-32, 0], [-68, 40], [4, 40]].map(([x, y]) => rect(x, y - 16, 66, 32, P.corail, 4)).join(''),
+  cygne: (c = P.pur) => ligne('M-34 10C-60 -20 -20 -44 -44 -66', c, 17) + rond(-44, -66, 14, c) + forme('M-54 -72L-80 -62L-54 -58Z', P.corail) + forme('M-46 8C-50 60 40 66 76 6C60 -6 10 -28 -20 -8Z', c) + rond(-46, -70, 3.5, c === P.pur ? P.nuit : P.pur) + ligne('M-78 56Q-50 44 -22 56T34 56T84 56', '#3BA7D6', 8),
+  eglise: () => rect(-50, -8, 100, 76, P.pur, 4, `stroke="${P.nuit}" stroke-width="6"`) + forme('M-60 -6L0 -46L60 -6Z', P.corail) + ligne('M0 -46V-80M-13 -68H13', P.nuit, 8) + forme('M-14 68V34A14 14 0 0 1 14 34V68Z', P.nuit),
+  couronne: () => forme('M-60 34L-68 -34L-30 -4L0 -50L30 -4L68 -34L60 34Z', P.jaune, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`) + rect(-60, 34, 120, 18, P.jaune, 4, `stroke="${P.nuit}" stroke-width="6"`) + rond(0, 6, 9, P.corail),
+  ruban: () => ligne('M-34 66C-6 14 30 -26 22 -52C14 -76 -14 -76 -22 -52C-30 -26 6 14 34 66', VIF, 24),
+  train: () => rect(-70, -20, 60, 60, P.nuit2, 6) + rect(-18, -6, 88, 46, P.corail, 8) + rect(40, -36, 18, 34, P.nuit, 3) + rect(-56, -8, 30, 24, P.jaune, 3) + [-46, -4, 40].map(x => rond(x, 46, 17, P.nuit) + rond(x, 46, 6, P.gris)).join('') + rond(56, -54, 13, P.gris) + rond(74, -68, 9, P.gris),
+  tissu: () => [-48, -16, 16, 48].map((y, i) => rect(-66, y - 11, 132, 22, i % 2 ? OCRE : P.turquoise, 5)).join('') + [-48, -16, 16, 48].map((x, i) => rect(x - 9, -66, 18, 132, i % 2 ? P.turquoise : OCRE, 5, 'opacity=".75"')).join(''),
+  epee: () => `<g transform="rotate(40)">` + rect(-9, -80, 18, 104, '#C9D1D9', 4) + rect(-32, 22, 64, 13, P.jaune, 4) + rect(-8, 34, 16, 36, '#8A5A33', 4) + '</g>',
+  ecluse: () => rect(-78, 6, 156, 56, '#3BA7D6', 4) + rect(-78, -22, 70, 30, '#3BA7D6') + rect(-14, -52, 28, 114, P.nuit, 4) + rect(-28, -62, 56, 14, P.jaune, 4) + ligne('M-64 -8H-34M28 26H58', P.pur, 7),
+  valve: () => rect(-54, -70, 108, 140, '#F4A59C', 6) + rect(-40, -70, 80, 140, '#6E8CC9') + ligne('M-40 34C-36 0 -14 -8 -5 -26M40 34C36 0 14 -8 5 -26', P.pur, 10) + ligne('M0 58V-46M-12 -32L0 -48L12 -32', P.nuit, 8),
+  labo: () => at(-24, 4, I.fiole(), .8) + at(40, 10, I.micro(), .62),
+  momie: () => rect(-38, -74, 76, 148, OCRE, 36, `stroke="${P.nuit}" stroke-width="6"`) + ligne('M-34 -20L34 -4M-34 6L34 22M-34 32L34 48M-30 -44L30 -54', '#A98B55', 6) + rond(-12, -36, 5, P.nuit) + rond(12, -36, 5, P.nuit),
+  bibli: () => rect(-72, -64, 144, 128, '#8A5A33', 6) + [-52, 10].map(y => rect(-60, y, 120, 48, '#6E4527')).join('') + [-54, -38, -22, -4, 14, 30, 44].map((x, i) => rect(x, -48, 12, 44, [P.corail, P.jaune, P.turquoise][i % 3], 2) + rect(x, 14, 12, 44, [P.turquoise, P.pur, P.corail][i % 3], 2)).join(''),
+  bistouri: () => `<g transform="rotate(45)">` + rect(-9, -8, 18, 84, P.gris, 6) + forme('M-9 -8V-70Q14 -50 9 -8Z', '#DCE3EA', `stroke="${P.nuit}" stroke-width="5"`) + '</g>',
+  nerf: () => ligne('M-70 -30C-30 -50 10 10 70 -10M-10 -14L6 50M10 -8L56 40M-34 -36L-50 30', P.jaune, 12) + rond(-70, -30, 14, P.jaune),
+  dollar: () => rect(-76, -44, 152, 88, '#5FB37C', 10, `stroke="${P.nuit}" stroke-width="6"`) + rond(0, 0, 30, P.pur) + texte(0, 0, '$', { s: 46, c: '#2E7A4C' }),
+});
+/* Vaisseau coupé en long, avec le nom de ce qui circule */
+const tuyau = (w, h, paroi, sang, ep = 22) => rect(-w / 2, -h / 2 - ep, w, h + 2 * ep, paroi, 14) + rect(-w / 2 - 4, -h / 2, w + 8, h, sang);
+const point = (t, c = P.nuit) => rond(0, 0, 44, c) + texte(0, 0, '' + t, { s: 50, c: P.pur });
+
+const noeud = (t, c = P.pur, s = 46, w) => { const l = w || larg(t, s) + 90; return rect(-l / 2, -58, l, 124, P.nuit, 30, 'opacity=".2"') + rect(-l / 2, -64, l, 124, c, 30) + texte(0, -2, t, { s, max: l - 40, n: 2, lh: 1.05 }); };
+VUES.quiz0 = s => {
+  const q = s.a('passons aux questions'), n = s.a('Huit questions'), r = s.a('Réponds'), p = s.a('mets pause');
+  s.serie('m', 2, .45, .3); s.anim('mm', 'y', q - .05, .5, 0, -190, 'io'); s.anim('mm', 's', q - .05, .5, 1, .5, 'io'); s.anim('t', 's', q + .25, .55, .3, 1, 'back'); s.anim('t', 'o', q + .25, .15, 0, 1); s.pop('i', q + .5); s.oscille('i', 'r', 9, 1.4); s.pop('n', n); s.pop('b', r); s.pop('pp', p);
+  s.anim('d', 'x', .5, .8, -700, 0, 'back'); s.anim('p', 'x', .7, .8, 700, 0, 'back');
+  return fond('turquoise') + sol(P.turquoiseFonce, 890) + g('mm', 960, 420, `<g transform="translate(-960 -420)">${mots('m', 960, 420, 'Et maintenant…', { s: 108, c: P.blanc })}</g>`) + g('t', 960, 420, texte(0, 0, 'Les questions', { s: 142 })) + g('i', 960, 110, ico('question', 0, 0, .95)) + g('n', 960, 590, pastille('8 questions courtes', { s: 54 })) + g('pp', 960, 740, pj('Mets pause si tu veux plus de temps', 42)) +
+    g('d', 290, 900, doc('dq', 0, 0, .8, { droite: 'menton' })) + g('p', 1630, 900, pat('pq', 0, 0, .78, { gauche: 'leve', humeur: 'content' })) + g('b', 350, 250, dit('Réponds dans ta tête', { s: 46 }));
+};
+/* Question ouverte : la question, 5 s, puis la réponse point par point ; [question, [[texte, dit]…]] */
+const ouvertes = L => L.forEach(([q, rep], i) => VUES['quiz' + (i + 1)] = s => {
+  const m = s.mots.find(m => m.silence), t0 = m.f, d = m.silence, t1 = t0 + d;
+  s.pop('num', .1); s.anim('ca', 'y', .1, .6, 500, 0, 'back'); s.serie('q', nbMots(q), .4, .09); s.pop('ch', t0 - .1); s.trace('arc', t0, d); s.pistes.arc.trait[0] = { t: t0, d, de: 1, vers: .001, e: E.lin }; for (let k = 1; k < d; k++) s.bat('ch', t0 + k, 1.09); s.sort('ch', t1 - .15, .2);
+  s.anim('haut', 'y', t1, .6, 0, -95, 'io'); s.pop('lab', t1 + .1);
+  s.ticks.push((t, n) => { const k = Math.max(1, Math.min(d, Math.ceil(t1 - t))), T = n.cpt.el.querySelector('tspan'); if (T.textContent !== '' + k) T.textContent = k; });
+  const n = rep.length, h = Math.min(120, 380 / n), y0 = 670 - (n - 1) * h / 2; rep.forEach(([, a], k) => s.glisse('r' + k, Math.max(t1 + .3, s.a(...[].concat(a))), -120, .5));
+  return fond(i % 2 ? 'nuit' : 'menthe') + g('haut', 0, 0, g('ca', 960, 370, carte(1560, 330)) + mots('q', 940, 375, q, { s: 74, max: 1300, n: 2, acc: RG }) + g('num', 1705, 215, rond(0, 0, 86, P.jaune, `stroke="${P.nuit}" stroke-width="10"`) + texte(0, 0, `${i + 1}/${L.length}`, { s: 58 }))) +
+    g('ch', 960, 690, rond(0, 0, 100, P.nuit, `stroke="${P.jaune}" stroke-width="0"`) + `<circle r="80" fill="none" stroke="${P.nuit2}" stroke-width="16"/>` + g('arc', 0, 0, trait('M0 -80A80 80 0 1 1 -.1 -80', P.jaune, 16)) + g('cpt', 0, 0, texte(0, 0, '' + d, { s: 80, c: P.blanc }))) +
+    rep.map(([t], k) => g('r' + k, 960, y0 + k * h, carte(1420, h - 16, P.pur, 28) + at(-650, 0, ok(P.turquoiseFonce, h > 100 ? .85 : .7)) + texte(-585, 0, t, { s: Math.min(54, h * .54), w: 700, a: 'start', max: 1260, n: 1 }))).join('') + g('lab', 330, 440, pastille('Réponse', { s: 40, f: P.corail, c: P.nuit }));
+});
+
+VUES.fin = s => {
+  s.trace('ecg', .2, 1.4); s.anim('ecg', 'y', 1.7, .6, 0, 190, 'io'); s.anim('ecg', 'sy', 1.7, .6, 1, .3, 'io'); [...MARQUE].forEach((_, i) => s.pop('l' + i, 1.6 + i * .06)); s.pop('ab', s.a('Bon courage')); s.monte('me', s.a('partiels') + .5); s.anim('m', 'x', .5, .9, -500, 0); s.anim('p', 'x', .7, .9, 500, 0); s.fondu('noir', s.d - 1.1, 1);
+  return fond('nuit') + g('ecg', 960, 330, trait(ECG(-1000, 0, 7, 290, 1), P.turquoise, 12)) + at(960, 0, lettres('l', 200, 330)) + g('ab', 960, 680, pastille('Bon courage pour tes partiels !', { s: 58, f: P.corail, c: P.nuit })) + g('me', 960, 820, corps(0, 0, EPISODE.fin, { s: 40, c: P.blanc })) + g('m', 270, 930, doc('md', 0, 0, .8, { gauche: 'leve', humeur: 'content' })) + g('p', 1650, 930, pat('pd', 0, 0, .78, { droite: 'leve', humeur: 'content' })) + g('noir', 0, 0, rect(-60, -60, 2040, 1200, P.nuit));
+};
+
+Object.assign(I, {
+  avion: (c = P.pur) => `<g transform="rotate(-18)">` + forme('M-80 6C-70 -14 40 -16 70 -6C86 0 86 8 70 12C40 20 -70 20 -80 6Z', c, `stroke="${P.nuit}" stroke-width="6"`) + forme('M-10 6L-40 62H-18L30 8Z', P.turquoise, `stroke="${P.nuit}" stroke-width="5"`) + forme('M-72 0L-88 -34H-70L-46 -6Z', P.corail, `stroke="${P.nuit}" stroke-width="5"`) + [-20, 0, 20, 40].map(x => rond(x, -2, 4, P.nuit)).join('') + '</g>',
+  oreille: () => forme('M-6 70C-26 66 -22 42 -34 18C-60 -34 -30 -74 6 -74C44 -74 58 -34 36 0C22 20 26 66 -6 70Z', '#EDBE9A', `stroke="${P.nuit}" stroke-width="6"`) + ligne('M-18 -14C-24 -50 26 -54 22 -22C18 0 0 -2 2 24', '#B07A53', 8),
+  toge: () => forme('M-70 70C-66 0 -40 -20 0 -20C40 -20 66 0 70 70Z', P.nuit) + forme('M-14 -20H14L18 34L0 26L-18 34Z', P.pur) + rond(0, -44, 28, '#EDBE9A') + rect(-34, -78, 68, 18, P.nuit, 6),
+  miroir: () => `<ellipse cx="0" cy="-20" rx="44" ry="54" fill="${P.turquoiseClair}" stroke="${P.jaune}" stroke-width="13"/>` + ligne('M-18 -30L6 -52M-14 -6L20 -38', P.pur, 7) + rect(-8, 36, 16, 42, P.jaune, 6),
+  ecran: () => rect(-74, -56, 148, 100, P.nuit, 10) + rect(-62, -44, 124, 76, '#123', 4) + ligne('M-56 -6H-24L-12 -30L6 22L18 -6H56', P.turquoise, 7) + rect(-12, 44, 24, 18, P.nuit) + rect(-40, 58, 80, 12, P.nuit, 5),
+  mur: () => I.brique(), podiumb: () => I.podium(),
+});/* ===== ÉPISODE 5 : dessins ===== */
+Object.assign(I, {
+  puzzle: (c = P.turquoise) => forme('M-56 -40H-18C-26 -66 26 -66 18 -40H56V-6C82 -14 82 34 56 26V60H-56V26C-30 34 -30 -14 -56 -6Z', c, `stroke="${P.nuit}" stroke-width="6" stroke-linejoin="round"`),
+  tram: () => rect(-80, -50, 160, 92, P.corail, 16) + rect(-66, -36, 38, 38, P.turquoiseClair, 5) + rect(-19, -36, 38, 38, P.turquoiseClair, 5) + rect(28, -36, 38, 38, P.turquoiseClair, 5) + rect(-80, 14, 160, 12, P.pur) + rond(-42, 48, 15, P.nuit) + rond(42, 48, 15, P.nuit) + ligne('M-24 -76H24L0 -50Z', P.nuit, 6),
+  levier: () => rect(-46, 30, 92, 32, P.nuit, 8) + ligne('M0 34L34 -46', P.gris, 14) + rond(38, -54, 21, P.corail),
+  lit: () => rect(-78, 6, 156, 26, P.turquoise, 6) + rect(-78, -40, 12, 100, P.nuit, 4) + rect(66, -10, 12, 70, P.nuit, 4) + rond(-42, -12, 19, '#EDBE9A') + forme('M-20 6C-16 -22 40 -20 64 6Z', P.pur, `stroke="${P.nuit}" stroke-width="5"`),
+  sable: () => forme('M-76 56C-40 40 -20 -40 0 -40S40 40 76 56Z', OCRE) + [[-20, 20], [4, -8], [20, 24], [-40, 44], [44, 46], [0, 40]].map(([x, y]) => rond(x, y, 5, '#A98B55')).join(''),
+  chien: () => forme('M-44 -34L-60 -70L-22 -54Z', '#8A5A33') + forme('M44 -34L60 -70L22 -54Z', '#8A5A33') + rond(0, -6, 56, '#B9793F') + rond(-20, -14, 7, P.nuit) + rond(20, -14, 7, P.nuit) + `<ellipse cx="0" cy="22" rx="26" ry="20" fill="#E9CDA6"/>` + `<ellipse cx="0" cy="12" rx="11" ry="8" fill="${P.nuit}"/>`,
+  masque: () => forme('M-64 -40C-30 -58 30 -58 64 -40C66 20 34 62 0 66C-34 62 -66 20 -64 -40Z', P.pur, `stroke="${P.nuit}" stroke-width="7"`) + ligne('M-40 -10C-32 -22 -18 -22 -10 -10M10 -10C18 -22 32 -22 40 -10', P.nuit, 7) + ligne('M-24 28C-10 42 10 42 24 28', P.corail, 8),
+  glisse: () => forme('M-80 60V-50L80 60Z', P.corail) + rond(-30, -44, 21, P.nuit),
+  main5: () => I.mains(),
+  cercle5: () => ligne('M46 -30A56 56 0 1 0 56 6', P.corail, 14) + forme('M30 -46L64 -26L60 -62Z', P.corail),
+  des: () => rect(-60, -46, 76, 76, P.pur, 14, `stroke="${P.nuit}" stroke-width="7"`) + [[-40, -26], [-4, 10], [-22, -8]].map(([x, y]) => rond(x, y, 7, P.nuit)).join('') + rect(6, -8, 66, 66, P.jaune, 12, `stroke="${P.nuit}" stroke-width="7"`) + [[26, 12], [52, 38]].map(([x, y]) => rond(x, y, 6, P.nuit)).join(''),
+  robotm: () => I.robot(),
+});
+const noeudn = (t, s, w, f = P.nuit) => rect(-w / 2, -64, w, 124, f, 30) + texte(0, -2, t, { s, c: P.pur, max: w - 40 });
+const fleche2 = (o, q, x0, x1, y, c = P.nuit) => o.fl(q, `M${x0} ${y}H${x1}`, c, 20, x1, y, 0);
+const bonh = (c, k = 1) => rond(0, -42 * k, 22 * k, c) + rect(-24 * k, -16 * k, 48 * k, 76 * k, c, 16 * k);
+/* Le tramway : voie du haut (5), voie du bas (1) */
+const plus = (q, d) => typeof q === 'number' ? q + d : q + '@+' + d.toFixed(2);
+const voieLevier = (o, q0, q5, q1, qL) => [ligne('M120 420H1600', P.gris, 14), trait('M760 420C860 420 900 690 1040 690H1600', P.gris, 14), o.la(q0, 330, 380, ico('tram', 0, 0, 1.7)), [0, 1, 2, 3, 4].map(i => o.pop(plus(q5, i * .08), 1270 + i * 72, 350, bonh(P.corail))), o.pop(plus(q5, .5), 1730, 370, pn('5', 70)), o.pop(q1, 1420, 622, bonh(P.turquoise)), o.pop(plus(q1, .2), 1730, 640, pn('1', 70)), o.pop(qL, 760, 610, ico('levier', 0, 0, 1.5))];
+const voiePont = (o, qP, q5) => [ligne('M120 690H1700', P.gris, 14), o.la(.05, 300, 650, ico('tram', 0, 0, 1.6)), [0, 1, 2, 3, 4].map(i => o.pop(.1 + i * .06, 1340 + i * 72, 620, bonh(P.corail))), rect(720, 420, 420, 26, P.nuit, 6) + rect(740, 440, 24, 244, P.nuit) + rect(1096, 440, 24, 244, P.nuit), o.pop(qP, 1040, 330, bonh(P.jaune, 1.5)), o.pop(.2, 840, 344, bonh(P.nuit, 1.2))];
+
+/* ---------- INTRODUCTION ---------- */vue('accroche', null, (o, s) => o.suite([0, 'nuit', [o.mots('compromis', 960, 420, 'Chaque technique\nest un *compromis*', { s: 96, c: P.blanc, acc: P.jaune })]],
+  ['bruit', 'corail', [o.mots('bruit', 960, 400, 'Plus de résolution coûte du *temps*,\nplus de sensibilité du *bruit*', { s: 56, c: P.blanc, acc: P.jaune })]]));
+vue('question', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Et c’est vrai partout', { s: 74 }),
+  [['gamma-caméra', 'Gamma-caméra'], ['TEP', 'TEP'], ['échographie', 'Échographie'], ['IRM', 'IRM']]
+   .map((e, i) => o.pop(e[0], 420 + (i % 2) * 1080, 450 + (i / 2 | 0) * 290, fiche(620, 230, { t: e[1], s: 56, c: i % 2 ? P.corail : P.turquoise })))]);
+VUES.titre = s => vueTitre(s, [['Bases physiques', 104, P.nuit, 'physiques'], ['partie 2', 128, P.corail, 'deuxième partie']]);
+/* 1 */
+vue('planaires', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Planaire statique', { s: 80 }),
+  o.pop('projection', 960, 560, fiche(1000, 380, { i: 'scanner', t: 'La caméra contre le patient', d: 'et on enregistre une projection', s: 44, c: P.turquoise }))]);
+vue('dynamiques', 'nuit', (o, s) => [o.mots('filme', 960, 400, 'Dynamique :\non *filme* le traceur', { s: 86, c: P.blanc, acc: P.jaune }),
+  o.pop('rénale', 960, 770, pj('c’est ainsi qu’on étudie une fonction', 48))]);
+vue('ecg', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'Synchronisée à l’ECG', { s: 72 }),
+  [['découpe', 'On découpe le cycle en phases'], ['même phase', 'On additionne à la même phase'], ['fraction d’éjection', 'D’où un cœur qui bat, et la FE']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1440, ['ecg', 'de', 'coeur'][i], e[1], { h: 145, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('czt', 'clair', (o, s) => [o.mots(.2, 960, 160, 'TEMP, et les CZT', { s: 78 }),
+  o.pop('tourne', 620, 560, fiche(620, 400, { t: 'TEMP', d: 'la caméra tourne : des coupes', s: 46, c: P.turquoise })),
+  o.pop('directe', 1340, 560, fiche(620, 400, { t: 'CZT', d: 'détection directe : compacte, sensible', s: 42, c: P.corail }))]);
+VUES.retenir1 = s => retenir(s, [['Statique : projection', 'projection'], ['Dynamique : la fonction', 'dynamique'], ['Synchronisée : fraction d’éjection', 'fraction d’éjection'], ['TEMP : des coupes', 'coupes'], ['CZT : détection directe', 'directe']], 'ecg');
+/* 2 */
+vue('tep', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'La TEP', { s: 86, c: P.blanc }),
+  [['s’annihile', 'Un positon s’annihile'], ['511', 'Deux photons de 511 keV'], ['180 degrés', 'À 180 degrés'], ['annihilation', 'La ligne contient l’annihilation']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1380, ['eclair', 'ondes', 'cible', 'loupe'][i], e[1], { h: 130, s: 44, f: i % 2 ? P.pur : P.blanc })))]);
+vue('coincidences', 'clair', (o, s) => [o.mots(.2, 960, 140, 'Trois coïncidences', { s: 76 }),
+  [['vraie', 'Vraie', 'celle qu’on veut'], ['dégrade le contraste', 'Diffusée', 'elle dégrade le contraste'], ['ajoute du bruit', 'Fortuite', 'elle ajoute du bruit']]
+   .map((e, i) => o.pop(e[0], 440 + i * 520, 570, fiche(460, 420, { t: e[1], d: e[2], s: 46, c: [P.turquoise, P.jaune, P.corail][i] })))]);
+vue('attenuation', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'L’atténuation', { s: 82 }),
+  o.pop('traverser tout le corps', 620, 560, pt('les photons traversent tout le corps', 42)),
+  o.pop('carte', 1340, 560, pc('le scanner fournit la carte', 46))]);
+vue('tof', 'corail', (o, s) => [o.mots(.2, 960, 130, 'Le temps de vol', { s: 76, c: P.blanc }),
+  [['pas en même temps', 'Les photons n’arrivent pas en même temps'], ['localiser', 'Cette différence localise l’événement'], ['signal sur bruit', 'Meilleur rapport signal sur bruit'], ['SUV', 'Et on quantifie : le SUV']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['horloge', 'cible', 'courbe', 'balance'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir2 = s => retenir(s, [['511 keV, 180 degrés', '511'], ['Vraie, diffusée, fortuite', 'fortuite'], ['Atténuation corrigée', 'corrigée'], ['Temps de vol', 'temps de vol'], ['SUV', 'SUV']], 'ondes');
+/* 3 */
+vue('choix', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Choisir le radionucléide', { s: 68 }),
+  [['gamma pur', 'Émetteur gamma pur'], ['irradierait', 'Pas de bêta : il irradierait pour rien'], ['énergie adaptée', 'Énergie adaptée au cristal'], ['demi-vie courte', 'Et une demi-vie courte']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1440, ['ondes', 'stop', 'cible', 'sablier'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('tc', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Le technétium 99m', { s: 78, c: P.blanc }),
+  o.pop('six heures', 620, 560, fiche(620, 400, { t: '6 heures, 140 keV', d: 'l’idéal', s: 48, c: P.turquoise })),
+  o.pop('générateur', 1340, 560, fiche(620, 400, { t: 'Un générateur', d: 'au lit du malade, et marquable', s: 44, c: P.corail }))]);
+vue('tep3', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Les isotopes TEP', { s: 80 }),
+  o.pop('110 minutes', 620, 560, fiche(620, 400, { t: 'Fluor 18', d: '≈ 110 minutes', s: 52, c: P.turquoise })),
+  o.pop('gallium 68', 1340, 560, fiche(620, 400, { t: 'Carbone 11', d: 'gallium 68, azote 13', s: 46, c: P.corail }))]);
+vue('fdg', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Le FDG', { s: 86 }),
+  [['phosphoryle', 'La cellule le capte et le phosphoryle'], ['piégé', 'Mais il ne va pas plus loin : piégé'], ['avides de glucose', 'D’où les tumeurs, avides de glucose'], ['faux positifs', 'Et les faux positifs : inflammation']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1460, ['cellule', 'cadenas', 'cible', 'alerte'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir3 = s => retenir(s, [['Gamma pur, demi-vie courte', 'gamma pur'], ['Technétium 99m : 6 h, 140 keV', 'Technétium'], ['Fluor 18 : 110 minutes', '110 minutes'], ['FDG piégé', 'piégé']], 'fiole');
+/* 4 */
+vue('modes', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Les modes', { s: 82, c: P.blanc }),
+  [['pics', 'A : des pics'], ['bidimensionnelle', 'B : l’image habituelle'], ['TM', 'TM : une ligne au cours du temps'], ['vitesses', 'Doppler : les vitesses']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1380, ['courbe', 'scanner', 'ecg', 'sang'][i], e[1], { h: 130, s: 44, f: i % 2 ? P.pur : P.blanc })))]);
+vue('echo', 'clair', (o, s) => [o.mots(.2, 960, 170, 'L’échogénicité', { s: 82 }),
+  o.pop('anéchogène', 620, 560, fiche(620, 400, { t: 'Anéchogène', d: 'noir : un liquide pur', s: 48, c: P.turquoise })),
+  o.pop('hyperéchogène', 1340, 560, fiche(620, 400, { t: 'Hyperéchogène', d: 'blanc', s: 50, c: P.corail }))]);
+vue('artefacts', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'Les artefacts aident', { s: 74 }),
+  [['renforcement postérieur', 'Renforcement derrière un liquide'], ['cône d’ombre', 'Cône d’ombre derrière un calcul'], ['microbulles', 'Et les microbulles, strictement intravasculaires']]
+   .map((e, i) => o.gd(e[0], 960, 430 + i * 165, rang(1540, ['goutte', 'caillou', 'bulle'][i], e[1], { h: 145, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir4 = s => retenir(s, [['A, B, TM, Doppler', 'Doppler'], ['Anéchogène noir', 'Anéchogène'], ['Hyperéchogène blanc', 'hyperéchogène'], ['Renforcement, cône d’ombre', 'cône d’ombre'], ['Microbulles intravasculaires', 'Microbulles']], 'ondes');
+/* 5 */
+vue('rmn', 'clair', (o, s) => [o.mots(.2, 960, 180, '1 — la précession', { s: 76 }),
+  o.pop('force du champ', 960, 560, fiche(1000, 380, { t: 'Les protons s’alignent dans B0', d: 'et tournent selon la force du champ', s: 42, c: P.turquoise }))]);
+vue('resonance', 'nuit', (o, s) => [o.mots('bascule', 960, 400, '2 — la résonance :\nB1 les *bascule*', { s: 84, c: P.blanc, acc: P.jaune })]);
+vue('relaxation', 'menthe', (o, s) => [o.mots(.2, 960, 120, '3 — la relaxation', { s: 76 }),
+  [['repousse', 'Repousse longitudinale : le T1'], ['décroissance', 'Décroissance transversale : le T2'], ['toujours là', 'B0 est toujours là'], ['pas une impulsion', 'La relaxation n’est pas une impulsion']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['courbe', 'courbe', 'ondes', 'stop'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('contraste', 'clair', (o, s) => [o.mots(.2, 960, 140, 'Le temps de corrélation', { s: 70 }),
+  [['s’agitent', 'Les molécules s’agitent'], ['proche', 'Agitation proche de la résonance : efficace'], ['eau libre', 'T1 court pour la graisse, long pour l’eau libre']]
+   .map((e, i) => o.gd(e[0], 960, 430 + i * 165, rang(1560, ['ondes', 'cible', 'goutte'][i], e[1], { h: 145, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir5 = s => retenir(s, [['Précession, résonance, relaxation', 'relaxation'], ['T1 : repousse longitudinale', 'T1'], ['T2 : décroissance transversale', 'T2'], ['B0 toujours là, impulsions de B1', 'B1'], ['Temps de corrélation', 'corrélation']], 'ondes');
+/* 6 */
+vue('gradients', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Les gradients localisent', { s: 70, c: P.blanc }),
+  o.pop('fine', 620, 560, pt('plus le gradient est fort, plus la coupe est fine', 38)),
+  o.pop('ne sont pas', 1340, 560, pj('et ce ne sont pas des impulsions', 42))]);
+vue('sequences', 'clair', (o, s) => [o.mots(.2, 960, 160, 'La pondération', { s: 80 }),
+  o.pop('TE long', 620, 560, fiche(620, 400, { t: 'TE long', d: 'forte pondération T2', s: 50, c: P.turquoise })),
+  o.pop('LCS est noir', 1340, 560, fiche(620, 400, { t: 'TR et TE courts', d: 'T1 anatomique : le LCS est noir', s: 42, c: P.corail }))]);
+vue('appareil', 'menthe', (o, s) => [o.mots(.2, 960, 120, 'L’appareil', { s: 80 }),
+  [['aimant principal', 'L’aimant principal : B0'], ['antennes', 'Les antennes : B1, et la réception'], ['pacemaker', 'CI : pacemaker, implants cochléaires'], ['reins', 'Gadolinium : éliminé par les reins']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['ondes', 'micro', 'stop', 'valve'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir6 = s => retenir(s, [['Les gradients localisent', 'gradients'], ['Fort = coupe fine', 'fine'], ['TE long = T2', 'TE long'], ['TR et TE courts = T1, LCS noir', 'LCS noir'], ['Pacemaker contre-indiqué', 'Pacemaker']], 'ondes');
+/* questions */
+vue('quiz0', 'nuit', (o, s) => [o.mots(.2, 960, 300, 'Le quiz', { s: 150, c: P.blanc }),
+  o.pop('Huit questions', 960, 600, pj('8 questions courtes', 72)),
+  o.pop('Réponds', 960, 790, pb('réponds dans ta tête, mets pause si besoin', 52))]);
+ouvertes([
+  ['À quoi sert la *synchronisation ECG* ?', [['Un cœur qui bat', 'bat'], ['On additionne à la même phase', 'phase'], ['Et la fraction d’éjection', 'éjection']]],
+  ['Une *coïncidence* en TEP ?', [['Deux photons de 511 keV', '511'], ['À 180 degrés', '180'], ['Après annihilation d’un positon', 'positon']]],
+  ['*Diffusée* ou *fortuite* ?', [['Diffusée : contraste dégradé', 'contraste'], ['Fortuite : du bruit', 'bruit']]],
+  ['Qu’apporte le *temps de vol* ?', [['Il localise sur la ligne', 'localise'], ['Meilleur signal sur bruit', 'signal sur bruit']]],
+  ['Pourquoi le *technétium 99m* ?', [['Gamma pur, 140 keV', '140'], ['6 heures de demi-vie', 'six heures'], ['Par générateur', 'générateur']]],
+  ['Pourquoi le *FDG* reste-t-il piégé ?', [['Phosphorylé, il ne va pas plus loin', 'phosphorylé'], ['D’où les faux positifs', 'faux positifs']]],
+  ['*Renforcement* ou *cône d’ombre* ?', [['Renforcement : derrière un liquide', 'liquide'], ['Cône d’ombre : derrière un calcul', 'calcul']]],
+  ['*T1* ou *T2* : la repousse ?', [['T1 : repousse longitudinale', 'longitudinale'], ['T2 : décroissance transversale', 'transversale'], ['Spontanés et simultanés', 'simultanés']]],
+]);
+
+/* ============================================================
+   5. LECTEUR : lecture, barre, son, recalage, plein écran
+   ============================================================ */
+const $ = i => document.getElementById(i);
+const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const memo = { lire: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, ecrire: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } } };
+const FILM = { t: 0, joue: false, vitesse: 1, st: true, calage: memo.lire(EPISODE.cle) || {}, duree: REGLAGES.duree };
+let cartons = [];
+
+function construire() {
+  const svg = $('scene'); let defs = '', corpsSvg = '';
+  for (const d of SCENES) {
+    S = d.o = new Scene(d); const c = VUES[d.id](S); S.svg = c;
+    defs += `<clipPath id="iris-${d.id}"><circle cx="960" cy="540" r="1200"/></clipPath>`;
+    corpsSvg += `<g id="s-${d.id}" visibility="hidden"><g class="cadre">${c}</g></g>`;
+  }
+  SCENES.forEach((d, i) => {
+    const a = SCENES[i - 1], P1 = PARTIES[d.p]; if (!a || a.p === d.p || !P1.titre ) return;
+    cartons.push({ t0: a.pause ? d.t0 - a.pause - .1 : d.t0 - .3, t1: d.t0 + (a.pause ? .8 : 1.6), P1 });
+  });
+  svg.innerHTML = `<defs>${defs}</defs>${corpsSvg}<g id="carton" visibility="hidden">${[PALETTE.corail, PALETTE.jaune, PALETTE.turquoise].map(c => `<path fill="${c}" d="M-300 -20H2220V1100H-300Z"/>`).join('')}<g id="carton-t"></g></g><g id="etiq"></g>`;
+  SCENES.forEach(d => { d.g = $('s-' + d.id); d.cadre = d.g.firstChild; d.iris = $('iris-' + d.id).firstChild; d.o.prepare(d.g); });
+}
+const borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+
+let etiqP = -1, cueC = null, cartonC = null;
+function rendre(t) {
+  const T = REGLAGES.transition; let idx = SCENES.findIndex(s => t < s.t1); if (idx < 0) idx = SCENES.length - 1;
+  SCENES.forEach((s, i) => {
+    const vis = i === idx || (i === idx - 1 && t < SCENES[idx].t0 + T);
+    if (s.vis !== vis) { s.vis = vis; s.g.setAttribute('visibility', vis ? 'visible' : 'hidden'); s.g.style.display = vis ? '' : 'none'; }
+    if (!vis) return;
+    s.o.rendre(t - s.t0);
+    let tr = '', op = 1, clip = '';
+    if (i === idx && i > 0 && t - s.t0 < T) {
+      const p = E.io(borne((t - s.t0) / T));
+      if (/^quiz/.test(s.id)) tr = `translate(0 ${1080 * (1 - p)})`;
+      else if (i % 4 === 0) { clip = `url(#iris-${s.id})`; s.iris.setAttribute('r', 1160 * p); }
+      else if (i % 4 === 1) tr = `translate(${1920 * (1 - p)} 0)`;
+      else if (i % 4 === 2) { op = p; tr = `translate(960 540) scale(${1.25 - .25 * p}) translate(-960 -540)`; }
+      else tr = `translate(${-1920 * (1 - p)} 0)`;
+    } else if (i === idx - 1) { const p = E.io(borne((t - SCENES[idx].t0) / T)); tr = `translate(960 540) scale(${1 - .07 * p}) translate(-960 -540)`; }
+    if (s.tr !== tr) s.cadre.setAttribute('transform', s.tr = tr);
+    if (s.op !== op) s.cadre.setAttribute('opacity', s.op = op);
+    if (s.clip !== clip) { s.clip = clip; clip ? s.g.setAttribute('clip-path', clip) : s.g.removeAttribute('clip-path'); }
+  });
+  // carton de partie
+  const c = cartons.find(k => t >= k.t0 && t < k.t1), G = $('carton');
+  if (c !== cartonC) { cartonC = c; G.setAttribute('visibility', c ? 'visible' : 'hidden'); if (c) $('carton-t').innerHTML = `<g transform="translate(960 420)"><g id="c-num">${rond(0, 0, 175, P.nuit)}${texte(0, 0, c.P1.num + (c.P1.num === '30' ? ' s' : ''), { s: c.P1.num.length > 1 ? 120 : 210, c: P.jaune })}</g></g><g id="c-tit">${texte(960, 740, c.P1.titre, { s: 104, max: 1700, n: 1 })}</g>`; }
+  if (c) {
+    const a = t - c.t0, z = c.t1 - t;
+    [...G.children].slice(0, 3).forEach((b, i) => { const p = E.io(borne((a - i * .09) / .5)), q = E.io(borne((z - (2 - i) * .09) / .45)); b.setAttribute('transform', `translate(${-2600 * (1 - p) + 2600 * (1 - q)} 0) skewX(-7)`); });
+    const p = borne((a - .4) / .5), q = borne((z - .25) / .25);
+    $('c-num').setAttribute('transform', `scale(${Math.max(0, E.back(p)) * q})`); $('c-tit').setAttribute('opacity', borne((a - .55) / .3) * q); $('c-tit').setAttribute('transform', `translate(0 ${40 * (1 - E.out(borne((a - .55) / .5)))})`);
+  }
+  // étiquette de partie
+  const p = SCENES[idx].p, montre = p > 0 && idx < SCENES.length - 1;
+  if (etiqP !== (montre ? p : -1)) { etiqP = montre ? p : -1; $('etiq').innerHTML = montre ? `<g transform="translate(50 62)">${(l => rect(0, -31, l + 52, 62, P.nuit, 31, `stroke="${P.gris}" stroke-width="2"`) + texte(26, 0, PARTIES[p].court, { s: 30, a: 'start', c: P.blanc, w: 600 }))(larg(PARTIES[p].court, 30, 600))}</g>` : ''; }
+  $('etiq').setAttribute('visibility', c ? 'hidden' : 'visible');
+  // sous-titres
+  const q = FILM.st ? CUES.find(k => t >= k.t0 && t < k.t1) : null, B = $('st');
+  if (q !== cueC) { cueC = q; B.hidden = !q; if (q) B.firstElementChild.innerHTML = q.mots.map(m => { const n = m.brut.split('**'); if (!m.g) return `<span>${m.txt}</span>`; const x = m.txt.match(/^(.*?)([.,;:?!]*)$/); return `<span><b>${x[1]}</b>${x[2]}</span>`; }).join(' ').replace(/ (<span>[?!:;»])/g, '\u00a0$1'); }
+  if (q) { const L = B.firstElementChild.children, s0 = SCENES[idx].t0; q.mots.forEach((m, i) => { const base = SCENES.find(s => s.mots.includes(m)).t0; L[i].className = t >= base + m.t ? 'dit' : ''; }); }
+}
+
+/* --- temps : vitesse, son et recalage --- */
+const son = $('son');
+const SON = 'ep-imagerie-2.mp4';
+/* le son est un fichier à part ; s'il ne se lit pas en direct, il est téléchargé en entier */
+function voixIntegree() {
+  FILM.audio = true; son.src = SON; let essai = 0;
+  son.onerror = async () => {
+    if (essai++) { FILM.audio = false; $('nomson').textContent = 'Le son n’a pas pu être chargé : vérifie ta connexion puis recharge la page. Les sous-titres restent disponibles.'; return; }
+    const joue = FILM.joue; pause(); $('nomson').textContent = 'Chargement du son…';
+    try { const x = await fetch(SON); if (!x.ok) throw 0; son.src = FILM.url = URL.createObjectURL(new Blob([await x.arrayBuffer()], { type: 'audio/mp4' })); $('nomson').textContent = ''; aller(FILM.t); if (joue) lire(); } catch { son.onerror(); }
+  };
+  const cle = 'vid-ep-' + EPISODE.cle, t0 = +memo.lire(cle) || 0; if (t0 > 5 && t0 < REGLAGES.duree - 15) { FILM.t = t0; $('depart').hidden = true; }
+  setInterval(() => FILM.joue && memo.ecrire(cle, Math.floor(FILM.t)), 5000);
+}
+if (parent !== self) {
+  document.body.classList.add('app'); const dit = m => parent.postMessage(m, '*');
+  const taille = () => document.body.classList.contains('large') || document.fullscreenElement || dit({ eph: Math.ceil($('film').offsetHeight + $('infos').offsetHeight + 12) });
+  new ResizeObserver(taille).observe($('film')); new ResizeObserver(taille).observe($('infos'));
+  let grand = false; new MutationObserver(() => { const g = document.body.classList.contains('large'); if (g !== grand) { grand = g; dit({ epl: g }); if (!g) setTimeout(taille, 60); } }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+}
+function points() { // [temps du son, temps du film]
+  const fin = FILM.audio && son.duration ? son.duration : REGLAGES.duree, l = Object.entries(FILM.perso ? FILM.calage : {}).map(([id, t]) => [t, SCENES.find(s => s.id === id)?.t0]).filter(x => x[1] != null && x[0] > 0 && x[0] < fin).sort((a, b) => a[1] - b[1]);
+  const r = [[0, 0]]; for (const x of l) if (x[0] > r.at(-1)[0] && x[1] > r.at(-1)[1]) r.push(x); r.push([fin, REGLAGES.duree]); return r;
+}
+const conv = (v, a, b) => { const l = points(); let i = 1; while (i < l.length - 1 && v > l[i][a]) i++; const p = l[i - 1], q = l[i]; return p[b] + (v - p[a]) / (q[a] - p[a] || 1) * (q[b] - p[b]); };
+const versFilm = v => FILM.audio ? conv(v, 0, 1) : v, versSon = v => FILM.audio ? conv(v, 1, 0) : v;
+
+function affiche() {
+  rendre(FILM.t); const p = FILM.t / REGLAGES.duree * 100; $('fait').style.width = p + '%'; $('barre').setAttribute('aria-valuenow', Math.round(FILM.t)); $('barre').setAttribute('aria-valuetext', mmss(FILM.t));
+  const h = `${mmss(versSon(FILM.t))} / ${mmss(FILM.audio && son.duration ? son.duration : REGLAGES.duree)}`; if ($('heure').textContent !== h) $('heure').textContent = h;
+  const i = SCENES.findIndex(s => FILM.t < s.t1), v = PARTIES[(SCENES[i] || SCENES.at(-1)).p]; if (FILM.pv !== v) { FILM.pv = v; $('partie').value = PARTIES.indexOf(v); }
+}
+let avant = 0, lisse = 0;
+function boucle(n) {
+  if (!FILM.joue) return; const dt = Math.min(.25, (n - avant) / 1000); avant = n;
+  if (FILM.audio) { lisse += dt * FILM.vitesse; if (Math.abs(lisse - son.currentTime) > .12) lisse = son.currentTime; FILM.t = versFilm(lisse); if (son.ended) FILM.t = REGLAGES.duree; }
+  else FILM.t += dt * FILM.vitesse;
+  if (FILM.t >= REGLAGES.duree) { FILM.t = REGLAGES.duree - .001; affiche(); return pause(); }
+  affiche(); requestAnimationFrame(boucle);
+}
+function lire() {
+  if (FILM.joue) return; if (FILM.t > REGLAGES.duree - .5) aller(0);
+  FILM.joue = true; avant = performance.now(); $('depart').hidden = true; maj();
+  if (FILM.audio) { son.currentTime = lisse = versSon(FILM.t); son.playbackRate = FILM.vitesse; son.play().catch(() => pause()); }
+  requestAnimationFrame(boucle);
+}
+function pause() { FILM.joue = false; son.pause(); maj(); }
+function aller(t) { FILM.t = borne(t, 0, REGLAGES.duree - .001); if (FILM.audio) son.currentTime = lisse = versSon(FILM.t); if (FILM.t > 0) $('depart').hidden = true; affiche(); }
+function maj() { $('jouer').innerHTML = FILM.joue ? '<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>' : '<svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>'; $('jouer').setAttribute('aria-label', FILM.joue ? 'Pause' : 'Lecture'); document.body.classList.toggle('joue', FILM.joue); }
+
+function brancher() {
+  $('jouer').onclick = $('cadre').onclick = () => FILM.joue ? pause() : lire();
+  $('moins').onclick = () => aller(FILM.t - 10); $('plus').onclick = () => aller(FILM.t + 10);
+  const b = $('barre'), pos = e => { const r = b.getBoundingClientRect(); aller((e.clientX - r.left) / r.width * REGLAGES.duree); }; let tire = false;
+  b.onpointerdown = e => { tire = true; try { b.setPointerCapture(e.pointerId); } catch { } pos(e); }; b.onpointermove = e => tire && pos(e); b.onpointerup = b.onpointercancel = () => tire = false;
+  const debuts = PARTIES.map((_, i) => SCENES.find(s => s.p === i).t0);
+  $('reperes').innerHTML = debuts.slice(1).map(t => `<i style="left:${t / REGLAGES.duree * 100}%"></i>`).join('');
+  $('partie').innerHTML = PARTIES.map((p, i) => `<option value="${i}">${mmss(debuts[i])} · ${p.court}</option>`).join(''); $('partie').onchange = e => aller(debuts[+e.target.value] + .01);
+  $('vit').onchange = e => { FILM.vitesse = +e.target.value; son.playbackRate = FILM.vitesse; };
+  $('sst').onclick = () => { FILM.st = !FILM.st; $('sst').setAttribute('aria-pressed', FILM.st); affiche(); };
+  $('plein').onclick = () => { const f = $('film'), d = document; if (d.fullscreenElement || d.webkitFullscreenElement) return (d.exitFullscreen || d.webkitExitFullscreen).call(d); const q = f.requestFullscreen || f.webkitRequestFullscreen, secours = () => { document.body.classList.toggle('large'); }; if (!q) return secours(); try { const r = q.call(f); r?.catch?.(secours); } catch { secours(); } };
+  $('fichier').onchange = e => { const f = e.target.files[0]; if (!f) return; pause(); if (FILM.url) URL.revokeObjectURL(FILM.url); son.src = FILM.url = URL.createObjectURL(f); $('nomson').textContent = 'Chargement du son…'; son.onloadedmetadata = () => { FILM.audio = FILM.perso = true; $('nomson').textContent = `${f.name} (${mmss(son.duration)}) : la vidéo suit maintenant ton son.`; $('calage').hidden = false; aller(0); }; son.onerror = () => { FILM.audio = false; $('nomson').textContent = 'Ce fichier ne peut pas être lu. Essaie avec un MP3, M4A ou WAV.'; }; };
+  son.onended = () => { FILM.t = REGLAGES.duree - .001; affiche(); pause(); };
+  $('cal-s').innerHTML = SCENES.slice(1).map(s => `<option value="${s.id}">${mmss(s.t0)} · ${PARTIES[s.p].court} · ${(s.txt.replace(/\*\*/g, '').slice(0, 42) || 'Générique')}…</option>`).join('');
+  $('cal-ok').onclick = () => { const id = $('cal-s').value, t = son.currentTime; FILM.calage[id] = t; memo.ecrire(EPISODE.cle, FILM.calage); const o = $('cal-s'); $('cal-m').textContent = `C’est calé à ${mmss(t)}.`; FILM.t = versFilm(t); affiche(); if (o.selectedIndex < o.options.length - 1) o.selectedIndex++; };
+  $('cal-non').onclick = () => { FILM.calage = {}; memo.ecrire(EPISODE.cle, {}); $('cal-m').textContent = 'Recalages effacés.'; FILM.t = versFilm(son.currentTime); affiche(); };
+  addEventListener('keydown', e => { if (/SELECT|INPUT|BUTTON/.test(e.target.tagName) && e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' || e.target.tagName === 'SELECT') return; if (e.key === ' ') { e.preventDefault(); FILM.joue ? pause() : lire(); } if (e.key === 'ArrowLeft') aller(FILM.t - 5); if (e.key === 'ArrowRight') aller(FILM.t + 5); if (e.key === 'f') $('plein').click(); });
+}
+function grain() { const c = document.createElement('canvas'); c.width = c.height = 180; const x = c.getContext('2d'), d = x.createImageData(180, 180); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } x.putImageData(d, 0, 0); $('grain').style.backgroundImage = `url(${c.toDataURL()})`; $('grain').style.opacity = REGLAGES.grain; }
+
+(async () => {
+  await Promise.all(['800 40px Poppins', '600 40px Poppins', '600 40px Inter'].map(f => document.fonts.load(f, 'Aé')));
+  construire(); brancher(); voixIntegree(); $('barre').setAttribute('aria-valuemax', Math.round(REGLAGES.duree)); grain(); maj(); affiche(); document.body.classList.add('pret'); window.FILM_SCENES = SCENES; window.FILM = Object.assign(FILM, { aller, lire, pause });
+})();
+
+}
+</script></body></html>
