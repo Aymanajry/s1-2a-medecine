@@ -79,6 +79,10 @@
 [
 "Lindane, perméthrine, ivermectine",
 "Les traitements de la gale : les deux premiers s’appliquent sur la peau, l’ivermectine se prend par la bouche. Le traitement est <b>collectif et synchrone</b> : tout l’entourage le même jour."
+],
+[
+"Ergostérol",
+"Le <b>stérol de la membrane des champignons</b> : il y joue le rôle que le <b>cholestérol</b> joue dans nos membranes — il les rend à la fois souples et étanches. C’est une cible idéale, puisque nous n’en fabriquons pas : les <b>azolés</b> bloquent sa synthèse (14-α-déméthylase), la <b>terbinafine</b> plus en amont (squalène époxydase), et l’<b>amphotéricine B</b> s’y fixe et perce la membrane. D’où le piège du cours : <i>Pneumocystis</i> n’a pas d’ergostérol mais du cholestérol, donc les azolés sont <b>inefficaces</b> sur lui."
 ]
 ],
 "parasitisme": [
@@ -141,6 +145,10 @@
 [
 "Dimorphisme",
 "Capacité d’un champignon à pousser sous deux formes selon la température : filamenteuse dans l’environnement, levure dans l’organisme."
+],
+[
+"Ergostérol",
+"Le <b>stérol de la membrane des champignons</b> : il y joue le rôle que le <b>cholestérol</b> joue dans nos membranes — il les rend à la fois souples et étanches. C’est une cible idéale, puisque nous n’en fabriquons pas : les <b>azolés</b> bloquent sa synthèse (14-α-déméthylase), la <b>terbinafine</b> plus en amont (squalène époxydase), et l’<b>amphotéricine B</b> s’y fixe et perce la membrane. D’où le piège du cours : <i>Pneumocystis</i> n’a pas d’ergostérol mais du cholestérol, donc les azolés sont <b>inefficaces</b> sur lui."
 ]
 ],
 "toxo": [
@@ -303,6 +311,18 @@
 [
 "Pseudofilament",
 "Levures bourgeonnantes restées accolées, qui forment une chaîne ressemblant à un filament ; le vrai <b>tube germinatif</b> est un filament continu — un critère pour <i>Candida albicans</i>."
+],
+[
+"Ergostérol",
+"Le <b>stérol de la membrane des champignons</b> : il y joue le rôle que le <b>cholestérol</b> joue dans nos membranes — il les rend à la fois souples et étanches. C’est une cible idéale, puisque nous n’en fabriquons pas : les <b>azolés</b> bloquent sa synthèse (14-α-déméthylase), la <b>terbinafine</b> plus en amont (squalène époxydase), et l’<b>amphotéricine B</b> s’y fixe et perce la membrane. D’où le piège du cours : <i>Pneumocystis</i> n’a pas d’ergostérol mais du cholestérol, donc les azolés sont <b>inefficaces</b> sur lui."
+],
+[
+"Squalène époxydase",
+"Enzyme qui intervient <b>avant</b> la 14-α-déméthylase dans la fabrication de l’ergostérol. La <b>terbinafine</b> la bloque : le squalène s’accumule et tue le champignon — elle est donc <b>fongicide</b>, là où les azolés sont seulement fongistatiques."
+],
+[
+"Fongicide / fongistatique",
+"Qui <b>tue</b> le champignon, ou qui l’<b>empêche seulement de pousser</b> — dans ce second cas, c’est l’immunité du patient qui doit finir le travail, d’où des traitements plus longs."
 ]
 ],
 "digestives": [
@@ -405,6 +425,10 @@
 [
 "Fond d’œil",
 "Examen systématique devant une candidémie : il cherche une localisation oculaire, qui change la durée et le choix du traitement."
+],
+[
+"Ergostérol",
+"Le <b>stérol de la membrane des champignons</b> : il y joue le rôle que le <b>cholestérol</b> joue dans nos membranes — il les rend à la fois souples et étanches. C’est une cible idéale, puisque nous n’en fabriquons pas : les <b>azolés</b> bloquent sa synthèse (14-α-déméthylase), la <b>terbinafine</b> plus en amont (squalène époxydase), et l’<b>amphotéricine B</b> s’y fixe et perce la membrane. D’où le piège du cours : <i>Pneumocystis</i> n’a pas d’ergostérol mais du cholestérol, donc les azolés sont <b>inefficaces</b> sur lui."
 ]
 ],
 "viro1": [
