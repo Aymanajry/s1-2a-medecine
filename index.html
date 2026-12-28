@@ -627,6 +627,11 @@ function bookView(c, id, p, target, pages){
   bookRz = () => fitH(); addEventListener('resize', bookRz);
   fr.addEventListener('load', () => { fitH(); setTimeout(fitH, 250); post({book:1, pages, page:n0}); });
   prev.onclick = () => post({bnav:-1}); next.onclick = () => post({bnav:1});
+  let sx = null, sy = 0;   // glissé sur les marges, hors du cadre de la fiche
+  const zone = body.querySelector('.book');
+  zone.addEventListener('pointerdown', e => { sx = e.clientX; sy = e.clientY; });
+  zone.addEventListener('pointerup', e => { if (sx === null) return; const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+    if (Math.abs(dx) > 30 && Math.abs(dx) > Math.abs(dy)) post({bnav: dx < 0 ? 1 : -1}); });
   bookKey = e => { if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown') { post({bnav:1}); e.preventDefault(); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { post({bnav:-1}); e.preventDefault(); } };
