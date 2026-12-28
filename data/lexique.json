@@ -38,7 +38,7 @@
 ],
 [
 "Signe du halo",
-"Au scanner thoracique : un nodule entouré d’un verre dépoli, qui correspond à l’hémorragie autour de la zone infarcie. Signe précoce d’aspergillose invasive."
+"Nodule dense entouré d’une couronne de <b>verre dépoli</b> : le centre est la zone <b>infarcie</b> par le champignon qui a bouché le vaisseau, la couronne l’<b>hémorragie</b> autour. Signe <b>précoce</b> d’aspergillose invasive chez le neutropénique."
 ],
 [
 "Croissant gazeux",
@@ -58,7 +58,7 @@
 ],
 [
 "Hypoxémie",
-"Baisse de l’oxygène dans le sang artériel. Dans la pneumocystose, elle est souvent majeure et se démasque à l’effort."
+"<b>Dans le sang</b> : la PaO₂ artérielle est basse. C’est une <b>mesure</b>, celle du gaz du sang. Dans la pneumocystose, elle est souvent majeure et se démasque à l’effort."
 ],
 [
 "Lavage broncho-alvéolaire",
@@ -83,6 +83,18 @@
 [
 "Ergostérol",
 "Le <b>stérol de la membrane des champignons</b> : il y joue le rôle que le <b>cholestérol</b> joue dans nos membranes — il les rend à la fois souples et étanches. C’est une cible idéale, puisque nous n’en fabriquons pas : les <b>azolés</b> bloquent sa synthèse (14-α-déméthylase), la <b>terbinafine</b> plus en amont (squalène époxydase), et l’<b>amphotéricine B</b> s’y fixe et perce la membrane. D’où le piège du cours : <i>Pneumocystis</i> n’a pas d’ergostérol mais du cholestérol, donc les azolés sont <b>inefficaces</b> sur lui."
+],
+[
+"Ubiquitaire",
+"Présent partout dans l’<b>environnement</b> — air, terre, poussière, matières en décomposition. C’est le mot qu’on emploie pour <i>Aspergillus</i> ou <i>Cryptococcus</i> : on les respire tous, et seul le terrain décide de la maladie."
+],
+[
+"Verre dépoli",
+"Zone de poumon qui devient <b>grise</b> au scanner, sans devenir blanche : l’alvéole est <b>partiellement</b> remplie ou sa paroi est épaissie, il reste donc de l’air. Le signe qui compte : on voit <b>encore les vaisseaux au travers</b>. Dans la <b>condensation</b>, l’alvéole est pleine, la zone est blanche et les vaisseaux sont <b>effacés</b>. Le verre dépoli n’est pas spécifique : c’est le terrain qui oriente."
+],
+[
+"Hypoxie",
+"<b>Dans les tissus</b> : les cellules manquent d’oxygène. C’est une <b>conséquence</b>. Les deux ne vont pas toujours ensemble : on peut être hypoxémique sans hypoxie (l’organisme compense en augmentant le débit cardiaque ou l’hémoglobine), et en hypoxie avec une PaO₂ normale — anémie profonde, choc, intoxication au monoxyde de carbone ou au cyanure. Repère : l’hypoxémie se lit sur une <b>machine</b>, l’hypoxie se voit sur le <b>patient</b> (lactates, conscience, diurèse)."
 ]
 ],
 "parasitisme": [
@@ -352,7 +364,7 @@
 ],
 [
 "Cosmopolite",
-"Présent partout dans le monde, et non limité aux zones tropicales."
+"Présent <b>partout dans le monde</b> : oxyure, ténia, <i>Giardia</i>, gale. À l’opposé des parasitoses <b>tropicales</b> (paludisme, amibiase, bilharziose), qui dépendent d’un vecteur ou d’un hôte intermédiaire lié au climat. Conséquence pratique : devant un cosmopolite, l’absence de voyage n’élimine rien."
 ],
 [
 "Cysticercose",
@@ -373,6 +385,10 @@
 [
 "Malabsorption",
 "Les nutriments ne passent plus la paroi intestinale : d’où une diarrhée graisseuse, décolorée, et une cassure de la courbe de poids chez l’enfant."
+],
+[
+"Endémique",
+"Présent <b>en permanence</b> dans une région donnée, à un niveau stable : la rage en Asie, le paludisme en Afrique. Ce n’est pas la même chose que cosmopolite (partout) ni qu’épidémique (poussée inhabituelle)."
 ]
 ],
 "ed-palu": [
@@ -1127,6 +1143,10 @@
 [
 "Hormèse",
 "Une petite dose d’un stress est bénéfique, une forte dose est nocive : c’est pourquoi les ROS de l’exercice sont utiles, et les fortes doses d’antioxydants inefficaces, voire nuisibles."
+],
+[
+"Hypoxie",
+"Manque d’oxygène <b>dans les tissus</b> — à distinguer de l’<b>hypoxémie</b>, qui est la baisse de la PaO₂ dans le sang artériel. L’une est une conséquence cellulaire, l’autre une mesure."
 ]
 ],
 "ed1-proteines": [
@@ -1403,6 +1423,10 @@
 [
 "Télomère",
 "Extrémité répétée des chromosomes, qui se raccourcit à chaque division. Trop courte, elle déclenche la sénescence ; la télomérase, réactivée dans les cancers, la reconstitue."
+],
+[
+"Hypoxie",
+"Manque d’oxygène <b>dans les tissus</b> — à distinguer de l’<b>hypoxémie</b>, qui est la baisse de la PaO₂ dans le sang artériel. L’une est une conséquence cellulaire, l’autre une mesure."
 ]
 ],
 "oncogenetique": [
@@ -1733,6 +1757,10 @@
 [
 "PDS et IDV",
 "Les deux indices de dose du scanner : le produit dose-longueur et l’indice de dose par volume, à reporter dans le compte rendu."
+],
+[
+"Verre dépoli",
+"Zone de poumon qui devient <b>grise</b> au scanner, sans devenir blanche : l’alvéole est <b>partiellement</b> remplie ou sa paroi est épaissie, il reste donc de l’air. Le signe qui compte : on voit <b>encore les vaisseaux au travers</b>. Dans la <b>condensation</b>, l’alvéole est pleine, la zone est blanche et les vaisseaux sont <b>effacés</b>. Le verre dépoli n’est pas spécifique : c’est le terrain qui oriente."
 ]
 ],
 "imagerie-2": [
@@ -1819,6 +1847,10 @@
 [
 "Effet Compton",
 "Le photon est dévié en cédant une partie de son énergie : il produit le <b>rayonnement diffusé</b>, qui brouille l’image et irradie l’entourage."
+],
+[
+"Verre dépoli",
+"Zone de poumon qui devient <b>grise</b> au scanner, sans devenir blanche : l’alvéole est <b>partiellement</b> remplie ou sa paroi est épaissie, il reste donc de l’air. Le signe qui compte : on voit <b>encore les vaisseaux au travers</b>. Dans la <b>condensation</b>, l’alvéole est pleine, la zone est blanche et les vaisseaux sont <b>effacés</b>. Le verre dépoli n’est pas spécifique : c’est le terrain qui oriente."
 ]
 ],
 "scanner": [
@@ -1837,6 +1869,14 @@
 [
 "Artefact de mouvement",
 "Flou ou dédoublement dû à la respiration ou au battement cardiaque, corrigé en raccourcissant l’acquisition ou en synchronisant."
+],
+[
+"Verre dépoli",
+"Zone de poumon qui devient <b>grise</b> au scanner, sans devenir blanche : l’alvéole est <b>partiellement</b> remplie ou sa paroi est épaissie, il reste donc de l’air. Le signe qui compte : on voit <b>encore les vaisseaux au travers</b>. Dans la <b>condensation</b>, l’alvéole est pleine, la zone est blanche et les vaisseaux sont <b>effacés</b>. Le verre dépoli n’est pas spécifique : c’est le terrain qui oriente."
+],
+[
+"Condensation",
+"L’alvéole est <b>complètement</b> remplie : la zone est blanche et les vaisseaux ne se distinguent plus. Un <b>bronchogramme aérien</b> — des bronches restées noires dans le blanc — signe que l’atteinte est bien alvéolaire."
 ]
 ],
 "irm-contrastes": [
