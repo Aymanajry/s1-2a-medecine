@@ -19,6 +19,10 @@ Règles associées :
 - Signaler ce qui est hors cours.
 - Même contenu dans la page de QCM et dans la banque.
 
+## Nommer l'agent (demande permanente)
+
+Dès qu'une information précise cite une **protéine, un gène, une toxine, une enzyme ou un mécanisme**, dire **quel agent** l'utilise : virus, parasite, champignon ou bactérie. Exemples : « Tat (VIH) », « E1A et E1B (adénovirus) », « v-Bcl-2 et v-FLIP (HHV-8) », « le VCML éteint le gène du facteur de croissance », « corps de Negri (rage) ». Vaut partout : cours, fiches synthèse, rappels de cours, explications et citations des QCM, annales. Inutile de répéter l'agent quand le titre de l'encadré ou l'énoncé de la question le nomme déjà.
+
 ## Illustrations (demande permanente)
 
 Quand une notion est visuelle (structure, cycle, comparaison), illustrer comme l'annexe du cours `parasitisme` (p. 29-30) :
