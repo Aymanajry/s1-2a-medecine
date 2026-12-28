@@ -608,18 +608,23 @@ function course(id, mode, page){
 }
 
 
+/* le navigateur peut garder une vieille copie de c/view.js : on en redemande une, une fois par session */
+let vjsP = null;
+const vjsFrais = () => vjsP ||= fetch('c/view.js', {cache:'reload'}).then(() => {}, () => {});
+
 /* lecture en livre : deux pages visibles, on tourne de droite à gauche */
 function lectMode(){ try { const m = localStorage.getItem('lecture'); return m === 'book' || m === 'page' ? m : 'scroll'; } catch { return 'scroll'; } }
 function bookView(c, id, p, target, pages){
   const body = $('#body'), n0 = Math.max(1, Math.min(c.n, target || p.page || 1));
   body.innerHTML = `<div class="book">
     <button class="bnav prev" type="button" aria-label="Pages précédentes" disabled>‹</button>
-    <iframe class="fiche" src="c/${id}.html" title="${esc(c.t)}"></iframe>
+    <iframe class="fiche" data-src="c/${id}.html" title="${esc(c.t)}"></iframe>
     <button class="bnav next" type="button" aria-label="Pages suivantes">›</button>
     <p class="bhint">${pages === 2 ? 'Deux pages à la fois' : 'Une page à la fois'} · flèches ← → du clavier, boutons ‹ ›, ou glisse le doigt pour tourner les pages.</p></div>
     <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="${n0}"> / ${c.n}</form>`;
   document.documentElement.dataset.lire = pages;
   const fr = body.querySelector('iframe.fiche'), pgi = $('#pgi');
+  vjsFrais().then(() => { if (fr.isConnected) fr.src = fr.dataset.src; });
   const prev = body.querySelector('.bnav.prev'), next = body.querySelector('.bnav.next');
   const post = m => { try { fr.contentWindow.postMessage(m, '*'); } catch {} };
   const fitH = () => { fr.style.height = Math.max(320, innerHeight - fr.getBoundingClientRect().top - 10) + 'px'; };
@@ -869,6 +874,7 @@ $('#sform').onsubmit = e => { e.preventDefault(); const q = $('#q').value; if (q
 fetch('data/courses.json').then(r=>r.json()).then(d => {
   C = d; C.forEach(c => byId[c.id] = c);
   route(); addEventListener('hashchange', route);
+  vjsFrais();
   addEventListener('lecture', route);   // le bouton « mode de lecture » demande un nouveau rendu
   initSync(); initDesktop();
 }).catch(() => { $('#view').innerHTML = '<p class="wrap">Impossible de charger la liste des cours.</p>'; });
