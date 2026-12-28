@@ -199,6 +199,13 @@ html[data-theme=royal] .hit mark{background:#d9b24c;color:#2b0a12}
 html[data-theme=royal] .hero h1,html[data-theme=royal] .shead h1,html[data-theme=royal] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}
 html[data-theme=royal] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
 html[data-theme=vert] .qframe{background:#0b231a}html[data-theme=vert]{color-scheme:dark;--bg:#0b231a;--card:#113225;--ink:#f6ead2;--mute:#d9c3a3;--line:#285846;--gold:#d9b24c;--gold2:#f0d48a;--goldl:#184332;--black:#061710}html[data-theme=vert] body{background:radial-gradient(ellipse at top,#102f23,#0b231a 60%)}html[data-theme=vert] header.top{background:linear-gradient(#124934,#0b3122);border-bottom:3px double #d9b24c}html[data-theme=vert] .btn,html[data-theme=vert] .tg,html[data-theme=vert] .hit{background:var(--card)}html[data-theme=vert] .cbar{background:#102c21}html[data-theme=vert] .stats b{color:var(--gold2)}html[data-theme=vert] .subj,html[data-theme=vert] .row{border-color:#29644d;box-shadow:inset 0 0 0 1px #d9b24c22}html[data-theme=vert] .tool{background:#061710;border-color:#d9b24c55}html[data-theme=vert] .chip.on,html[data-theme=vert] .tg[aria-pressed=true]{color:#0b231a}html[data-theme=vert] .hit mark{background:#d9b24c;color:#0b231a}html[data-theme=vert] .hero h1,html[data-theme=vert] .shead h1,html[data-theme=vert] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}html[data-theme=vert] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
+.book{position:relative}
+.book iframe.fiche{height:70vh;display:block;background:var(--card)}
+.bnav{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:46px;height:92px;border-radius:14px;border:1px solid var(--gold);background:var(--black);color:#d9b45a;font:700 30px/1 var(--sans);cursor:pointer;opacity:.9}
+.bnav:disabled{opacity:.2;cursor:default}
+.bnav.prev{left:8px}.bnav.next{right:8px}
+.bhint{position:absolute;left:0;right:0;bottom:2px;margin:0;text-align:center;font-size:11.5px;color:var(--mute);pointer-events:none}
+@media (max-width:760px){.bnav{width:34px;height:62px;font-size:21px;border-radius:10px}.bnav.prev{left:2px}.bnav.next{right:2px}.bhint{display:none}}
 .thm{flex:none;min-width:44px;min-height:40px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#d9b45a;font-size:18px;display:grid;place-items:center}
 .kgr{max-width:1240px;margin:22px auto 6px;padding:0 18px;font:700 18px/1.3 "DejaVu Serif",Georgia,serif;color:var(--gold2,#8a6514)}.kgr span{font:400 13px "DejaVu Sans",sans-serif;color:var(--mute)}
 /* session de QCM : couleurs du thème */
@@ -255,6 +262,7 @@ html[data-theme=dark] .dark .crs{background:#2a2750;color:#e6e4f0;border-left-co
   <a class="brand" href="#">S1 2A médecine 2026/2027<small>Ayman Ajarray · Faculté de médecine Henri Warembourg · Lille</small></a>
   <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#annales">Annales</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
   <button class="thm" id="thm" type="button" aria-label="Passer en mode sombre" title="Mode clair / sombre">☾</button>
+  <button class="thm" id="lec" type="button" aria-pressed="false" aria-label="Lecture : passer en mode livre" title="Mode de lecture"> 📜</button>
   <button class="inst" id="install" hidden></button>
   <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
 </div></header>
@@ -535,7 +543,7 @@ addEventListener('message', e => {
   });
 });
 
-let pageObs, ficheMsg;
+let pageObs, ficheMsg, bookRz, bookKey;
 addEventListener('message', e => ficheMsg?.(e));
 function course(id, mode, page){
   const c = byId[id]; if(!c) return home();
@@ -561,9 +569,13 @@ function course(id, mode, page){
   const rd = $('#revd'); if (rd) rd.onclick = () => { markRevised(id); rd.remove(); };
   const body = $('#body');
   pageObs?.disconnect();
+  if (bookRz) { removeEventListener('resize', bookRz); bookRz = null; }
+  if (bookKey) { removeEventListener('keydown', bookKey); bookKey = null; }
   const target = page || 0;
   if (mode === 'qcm') { body.append(qzone(c)); scrollTo(0,0); return; }
   if (mode === 'video' && c.v) { body.append(vzone(c)); scrollTo(0,0); return; }
+  const lm = lectMode();
+  if (lm !== 'scroll') return bookView(c, id, p, target, lm === 'page' ? 1 : 2);
   body.innerHTML = `<div class="pages"><div class="chunk hv"><iframe class="fiche" src="c/${id}.html" title="${esc(c.t)}"></iframe><div id="pms"></div></div></div>
     <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="1"> / ${c.n}</form>`;
   const fr = body.querySelector('iframe.fiche'), pms = $('#pms');
@@ -589,6 +601,43 @@ function course(id, mode, page){
     }
   }, {rootMargin:'-45% 0px -45% 0px'});
   $$('.pm').forEach(i => pageObs.observe(i));
+}
+
+
+/* lecture en livre : deux pages visibles, on tourne de droite à gauche */
+function lectMode(){ try { const m = localStorage.getItem('lecture'); return m === 'book' || m === 'page' ? m : 'scroll'; } catch { return 'scroll'; } }
+function bookView(c, id, p, target, pages){
+  const body = $('#body'), n0 = Math.max(1, Math.min(c.n, target || p.page || 1));
+  body.innerHTML = `<div class="book">
+    <button class="bnav prev" type="button" aria-label="Pages précédentes" disabled>‹</button>
+    <iframe class="fiche" src="c/${id}.html" title="${esc(c.t)}"></iframe>
+    <button class="bnav next" type="button" aria-label="Pages suivantes">›</button>
+    <p class="bhint">${pages === 2 ? 'Deux pages à la fois' : 'Une page à la fois'} · flèches ← → du clavier, boutons ‹ ›, ou glisse le doigt pour tourner les pages.</p></div>
+    <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="${n0}"> / ${c.n}</form>`;
+  const fr = body.querySelector('iframe.fiche'), pgi = $('#pgi');
+  const prev = body.querySelector('.bnav.prev'), next = body.querySelector('.bnav.next');
+  const post = m => { try { fr.contentWindow.postMessage(m, '*'); } catch {} };
+  const fitH = () => { fr.style.height = Math.max(320, innerHeight - fr.getBoundingClientRect().top - 10) + 'px'; };
+  scrollTo(0, 0); fitH();
+  bookRz = () => fitH(); addEventListener('resize', bookRz);
+  fr.addEventListener('load', () => { fitH(); post({book:1, pages, page:n0}); });
+  prev.onclick = () => post({bnav:-1}); next.onclick = () => post({bnav:1});
+  bookKey = e => { if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') { post({bnav:1}); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { post({bnav:-1}); e.preventDefault(); } };
+  addEventListener('keydown', bookKey);
+  $('#pgn').onsubmit = e => { e.preventDefault(); post({bgo: Math.max(1, Math.min(c.n, parseInt(pgi.value) || 1))}); pgi.blur(); };
+  ficheMsg = e => {
+    if (e.source !== fr.contentWindow || !e.data) return;
+    const d = e.data;
+    if (d.bpage) {
+      if (document.activeElement !== pgi) pgi.value = d.bpage;
+      if (p.page !== d.bpage) { p.page = d.bpage; persist(); }
+      prev.disabled = d.bi <= 1; next.disabled = d.bi >= d.bn;
+    }
+    if (d.go) post({bgo:d.go});
+    if (d.qcm) location.hash = 'c-' + id + '-qcm';
+  };
 }
 
 /* planning */
@@ -810,6 +859,7 @@ $('#sform').onsubmit = e => { e.preventDefault(); const q = $('#q').value; if (q
 fetch('data/courses.json').then(r=>r.json()).then(d => {
   C = d; C.forEach(c => byId[c.id] = c);
   route(); addEventListener('hashchange', route);
+  addEventListener('lecture', route);   // le bouton « mode de lecture » demande un nouveau rendu
   initSync(); initDesktop();
 }).catch(() => { $('#view').innerHTML = '<p class="wrap">Impossible de charger la liste des cours.</p>'; });
 }
@@ -848,5 +898,13 @@ function upd(){var m=r.dataset.theme;if(O.indexOf(m)<0)m=r.dataset.theme='light'
 function bc(){[].forEach.call(document.querySelectorAll('iframe'),function(f){try{f.contentWindow.postMessage({theme:r.dataset.theme},'*')}catch(e){}})}
 addEventListener('message',function(e){if(e.data&&e.data.ask==='theme'&&e.source)e.source.postMessage({theme:r.dataset.theme},'*')});
 b.onclick=function(){r.dataset.theme=O[(O.indexOf(r.dataset.theme)+1)%O.length];try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}upd();bc()};upd()})();</script>
+<script>(function(){var b=document.getElementById('lec'),O=['scroll','book','page'],
+I={scroll:' 📜',book:' 📖',page:' 📄'},
+N={scroll:'défilement — les pages se suivent de haut en bas',book:'livre — deux pages, on tourne de droite à gauche',page:'une page à la fois, on tourne de droite à gauche'};
+function on(){try{var m=localStorage.getItem('lecture');return O.indexOf(m)<0?'scroll':m}catch(e){return 'scroll'}}
+function upd(){var m=on();b.textContent=I[m];b.setAttribute('aria-pressed',m!=='scroll');
+ b.setAttribute('aria-label','Lecture : '+N[m]+'. Changer de mode');b.title='Lecture : '+N[m]}
+b.onclick=function(){var m=O[(O.indexOf(on())+1)%O.length];try{localStorage.setItem('lecture',m)}catch(e){}upd();
+ if(/^c-[a-z0-9-]+(-p\d+)?$/.test(decodeURIComponent(location.hash.slice(1))))dispatchEvent(new Event('lecture'))};upd()})();</script>
 </body>
 </html>
