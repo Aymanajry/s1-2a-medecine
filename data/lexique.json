@@ -1,0 +1,2830 @@
+{
+"mycoses-id": [
+[
+"Colonisation",
+"Le champignon vit à la surface d’une muqueuse ou dans une cavité <b>sans franchir les tissus</b> et sans provoquer de maladie. On le retrouve donc dans les prélèvements alors que le patient n’est pas infecté : c’est le piège de l’aspergillose, où un <i>Aspergillus</i> trouvé dans les crachats ne suffit pas au diagnostic."
+],
+[
+"Invasion",
+"Le champignon <b>franchit l’épithélium</b> et pénètre dans les tissus vivants, parfois dans les vaisseaux. C’est la seule situation qui définit une mycose invasive, et elle suppose presque toujours un déficit immunitaire."
+],
+[
+"Opportuniste",
+"Micro-organisme qui ne rend malade que si les défenses sont altérées. Chez l’immunocompétent, il est présent sans rien provoquer."
+],
+[
+"Neutropénie",
+"Polynucléaires neutrophiles sous 500 par mm³. C’est le déficit qui ouvre la porte à <i>Aspergillus</i>, parce que les neutrophiles sont les cellules qui détruisent les filaments."
+],
+[
+"Lymphopénie CD4",
+"Effondrement des lymphocytes T CD4 (sous 200 par mm³ pour le risque de pneumocystose). C’est le déficit qui ouvre la porte à <i>Pneumocystis</i>."
+],
+[
+"Aplasie",
+"Effondrement de toutes les lignées sanguines, le plus souvent après une chimiothérapie. La « sortie d’aplasie » est la remontée des polynucléaires."
+],
+[
+"Mycélium",
+"L’ensemble des filaments d’un champignon filamenteux ; chaque filament s’appelle une <b>hyphe</b>."
+],
+[
+"Conidie",
+"Spore de reproduction asexuée, portée par une tête conidienne. C’est la forme qui circule dans l’air et qu’on inhale."
+],
+[
+"Angio-invasion",
+"Le filament pénètre la paroi d’un vaisseau, le bouche et provoque un <b>infarctus</b> du tissu en aval. C’est ce qui explique la nécrose et le signe du halo au scanner."
+],
+[
+"Signe du halo",
+"Au scanner thoracique : un nodule entouré d’un verre dépoli, qui correspond à l’hémorragie autour de la zone infarcie. Signe précoce d’aspergillose invasive."
+],
+[
+"Croissant gazeux",
+"Image plus tardive : un croissant d’air se forme entre la zone nécrosée et le poumon sain, souvent à la sortie d’aplasie, quand les neutrophiles reviennent."
+],
+[
+"Galactomannane",
+"Sucre de la paroi d’<i>Aspergillus</i>, libéré dans le sang quand le champignon pousse dans les tissus. Son dosage sert au diagnostic et au suivi."
+],
+[
+"Aspergillome",
+"Boule de filaments qui colonise une <b>cavité préexistante</b> (séquelle de tuberculose, par exemple), chez un patient dont l’immunité est normale. Ce n’est pas une invasion."
+],
+[
+"Pneumopathie interstitielle",
+"Atteinte du tissu entre les alvéoles, et non de l’alvéole elle-même : la radiographie montre un verre dépoli diffus, et le patient est très essoufflé avec une auscultation pauvre."
+],
+[
+"Hypoxémie",
+"Baisse de l’oxygène dans le sang artériel. Dans la pneumocystose, elle est souvent majeure et se démasque à l’effort."
+],
+[
+"Lavage broncho-alvéolaire",
+"On instille du sérum dans une bronche puis on l’aspire : il ramène le contenu des alvéoles. C’est le prélèvement de référence pour la pneumocystose."
+],
+[
+"Ectoparasite",
+"Parasite qui vit <b>à la surface</b> de l’hôte, sur la peau ou dans la couche cornée, par opposition aux endoparasites, qui vivent à l’intérieur."
+],
+[
+"Sillon scabieux",
+"Fin trajet sinueux de quelques millimètres creusé par la femelle du sarcopte dans la couche cornée : c’est la lésion spécifique de la gale."
+],
+[
+"Gale profuse",
+"Forme très riche en parasites, chez l’immunodéprimé ou le patient qui ne peut pas se gratter : le grattage, qui limite normalement la population d’acariens, ne joue plus son rôle."
+],
+[
+"Lindane, perméthrine, ivermectine",
+"Les traitements de la gale : les deux premiers s’appliquent sur la peau, l’ivermectine se prend par la bouche. Le traitement est <b>collectif et synchrone</b> : tout l’entourage le même jour."
+]
+],
+"parasitisme": [
+[
+"Parasitisme",
+"Association durable où un être vivant (le parasite) vit aux dépens d’un autre (l’hôte), en lui prenant ses ressources — en principe <b>sans le détruire</b>, puisque sa propre survie en dépend."
+],
+[
+"Hôte définitif",
+"Celui qui héberge la forme <b>adulte</b> ou la reproduction <b>sexuée</b> du parasite."
+],
+[
+"Hôte intermédiaire",
+"Celui qui héberge les formes <b>larvaires</b> ou la multiplication <b>asexuée</b>. Un cycle qui en exige un est dit indirect."
+],
+[
+"Cycle direct (monoxène)",
+"Un seul hôte : la forme émise dans les selles redevient infestante sans passer par un autre animal."
+],
+[
+"Cycle indirect (hétéroxène)",
+"Au moins deux hôtes : le parasite doit obligatoirement passer par un hôte intermédiaire ou un vecteur."
+],
+[
+"Impasse parasitaire",
+"L’homme s’infeste mais le parasite ne peut pas y accomplir son cycle : il erre dans les tissus sans jamais devenir adulte (exemple de <i>Toxocara</i>, la larva migrans)."
+],
+[
+"Kyste",
+"Forme de résistance d’un protozoaire, entourée d’une paroi : elle survit dans le milieu extérieur et c’est elle qui contamine."
+],
+[
+"Trophozoïte",
+"Forme végétative, mobile et active, qui se nourrit et se multiplie dans l’hôte, mais ne survit pas dehors."
+],
+[
+"Protozoaire",
+"Parasite <b>unicellulaire</b> : amibes, flagellés, ciliés, sporozoaires."
+],
+[
+"Helminthe",
+"Parasite <b>pluricellulaire</b>, c’est-à-dire un ver : nématodes (ronds), trématodes (plats non segmentés) et cestodes (plats segmentés)."
+],
+[
+"Larve L3",
+"Stade larvaire infestant de nombreux nématodes : c’est la larve qui traverse la peau ou qui est inoculée par un vecteur."
+],
+[
+"Microfilaire",
+"Embryon de filaire circulant dans le sang ou la peau, que le vecteur prélève lors du repas sanguin."
+],
+[
+"Kératinophile",
+"Qui ne pousse que là où il y a de la <b>kératine</b> : peau cornée, poils, ongles. C’est le cas des dermatophytes."
+],
+[
+"Phialide",
+"Petite cellule en forme de bouteille qui produit les conidies en chaîne : son aspect sert à reconnaître le genre au microscope (<i>Aspergillus</i>, <i>Penicillium</i>)."
+],
+[
+"Dimorphisme",
+"Capacité d’un champignon à pousser sous deux formes selon la température : filamenteuse dans l’environnement, levure dans l’organisme."
+]
+],
+"toxo": [
+[
+"Tachyzoïte",
+"Forme à multiplication <b>rapide</b> de <i>Toxoplasma</i>, responsable de la phase aiguë et de la dissémination ; c’est elle qui traverse le placenta."
+],
+[
+"Bradyzoïte",
+"Forme à multiplication <b>lente</b>, enfermée dans un kyste tissulaire (muscle, cerveau, œil). Elle explique la latence à vie et les réactivations."
+],
+[
+"Oocyste",
+"Forme émise dans les <b>selles du chat</b>, qui mûrit dans le milieu extérieur et contamine la terre, l’eau et les crudités."
+],
+[
+"Séroconversion",
+"Passage d’une sérologie négative à positive : chez la femme enceinte, c’est elle qui signe l’infection <b>pendant</b> la grossesse, donc le risque pour l’enfant."
+],
+[
+"Avidité des IgG",
+"Mesure de la force avec laquelle les IgG se fixent à l’antigène. Une <b>forte</b> avidité signe une infection <b>ancienne</b>, rassurante chez la femme enceinte ; une faible avidité, une infection récente."
+],
+[
+"Choriorétinite",
+"Inflammation de la rétine et de la choroïde : la lésion oculaire de la toxoplasmose, qui peut apparaître des années après l’infection."
+],
+[
+"Amniocentèse",
+"Prélèvement de liquide amniotique à l’aiguille, pour y chercher le parasite par PCR et affirmer l’atteinte fœtale."
+],
+[
+"Pyriméthamine-sulfadiazine",
+"L’association curative, qui bloque deux étapes de la synthèse des folates du parasite ; on y ajoute de l’acide folinique pour protéger la moelle du patient."
+],
+[
+"Spiramycine",
+"Antibiotique donné dès la séroconversion maternelle : il se concentre dans le placenta et <b>limite le passage</b> du parasite, sans traiter le fœtus."
+],
+[
+"Embryopathie",
+"Atteinte survenue pendant l’organogenèse, donc avant la fin du premier trimestre : elle donne des malformations. Plus tard, les organes étant formés, on parle de fœtopathie."
+]
+],
+"palu": [
+[
+"Schizogonie",
+"Multiplication <b>asexuée</b> du <i>Plasmodium</i> : le parasite se divise à l’intérieur d’une cellule (foie puis hématie) jusqu’à la faire éclater."
+],
+[
+"Sporogonie",
+"Multiplication <b>sexuée</b>, qui a lieu chez le <b>moustique</b> : c’est pourquoi l’anophèle est l’hôte définitif, et l’homme l’hôte intermédiaire."
+],
+[
+"Sporozoïte",
+"Forme inoculée par la piqûre de l’anophèle, qui gagne le foie en quelques minutes."
+],
+[
+"Mérozoïte",
+"Forme libérée par l’éclatement d’un schizonte : elle va infester de nouvelles hématies et c’est son relargage qui donne l’accès fébrile."
+],
+[
+"Hypnozoïte",
+"Forme <b>dormante</b> dans le foie, propre à <i>P. vivax</i> et <i>P. ovale</i> : elle explique les rechutes tardives et impose la primaquine."
+],
+[
+"Gamétocyte",
+"Forme sexuée circulante, inoffensive pour le patient, mais c’est elle que le moustique prélève : le porteur de gamétocytes entretient la transmission."
+],
+[
+"Accès palustre simple",
+"Fièvre, maux de tête, douleurs, sans signe de gravité : tout retour de zone d’endémie avec de la fièvre est un paludisme jusqu’à preuve du contraire."
+],
+[
+"Accès grave (neuropaludisme)",
+"Forme de <i>P. falciparum</i> avec atteinte de conscience, convulsions, défaillance d’organe : le mécanisme est la <b>cytoadhérence</b> des hématies parasitées à l’endothélium des capillaires cérébraux."
+],
+[
+"Cytoadhérence",
+"Les protéines exportées par le parasite à la surface de l’hématie la rendent collante : elle adhère à l’endothélium, échappe à la rate et bouche la microcirculation."
+],
+[
+"Parasitémie",
+"Pourcentage d’hématies parasitées. Elle juge la gravité et suit l’efficacité du traitement."
+],
+[
+"Frottis et goutte épaisse",
+"Le frottis identifie l’espèce et compte la parasitémie ; la goutte épaisse, plus concentrée, est plus sensible pour affirmer la présence du parasite."
+],
+[
+"Prophylaxie",
+"Prévention : la protection contre les piqûres (moustiquaire imprégnée, répulsif) et la chimioprophylaxie adaptée au pays et à la durée du séjour."
+],
+[
+"Primaquine",
+"Seule molécule active sur les <b>hypnozoïtes</b> du foie : elle évite les rechutes de <i>P. vivax</i> et <i>P. ovale</i>, après avoir vérifié l’absence de déficit en G6PD."
+]
+],
+"mycoses-sup": [
+[
+"Commensal",
+"Micro-organisme qui vit normalement sur nous ou en nous <b>sans rien provoquer</b> (<i>Candida</i> dans le tube digestif, <i>Malassezia</i> sur la peau grasse). Il ne devient pathogène qu’à la faveur d’un facteur favorisant."
+],
+[
+"Lipophile",
+"Qui a besoin de <b>lipides</b> pour pousser : c’est le cas de <i>Malassezia</i>, d’où une culture sur Sabouraud additionné d’huile et une localisation sur les zones grasses."
+],
+[
+"Périonyxis",
+"Inflammation du bourrelet de peau autour de l’ongle, rouge et douloureux. Il accompagne les atteintes <b>candidosiques</b> et manque dans les onychomycoses à dermatophyte."
+],
+[
+"Intertrigo",
+"Atteinte d’un pli : entre les orteils, dans l’aine, sous les seins. Le pli est chaud et humide, donc propice."
+],
+[
+"Squame",
+"Petite lamelle de peau morte qui se détache, comme une pellicule."
+],
+[
+"Macule",
+"Tache plane, visible mais non palpable, par opposition à la papule (surélevée) et à la vésicule (remplie de liquide)."
+],
+[
+"Fongistatique, fongicide",
+"Qui <b>empêche</b> le champignon de pousser, ou qui le <b>tue</b>. Le sébum de la puberté est fongistatique."
+],
+[
+"Milieu de Sabouraud",
+"Milieu de culture des champignons : riche en sucre et acide, souvent additionné d’antibiotiques pour empêcher les bactéries de pousser."
+],
+[
+"Chloral-lactophénol",
+"Réactif de l’examen direct : il éclaircit la kératine et laisse voir les filaments, qu’un colorant rend noirs ou bleus."
+],
+[
+"Dermite séborrhéique",
+"Plaques rouges et squameuses des zones grasses (ailes du nez, sourcils, cuir chevelu), entretenues par <i>Malassezia</i>."
+],
+[
+"Tyrosinase",
+"Enzyme clé de la fabrication de la mélanine. <i>Malassezia</i> produit de l’acide azélaïque, qui l’inhibe : les taches du pityriasis versicolor ne bronzent pas."
+],
+[
+"Échinocandine",
+"Famille d’antifongiques qui bloque la synthèse du <b>bêta-glucane</b> de la paroi. Traitement de première intention des candidoses invasives."
+],
+[
+"Fluconazole, amphotéricine B, flucytosine",
+"Les trois antifongiques du cours : un azolé (bloque la synthèse de l’ergostérol), un polyène (perce la membrane) et un analogue qui perturbe la synthèse des acides nucléiques du champignon."
+],
+[
+"Encre de Chine",
+"Colorant qui ne pénètre pas la capsule : la levure apparaît entourée d’un <b>halo clair</b> sur fond noir. C’est le test rapide de la cryptococcose."
+],
+[
+"Anthropophile, zoophile, géophile",
+"L’origine du champignon ou du parasite : l’homme, l’animal, ou le sol. Elle commande l’intensité de l’inflammation et la conduite à tenir."
+],
+[
+"Pseudofilament",
+"Levures bourgeonnantes restées accolées, qui forment une chaîne ressemblant à un filament ; le vrai <b>tube germinatif</b> est un filament continu — un critère pour <i>Candida albicans</i>."
+]
+],
+"digestives": [
+[
+"Péril fécal",
+"Ensemble des situations où des selles contaminent les mains, l’eau ou les aliments, et donc la bouche d’un autre. C’est le mode de transmission commun de ces parasitoses."
+],
+[
+"Porteur asymptomatique",
+"Sujet en bonne santé qui héberge et <b>émet</b> des formes infestantes : il entretient le cycle et doit être traité comme un malade."
+],
+[
+"EPS (examen parasitologique des selles)",
+"Recherche des parasites dans les selles. On le répète <b>trois fois sur dix jours</b>, parce que l’émission est intermittente."
+],
+[
+"Hyperéosinophilie",
+"Augmentation des polynucléaires éosinophiles dans le sang : c’est la signature des <b>helminthes</b>, surtout quand la larve migre dans les tissus."
+],
+[
+"Courbe de Lavier",
+"Description classique de l’évolution de l’éosinophilie au cours d’une helminthiase : montée rapide pendant la migration larvaire, pic, puis décrue quand le ver devient adulte dans l’intestin."
+],
+[
+"Scotch test anal",
+"On applique un adhésif sur la marge anale le matin, avant toilette : il recueille les œufs d’oxyure que la femelle y a pondus la nuit."
+],
+[
+"Cosmopolite",
+"Présent partout dans le monde, et non limité aux zones tropicales."
+],
+[
+"Cysticercose",
+"Maladie due aux <b>larves</b> du ténia du porc, qui s’enkystent dans les tissus (muscle, œil, cerveau) quand l’homme avale les œufs : elle est bien plus grave que le téniasis, dû au ver adulte dans l’intestin."
+],
+[
+"Anneaux (proglottis)",
+"Segments du ténia, remplis d’œufs, qui se détachent et sortent — activement pour <i>T. saginata</i>, dans les selles pour <i>T. solium</i>."
+],
+[
+"Nitro-imidazolés",
+"Famille du métronidazole : antiparasitaire actif sur les protozoaires anaérobies comme <i>Giardia</i>."
+],
+[
+"Praziquantel",
+"Antiparasitaire des vers plats : il paralyse le ver et désorganise son tégument."
+],
+[
+"Malabsorption",
+"Les nutriments ne passent plus la paroi intestinale : d’où une diarrhée graisseuse, décolorée, et une cassure de la courbe de poids chez l’enfant."
+]
+],
+"ed-palu": [
+[
+"Zone d’endémie",
+"Région où le paludisme circule en permanence. Toute fièvre au retour d’une telle zone impose un frottis-goutte épaisse <b>en urgence</b>."
+],
+[
+"Prémunition",
+"Protection partielle acquise par des infections répétées chez l’habitant d’une zone d’endémie : elle limite la gravité, mais se perd en quelques années d’expatriation."
+],
+[
+"TDR (test de diagnostic rapide)",
+"Bandelette qui détecte un antigène du parasite : réponse en minutes, mais elle ne donne ni l’espèce ni la parasitémie, et peut rester positive après guérison."
+],
+[
+"Artémisinine (ACT)",
+"Antipaludique de référence, toujours associé à une autre molécule pour éviter la résistance : il agit vite sur les formes sanguines."
+],
+[
+"Thrombopénie",
+"Baisse des plaquettes : très fréquente au cours du paludisme, elle est un argument d’orientation devant une fièvre au retour."
+]
+],
+"ed-candidoses": [
+[
+"Candidose invasive",
+"<i>Candida</i> est passé dans le <b>sang</b> ou dans un organe profond, à partir du tube digestif lésé ou d’un cathéter. À distinguer des formes muqueuses, bénignes."
+],
+[
+"Candidémie",
+"Présence de <i>Candida</i> dans l’hémoculture. Elle impose le retrait du cathéter, un fond d’œil et un traitement immédiat."
+],
+[
+"Bêta-D-glucane",
+"Sucre de la paroi de nombreux champignons, dosé dans le sang : il oriente vers une infection fongique profonde, sans dire laquelle."
+],
+[
+"Mannane et anti-mannane",
+"Antigène de paroi de <i>Candida</i> et l’anticorps correspondant : leur association est plus spécifique que le bêta-D-glucane."
+],
+[
+"Colonisation multiple",
+"<i>Candida</i> retrouvé en plusieurs sites (bouche, selles, urines, peau) : ce n’est pas une infection, mais un facteur de risque qui entre dans les scores."
+],
+[
+"Translocation digestive",
+"Passage du champignon à travers une muqueuse intestinale abîmée (chimiothérapie, chirurgie) vers la circulation."
+],
+[
+"Fond d’œil",
+"Examen systématique devant une candidémie : il cherche une localisation oculaire, qui change la durée et le choix du traitement."
+]
+],
+"viro1": [
+[
+"Virion",
+"La particule virale complète, telle qu’elle circule hors de la cellule : génome, capside, et parfois enveloppe."
+],
+[
+"Capside",
+"Coque de protéines qui entoure le génome. Elle le protège et, chez les virus nus, porte les protéines d’attachement."
+],
+[
+"Enveloppe",
+"Membrane empruntée à la cellule au moment de la sortie, hérissée de glycoprotéines virales. Elle est <b>fragile</b> : les virus enveloppés résistent mal dans le milieu extérieur et sont détruits par les solvants des lipides."
+],
+[
+"Virus nu",
+"Virus sans enveloppe : résistant, il survit dans l’environnement et se transmet volontiers par voie digestive ou manuportée."
+],
+[
+"Tropisme",
+"Les cellules qu’un virus peut infecter, déterminé par la rencontre entre sa protéine d’attachement et un <b>récepteur</b> cellulaire."
+],
+[
+"Capsomère",
+"Sous-unité protéique qui, répétée, construit la capside ; d’où les symétries icosaédrique ou hélicoïdale."
+],
+[
+"Génome segmenté",
+"Génome en plusieurs morceaux d’acide nucléique (8 pour la grippe, 11 pour le rotavirus) : il rend possible le <b>réassortiment</b>."
+],
+[
+"Polarité (ARN + ou −)",
+"Un ARN <b>positif</b> a le même sens qu’un ARN messager : il est directement traduisible. Un ARN <b>négatif</b> est son complémentaire : il faut d’abord le transcrire, donc le virus embarque sa polymérase."
+],
+[
+"Rétrotranscription",
+"Copie de l’ARN en ADN par la <b>transcriptase inverse</b> : étape propre aux rétrovirus, qui permet ensuite l’intégration au génome de l’hôte."
+],
+[
+"Provirus",
+"L’ADN viral intégré dans le chromosome de la cellule infectée : il y reste à vie et se transmet aux cellules filles."
+],
+[
+"Latence",
+"Le génome viral persiste sans produire de particules ; presque aucune protéine n’est exprimée, ce qui le rend invisible au système immunitaire. Les herpèsvirus en sont le modèle."
+],
+[
+"Réactivation",
+"Reprise de la production virale à partir d’une infection latente, souvent à la faveur d’une baisse de l’immunité (zona, CMV du greffé)."
+],
+[
+"Effet cytopathogène (ECP)",
+"Les anomalies visibles d’une cellule infectée en culture : arrondissement, lyse, inclusions, ou fusion en <b>syncytium</b>."
+],
+[
+"Bactériophage",
+"Virus qui infecte une bactérie. Historiquement, le modèle qui a permis de comprendre le cycle viral."
+],
+[
+"Décapsidation",
+"Libération du génome hors de la capside, une fois le virus entré : sans elle, rien ne peut être lu."
+],
+[
+"Endocytose",
+"Entrée du virus dans une vésicule de la membrane. L’acidification de cette vésicule déclenche ensuite la fusion ou la libération du génome."
+]
+],
+"viro2": [
+[
+"Cycle de multiplication",
+"La suite obligatoire : attachement, pénétration, décapsidation, réplication du génome, synthèse des protéines, assemblage, libération."
+],
+[
+"Fusion",
+"Le virus enveloppé fond son enveloppe avec la membrane cellulaire et déverse directement sa capside dans le cytoplasme."
+],
+[
+"Protéine de fusion",
+"Glycoprotéine qui provoque cette fusion (gp41 du VIH, F du VRS) ; elle est une cible thérapeutique et vaccinale."
+],
+[
+"Bourgeonnement",
+"Sortie par la membrane, dont le virus emporte un morceau : c’est ainsi que naît l’enveloppe, et la cellule peut survivre un temps."
+],
+[
+"Lyse",
+"Sortie par éclatement de la cellule, typique des virus nus."
+],
+[
+"Restriction cellulaire",
+"Protéines de la cellule qui bloquent un virus avant même l’immunité : TRIM5α, qui déstabilise la capside des rétrovirus étrangers, ou APOBEC3G, qui mute leur ADN."
+],
+[
+"Interféron",
+"Protéines libérées par une cellule infectée, qui mettent les cellules voisines en <b>état antiviral</b> : c’est l’alarme de l’immunité innée. Elles n’inactivent pas le virus elles-mêmes."
+],
+[
+"Virocepteur, virokine",
+"Leurres fabriqués par certains virus : un faux récepteur qui capte les cytokines de l’hôte (TNF, interférons), ou une fausse cytokine qui détourne la réponse. Les poxvirus en sont les champions."
+],
+[
+"Protéine précoce / tardive",
+"Les précoces sont les enzymes de la réplication ; les tardives sont les protéines de structure, fabriquées une fois le génome copié."
+],
+[
+"Persistance",
+"Le virus reste présent et produit des particules de façon continue ou intermittente (VHB, VHC, VIH), par opposition à l’infection aiguë résolutive."
+],
+[
+"Transformation",
+"Le virus modifie durablement la cellule et lui fait perdre le contrôle de sa division : c’est le mécanisme des virus oncogènes (EBV, HPV, HTLV-1)."
+],
+[
+"Oncogène viral",
+"Gène viral capable de transformer la cellule (E6 et E7 de l’HPV, Tax de l’HTLV-1), souvent en neutralisant p53 ou pRb."
+],
+[
+"Syncytium",
+"Grande cellule à plusieurs noyaux, née de la fusion de cellules voisines sous l’effet des glycoprotéines virales (VRS, HSV, rougeole)."
+],
+[
+"Quasi-espèce",
+"Nuage de variants proches coexistant chez un même patient, conséquence de l’absence de relecture des polymérases à ARN."
+]
+],
+"viro3": [
+[
+"Diagnostic direct",
+"On cherche le <b>virus lui-même</b> ou l’un de ses constituants : génome (PCR), antigène, ou particule en culture. Il affirme une infection <b>en cours</b>."
+],
+[
+"Diagnostic indirect",
+"On cherche la <b>réponse de l’hôte</b>, c’est-à-dire les anticorps. Il prouve un contact, pas forcément actuel."
+],
+[
+"PCR, RT-PCR",
+"Amplification d’un fragment d’ADN. Pour un virus à ARN, il faut d’abord le rétrotranscrire : c’est la RT-PCR."
+],
+[
+"Amplicon",
+"Le fragment d’ADN produit par la PCR, en millions de copies. Sa contamination d’un autre tube est la hantise des laboratoires."
+],
+[
+"Seuil de cycles (Ct)",
+"Nombre de cycles de PCR nécessaires pour franchir le seuil de détection : plus il est <b>bas</b>, plus il y avait de virus au départ."
+],
+[
+"Charge virale",
+"Quantité de génome viral par millilitre : elle suit l’efficacité d’un traitement et le risque de transmission."
+],
+[
+"Immunochromatographie",
+"Le test « bandelette » : l’échantillon migre par capillarité, un anticorps marqué se fixe à l’antigène, et un second anticorps fixé sur la bandelette arrête le complexe, formant la barre."
+],
+[
+"ELISA",
+"Réaction en plaque où l’on fixe au fond du puits soit un antigène (pour chercher des anticorps), soit un anticorps (pour chercher un antigène) ; une enzyme couplée révèle la liaison par un changement de couleur."
+],
+[
+"Western blot",
+"Les protéines virales sont séparées par électrophorèse puis transférées sur membrane : on voit <b>contre quelles protéines</b> le patient a des anticorps. Test de confirmation."
+],
+[
+"Séroconversion",
+"Passage d’une sérologie négative à positive : la preuve d’une infection récente."
+],
+[
+"Séroélévation",
+"Multiplication significative du taux d’anticorps entre deux prélèvements espacés : elle signe une infection évolutive ou une réinfection."
+],
+[
+"Fenêtre sérologique",
+"Période où le patient est infecté mais n’a pas encore d’anticorps détectables : seul le diagnostic direct la couvre."
+],
+[
+"Culture cellulaire",
+"On met le prélèvement au contact de cellules vivantes et on attend l’effet cytopathogène. Longue, mais elle donne un virus <b>vivant</b>, utile pour étudier les mutations et préparer les vaccins."
+],
+[
+"Culture rapide (shell-vial)",
+"On centrifuge le prélèvement <b>sur</b> le tapis cellulaire pour forcer le contact, puis on révèle les antigènes précoces en 24 à 48 h, sans attendre l’effet cytopathogène."
+],
+[
+"Milieu de transport",
+"Liquide qui maintient le virus vivant et empêche les bactéries de pousser pendant l’acheminement du prélèvement."
+]
+],
+"viro4": [
+[
+"Syndrome",
+"Ensemble de signes qui vont ensemble : plusieurs virus peuvent donner le même syndrome. La <b>maladie</b>, elle, a une cause identifiée."
+],
+[
+"Virémie",
+"Présence du virus dans le sang : c’est elle qui permet d’atteindre un organe à distance, le placenta ou le système nerveux."
+],
+[
+"Épithélium cilié",
+"Tapis de cellules à cils des voies respiratoires, qui remontent le mucus et les germes. Sa destruction par un virus ouvre la porte à la <b>surinfection bactérienne</b>."
+],
+[
+"Acide sialique",
+"Sucre de surface des cellules respiratoires, récepteur de l’hémagglutinine grippale. Sa liaison au galactose est en α2,6 chez l’homme (voies hautes) et en α2,3 chez l’oiseau — d’où la barrière d’espèce."
+],
+[
+"Vol de coiffe (cap snatching)",
+"La grippe ne sait pas fabriquer la coiffe en 5′ de ses ARN messagers : elle la <b>découpe</b> sur ceux de la cellule, dans le noyau."
+],
+[
+"Glissement antigénique",
+"Mutations ponctuelles de l’hémagglutinine : la mémoire immunitaire reconnaît encore une partie du virus, la maladie est modérée. Ce sont les <b>épidémies saisonnières</b>."
+],
+[
+"Cassure antigénique",
+"Réassortiment de segments entre un virus humain et un virus animal : l’hémagglutinine est entièrement nouvelle, la population n’a aucune mémoire. C’est la <b>pandémie</b>."
+],
+[
+"Hôte intermédiaire (grippe)",
+"Le porc, dont les cellules portent les deux types de liaison de l’acide sialique : un virus aviaire et un virus humain peuvent s’y rencontrer."
+],
+[
+"Entérocyte mature",
+"Cellule absorbante du sommet des villosités, cible du rotavirus : sa destruction donne une <b>atrophie villositaire</b> et une malabsorption."
+],
+[
+"Entérotoxine NSP4",
+"Protéine du rotavirus qui provoque une sécrétion d’eau et d’électrolytes, y compris par les cellules voisines non infectées."
+],
+[
+"Exanthème",
+"Éruption cutanée diffuse au cours d’une maladie générale ; l’<b>énanthème</b> est la même chose sur les muqueuses (signe de Koplik)."
+],
+[
+"Complexes immuns",
+"Associations antigène-anticorps qui se déposent dans la peau et y déclenchent l’inflammation : c’est l’hôte, et non le virus, qui fait l’éruption de la rougeole ou de la rubéole."
+],
+[
+"Arbovirus",
+"Virus transmis par un <b>arthropode</b> (moustique, tique) : ce n’est pas une famille, mais un mode de transmission."
+],
+[
+"Anticorps facilitants",
+"Anticorps d’un premier sérotype de dengue qui, lors d’une infection par un autre sérotype, <b>aident</b> le virus à entrer dans les macrophages : d’où la forme hémorragique."
+],
+[
+"Barrière hémato-encéphalique",
+"Paroi très sélective des capillaires du cerveau. Un virus doit la franchir, ou passer par le plexus choroïde et le liquide céphalo-rachidien."
+],
+[
+"Diffusion centrifuge",
+"Après s’être multiplié dans le cerveau, le virus de la rage repart le long des nerfs vers la périphérie : cornée, glandes salivaires, follicules pileux de la nuque — où l’on prélève."
+],
+[
+"Encéphalite post-infectieuse",
+"Le virus n’est <b>pas</b> dans le cerveau : c’est une réaction immunitaire de démyélinisation qui suit l’infection (rougeole, oreillons, rubéole)."
+],
+[
+"LEMP",
+"Leucoencéphalopathie multifocale progressive : destruction de la myéline par le virus JC chez l’immunodéprimé, qui infecte les oligodendrocytes."
+],
+[
+"PESS",
+"Panencéphalite sclérosante subaiguë : complication très tardive de la rougeole, par persistance du virus dans le cerveau."
+],
+[
+"Prion (ATNC)",
+"Protéine infectieuse sans acide nucléique : la PrPSc, de même séquence que la PrPc normale mais repliée en feuillets β, impose sa conformation de proche en proche. Résultat : un aspect <b>spongiforme</b> sans inflammation — une encéphalo<b>pathie</b>, pas une encéphalite."
+],
+[
+"Infection congénitale",
+"Contractée <b>in utero</b>, par passage transplacentaire au cours d’une virémie maternelle, presque toujours lors d’une primo-infection."
+],
+[
+"Infection périnatale",
+"Contractée à l’accouchement ou dans les deux jours qui suivent, par contact avec le sang et les sécrétions de la filière génitale."
+],
+[
+"Traitement préemptif",
+"Chez le greffé : traiter dès que la charge virale franchit un seuil, <b>avant</b> l’apparition des signes."
+],
+[
+"Sérovaccination",
+"Associer, à la naissance d’un enfant de mère Ag HBs positive, les immunoglobulines (protection immédiate) et le vaccin (protection durable)."
+]
+],
+"viro-lutte": [
+[
+"Antiseptique, désinfectant",
+"Le premier s’applique sur les tissus vivants, le second sur les surfaces et le matériel."
+],
+[
+"Inactivation virale",
+"Perte du pouvoir infectieux. Les virus <b>enveloppés</b> y sont très sensibles (alcool, détergents, savon) ; les virus nus résistent et exigent l’eau de Javel ou la chaleur."
+],
+[
+"Analogue nucléosidique",
+"Faux nucléoside que la polymérase virale incorpore : privé du groupement -OH en 3′, il <b>arrête la chaîne</b>. Il doit d’abord être phosphorylé trois fois."
+],
+[
+"Nucléoside / nucléotide",
+"Le nucléoside n’a pas de phosphate et doit être activé par une kinase — souvent <b>virale</b>, d’où la sélectivité. Le nucléotide en porte déjà un et saute cette première étape."
+],
+[
+"Double verrou (aciclovir)",
+"Il n’est activé que par la thymidine kinase <b>du virus</b>, et n’est reconnu que par la polymérase <b>du virus</b> : deux raisons d’être inoffensif pour nos cellules."
+],
+[
+"Inhibiteur non nucléosidique",
+"Il ne ressemble à aucun nucléoside : il se fixe ailleurs sur la polymérase et la bloque en la déformant."
+],
+[
+"Inhibiteur de protéase",
+"Il empêche la coupure des précurseurs protéiques : les particules sortent <b>immatures</b>, donc non infectieuses. Ce sont les -navir du VIH."
+],
+[
+"Inhibiteur d’intégrase",
+"Il empêche l’insertion de l’ADN viral dans le chromosome : ce sont les -gravir."
+],
+[
+"Inhibiteur de neuraminidase",
+"Il empêche la libération des virions grippaux, qui restent collés à la cellule. Efficace seulement dans les <b>48 premières heures</b>."
+],
+[
+"Résistance",
+"Sous la pression d’un antiviral, les variants qui portent la bonne mutation prennent le dessus. D’où les associations de molécules."
+],
+[
+"Traitement suspensif",
+"Il contrôle la réplication sans éliminer le virus : à l’arrêt, celui-ci repart (VIH, VHB). Le traitement <b>curatif</b>, lui, élimine le virus (VHC)."
+],
+[
+"PrEP, TPE",
+"Prophylaxie <b>pré</b>-exposition, prise avant un risque, et traitement <b>post</b>-exposition, commencé dans les heures qui suivent."
+],
+[
+"Sérothérapie",
+"Administration d’anticorps tout prêts : protection immédiate mais brève, à la différence du vaccin."
+],
+[
+"Anticorps monoclonal",
+"Anticorps fabriqué en série, dirigé contre une seule cible : par exemple le nirsévimab contre la protéine F du VRS."
+],
+[
+"Vaccin vivant atténué",
+"Le virus est affaibli mais toujours vivant : il se multiplie un peu, donne une immunité forte et durable, mais est contre-indiqué chez l’immunodéprimé et la femme enceinte."
+],
+[
+"Vaccin inactivé",
+"Le virus est tué : sans risque de maladie, mais immunité plus faible, d’où les rappels et les adjuvants."
+],
+[
+"Vaccin sous-unitaire",
+"Seule une protéine du virus est injectée (Ag HBs, L1 des HPV) ; les <b>pseudo-particules virales</b> en assemblent plusieurs copies pour imiter la forme du virus."
+],
+[
+"Vaccin à ARN messager",
+"On injecte l’ARN codant la protéine de surface, enfermé dans des nanoparticules lipidiques : nos propres cellules la fabriquent."
+],
+[
+"Adjuvant",
+"Substance ajoutée à un vaccin inactivé pour renforcer la réponse immunitaire."
+],
+[
+"Immunité stérilisante",
+"Elle empêche l’infection elle-même, et pas seulement la maladie : c’est le cas des anti-HBs."
+],
+[
+"Couverture vaccinale",
+"Proportion de la population vaccinée : en dessous d’un seuil, les épidémies reviennent, même pour une maladie rare."
+]
+],
+"ed-viro": [
+[
+"Niche écologique",
+"La place qu’occupe un agent dans une population. L’éradication de la variole a laissé une niche vide, que d’autres orthopoxvirus comme le mpox peuvent occuper."
+],
+[
+"Variolisation",
+"Ancêtre de la vaccination : inoculer volontairement un peu de variole pour en faire une forme bénigne. Mortalité d’environ 2 %, contre 30 % pour la maladie naturelle."
+],
+[
+"Réassortiment",
+"Échange de segments entiers entre deux virus segmentés infectant la même cellule."
+],
+[
+"Anticorps neutralisant",
+"Anticorps dirigé contre la structure <b>externe</b> qui sert à l’attachement : il empêche le virus d’entrer. Les autres anticorps restent utiles, mais ne neutralisent pas."
+],
+[
+"Immunité de groupe",
+"Protection indirecte des non-vaccinés, quand assez de personnes sont immunisées pour que la chaîne de transmission se casse."
+],
+[
+"Réversion",
+"Retour d’une souche vaccinale atténuée vers une forme pathogène : c’est le risque du vaccin polio oral."
+],
+[
+"Marqueurs du VHB",
+"Ag HBs (le virus est là), Ag HBe et ADN (il se réplique), anti-HBc (contact naturel), anti-HBs (guérison ou vaccin). Ag HBs plus de six mois : hépatite chronique."
+],
+[
+"gag, pol, env",
+"Les trois gènes du VIH : les protéines de structure, les enzymes, et les glycoprotéines d’enveloppe."
+]
+],
+"metab-general": [
+[
+"Métabolisme",
+"L’ensemble des réactions chimiques de la cellule : l’<b>anabolisme</b> construit en consommant de l’énergie, le <b>catabolisme</b> dégrade en en libérant."
+],
+[
+"Métabolisme de base",
+"La dépense d’énergie au repos complet, à jeun et à température neutre : elle sert à faire battre le cœur, respirer, maintenir les gradients. Elle représente l’essentiel de la dépense quotidienne."
+],
+[
+"Macronutriment",
+"Les trois apporteurs d’énergie : glucides (4 kcal/g), lipides (9 kcal/g), protéines (4 kcal/g). Les <b>micronutriments</b> (vitamines, minéraux) n’apportent pas d’énergie mais sont indispensables."
+],
+[
+"ATP",
+"La monnaie énergétique de la cellule : l’énergie des nutriments sert à fabriquer de l’ATP, que toutes les réactions coûteuses dépensent."
+],
+[
+"Chaîne respiratoire",
+"Suite de complexes de la membrane interne mitochondriale qui transfèrent les électrons du NADH jusqu’à l’oxygène, créant le gradient de protons qui fait tourner l’ATP synthase."
+],
+[
+"NADH, FADH2",
+"Transporteurs d’électrons : ils emportent le pouvoir réducteur des réactions de dégradation jusqu’à la chaîne respiratoire."
+],
+[
+"Cycle de Krebs",
+"Le carrefour final : l’acétyl-CoA, venu des sucres, des graisses ou des acides aminés, y est oxydé et fournit le NADH et le FADH2."
+],
+[
+"Pyruvate",
+"Produit final de la glycolyse : en présence d’oxygène il entre dans la mitochondrie, sinon il est réduit en <b>lactate</b>."
+],
+[
+"Lactate",
+"Forme réduite du pyruvate, fabriquée quand l’oxygène manque ou que la chaîne respiratoire est bloquée. Il n’est pas un déchet : le foie le reconvertit en glucose."
+],
+[
+"Corps cétoniques",
+"Acétoacétate, β-hydroxybutyrate et acétone, fabriqués par le foie au cours du jeûne : ils deviennent le carburant du cerveau, qui ne sait pas brûler les acides gras."
+],
+[
+"Jeûne",
+"Après quelques heures : glycogénolyse ; après un jour : néoglucogenèse ; au-delà : corps cétoniques et épargne protéique."
+],
+[
+"Réserve",
+"Glycogène (foie et muscle, quelques heures) et triglycérides (tissu adipeux, des semaines). Les protéines ne sont pas une réserve : les entamer, c’est perdre du muscle."
+],
+[
+"Voie des pentoses phosphates",
+"Dérivation de la glycolyse qui fournit le <b>NADPH</b> (pour les synthèses et la défense antioxydante) et le ribose des acides nucléiques — et non de l’ATP."
+]
+],
+"metab": [
+[
+"Glycolyse",
+"Dégradation du glucose en pyruvate dans le cytosol : elle fonctionne avec ou sans oxygène et donne un peu d’ATP très vite."
+],
+[
+"Néoglucogenèse",
+"Fabrication de glucose à partir de précurseurs non glucidiques (lactate, glycérol, acides aminés), dans le foie et le rein. Elle maintient la glycémie au jeûne."
+],
+[
+"Glycogénogenèse, glycogénolyse",
+"Mettre le glucose en réserve sous forme de glycogène, ou le ressortir."
+],
+[
+"Lipogenèse",
+"Fabrication d’acides gras à partir de l’acétyl-CoA, après un repas riche : elle a lieu dans le <b>cytosol</b>."
+],
+[
+"Lipolyse",
+"Libération des acides gras du tissu adipeux, au jeûne ou à l’effort."
+],
+[
+"Bêta-oxydation",
+"Dégradation d’un acide gras en acétyl-CoA, deux carbones à la fois, dans la <b>matrice mitochondriale</b>."
+],
+[
+"Acyl-CoA",
+"Forme <b>activée</b> d’un acide gras : rien ne peut lui arriver tant qu’il n’est pas lié au coenzyme A, au prix d’un ATP."
+],
+[
+"Navette de la carnitine",
+"Un acyl-CoA ne traverse pas la membrane interne : la CPT1 le confie à la carnitine, la CPT2 le rend à l’intérieur. C’est la porte d’entrée de la bêta-oxydation."
+],
+[
+"Malonyl-CoA",
+"Premier produit de la lipogenèse, et <b>inhibiteur de la CPT1</b> : après le repas on fabrique et la porte est fermée, à jeun on brûle et elle s’ouvre."
+],
+[
+"Index glycémique",
+"Vitesse à laquelle un aliment élève la glycémie, comparée au glucose pur. Il dépend de la cuisson, de la forme et de ce qu’on mange avec, pas seulement du sucre contenu."
+],
+[
+"FODMAP",
+"Sucres peu absorbés qui fermentent dans le côlon : ils attirent l’eau et produisent du gaz, d’où ballonnements et douleurs chez certains patients."
+],
+[
+"Lactase",
+"Enzyme de la bordure en brosse qui coupe le lactose. Sa disparition après l’enfance explique l’intolérance ; sa persistance est une particularité génétique."
+],
+[
+"Micelle, chylomicron",
+"La micelle transporte les graisses digérées jusqu’à l’entérocyte ; le chylomicron est la lipoprotéine qui les emporte ensuite dans la lymphe puis le sang."
+],
+[
+"Lipoprotéine",
+"Assemblage de lipides et d’apoprotéines qui rend les graisses transportables dans le sang : chylomicrons, VLDL, LDL, HDL."
+],
+[
+"Acide gras essentiel",
+"Acide gras que nos désaturases ne savent pas fabriquer, car elles ne travaillent pas au-delà du 9ᵉ carbone : l’acide linoléique et l’α-linolénique doivent être apportés par l’alimentation."
+],
+[
+"HMG-CoA réductase",
+"Enzyme limitante de la synthèse du cholestérol, qui transforme l’HMG-CoA en mévalonate : c’est la cible des <b>statines</b>."
+],
+[
+"SREBP",
+"Facteur de transcription retenu dans le réticulum quand le cholestérol est abondant ; libéré quand il manque, il augmente les <b>récepteurs LDL</b> et la synthèse."
+],
+[
+"Transamination",
+"Transfert du groupe aminé d’un acide aminé sur un acide α-cétonique, par les aminotransférases (ALAT, ASAT) : elle fabrique les acides aminés non essentiels."
+],
+[
+"Cycle de l’urée",
+"Transformation hépatique de l’ammoniaque, toxique, en urée éliminée par le rein. Son défaut, ou l’insuffisance hépatique, donne une encéphalopathie."
+],
+[
+"Bilan azoté",
+"Différence entre l’azote apporté et l’azote éliminé : positif en croissance, négatif en dénutrition ou en agression."
+],
+[
+"Trou anionique",
+"Différence calculée entre les ions dosés : son élévation indique la présence d’acides anormaux dans le sang."
+],
+[
+"Dénaturation",
+"Perte du repliement, donc de la fonction, sans rupture de la séquence : par la chaleur, l’acidité, les détergents."
+]
+],
+"insuline": [
+[
+"Insulinorésistance",
+"Il faut <b>plus</b> d’insuline pour obtenir le même effet. L’insulinémie monte pour compenser : la glycémie reste longtemps normale."
+],
+[
+"GLUT4",
+"Transporteur du glucose stocké dans des vésicules du muscle et de l’adipocyte : l’insuline le fait venir à la membrane. Sans insuline, pas de translocation, donc pas d’entrée du glucose."
+],
+[
+"Récepteur à activité tyrosine kinase",
+"Récepteur qui, une fois activé, phosphoryle des protéines sur leurs <b>tyrosines</b> : c’est le point de départ du signal."
+],
+[
+"IRS, PI3K, AKT",
+"La voie <b>métabolique</b> de l’insuline : celle qui fait entrer le glucose, stocke le glycogène et freine la lipolyse. C’est elle qui devient sourde."
+],
+[
+"Voie des MAP kinases",
+"La voie <b>mitogénique</b> : croissance et prolifération. Elle reste sensible à l’insuline — d’où, en cas d’hyperinsulinisme, des effets de prolifération (acanthosis nigricans, risque tumoral)."
+],
+[
+"Hyperglycémie provoquée par voie orale",
+"On fait boire 75 g de glucose et on mesure la glycémie à 2 h : au-dessus de 2 g/L, diabète ; entre 1,40 et 2, intolérance au glucose."
+],
+[
+"Index HOMA",
+"Calcul combinant glycémie et insulinémie à jeun, qui estime l’insulinorésistance sans épreuve dynamique."
+],
+[
+"Syndrome métabolique",
+"Association d’une obésité abdominale et d’au moins deux anomalies parmi : glycémie élevée, triglycérides élevés, HDL bas, hypertension."
+],
+[
+"Stéatose",
+"Accumulation de graisse dans le foie. Elle peut évoluer vers l’inflammation puis la fibrose, et elle entretient l’insulinorésistance hépatique."
+],
+[
+"Lipotoxicité",
+"Effet toxique de l’excès d’acides gras, en particulier du palmitate, sur la cellule β : l’insulinosécrétion diminue."
+],
+[
+"Adipokines",
+"Molécules sécrétées par le tissu adipeux : l’adiponectine, protectrice, diminue chez l’obèse, tandis que le TNF-α et l’IL-6 augmentent."
+],
+[
+"Metformine",
+"Premier médicament du diabète de type 2 : elle diminue surtout la production hépatique de glucose et améliore la sensibilité à l’insuline."
+],
+[
+"Analogues du GLP-1",
+"Ils imitent une hormone intestinale : sécrétion d’insuline seulement quand la glycémie est haute, ralentissement de la vidange gastrique, et perte de poids."
+]
+],
+"depistage": [
+[
+"Maladie héréditaire du métabolisme (MHM)",
+"Déficit d’une enzyme, d’un transporteur ou d’un cofacteur : le substrat <b>s’accumule</b> en amont, le produit <b>manque</b> en aval, et des voies de dérivation s’ouvrent."
+],
+[
+"Métabolisme intermédiaire",
+"La suite de réactions qui relie les nutriments à l’énergie et aux constituants cellulaires : c’est là que siègent ces maladies."
+],
+[
+"Compartimentation",
+"Chaque voie a son lieu (cytosol, mitochondrie, peroxysome, lysosome) et son moment (après le repas, à jeun) : la panne ne se révèle donc que dans certaines conditions."
+],
+[
+"Catabolisme (crise)",
+"Toute situation qui force l’organisme à puiser dans ses réserves — jeûne, infection, chirurgie, vomissements — et qui démasque la maladie."
+],
+[
+"Hyperammoniémie",
+"Excès d’ammoniaque dans le sang, toxique pour le cerveau : c’est l’urgence des déficits du cycle de l’urée, comme celui de l’<b>OTC</b>."
+],
+[
+"Acidose métabolique",
+"Chute du pH sanguin par accumulation d’acides organiques : signe d’alerte fréquent des maladies métaboliques."
+],
+[
+"Chromatographie des acides aminés",
+"Examen spécialisé qui sépare et quantifie chaque acide aminé : il oriente vers le bloc en montrant ce qui s’accumule."
+],
+[
+"Profil des acylcarnitines",
+"Il montre quels acides gras sont bloqués avant l’entrée dans la bêta-oxydation : c’est le dépistage des déficits comme le MCAD."
+],
+[
+"Dépistage néonatal",
+"Quelques gouttes de sang au talon vers 48-72 h de vie, pour traiter <b>avant</b> l’apparition des signes."
+],
+[
+"Critères de Wilson et Jungner",
+"Les conditions pour qu’un dépistage soit justifié : maladie grave et connue, test fiable et acceptable, traitement efficace disponible, bénéfice supérieur au coût."
+],
+[
+"Valeur prédictive positive",
+"Probabilité qu’un sujet au test positif soit réellement malade. Elle s’effondre quand la maladie est très rare, d’où le test de confirmation."
+]
+],
+"stress-ox": [
+[
+"Espèces réactives de l’oxygène (ROS)",
+"Dérivés très réactifs de l’oxygène : anion superoxyde, peroxyde d’hydrogène, radical hydroxyle. Produits en permanence, surtout par la chaîne respiratoire."
+],
+[
+"Radical libre",
+"Molécule portant un électron célibataire : elle arrache un électron à sa voisine, qui devient à son tour radicalaire — d’où la <b>réaction en chaîne</b>."
+],
+[
+"Stress oxydant",
+"Déséquilibre entre la production de ROS et les défenses antioxydantes, en faveur des ROS."
+],
+[
+"Fuite d’électrons",
+"Une petite fraction des électrons de la chaîne respiratoire échappe au trajet normal et réduit l’oxygène en superoxyde : la production de ROS est donc inévitable."
+],
+[
+"Superoxyde dismutase (SOD)",
+"Première ligne de défense : elle transforme le superoxyde en peroxyde d’hydrogène."
+],
+[
+"Catalase, glutathion peroxydase",
+"Elles éliminent ensuite le peroxyde d’hydrogène, en eau. La seconde utilise le <b>glutathion réduit</b>, régénéré par la glutathion réductase grâce au NADPH."
+],
+[
+"Radical hydroxyle",
+"Le plus agressif : aucune enzyme ne le détruit, d’où l’importance de neutraliser ses précurseurs."
+],
+[
+"Peroxydation lipidique",
+"Attaque des acides gras insaturés des membranes : la membrane perd son étanchéité et sa fluidité."
+],
+[
+"LDL oxydées",
+"LDL modifiées par les ROS : les macrophages les captent sans limite et deviennent des <b>cellules spumeuses</b>, première étape de la plaque d’athérome."
+],
+[
+"Monoxyde d’azote (NO)",
+"Médiateur vasodilatateur ; combiné au superoxyde, il forme le peroxynitrite, très toxique, et la vasodilatation est perdue — point de départ de la dysfonction endothéliale."
+],
+[
+"Antioxydant",
+"Molécule qui cède un électron sans devenir dangereuse : vitamines C et E, glutathion, caroténoïdes."
+],
+[
+"Hormèse",
+"Une petite dose d’un stress est bénéfique, une forte dose est nocive : c’est pourquoi les ROS de l’exercice sont utiles, et les fortes doses d’antioxydants inefficaces, voire nuisibles."
+]
+],
+"ed1-proteines": [
+[
+"Acide aminé essentiel",
+"Acide aminé que l’organisme ne sait pas fabriquer : il doit venir de l’alimentation."
+],
+[
+"Protéine de haute valeur biologique",
+"Protéine qui contient tous les acides aminés essentiels dans de bonnes proportions (œuf, lait, viande) ; les protéines végétales doivent être associées."
+],
+[
+"Structure primaire, secondaire, tertiaire, quaternaire",
+"La séquence ; les hélices α et feuillets β ; le repliement en trois dimensions ; l’assemblage de plusieurs chaînes."
+],
+[
+"Électrophorèse des protéines",
+"Séparation des protéines sériques selon leur charge et leur taille : albumine, puis les fractions α1, α2, β et γ."
+],
+[
+"Pic monoclonal",
+"Bande étroite dans la zone γ : une seule clone plasmocytaire produit la même immunoglobuline en excès."
+],
+[
+"Hypoalbuminémie",
+"Baisse de l’albumine : par défaut d’apport, par fuite rénale ou digestive, ou par inflammation. Elle fait baisser la pression oncotique."
+],
+[
+"Protéine de l’inflammation",
+"Protéines dont la synthèse hépatique augmente lors d’une inflammation (CRP, fibrinogène) ; l’albumine, elle, diminue."
+]
+],
+"ed2-hydratation": [
+[
+"Osmolarité",
+"Nombre de particules dissoutes par litre de solution : c’est elle, et non la masse, qui commande les mouvements d’eau."
+],
+[
+"Tonicité",
+"Effet réel d’une solution sur le volume de la cellule : seules comptent les particules qui ne traversent pas la membrane (le sodium, pas l’urée)."
+],
+[
+"Secteur intracellulaire / extracellulaire",
+"Les deux grands compartiments de l’eau ; l’extracellulaire se divise en plasma et liquide interstitiel."
+],
+[
+"Natrémie",
+"Concentration de sodium dans le plasma : elle reflète l’état de l’<b>eau</b>, pas celui du sel."
+],
+[
+"Déshydratation extracellulaire",
+"Perte d’eau <b>et</b> de sel : pli cutané, hypotension, perte de poids, avec une natrémie souvent normale."
+],
+[
+"Déshydratation intracellulaire",
+"Perte d’eau pure : la natrémie monte, le patient a soif, la muqueuse est sèche."
+],
+[
+"Hyperhydratation",
+"Excès d’eau : œdèmes et prise de poids si c’est l’extracellulaire ; natrémie basse et signes neurologiques si c’est l’intracellulaire."
+],
+[
+"Pression oncotique",
+"Pression exercée par les protéines du plasma, surtout l’albumine : elle retient l’eau dans le vaisseau. Sa chute donne des œdèmes."
+],
+[
+"ADH",
+"Hormone antidiurétique : elle fait réabsorber l’eau par le rein, et c’est elle qui corrige une osmolarité trop haute."
+],
+[
+"Système rénine-angiotensine-aldostérone",
+"Déclenché par la baisse de volume : il retient le sodium, donc l’eau, et élève la pression."
+],
+[
+"Soluté isotonique, hypotonique",
+"Un soluté isotonique (NaCl 0,9 %) remplit le secteur extracellulaire ; un soluté hypotonique (glucosé) apporte surtout de l’eau libre, qui entre dans les cellules."
+]
+],
+"ed3-foie": [
+[
+"Cytolyse",
+"Destruction des hépatocytes, qui libèrent leurs enzymes : <b>ALAT</b> et ASAT montent. L’ALAT est la plus spécifique du foie."
+],
+[
+"Cholestase",
+"Gêne à l’écoulement de la bile : <b>phosphatases alcalines</b> et <b>GGT</b> montent, avec un ictère, des urines foncées et un prurit."
+],
+[
+"Insuffisance hépatocellulaire",
+"Le foie ne fabrique plus : baisse du <b>TP</b> et du facteur V, de l’albumine, et accumulation d’ammoniaque."
+],
+[
+"Bilirubine libre / conjuguée",
+"La libre vient de la dégradation de l’hème et n’est pas soluble ; le foie la conjugue pour la rendre éliminable dans la bile. Savoir laquelle monte oriente le diagnostic."
+],
+[
+"Ictère",
+"Coloration jaune des téguments par l’accumulation de bilirubine."
+],
+[
+"Hypertension portale",
+"Obstacle au passage du sang dans le foie fibrosé : d’où les varices œsophagiennes, la splénomégalie et l’ascite."
+],
+[
+"Ascite",
+"Liquide dans la cavité péritonéale, favorisé par l’hypertension portale et la chute de l’albumine."
+],
+[
+"Encéphalopathie hépatique",
+"Confusion, astérixis, puis coma : le foie n’épure plus l’ammoniaque, toxique pour le cerveau."
+],
+[
+"Facteur V",
+"Facteur de coagulation fabriqué par le foie et <b>indépendant de la vitamine K</b> : il distingue une insuffisance hépatique d’une simple carence."
+],
+[
+"Cirrhose",
+"Fibrose diffuse avec nodules de régénération : l’architecture du foie est détruite, ce qui explique à la fois l’insuffisance et l’hypertension portale."
+],
+[
+"Sensibilité, spécificité",
+"La sensibilité est la capacité à ne pas rater un malade ; la spécificité, à ne pas accuser un bien-portant. Le dépistage privilégie la première."
+]
+],
+"communication": [
+[
+"Homéostasie",
+"Maintien d’un milieu intérieur stable malgré les variations du dehors : c’est ce que la communication entre cellules sert à assurer."
+],
+[
+"Ligand",
+"La molécule qui se fixe sur le récepteur et porte le message : hormone, neurotransmetteur, facteur de croissance."
+],
+[
+"Récepteur",
+"Protéine qui reconnaît le ligand et <b>traduit</b> sa fixation en un signal intracellulaire. Un même ligand peut avoir plusieurs récepteurs, et donc plusieurs effets."
+],
+[
+"Mode endocrine, paracrine, autocrine",
+"Le message voyage par le sang vers un organe lointain ; agit sur les cellules voisines ; ou revient sur la cellule qui l’a émis."
+],
+[
+"Récepteur ionotrope",
+"Le récepteur <b>est</b> le canal : la fixation du ligand l’ouvre, les ions passent, la réponse est en millisecondes."
+],
+[
+"RCPG",
+"Récepteur couplé aux protéines G : sept passages dans la membrane, il active une protéine G qui change l’activité d’un effecteur (adénylate cyclase, phospholipase C)."
+],
+[
+"Protéine G",
+"Interrupteur moléculaire : actif lié au GTP, inactif une fois le GTP hydrolysé en GDP. C’est cette hydrolyse qui <b>arrête</b> le signal."
+],
+[
+"Second messager",
+"Petite molécule qui diffuse le signal dans la cellule : AMPc, IP3, diacylglycérol, calcium."
+],
+[
+"Amplification",
+"Un récepteur active plusieurs protéines G, chacune produit beaucoup de seconds messagers : un seul ligand mobilise des milliers de molécules."
+],
+[
+"Désensibilisation",
+"Mise en veille du récepteur, par phosphorylation puis internalisation : elle évite l’emballement d’une stimulation prolongée."
+],
+[
+"Récepteur à activité tyrosine kinase (RTK)",
+"Récepteur des facteurs de croissance : la fixation du ligand le <b>dimérise</b>, les deux moitiés se phosphorylent, puis les voies RAS-MAPK et PI3K-AKT partent."
+],
+[
+"Intégrine",
+"Récepteur d’adhérence à la matrice extracellulaire, qui transmet le signal <b>dans les deux sens</b> : du dehors vers la cellule et de la cellule vers le dehors."
+],
+[
+"Récepteur nucléaire",
+"Récepteur intracellulaire des molécules <b>liposolubles</b> (stéroïdes, hormones thyroïdiennes, vitamine D) : le complexe se fixe sur l’ADN et agit comme facteur de transcription. Réponse lente, mais durable."
+],
+[
+"Agoniste, antagoniste",
+"L’un active le récepteur comme le ligand naturel, l’autre l’occupe sans l’activer et empêche la réponse."
+]
+],
+"cycle": [
+[
+"Cycle cellulaire",
+"La suite G1, S (réplication de l’ADN), G2 et M (mitose). G0 est la sortie du cycle, en quiescence."
+],
+[
+"Point de restriction",
+"Moment de G1 au-delà duquel la cellule n’a plus besoin des signaux extérieurs : elle est engagée dans la division."
+],
+[
+"Cycline, CDK",
+"Les cyclines, fabriquées puis détruites à chaque phase, activent les kinases dépendantes des cyclines : c’est l’horloge du cycle."
+],
+[
+"pRb et E2F",
+"pRb retient le facteur E2F ; une fois pRb phosphorylé par les CDK, E2F est libéré et allume les gènes de la phase S."
+],
+[
+"Point de contrôle (checkpoint)",
+"Poste de surveillance qui arrête le cycle tant qu’une étape n’est pas correctement finie : ADN abîmé, réplication incomplète, chromosomes mal attachés."
+],
+[
+"p53",
+"Le « gardien du génome » : devant une lésion de l’ADN, il arrête le cycle (via p21) pour laisser le temps à la réparation, ou déclenche l’apoptose."
+],
+[
+"Oncogène",
+"Gène dont l’activation excessive pousse à la division. Une seule copie mutée suffit : il se comporte de façon <b>dominante</b>, comme une pédale d’accélérateur bloquée."
+],
+[
+"Gène suppresseur de tumeur",
+"Gène qui freine la division ou déclenche la mort. Il faut perdre les <b>deux</b> copies pour en voir l’effet : c’est un frein, et il est récessif."
+],
+[
+"Instabilité génomique",
+"Accumulation d’erreurs et de remaniements quand les points de contrôle et la réparation sont défaillants : le moteur de la progression tumorale."
+],
+[
+"Sénescence",
+"Arrêt définitif du cycle, sans mort : la cellule reste vivante et métaboliquement active, mais ne se divise plus."
+]
+],
+"morts": [
+[
+"Apoptose",
+"Mort <b>programmée</b> et propre : la cellule se rétracte, son noyau se condense, elle se fragmente en corps apoptotiques phagocytés. Pas d’inflammation."
+],
+[
+"Nécrose",
+"Mort <b>accidentelle</b> : la cellule gonfle, sa membrane se rompt et son contenu se déverse, ce qui déclenche une inflammation."
+],
+[
+"Voie intrinsèque",
+"Déclenchée de l’intérieur (lésion de l’ADN, stress) : les protéines pro-apoptotiques perméabilisent la mitochondrie, le cytochrome c sort et active les caspases."
+],
+[
+"Voie extrinsèque",
+"Déclenchée du dehors, par un récepteur de mort (Fas, TNF-R) auquel se lie son ligand."
+],
+[
+"Caspase",
+"Protéase à cystéine qui coupe après un aspartate : les caspases initiatrices activent les caspases effectrices, qui démontent la cellule."
+],
+[
+"Famille Bcl-2",
+"Les arbitres de la mitochondrie : les uns la protègent (Bcl-2, Bcl-xL), les autres la perméabilisent (Bax, Bak). Leur rapport décide."
+],
+[
+"Cytochrome c",
+"Transporteur d’électrons de la chaîne respiratoire ; une fois sorti dans le cytosol, il devient le signal qui assemble l’apoptosome."
+],
+[
+"Nécroptose",
+"Mort programmée mais <b>lytique</b>, par la voie RIPK1-RIPK3-MLKL, quand l’apoptose est empêchée : elle est inflammatoire."
+],
+[
+"Pyroptose",
+"Mort inflammatoire déclenchée par l’inflammasome et la gasdermine : la cellule éclate en libérant l’IL-1β."
+],
+[
+"Ferroptose",
+"Mort par peroxydation des lipides membranaires, dépendante du fer, quand la défense antioxydante (GPX4) est dépassée."
+],
+[
+"Autophagie",
+"La cellule digère ses propres constituants dans les lysosomes : d’abord un mécanisme de <b>survie</b> en cas de manque, parfois une voie de mort."
+],
+[
+"Corps apoptotique",
+"Fragment de cellule entouré de membrane, aussitôt reconnu et phagocyté : rien ne fuit, d’où l’absence d’inflammation."
+],
+[
+"Télomère",
+"Extrémité répétée des chromosomes, qui se raccourcit à chaque division. Trop courte, elle déclenche la sénescence ; la télomérase, réactivée dans les cancers, la reconstitue."
+]
+],
+"oncogenetique": [
+[
+"Prédisposition héréditaire",
+"Une mutation présente dès la naissance dans toutes les cellules, qui augmente fortement le risque de cancer sans le rendre certain."
+],
+[
+"Mutation constitutionnelle / somatique",
+"La première est dans toutes les cellules et transmissible ; la seconde n’existe que dans la tumeur."
+],
+[
+"Modèle des deux évènements (Knudson)",
+"Pour perdre un gène suppresseur, il faut altérer ses deux copies : le sujet prédisposé naît avec la première altération, d’où des cancers plus précoces et souvent multiples."
+],
+[
+"Pénétrance",
+"Proportion de porteurs de la mutation qui développent effectivement la maladie."
+],
+[
+"BRCA1, BRCA2",
+"Gènes de la réparation de l’ADN par recombinaison homologue : leur altération prédispose aux cancers du sein et de l’ovaire."
+],
+[
+"Syndrome de Lynch",
+"Prédisposition aux cancers colorectaux et de l’endomètre, par défaut des gènes du <b>système MMR</b>, qui corrigent les mésappariements."
+],
+[
+"Instabilité des microsatellites (MSI)",
+"Signature d’un défaut du système MMR : les courtes répétitions de l’ADN changent de longueur. Elle oriente vers un syndrome de Lynch et prédit la réponse à l’immunothérapie."
+],
+[
+"Test présymptomatique",
+"Recherche de la mutation familiale chez une personne indemne : encadré, avec consentement et accompagnement psychologique."
+],
+[
+"Surveillance, chirurgie prophylactique",
+"Les deux options chez le porteur : dépistage rapproché, ou ablation préventive de l’organe à risque."
+],
+[
+"Séquençage haut débit",
+"Lecture simultanée de très nombreux gènes de la tumeur, pour trouver une anomalie ciblable."
+]
+],
+"therapies": [
+[
+"Thérapie ciblée",
+"Médicament dirigé contre une <b>anomalie moléculaire précise</b> de la tumeur, et non contre toute cellule qui se divise comme la chimiothérapie."
+],
+[
+"Chromosome Philadelphie",
+"Translocation entre les chromosomes 9 et 22, qui crée le gène de fusion <b>BCR-ABL</b> : une tyrosine kinase active en permanence."
+],
+[
+"Inhibiteur de tyrosine kinase",
+"Petite molécule qui entre dans la cellule et bloque le site de l’ATP de la kinase : les -tinib."
+],
+[
+"Anticorps monoclonal",
+"Grosse protéine qui agit <b>du dehors</b>, sur la partie extracellulaire du récepteur : les -mab."
+],
+[
+"Maladie résiduelle",
+"Les cellules tumorales qui subsistent sans être détectables cliniquement : on les suit par PCR quantitative."
+],
+[
+"Cellule souche tumorale",
+"Cellule quiescente à l’origine de la tumeur, qui échappe aux traitements visant les cellules en division : elle explique les rechutes à l’arrêt."
+],
+[
+"Résistance secondaire",
+"Après une réponse, la tumeur redevient active : une mutation du site de fixation ou l’activation d’une voie de contournement a été sélectionnée."
+],
+[
+"KRAS",
+"Protéine située <b>en aval</b> de l’EGFR : si elle est mutée et donc active en permanence, bloquer le récepteur ne sert à rien."
+],
+[
+"HER2",
+"Récepteur de la famille HER, surexprimé dans certains cancers du sein : cible du trastuzumab."
+],
+[
+"BRAF V600E",
+"Mutation activatrice de la voie des MAP kinases dans le mélanome : cible du vémurafénib, avec une rechute vers six mois si l’on ne verrouille pas aussi MEK."
+],
+[
+"Test compagnon",
+"Examen qui <b>autorise</b> le médicament en vérifiant la cible (HER2, KRAS) et qui sert ensuite au suivi."
+],
+[
+"Toxicité cutanée",
+"Effet de classe des anti-EGFR : l’EGFR étant aussi celui de la peau, on voit une éruption acnéiforme — et elle est souvent corrélée à l’efficacité."
+],
+[
+"Rémission complète",
+"Disparition de tout signe détectable de maladie : ce n’est pas la guérison, car la maladie résiduelle peut persister."
+]
+],
+"differenciation": [
+[
+"Différenciation",
+"Processus par lequel une cellule se spécialise : elle n’utilise qu’une partie de son génome, alors que son ADN reste <b>identique</b> à celui des autres."
+],
+[
+"Totipotente",
+"Capable de donner un organisme entier, annexes comprises : seules les toutes premières cellules de l’embryon le sont."
+],
+[
+"Pluripotente",
+"Capable de donner les trois feuillets embryonnaires, donc tous les tissus, mais pas le placenta : les cellules ES et les iPS."
+],
+[
+"Multipotente",
+"Capable de donner plusieurs types d’un même tissu : les cellules souches hématopoïétiques, par exemple."
+],
+[
+"Cellule souche",
+"Cellule capable à la fois de se <b>renouveler</b> à l’identique et de donner des cellules différenciées."
+],
+[
+"Blastocyste",
+"Stade embryonnaire d’environ cinq jours, creux, dont la <b>masse cellulaire interne</b> fournit les cellules ES."
+],
+[
+"Corps embryoïde",
+"Agrégat de cellules ES en culture, qui se différencie spontanément dans les trois feuillets : la preuve de la pluripotence."
+],
+[
+"Organoïde",
+"Mini-organe cultivé in vitro, qui reproduit en partie l’architecture et les fonctions de l’organe réel."
+],
+[
+"Épigénétique",
+"Modifications qui changent l’expression des gènes <b>sans changer la séquence</b> de l’ADN : méthylation, modifications des histones. C’est la mémoire de la spécialisation."
+],
+[
+"Reprogrammation",
+"Effacer ces marques pour ramener une cellule différenciée à un état antérieur."
+],
+[
+"Clonage (transfert nucléaire)",
+"On place le noyau d’une cellule somatique dans un ovocyte énucléé : le cytoplasme de l’ovocyte reprogramme le noyau."
+],
+[
+"Cellule iPS",
+"Cellule adulte reprogrammée en cellule pluripotente par l’introduction de quelques facteurs de transcription : elle évite le recours à l’embryon."
+],
+[
+"Tératome",
+"Tumeur contenant des tissus des trois feuillets : c’est le risque majeur des cellules pluripotentes injectées telles quelles."
+],
+[
+"Embryon surnuméraire",
+"Embryon conçu par fécondation in vitro et congelé, sans projet parental : sa recherche est encadrée par l’Agence de la biomédecine."
+]
+],
+"ed1-sein": [
+[
+"Carcinome",
+"Cancer développé à partir d’un épithélium — la très grande majorité des cancers du sein."
+],
+[
+"In situ / infiltrant",
+"In situ, les cellules tumorales restent derrière la membrane basale ; infiltrant, elles l’ont franchie et peuvent métastaser."
+],
+[
+"Récepteurs hormonaux",
+"Récepteurs aux œstrogènes et à la progestérone exprimés par la tumeur : leur présence autorise l’hormonothérapie et est de meilleur pronostic."
+],
+[
+"Triple négatif",
+"Tumeur sans récepteurs hormonaux et sans surexpression de HER2 : ni hormonothérapie ni anti-HER2, d’où une prise en charge plus difficile."
+],
+[
+"Grade",
+"Évaluation au microscope de l’agressivité : différenciation, taille des noyaux, nombre de mitoses."
+],
+[
+"Ki-67",
+"Marqueur de prolifération : il indique la proportion de cellules en cycle."
+],
+[
+"Ganglion sentinelle",
+"Le premier ganglion qui draine la tumeur : s’il est indemne, on évite le curage axillaire et ses séquelles."
+],
+[
+"Classification TNM",
+"Taille de la tumeur, atteinte ganglionnaire, métastases : la grammaire commune du pronostic."
+],
+[
+"Traitement néoadjuvant / adjuvant",
+"Avant la chirurgie, pour réduire la tumeur ; ou après, pour détruire les cellules résiduelles."
+],
+[
+"Dépistage organisé",
+"Mammographie tous les deux ans de 50 à 74 ans, avec double lecture."
+]
+],
+"ed2-bmcp": [
+[
+"Marqueur tumoral",
+"Molécule produite par la tumeur et dosable dans le sang : utile surtout au <b>suivi</b>, rarement au diagnostic, car peu spécifique."
+],
+[
+"Réunion de concertation pluridisciplinaire",
+"Réunion où chirurgien, oncologue, radiologue et pathologiste décident ensemble du traitement : elle est obligatoire."
+],
+[
+"Essai clinique de phase I, II, III",
+"La tolérance et la dose ; l’efficacité préliminaire ; la comparaison au traitement de référence."
+],
+[
+"Survie globale, survie sans progression",
+"Le temps jusqu’au décès ; le temps jusqu’à la reprise de la maladie. La seconde se mesure plus vite, mais compte moins pour le patient."
+]
+],
+"bases": [
+[
+"Rayons X",
+"Rayonnement électromagnétique <b>ionisant</b>, produit par le freinage d’électrons sur une cible : il traverse les tissus et c’est son atténuation qui fait l’image."
+],
+[
+"mAs et kV",
+"Les mAs règlent la <b>quantité</b> de photons (donc le bruit et la dose) ; les kV règlent leur <b>énergie</b> (donc la pénétration et le contraste)."
+],
+[
+"Atténuation",
+"Diminution du faisceau en traversant la matière, d’autant plus forte que le tissu est dense et épais. Elle est <b>exponentielle</b>."
+],
+[
+"Ionisant",
+"Capable d’arracher un électron à un atome, donc de casser l’ADN : c’est ce qui distingue rayons X et médecine nucléaire de l’échographie et de l’IRM."
+]
+],
+"modalites": [
+[
+"Justification, optimisation",
+"Deux principes : ne faire l’examen que s’il change la prise en charge, et une fois décidé, employer la dose la plus faible possible."
+],
+[
+"Contraste naturel",
+"Différence de densité qui existe déjà : air contre tissus mous, os contre tissus mous. Les vaisseaux, eux, ont la densité des tissus mous et exigent un produit."
+],
+[
+"Produit de contraste iodé",
+"Produit injecté qui augmente la densité du sang. Effets à connaître : chaleur et goût métallique (effet <b>osmolaire</b>, non allergique), hypersensibilité, risque rénal, metformine, surcharge de la thyroïde."
+],
+[
+"Amplificateur de brillance",
+"Dispositif qui transforme les rayons X en lumière, puis en électrons accélérés, pour donner une image dynamique bien moins irradiante que l’ancienne radioscopie."
+],
+[
+"Projection",
+"Une radiographie additionne tout ce qui est sur le trajet du rayon : d’où l’agrandissement, la déformation et la superposition."
+],
+[
+"Unité Hounsfield",
+"Échelle de densité du scanner : eau 0, air environ −1000, os environ +1000."
+],
+[
+"Fenêtrage",
+"Choix de la tranche de l’échelle affichée en niveaux de gris : une même acquisition se lit en fenêtre parenchymateuse, médiastinale ou osseuse."
+],
+[
+"Rétroprojection filtrée",
+"On réétale chaque projection sur l’image puis on soustrait un fond, pour corriger le flou que l’épandage crée."
+],
+[
+"Reconstruction itérative",
+"On part d’une image estimée, on simule les projections, on compare aux mesures et on corrige — plusieurs fois. Moins de bruit, donc moins de dose."
+],
+[
+"Acquisition hélicoïdale",
+"La table avance pendant que le tube tourne : le trajet dessine une hélice, l’examen est beaucoup plus rapide."
+],
+[
+"Scanner spectral",
+"Acquisition à deux énergies : elle sépare les matériaux (iode, calcium, acide urique) et permet des images sans produit reconstruites a posteriori."
+],
+[
+"Traceur",
+"Molécule marquée par un isotope radioactif, administrée en quantité infime : elle suit une fonction sans la modifier — c’est l’<b>indiscernabilité</b>."
+],
+[
+"Gamma-caméra",
+"Collimateur, cristal de NaI(Tl) qui transforme le photon γ en lumière, photomultiplicateurs qui la transforment en signal : X et Y donnent la position, Z l’énergie."
+],
+[
+"Collimateur",
+"Plaque percée de trous qui n’accepte que les photons venus d’une direction donnée : sans lui, pas d’image, mais il arrête l’immense majorité des photons."
+],
+[
+"TEMP et TEP",
+"Tomographie d’émission <b>monophotonique</b> (un photon, la caméra tourne) et tomographie par émission de <b>positons</b> (deux photons opposés, détectés en coïncidence)."
+],
+[
+"Imagerie hybride",
+"Machine qui fait les deux examens dans la même position : le nucléaire dit où ça fonctionne, le scanner dit où c’est."
+],
+[
+"Théranostique",
+"Même molécule vectrice pour <b>voir</b> et pour <b>traiter</b> : on change seulement l’isotope, d’émetteur γ à émetteur β."
+],
+[
+"Effet photoélectrique",
+"Le photon est absorbé entièrement par un électron profond : très dépendant du numéro atomique, c’est lui qui donne le contraste — et qui explique l’intérêt de l’iode et du calcium."
+],
+[
+"Grille antidiffusante",
+"Fines lames de plomb placées devant le détecteur : elles n’acceptent que les photons venus en ligne droite et arrêtent les diffusés."
+],
+[
+"Détecteur numérique",
+"Il convertit les rayons X en charges électriques, directement ou en passant par la lumière, et chaque pixel additionne les charges reçues."
+],
+[
+"Topogramme",
+"Cliché de repérage, en projection, réalisé avant l’acquisition pour délimiter la zone à explorer."
+],
+[
+"Collimation, pitch",
+"L’épaisseur des coupes acquises, et le rapport entre l’avance de la table et l’épaisseur explorée par tour : ils règlent la finesse et la dose."
+],
+[
+"Artefact métallique",
+"Traînées claires et sombres autour d’une prothèse, parce que le métal absorbe presque tout le faisceau."
+],
+[
+"PDS et IDV",
+"Les deux indices de dose du scanner : le produit dose-longueur et l’indice de dose par volume, à reporter dans le compte rendu."
+]
+],
+"imagerie-2": [
+[
+"Image planaire",
+"Image en projection obtenue sans faire tourner la caméra : rapide, mais tout se superpose."
+],
+[
+"Acquisition dynamique",
+"Série d’images dans le temps : on « filme » le passage du traceur et l’on trace des courbes (rein, cœur)."
+],
+[
+"Synchronisation à l’ECG",
+"On découpe le cycle cardiaque en intervalles et l’on additionne les battements : on obtient un cœur battant et la fraction d’éjection."
+],
+[
+"Détecteur CZT",
+"Semi-conducteur qui convertit directement le photon en signal, sans cristal ni photomultiplicateur : meilleure résolution en énergie, examens plus courts, dose plus faible."
+],
+[
+"Positon",
+"Électron de charge positive, émis par certains isotopes ; il s’annihile avec un électron et produit <b>deux photons de 511 keV</b> partant à 180°."
+],
+[
+"Coïncidence",
+"Détection simultanée de ces deux photons : la ligne qui joint les deux détecteurs contient le lieu de l’annihilation. Les coïncidences diffusées ou fortuites, elles, faussent l’image."
+],
+[
+"Correction d’atténuation",
+"Les photons venus du centre du corps sont plus absorbés : le scanner associé mesure cette absorption et corrige l’image."
+],
+[
+"Temps de vol",
+"On mesure le minuscule décalage d’arrivée des deux photons pour situer l’annihilation <b>sur</b> la ligne : l’image est moins bruitée."
+],
+[
+"FDG",
+"Analogue du glucose marqué au fluor 18 : capté comme le glucose, il est phosphorylé puis <b>piégé</b> dans la cellule, d’où l’image des tissus qui consomment beaucoup."
+],
+[
+"SUV",
+"Valeur de fixation normalisée : la fixation rapportée à la dose injectée et au poids. Elle permet de comparer deux examens d’un même patient."
+],
+[
+"Ultrasons",
+"Ondes mécaniques de haute fréquence : elles ont besoin d’un milieu matériel, ne sont pas ionisantes, et se réfléchissent aux interfaces."
+],
+[
+"Échogénicité",
+"Capacité d’un tissu à renvoyer les ultrasons : anéchogène (noir, liquide), hypoéchogène, hyperéchogène (blanc)."
+],
+[
+"Cône d’ombre",
+"Zone noire derrière une structure qui arrête les ultrasons (calcul, os). À l’inverse, le <b>renforcement postérieur</b> apparaît derrière un liquide."
+],
+[
+"Effet Doppler",
+"Décalage de fréquence de l’onde renvoyée par le sang en mouvement : il mesure la vitesse et le sens du flux."
+],
+[
+"RMN",
+"Résonance magnétique nucléaire : dans un champ puissant, les protons s’alignent ; une onde radio les bascule ; en revenant, ils émettent le signal."
+],
+[
+"T1 et T2",
+"Les deux temps de relaxation : T1 est le retour de l’aimantation longitudinale, T2 la perte de la cohérence transversale. Ils donnent les deux grands contrastes."
+],
+[
+"Pondération",
+"Choix des paramètres de la séquence pour faire ressortir T1, T2 ou la densité de protons : la même coupe change complètement d’aspect."
+],
+[
+"Gradient",
+"Petites variations du champ magnétique dans l’espace : elles font résonner chaque point à une fréquence propre, ce qui permet de le localiser. Ce sont elles qui font le bruit de l’IRM."
+],
+[
+"Séquence",
+"Succession programmée d’impulsions et de gradients : écho de spin, écho de gradient, diffusion, FLAIR."
+],
+[
+"Gadolinium",
+"Produit de contraste de l’IRM : il raccourcit le T1 et rend hyperintenses les zones où il diffuse, là où la barrière est rompue."
+],
+[
+"Effet Compton",
+"Le photon est dévié en cédant une partie de son énergie : il produit le <b>rayonnement diffusé</b>, qui brouille l’image et irradie l’entourage."
+]
+],
+"scanner": [
+[
+"Temps artériel, portal, tardif",
+"Moments d’acquisition après l’injection : chaque organe et chaque lésion se rehaussent à un temps donné, ce qui aide à les caractériser."
+],
+[
+"Rehaussement",
+"Augmentation de densité après injection : elle traduit la vascularisation de la structure."
+],
+[
+"Reconstruction multiplanaire",
+"À partir des coupes axiales, on recalcule des images dans les autres plans, voire en volume."
+],
+[
+"Artefact de mouvement",
+"Flou ou dédoublement dû à la respiration ou au battement cardiaque, corrigé en raccourcissant l’acquisition ou en synchronisant."
+]
+],
+"irm-contrastes": [
+[
+"Hypersignal, hyposignal",
+"Plus clair ou plus sombre que le tissu de référence <b>dans la séquence considérée</b> : un même tissu change selon la pondération."
+],
+[
+"Séquence FLAIR",
+"Séquence T2 dans laquelle le signal du liquide céphalo-rachidien est annulé : les lésions périventriculaires deviennent bien visibles."
+],
+[
+"Diffusion",
+"Séquence sensible aux mouvements de l’eau : une restriction de la diffusion signe l’œdème cytotoxique, donc l’<b>infarctus récent</b>."
+],
+[
+"Saturation de graisse",
+"Technique qui éteint le signal de la graisse, pour distinguer graisse et produit de contraste, tous deux en hypersignal T1."
+],
+[
+"Angio-IRM",
+"Imagerie des vaisseaux par IRM, avec ou sans injection, en exploitant le mouvement du sang."
+],
+[
+"Contre-indications de l’IRM",
+"Corps étrangers ferromagnétiques, certains dispositifs implantés, et la claustrophobie : le champ magnétique est permanent, même machine éteinte."
+],
+[
+"Antenne",
+"Bobine réceptrice placée au contact de la région examinée : plus elle est proche, meilleur est le rapport signal sur bruit."
+]
+],
+"radioprotection": [
+[
+"Effet déterministe",
+"Effet à <b>seuil</b>, dont la gravité augmente avec la dose : radiodermite, cataracte, stérilité. Il ne survient pas en imagerie diagnostique courante."
+],
+[
+"Effet stochastique",
+"Effet <b>sans seuil</b>, dont seule la probabilité augmente avec la dose : cancers radio-induits et effets héréditaires."
+],
+[
+"Principes de radioprotection",
+"Justification, optimisation (ALARA : aussi bas que raisonnablement possible) et limitation des doses pour les travailleurs et le public."
+],
+[
+"Zone contrôlée, zone surveillée",
+"Délimitations réglementaires autour des sources, avec accès et surveillance adaptés."
+],
+[
+"Dosimètre",
+"Appareil porté par le professionnel pour mesurer sa dose reçue, passif (lu périodiquement) ou opérationnel (lecture directe)."
+],
+[
+"Tablier plombé, distance, temps",
+"Les trois leviers de protection : s’écranter, s’éloigner — la dose décroît avec le carré de la distance — et réduire la durée d’exposition."
+],
+[
+"Règle des dix jours, grossesse",
+"Précautions chez la femme en âge de procréer : rechercher une grossesse, différer ou choisir une technique non irradiante quand c’est possible."
+],
+[
+"Dose, gray, sievert",
+"L’énergie déposée par kilo se mesure en <b>gray</b> ; le sievert la pondère par la nocivité du rayonnement et la sensibilité de l’organe."
+]
+],
+"dev-snc": [
+[
+"Gastrulation",
+"Passage du disque à deux feuillets au disque à trois feuillets (ectoderme, mésoderme, endoderme), vers J14-J16."
+],
+[
+"Neurulation",
+"Formation du tube neural : la plaque neurale se creuse en gouttière, les bourrelets se rejoignent et fusionnent."
+],
+[
+"Tube neural",
+"Ébauche de tout le système nerveux central ; sa cavité deviendra le système ventriculaire et le canal de l’épendyme."
+],
+[
+"Crêtes neurales",
+"Cellules qui quittent les bourrelets au moment de la fermeture et migrent partout : elles donnent le système nerveux périphérique, les mélanocytes, une partie du squelette de la face."
+],
+[
+"Vésicules encéphaliques",
+"Les trois vésicules primitives (prosencéphale, mésencéphale, rhombencéphale), qui deviennent cinq : télencéphale, diencéphale, mésencéphale, métencéphale, myélencéphale."
+],
+[
+"Lame alaire / lame fondamentale",
+"Les deux moitiés du tube neural : dorsale et <b>sensitive</b>, ventrale et <b>motrice</b>, séparées par le sillon limitant."
+],
+[
+"Gènes Hox",
+"Gènes à homéoboîte qui donnent à chaque segment son identité le long de l’axe <b>antéro-postérieur</b>."
+],
+[
+"Shh (Sonic hedgehog)",
+"Morphogène sécrété par le plancher, qui <b>ventralise</b> le tube neural ; les BMP, venus du toit, le dorsalisent. Deux gradients opposés."
+],
+[
+"Morphogène",
+"Molécule diffusible dont la <b>concentration</b> indique à la cellule où elle se trouve, et donc ce qu’elle doit devenir."
+],
+[
+"Neuroblaste",
+"Cellule née dans la zone ventriculaire, déjà engagée vers le destin neuronal, et qui va migrer."
+],
+[
+"Anomalie de fermeture",
+"Défaut de fermeture du tube neural : anencéphalie en haut, spina bifida en bas. La prévention repose sur l’acide folique avant la conception."
+],
+[
+"Gliome de la ligne médiane",
+"Tumeur de l’enfant développée sur le trajet des structures médianes (tronc, thalamus) : elle illustre le lien entre développement et oncologie."
+]
+],
+"csn-1": [
+[
+"Division asymétrique",
+"Une cellule souche donne une cellule souche <b>et</b> une cellule engagée : c’est ainsi que le stock se maintient tout en produisant."
+],
+[
+"Division symétrique",
+"Les deux filles sont identiques : soit deux souches (expansion du stock), soit deux cellules engagées (épuisement)."
+],
+[
+"Hiérarchie ontogénique",
+"L’échelle des potentiels : totipotente, pluripotente, multipotente, unipotente — on ne remonte pas cette échelle naturellement."
+],
+[
+"Cellule souche neurale",
+"Cellule du système nerveux capable de s’auto-renouveler et de donner les trois lignées : neurones, astrocytes, oligodendrocytes."
+],
+[
+"Zygote, blastomère, blastocyste",
+"L’œuf fécondé ; les cellules des premières divisions ; le stade creux à environ cinq jours, fait du trophoblaste et de la masse cellulaire interne."
+],
+[
+"Neuroépithélium",
+"Épithélium du tube neural, premier réservoir de cellules souches : il s’expand d’abord, puis se transforme en glie radiaire."
+],
+[
+"Glie radiaire",
+"Cellule allongée qui va de la zone ventriculaire à la surface : elle est à la fois la <b>cellule souche</b> du cortex et le <b>rail</b> sur lequel les neurones migrent."
+],
+[
+"Neurogenèse, gliogenèse",
+"Production des neurones, puis des cellules gliales : l’ordre est constant, les neurones d’abord."
+],
+[
+"Migration radiaire",
+"Montée des neurones le long de la glie radiaire ; le cortex se construit de l’<b>intérieur vers l’extérieur</b>, les derniers arrivés occupant les couches superficielles."
+]
+],
+"csn-2": [
+[
+"Neurogenèse adulte",
+"Production de nouveaux neurones après la naissance : longtemps niée, elle est admise chez l’animal dans deux régions."
+],
+[
+"Zone sous-ventriculaire (SVZ)",
+"Première niche : les neuroblastes y naissent, migrent par le <b>courant migratoire rostral</b> et s’intègrent dans le bulbe olfactif."
+],
+[
+"Zone sous-granulaire (SGZ)",
+"Seconde niche, dans le gyrus denté de l’hippocampe : les nouveaux neurones y migrent très peu et s’intègrent sur place."
+],
+[
+"Neuroblaste",
+"Jeune neurone encore migrant, reconnaissable à ses marqueurs (doublecortine, DCX)."
+],
+[
+"Marqueur",
+"Protéine propre à un stade, révélée par immunomarquage : GFAP pour l’astrocyte, DCX pour le neuroblaste, NeuN pour le neurone mature."
+],
+[
+"Gène rapporteur",
+"Gène introduit qui fabrique une protéine visible (GFP) sous le contrôle d’un promoteur choisi : il permet de suivre une lignée cellulaire."
+],
+[
+"BrdU",
+"Analogue de la thymidine incorporé lors de la réplication : les cellules qui se sont divisées pendant l’exposition restent marquées — c’est la preuve d’une division."
+],
+[
+"Intégration synaptique",
+"Dernière étape : le nouveau neurone reçoit et établit des synapses, et devient fonctionnel."
+],
+[
+"Niche",
+"Microenvironnement qui entretient la cellule souche : contacts, vaisseaux, facteurs sécrétés. Hors de sa niche, elle se différencie."
+]
+],
+"cortex": [
+[
+"Substance grise, substance blanche",
+"La grise contient les corps cellulaires, la blanche les axones myélinisés."
+],
+[
+"Neurone pyramidal",
+"Grand neurone excitateur, à glutamate, avec une dendrite apicale montante : la cellule de sortie du cortex."
+],
+[
+"Interneurone",
+"Petit neurone local, le plus souvent inhibiteur, à GABA : il règle l’activité des pyramidaux."
+],
+[
+"Astrocyte",
+"Cellule gliale de soutien métabolique : elle entoure les synapses, recapte les neurotransmetteurs et participe à la barrière hémato-encéphalique."
+],
+[
+"Oligodendrocyte",
+"Cellule qui fabrique la myéline dans le système nerveux <b>central</b> ; la cellule de Schwann fait le même travail en périphérie."
+],
+[
+"Microglie",
+"Macrophage résident du cerveau : surveillance, phagocytose, réaction inflammatoire."
+],
+[
+"Aires de Brodmann",
+"Découpage du cortex d’après sa <b>cytoarchitecture</b> : aire 4 motrice primaire, 17 visuelle primaire, 41-42 auditive."
+],
+[
+"Cortex primaire, secondaire, associatif",
+"Le primaire reçoit ou commande directement ; le secondaire interprète ; l’associatif intègre plusieurs modalités."
+],
+[
+"Circuit trisynaptique",
+"Le circuit de l’hippocampe : cortex entorhinal → gyrus denté → CA3 → CA1."
+],
+[
+"Dégénérescence neurofibrillaire",
+"Accumulation intraneuronale de protéine <b>tau</b> anormalement phosphorylée : lésion de la maladie d’Alzheimer, révélée en immunohistochimie."
+],
+[
+"Plaque amyloïde",
+"Dépôt <b>extracellulaire</b> de peptide Aβ. Avec la pathologie tau, elle définit la lésion d’Alzheimer ; la topographie la distingue du vieillissement normal."
+],
+[
+"Crise épileptique",
+"Manifestation clinique d’une décharge hypersynchrone de neurones ; l’<b>épilepsie</b> est la maladie faite de la répétition de ces crises."
+]
+],
+"cervelet": [
+[
+"Cortex cérébelleux",
+"Trois couches constantes : moléculaire, des cellules de Purkinje, et granulaire."
+],
+[
+"Cellule de Purkinje",
+"Grand neurone <b>inhibiteur</b> (GABA), à l’arborisation dendritique plane : c’est la <b>seule sortie</b> du cortex cérébelleux."
+],
+[
+"Grain (cellule granulaire)",
+"Le neurone le plus nombreux du cerveau : son axone monte, se divise en T et forme les <b>fibres parallèles</b>."
+],
+[
+"Fibre moussue",
+"Afférence qui se termine sur les grains, dans un <b>glomérule</b> ; elle agit donc indirectement sur la Purkinje."
+],
+[
+"Fibre grimpante",
+"Afférence venue de l’olive bulbaire, qui s’enroule directement autour d’une Purkinje : un seul potentiel y provoque une réponse massive."
+],
+[
+"Noyaux cérébelleux profonds",
+"Relais de sortie du cervelet : les Purkinje les inhibent, et c’est d’eux que part l’information vers le reste du cerveau."
+],
+[
+"Hodologie",
+"L’étude des connexions : d’où vient l’information, où elle va."
+],
+[
+"Syndrome cérébelleux",
+"Ataxie, dysmétrie, tremblement d’action, dysarthrie, hypotonie : le mouvement est mal calibré, mais la force est conservée."
+],
+[
+"Lèvre rhombique",
+"Zone germinative dorsale du métencéphale, d’où naissent les grains du cervelet — et d’où peut naître le <b>médulloblastome</b>."
+],
+[
+"Médulloblastome",
+"Tumeur embryonnaire du cervelet de l’enfant, liée notamment à la voie <b>SHH</b> : elle illustre le lien entre développement et cancer."
+]
+],
+"vision": [
+[
+"Les trois tuniques",
+"De dehors en dedans : la tunique fibreuse (sclère et cornée), l’uvée (choroïde, corps ciliaire, iris) et la rétine."
+],
+[
+"Limbe scléro-cornéen",
+"Jonction entre la sclère et la cornée : c’est là que siègent les cellules souches qui régénèrent l’épithélium cornéen."
+],
+[
+"Avasculaire",
+"Sans vaisseaux : c’est le cas de la cornée, ce qui explique sa transparence, sa nutrition par l’humeur aqueuse et les larmes, et la bonne tolérance des greffes."
+],
+[
+"Membrane de Bowman, de Descemet",
+"Les deux lames qui encadrent le stroma : la première ne se régénère pas (d’où la cicatrice), la seconde est la lame basale de l’endothélium."
+],
+[
+"Endothélium cornéen",
+"Une seule couche de cellules qui <b>pompent</b> l’eau hors du stroma et le maintiennent déturgescent : leur perte donne un œdème et une cornée trouble."
+],
+[
+"Kératite",
+"Inflammation de la cornée. L’<b>ulcère</b> est une perte de substance, mise en évidence par la fluorescéine."
+],
+[
+"Humeur aqueuse",
+"Liquide sécrété par les procès ciliaires, évacué dans l’angle irido-cornéen : son défaut d’écoulement élève la pression et fait le <b>glaucome</b>."
+],
+[
+"Accommodation",
+"Mise au point : le muscle ciliaire se contracte, la zonule se relâche et le cristallin se bombe."
+],
+[
+"Épithélium pigmentaire",
+"Couche qui absorbe la lumière parasite, recycle les disques des photorécepteurs et les nourrit : sa dégénérescence est au cœur de la <b>DMLA</b>."
+],
+[
+"Photorécepteurs",
+"Les cônes, de la vision des couleurs et des détails, concentrés dans la macula ; les bâtonnets, de la vision nocturne et périphérique."
+],
+[
+"Macula, fovéa",
+"La zone de la vision précise ; en son centre, la fovéa, où les cônes sont les plus serrés et les couches internes écartées."
+],
+[
+"Papille",
+"Point de sortie du nerf optique : sans photorécepteur, c’est la <b>tache aveugle</b>."
+],
+[
+"Chirurgie réfractive (LASIK)",
+"On découpe un volet puis on remodèle le stroma au laser pour changer la puissance de la cornée."
+]
+],
+"sens": [
+[
+"Organe des sens primaire, secondaire, tertiaire",
+"Primaire : le neurone lui-même reçoit le stimulus (olfaction). Secondaire : une cellule sensorielle non nerveuse transmet à un neurone (goût, audition). Tertiaire : une cellule reliée à des terminaisons libres."
+],
+[
+"Transduction",
+"Conversion d’un stimulus physique ou chimique en signal électrique."
+],
+[
+"Neuroépithélium olfactif",
+"Épithélium du toit des fosses nasales : neurones olfactifs, cellules de soutien et cellules basales — qui permettent un renouvellement <b>permanent</b> des neurones."
+],
+[
+"Cil olfactif",
+"Prolongement immobile baigné de mucus, où siègent les récepteurs : l’axonème y est en <b>9+0</b>, alors qu’un cil mobile est en 9+2."
+],
+[
+"Récepteur métabotropique",
+"Récepteur couplé à une protéine G : il agit par un second messager, plus lentement qu’un canal, mais avec amplification."
+],
+[
+"Glomérule olfactif",
+"Point de convergence, dans le bulbe, de tous les neurones portant le <b>même</b> récepteur : c’est ce qui donne la carte des odeurs."
+],
+[
+"Vésicule optique, cristallinienne",
+"Les deux ébauches : l’évagination du diencéphale qui donnera la rétine, et l’épaississement de l’ectoderme qui donnera le cristallin."
+],
+[
+"Cyclopie, colobome",
+"Malformations : fusion des ébauches oculaires ; défaut de fermeture de la fente optique."
+],
+[
+"Les dix couches de la rétine",
+"De l’épithélium pigmentaire aux fibres du nerf optique ; la lumière les traverse toutes avant d’atteindre les photorécepteurs."
+],
+[
+"Cellules bipolaires, ganglionnaires",
+"La chaîne verticale de la rétine : photorécepteur → bipolaire → ganglionnaire, dont les axones forment le nerf optique."
+],
+[
+"Cellules horizontales, amacrines",
+"Les connexions latérales, qui règlent le contraste et le contour."
+]
+],
+"drosophile": [
+[
+"Œil composé",
+"Œil fait de centaines d’unités identiques, les <b>ommatidies</b>, chacune pointant dans une direction."
+],
+[
+"Ommatidie",
+"L’unité de l’œil composé : une cornée, un pseudocône, des cellules du cône, des cellules pigmentaires et huit photorécepteurs."
+],
+[
+"Rhabdomère",
+"Empilement de microvillosités d’un photorécepteur, où se concentre la rhodopsine : c’est l’équivalent fonctionnel de l’article externe des vertébrés."
+],
+[
+"Photorécepteur rhabdomérique / ciliaire",
+"Deux grandes familles : celle des invertébrés, où le pigment est sur des microvillosités et qui <b>dépolarise</b> à la lumière, et celle des vertébrés, où il est sur un cil et qui <b>hyperpolarise</b>."
+],
+[
+"Rhodopsine",
+"Pigment visuel : une protéine (opsine) liée au rétinal, dont l’isomérisation par un photon déclenche la transduction."
+],
+[
+"PAX6",
+"Gène « maître » de l’œil, conservé de la mouche à l’homme : sa mutation donne l’aniridie chez l’humain, un œil absent chez la drosophile."
+],
+[
+"Modèle animal",
+"Organisme choisi pour la facilité de sa génétique et la conservation des mécanismes : ce qu’on y apprend éclaire la pathologie humaine."
+]
+],
+"transparisation": [
+[
+"Immunomarquage indirect",
+"Un premier anticorps reconnaît la protéine, un second, fluorescent, reconnaît le premier : le signal est amplifié et le même second anticorps sert pour beaucoup de cibles."
+],
+[
+"Fluorescence",
+"Une molécule absorbe la lumière à une longueur d’onde et la réémet à une plus grande : c’est le déplacement de Stokes, qui permet de séparer excitation et signal."
+],
+[
+"Microscopie confocale",
+"On n’enregistre que la lumière venue du plan focal, grâce à un trou de filtrage : les coupes optiques sont nettes, mais l’acquisition est lente."
+],
+[
+"Opacité d’un tissu",
+"Elle vient de trois phénomènes : l’absorption par les pigments, la diffusion de la lumière, et les différences d’indice de réfraction entre eau, lipides et protéines."
+],
+[
+"Transparisation",
+"Rendre un organe transparent en retirant les lipides et en homogénéisant l’indice de réfraction, pour l’imager <b>entier</b> sans le couper."
+],
+[
+"iDISCO",
+"Méthode de transparisation <b>hydrophobe</b> : déshydratation, délipidation, puis immersion dans un milieu d’indice adapté."
+],
+[
+"Microscopie à feuillet de lumière",
+"On éclaire une <b>tranche</b> de l’échantillon par le côté et on photographie perpendiculairement : rapide, peu de photoblanchiment, idéale pour un organe entier."
+],
+[
+"Reconstruction 3D",
+"Les logiciels empilent les plans et permettent de mesurer, segmenter et suivre des trajets cellulaires en volume."
+]
+],
+"atlas": [
+[
+"Semaine d’aménorrhée (SA)",
+"Compte à partir du premier jour des dernières règles : deux semaines de plus que l’âge réel de l’embryon."
+],
+[
+"Longueur cranio-caudale (CRL)",
+"Mesure du sommet du crâne au bas du tronc, qui sert à dater précisément un fœtus."
+],
+[
+"Immunohistochimie",
+"Révélation d’une protéine sur une coupe par un anticorps : le <b>multiplexage</b> consiste à en révéler plusieurs à la fois, avec des fluorochromes différents."
+],
+[
+"DAPI",
+"Colorant qui se fixe à l’ADN : il marque tous les noyaux et sert de repère anatomique."
+],
+[
+"β-III tubuline, GFAP",
+"Marqueurs des neurones jeunes et des cellules gliales : ils permettent de distinguer les populations sur une même coupe."
+],
+[
+"Neurones à GnRH",
+"Neurones nés dans la <b>placode olfactive</b>, hors du cerveau, qui migrent jusqu’à l’hypothalamus : leur défaut de migration donne le syndrome de Kallmann."
+],
+[
+"Atlas",
+"Collection ordonnée de coupes annotées, stade par stade, qui sert de référence pour situer une structure."
+]
+],
+"mendel": [
+[
+"Autosomique / lié à l’X",
+"Le gène est sur un chromosome non sexuel, ou sur le chromosome X — ce qui change tout dans l’arbre généalogique."
+],
+[
+"Dominant / récessif",
+"Dominant : une seule copie mutée suffit. Récessif : il faut les deux, et les hétérozygotes sont des <b>porteurs sains</b>."
+],
+[
+"Hétérozygote, homozygote",
+"Deux allèles différents, ou deux allèles identiques pour le même gène."
+],
+[
+"Pénétrance",
+"Proportion de porteurs qui expriment la maladie. Une pénétrance incomplète explique les « sauts de génération » apparents."
+],
+[
+"Expressivité variable",
+"Entre deux porteurs de la même mutation, la maladie peut être très différente en gravité et en forme."
+],
+[
+"Haplo-insuffisance",
+"Une seule copie fonctionnelle ne suffit pas à assurer la fonction : mécanisme fréquent des maladies dominantes <b>quantitatives</b>."
+],
+[
+"Effet dominant négatif",
+"La protéine anormale gêne la protéine normale : la maladie est souvent plus sévère qu’une simple perte d’une copie."
+],
+[
+"Loi de Hardy-Weinberg",
+"Relation entre fréquence des allèles et des génotypes dans une population : elle permet de calculer la fréquence des porteurs sains à partir de l’incidence."
+],
+[
+"Consanguinité",
+"Union entre apparentés : elle augmente la probabilité que l’enfant reçoive <b>deux fois</b> le même allèle d’un ancêtre commun, d’où le risque récessif."
+],
+[
+"Pseudo-dominance",
+"Une maladie récessive présente sur plusieurs générations, parce que l’allèle est fréquent ou la famille consanguine : elle <b>imite</b> une transmission dominante."
+],
+[
+"Inactivation de l’X (lyonisation)",
+"Dans chaque cellule de la femme, un des deux X est éteint au hasard : d’où la mosaïque d’expression et des femmes parfois symptomatiques."
+],
+[
+"Néomutation",
+"Mutation apparue chez l’enfant, absente chez les parents : elle explique les cas uniques dans une famille."
+],
+[
+"Risque de récurrence",
+"Probabilité qu’un prochain enfant soit atteint : c’est le chiffre que le conseil génétique doit donner."
+]
+],
+"mito": [
+[
+"ADN mitochondrial",
+"Petit génome circulaire de 16 569 paires de bases, sans intron, en plusieurs milliers de copies par cellule : 13 protéines de la chaîne respiratoire, 22 ARNt et 2 ARNr."
+],
+[
+"Hérédité maternelle",
+"La mitochondrie vient de l’ovocyte : une femme atteinte transmet à tous ses enfants, un homme atteint ne transmet à aucun."
+],
+[
+"Hétéroplasmie",
+"Coexistence d’ADN mitochondrial normal et muté dans une même cellule. L’<b>homoplasmie</b> est la présence d’un seul type."
+],
+[
+"Effet de seuil",
+"La maladie n’apparaît qu’au-delà d’une certaine proportion d’ADN muté, variable selon le tissu et ses besoins en énergie."
+],
+[
+"Goulot d’étranglement",
+"Seules quelques molécules d’ADN mitochondrial passent dans l’ovocyte : la proportion de muté varie donc beaucoup d’un enfant à l’autre."
+],
+[
+"Ségrégation mitotique",
+"À chaque division, les copies se répartissent au hasard : la proportion de muté dérive avec le temps, et diffère entre les tissus."
+],
+[
+"Tissus à forte demande",
+"Nerf, muscle, cœur, rétine, oreille interne : ce sont eux qui souffrent en premier, d’où le caractère <b>multisystémique</b> des tableaux."
+],
+[
+"Fibres rouges déchiquetées",
+"Aspect en histologie musculaire : accumulation de mitochondries anormales sous le sarcolemme."
+],
+[
+"Déficit de la chaîne respiratoire",
+"Moins d’ATP produit, et plus de ROS : d’où la fatigabilité et l’<b>acidose lactique</b>."
+]
+],
+"cyto": [
+[
+"Caryotype",
+"Image ordonnée des chromosomes d’une cellule en métaphase : 46 chromosomes, 22 paires d’autosomes et les gonosomes."
+],
+[
+"Non-disjonction",
+"Défaut de séparation des chromosomes à la méiose : un gamète reçoit deux exemplaires, l’autre aucun — d’où les trisomies et les monosomies."
+],
+[
+"Aneuploïdie",
+"Nombre anormal de chromosomes (45, 47…), par opposition à la <b>polyploïdie</b>, où tout le lot est multiplié (69, 92)."
+],
+[
+"Triploïdie",
+"Trois lots complets : diandrie si deux viennent du père, digynie si deux viennent de la mère. Cause fréquente de fausse couche."
+],
+[
+"Mosaïque",
+"Coexistence, chez un même individu, de deux populations cellulaires de caryotypes différents, issues du même zygote ; la <b>chimère</b>, elle, vient de deux zygotes."
+],
+[
+"Trisomy rescue",
+"Perte secondaire d’un chromosome surnuméraire : elle peut laisser une <b>disomie uniparentale</b>, deux chromosomes venus du même parent."
+],
+[
+"Translocation",
+"Échange de matériel entre deux chromosomes : <b>équilibrée</b>, elle est sans conséquence pour le porteur mais crée un risque pour sa descendance."
+],
+[
+"Translocation robertsonienne",
+"Fusion de deux chromosomes acrocentriques : elle explique certaines trisomies 21 familiales."
+],
+[
+"CNV",
+"Variation du nombre de copies d’un segment d’ADN : gain ou perte, détectée par les techniques pangénomiques."
+],
+[
+"Âge maternel",
+"Le seul facteur de risque clairement établi des aneuploïdies : le risque augmente nettement après 35 ans."
+]
+],
+"mutations-instables": [
+[
+"Mutation instable",
+"Répétition d’un motif de nucléotides dont le nombre <b>change</b> d’une génération à l’autre, et parfois d’un tissu à l’autre."
+],
+[
+"Anticipation",
+"La maladie apparaît plus tôt et plus sévèrement au fil des générations, parce que la répétition s’allonge."
+],
+[
+"Prémutation",
+"Expansion intermédiaire : elle ne donne pas la maladie classique, mais est instable à la transmission et peut avoir ses propres manifestations."
+],
+[
+"Biais parental",
+"Selon la maladie, l’expansion se produit surtout lors de la transmission par la mère (Steinert, X fragile) ou par le père (Huntington)."
+],
+[
+"Structure secondaire",
+"L’ADN simple brin riche en répétitions se replie en épingles : la polymérase y dérape, ce qui allonge ou raccourcit la répétition."
+],
+[
+"Zone intermédiaire",
+"Nombre de répétitions situé entre le normal et la prémutation : il n’est pas pathogène, mais mérite un conseil génétique."
+],
+[
+"Myotonie",
+"Difficulté à relâcher un muscle après une contraction ; à l’électromyogramme, les <b>salves myotoniques</b>."
+],
+[
+"X fragile",
+"Expansion CGG du gène FMR1, éteint par méthylation : première cause héréditaire de déficience intellectuelle."
+],
+[
+"Effet toxique de l’ARN",
+"Dans la dystrophie de Steinert, l’ARN porteur des répétitions séquestre des protéines de l’épissage : c’est l’ARN lui-même, et non l’absence de protéine, qui rend malade."
+]
+],
+"histoire": [
+[
+"Épistémologie",
+"Étude de la façon dont un savoir se construit, de ses méthodes et de sa validité : ce que le cours applique à la médecine."
+],
+[
+"Rupture épistémologique",
+"Moment où une science change de cadre de pensée, et pas seulement de détails : les faits anciens sont relus autrement."
+],
+[
+"Dissection, vivisection",
+"Ouverture d’un corps mort pour l’étudier ; d’un être vivant. Leur autorisation change selon les époques et les autorités."
+],
+[
+"Les trois réseaux de Galien",
+"Le foie fabrique le sang nourricier, le cœur en fait l’esprit vital, le cerveau l’esprit animal : un système où le sang est consommé, non circulant."
+],
+[
+"Circulation sanguine (Harvey)",
+"Démonstration par le <b>calcul</b> du débit : le cœur envoie bien plus de sang que le corps n’en pourrait fabriquer, donc le sang revient. Les capillaires manquants seront vus plus tard au microscope."
+],
+[
+"Réfutabilité (Popper)",
+"Un énoncé est scientifique s’il peut être <b>contredit</b> par l’expérience. Un énoncé qu’aucune observation ne pourrait démentir n’est pas scientifique, ce qui ne le rend pas faux pour autant."
+],
+[
+"Paradigme",
+"Cadre partagé par une communauté scientifique : questions légitimes, méthodes admises, faits qui comptent."
+],
+[
+"Anatomie pathologique",
+"Mettre en rapport les lésions trouvées à l’autopsie et les signes observés du vivant : la naissance de la clinique moderne."
+]
+],
+"causalite": [
+[
+"Cause efficiente",
+"Ce qui produit l’effet, parmi les quatre causes d’Aristote : c’est à elle que la science moderne réduit la causalité."
+],
+[
+"Empirisme",
+"Doctrine selon laquelle toute connaissance vient de l’expérience : d’où la critique de Hume, qui ne voit dans la causalité qu’une <b>habitude</b> née de la répétition."
+],
+[
+"Conditions de la causalité",
+"Antériorité (la cause précède l’effet), constance de la relation, et lien qui ne soit pas dû au hasard ou à un tiers facteur."
+],
+[
+"Modèle monocausal",
+"Un agent, une maladie : le modèle de Pasteur et Koch. Il bute sur le fait que l’exposition au bacille ne suffit pas à faire la tuberculose."
+],
+[
+"Modèle multifactoriel",
+"Une maladie résulte de la rencontre de plusieurs facteurs. Dans sa conception <b>forte</b>, aucun n’est à lui seul nécessaire ni suffisant."
+],
+[
+"Condition nécessaire, suffisante",
+"Sans elle, l’effet ne se produit pas ; avec elle, l’effet se produit à coup sûr. Beaucoup de causes ne sont ni l’une ni l’autre."
+],
+[
+"Modèle INUS (Mackie)",
+"Une cause est une partie <b>insuffisante</b> mais <b>nécessaire</b> d’un ensemble lui-même <b>non nécessaire</b> mais <b>suffisant</b> : la formule qui rend compte de la multicausalité."
+],
+[
+"Critères de Hill",
+"Neuf repères pour juger si une association est causale : force, constance, spécificité, temporalité, gradient dose-effet, plausibilité, cohérence, expérimentation, analogie. Ce sont des <b>critères de jugement</b>, pas une preuve."
+],
+[
+"Facteur de confusion",
+"Troisième facteur lié à la fois à l’exposition et à la maladie : il crée une association trompeuse."
+],
+[
+"Non-transitivité",
+"Si A cause B et B cause C, on ne peut pas toujours conclure que A cause C."
+],
+[
+"Essai contrôlé",
+"Comparaison entre un groupe exposé et un groupe témoin, idéalement tirés au sort : l’expérience de Lind sur le scorbut en est l’ancêtre."
+]
+],
+"sociologie": [
+[
+"Sociologie",
+"Étude des faits sociaux : ce qui, dans les comportements, s’explique par la position et les rapports sociaux plutôt que par les choix individuels."
+],
+[
+"Fait social",
+"Manière d’agir extérieure à l’individu et dotée d’un pouvoir de contrainte sur lui."
+],
+[
+"Méthode quantitative / qualitative",
+"Mesurer sur de grands nombres (enquêtes, statistiques) ; comprendre en profondeur (entretiens, observation)."
+],
+[
+"Entretien semi-directif",
+"Entretien guidé par quelques thèmes, qui laisse la personne développer ses propres mots et raisons."
+],
+[
+"Inégalités sociales de santé",
+"Différences systématiques d’état de santé entre groupes sociaux : elles forment un <b>gradient</b> continu, et ne séparent pas simplement riches et pauvres."
+],
+[
+"Gradient social",
+"Plus on monte dans la hiérarchie sociale, meilleure est la santé — à chaque échelon, et pas seulement aux extrêmes."
+],
+[
+"Déterminants sociaux",
+"Conditions de travail, logement, revenus, éducation, alimentation : ce qui agit sur la santé en amont du système de soins."
+],
+[
+"Recours aux soins",
+"Le fait de consulter : il dépend de l’offre, du coût, du rapport au corps et à l’institution, et pas seulement du besoin médical."
+],
+[
+"ISS de genre",
+"Les différences entre femmes et hommes, produites par trois processus : des expositions différentes, des comportements différents, et une prise en charge différente."
+],
+[
+"Capital culturel",
+"Ressources de savoir et de familiarité avec les institutions : il facilite la navigation dans le système de soins."
+]
+],
+"sida": [
+[
+"Épidémie, pandémie",
+"Augmentation inhabituelle de cas dans une région ; extension à plusieurs continents."
+],
+[
+"Groupe à risque / facteur de risque",
+"Le premier désigne des <b>personnes</b>, le second des <b>pratiques</b>. Le glissement de l’un à l’autre a stigmatisé des groupes entiers."
+],
+[
+"Les « 4 H »",
+"Catégorisation initiale des cas aux États-Unis (homosexuels, héroïnomanes, hémophiles, Haïtiens) : un outil statistique devenu une désignation sociale."
+],
+[
+"Stigmatisation",
+"Attribution d’une marque dévalorisante à un groupe : elle éloigne du dépistage et des soins, donc aggrave l’épidémie."
+],
+[
+"Phénomène social / construction sociale",
+"Un phénomène social existe indépendamment du regard porté sur lui ; dire qu’une catégorie est <b>construite</b>, c’est dire que son découpage dépend d’une société et d’une époque — ce n’est pas nier la maladie."
+],
+[
+"Porteur sain",
+"Personne infectée, sans signe, et contagieuse : notion centrale pour comprendre la transmission et le dépistage."
+],
+[
+"Infection opportuniste",
+"Infection qui profite de l’effondrement de l’immunité : la pneumocystose fut la maladie révélatrice de l’épidémie."
+],
+[
+"Sarcome de Kaposi",
+"Tumeur vasculaire liée à l’HHV-8, dont les lésions cutanées visibles ont donné un <b>visage</b> à la maladie."
+],
+[
+"Trithérapie",
+"Association de trois antirétroviraux (1996) : elle transforme une maladie mortelle en maladie chronique."
+],
+[
+"Indétectable = intransmissible",
+"Un traitement efficace supprime la transmission sexuelle : un fait médical qui change le regard social sur la maladie."
+]
+],
+"droits": [
+[
+"Dignité",
+"Principe matriciel du droit de la santé : elle appartient à toute personne, ne se perd pas et ne se mesure pas. Les autres droits en découlent."
+],
+[
+"Consentement libre et éclairé",
+"Aucun acte sans l’accord du patient informé ; il peut être retiré à tout moment. Les exceptions (urgence, impossibilité) sont encadrées."
+],
+[
+"Refus de soins",
+"Le patient peut refuser, même un traitement vital : le médecin doit tout mettre en œuvre pour le convaincre, puis respecter sa décision."
+],
+[
+"Personne de confiance",
+"Personne désignée par écrit, <b>consultée</b> si le patient ne peut plus s’exprimer : son avis prime sur celui de la famille, mais elle ne décide pas à sa place."
+],
+[
+"Directives anticipées",
+"Volontés écrites pour le cas où l’on ne pourrait plus s’exprimer. Depuis 2016, elles sont <b>contraignantes</b> pour le médecin, sans durée de validité, révisables à tout moment."
+],
+[
+"Obstination déraisonnable",
+"Traitements inutiles, disproportionnés ou n’ayant d’autre effet que le maintien artificiel de la vie : la loi impose de ne pas les poursuivre."
+],
+[
+"Limitation ou arrêt des traitements",
+"Décision de ne pas entreprendre ou d’arrêter un traitement, prise après une <b>procédure collégiale</b> quand le patient ne peut s’exprimer."
+],
+[
+"Sédation profonde et continue",
+"Depuis 2016, un <b>droit</b> dans des conditions précises : endormir jusqu’au décès, avec arrêt des traitements, quand la souffrance est réfractaire et le pronostic engagé à court terme."
+],
+[
+"Procédure collégiale",
+"Concertation de l’équipe avec un médecin consultant extérieur : elle encadre les décisions de fin de vie, mais la décision reste celle du médecin en charge."
+],
+[
+"Douleur et souffrance",
+"La douleur est physique et se traite ; la souffrance englobe le psychique, le social, l’existentiel. La loi de 2002 fait du soulagement de la douleur un droit."
+],
+[
+"Secret médical",
+"Il couvre tout ce qui est venu à la connaissance du médecin, et ne cesse pas avec la mort du patient. Ses dérogations sont prévues par la loi."
+],
+[
+"Ayants droit",
+"Personnes qui héritent juridiquement du patient : elles peuvent accéder à certaines informations du dossier, pour des motifs limités."
+],
+[
+"Consentement présumé",
+"Pour le don d’organes : toute personne est présumée donneuse sauf inscription au registre des refus — ce n’est pas un accord explicite."
+],
+[
+"Clause de conscience",
+"Droit du médecin de refuser un acte pour des motifs personnels, à condition d’en informer et d’orienter vers un confrère ; l’<b>établissement</b>, lui, ne dispose pas d’un tel droit pour l’IVG."
+],
+[
+"Renoncement aux soins",
+"Ne pas se soigner alors qu’on en aurait besoin, pour des raisons financières, de distance, de temps ou de rapport au système."
+]
+],
+"obligations": [
+[
+"Obligation de moyens",
+"Le médecin doit des soins conformes aux données acquises de la science, pas un résultat : on juge son <b>comportement</b>, pas l’issue."
+],
+[
+"Information loyale, claire et appropriée",
+"Les trois qualités exigées : vraie, compréhensible, et adaptée à la personne et à la situation."
+],
+[
+"Risque exceptionnel",
+"Un risque rare doit être signalé s’il est <b>grave</b> : la rareté n’exonère pas de l’information."
+],
+[
+"Charge de la preuve",
+"C’est au médecin de prouver qu’il a informé, et non au patient de prouver qu’il ne l’a pas été."
+],
+[
+"Exception thérapeutique",
+"Possibilité, très encadrée, de taire temporairement une information dans l’intérêt du patient ; elle ne vaut pas en cas de risque de transmission à des tiers."
+],
+[
+"Non-discrimination",
+"Interdiction de refuser ou d’adapter les soins selon l’origine, le mode de vie, la situation sociale ou la couverture maladie."
+],
+[
+"Assistance à personne en péril",
+"Obligation de porter secours, par soi-même ou en provoquant les secours ; son manquement est pénalement sanctionné."
+],
+[
+"Certificat médical",
+"Document qui n’atteste que ce que le médecin a <b>personnellement constaté</b> : jamais de complaisance, jamais d’imputation de responsabilité à un tiers."
+],
+[
+"Tact et mesure",
+"Règle de fixation des honoraires : proportion à l’acte, à la situation du patient, sans abus."
+],
+[
+"Responsabilité civile / administrative",
+"Réparer le dommage : devant le juge judiciaire pour l’exercice libéral, administratif pour l’hôpital public, où la <b>faute de service</b> engage l’établissement."
+],
+[
+"Responsabilité pénale",
+"Sanctionner une infraction : elle est personnelle, et ne vise pas à indemniser."
+],
+[
+"Responsabilité disciplinaire",
+"Jugée par l’Ordre : elle sanctionne le manquement à la déontologie, indépendamment des autres procédures."
+],
+[
+"Aléa thérapeutique",
+"Dommage survenu sans faute : il peut être indemnisé au titre de la solidarité nationale."
+]
+],
+"donner-la-mort": [
+[
+"Principlisme",
+"Éthique médicale fondée sur quatre principes : autonomie, bienfaisance, non-malfaisance, justice. Ils ne se hiérarchisent pas d’avance : il faut les pondérer au cas par cas."
+],
+[
+"Euthanasie",
+"Acte d’un tiers qui donne la mort à la demande de la personne, pour abréger ses souffrances."
+],
+[
+"Suicide assisté",
+"La personne s’administre elle-même le produit létal, fourni par un tiers : l’acte final lui appartient."
+],
+[
+"Laisser mourir",
+"Ne pas entreprendre ou arrêter un traitement : la mort survient de la maladie. La question du cours est de savoir si cela diffère moralement de <b>tuer</b>."
+],
+[
+"Obligation positive / négative",
+"Faire quelque chose (secourir) ou s’abstenir (ne pas tuer). La tradition tient les secondes pour plus strictes — c’est précisément ce que le cours discute."
+],
+[
+"Doctrine du double effet",
+"Un acte qui a un bon effet voulu et un mauvais effet prévu mais non voulu peut être permis, si le mauvais n’est pas le moyen du bon : l’argument classique sur les doses de morphine."
+],
+[
+"Problème du tramway",
+"Expérience de pensée de Philippa Foot : comparer détourner un tramway et pousser un homme. Elle sert à tester l’intuition qu’agir et laisser faire diffèrent."
+],
+[
+"Personne",
+"Au sens du débat : un être doué de conscience de soi et de projets. Distinguer la vie <b>biologique</b> et la vie <b>personnelle</b> est au cœur de la question « que supprime-t-on quand on tue ? »."
+],
+[
+"État végétatif",
+"Éveil sans conscience de soi ni de l’environnement : il se distingue du coma et de l’état de conscience minimale."
+],
+[
+"Mort encéphalique",
+"Destruction irréversible de l’ensemble de l’encéphale, tronc compris : c’est la définition légale de la mort, et la condition du prélèvement d’organes."
+],
+[
+"Collégialité",
+"Dans la loi française, la décision n’appartient ni au seul médecin ni à la seule famille : elle suit une procédure partagée et tracée."
+]
+],
+"lambeau": [
+[
+"Littérature du réel",
+"Récit qui raconte des faits réellement advenus, en assumant un travail d’écriture : elle n’est ni un documentaire ni une fiction."
+],
+[
+"Fiction",
+"Deux sens à distinguer : ce qui est inventé, et le fait de <b>donner forme</b> à un récit. Un texte peut être non fictionnel tout en étant construit."
+],
+[
+"Récit",
+"Mise en ordre des faits par un narrateur : il choisit le découpage du temps, le point de vue et ce qu’il tait."
+],
+[
+"Médecine narrative",
+"Approche, portée par Rita Charon, qui fait du récit du patient un instrument de soin : écouter l’histoire autant que les symptômes."
+],
+[
+"Solution de continuité",
+"Terme médical qui désigne une <b>rupture</b> dans un tissu, et non une continuité : la plaie, la perte de substance."
+],
+[
+"Lambeau",
+"En chirurgie, fragment de tissu déplacé avec sa vascularisation pour reconstruire une perte de substance ; la <b>greffe</b>, elle, est transplantée sans son pédicule."
+],
+[
+"Rhapsodie",
+"Du grec « coudre » et « chant » : un chant recousu de morceaux — image du livre comme de la reconstruction du visage."
+],
+[
+"Identité narrative",
+"L’idée que la personne se constitue par le récit qu’elle fait d’elle-même, et que la blessure oblige à le réécrire."
+],
+[
+"Témoignage",
+"Parole d’un sujet qui engage sa présence aux faits : elle vaut par la position de celui qui parle, non par la preuve."
+]
+]
+}

@@ -69,6 +69,12 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 .cbar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--gold)}
 .cbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:8px}
 .cbar .ttl{flex:1 1 280px}
+.lexp{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:12px 14px;margin:12px 0}
+.lexp h2{font:700 15px/1.3 var(--serif);color:var(--gold);margin:0 0 2px}
+.lexp .sub{font-size:12px;color:var(--mute);margin:0 0 8px}
+.lexp dl{margin:0;display:grid;gap:7px}
+.lexp dt{font-weight:700;font-size:13.5px}
+.lexp dd{margin:1px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
 .cbar .ttl a{font-size:13.5px;color:var(--gold2);font-weight:700;text-decoration:none}
 .cbar h1{font:700 19px/1.2 var(--serif);margin:2px 0 0;color:var(--gold)}
 .tabs{display:flex;border:1px solid var(--gold);border-radius:11px;padding:3px}
@@ -533,6 +539,31 @@ function vzone(c){
 }
 
 /* vidéos animées (v/ep-*.html) : une page avec sa voix off, affichée dans un cadre à sa hauteur */
+let lexP;
+const lexData = () => lexP ||= fetch('data/lexique.json').then(r => r.json()).catch(() => ({}));
+async function lexique(id, b){
+  const open = b.getAttribute('aria-pressed') === 'true';
+  document.querySelector('.lexp')?.remove();
+  b.setAttribute('aria-pressed', !open);
+  if (open) return;
+  const LX = await lexData();
+  let L = LX[id] || [];
+  let herite = false;
+  if (!L.length) {   // fiche de synthèse ou d’agents : on réunit les mots de toute la matière
+    const vu = new Set();
+    L = C.filter(x => x.s === byId[id].s).flatMap(x => LX[x.id] || [])
+               .filter(([t]) => !vu.has(t) && vu.add(t))
+               .sort((x, y) => x[0].localeCompare(y[0], 'fr'));
+    herite = L.length > 0;
+  }
+  const d = document.createElement('div');
+  d.className = 'lexp';
+  d.innerHTML = `<h2>Les mots du cours</h2><p class="sub">Définitions ajoutées, hors cours · ${herite ? 'tous les mots de la matière, par ordre alphabétique' : 'dans l’ordre où ils apparaissent'}</p>` +
+    (L.length ? `<dl>${L.map(([t, x]) => `<dt>${esc(t)}</dt><dd>${x}</dd>`).join('')}</dl>`
+              : `<p class="sub">Rien à définir pour ce cours pour l’instant.</p>`);
+  $('#view').querySelector('.cbar').after(d);
+  d.scrollIntoView({block:'start'});
+}
 async function epzone(d, n){
   d.innerHTML = `<h2></h2><iframe class="eph" src="v/${n}.html" title="Vidéo animée" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
   try { const j = await (await fetch(`v/${n}.json`)).json(); d.querySelector('h2').textContent = `${j.t} · ${Math.round(j.d/60)} min`; d.querySelector('iframe').title = 'Vidéo animée : ' + j.t; } catch {}
@@ -562,12 +593,14 @@ function course(id, mode, page){
       ${c.n?`<button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>`:''}
       <button class="tg" data-k="qcm" aria-pressed="${!!p.qcm}">✓ QCM faits</button>
       <button class="tg rv" data-k="revoir" aria-pressed="${!!p.revoir}">À revoir</button>
+      ${c.n?`<button class="tg" id="lexb" aria-pressed="false">📖 Les mots</button>`:''}
       ${isDue?`<button class="tg due" id="revd">✓ Relecture J+${STEPS[p.rev||0]} faite</button>`:''}
     </div></div></div><div id="body"></div>`;
   $$('.tg[data-k]').forEach(b => b.onclick = () => {
     const k = b.dataset.k; if (k === 'lu') markLu(p, !p.lu); else p[k] = !p[k];
     touch(id); save(); b.setAttribute('aria-pressed', !!p[k]);
   });
+  const lexb = $('#lexb'); if (lexb) lexb.onclick = () => lexique(id, lexb);
   pdfCourse(c);
   const rd = $('#revd'); if (rd) rd.onclick = () => { markRevised(id); rd.remove(); };
   const body = $('#body');
