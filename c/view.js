@@ -12,7 +12,7 @@ function unclip(){[].forEach.call(document.querySelectorAll('.pf .in'),function(
 var pc=document.getElementById('page-container'),pfs=[].slice.call(document.querySelectorAll('.pf'));
 /* mode livre : deux pages côte à côte, on tourne de droite à gauche */
 var BK=0,PGS=2,SP=[],cur=0,G=18,PAD=12,st=document.createElement('style');
-st.textContent='body.bk{overflow:hidden;margin:0}body.bk #page-container{display:flex;align-items:flex-start;gap:'+G+'px;width:auto!important}body.bk .pf{margin:0;flex:none;box-shadow:0 3px 18px rgba(0,0,0,.42)}';
+st.textContent='body.bk{overflow:hidden;margin:0;touch-action:pan-y}body.bk #page-container{display:flex;align-items:flex-start;gap:'+G+'px;width:auto!important}body.bk .pf{margin:0;flex:none;box-shadow:0 3px 18px rgba(0,0,0,.42)}';
 document.head.appendChild(st);
 function vw(){return document.documentElement.clientWidth||innerWidth}
 function vh(){return document.documentElement.clientHeight||innerHeight}
@@ -61,10 +61,20 @@ addEventListener('message',function(e){var d=e.data;if(!d)return;
 addEventListener('keydown',function(e){if(!BK||e.altKey||e.ctrlKey||e.metaKey)return;
   if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){turn(1);e.preventDefault()}
   else if(e.key==='ArrowLeft'||e.key==='PageUp'){turn(-1);e.preventDefault()}});
-var x0=null,y0=0;
-addEventListener('touchstart',function(e){if(BK&&e.touches.length===1){x0=e.touches[0].clientX;y0=e.touches[0].clientY}},{passive:true});
-addEventListener('touchend',function(e){if(!BK||x0===null)return;var c=e.changedTouches[0],dx=c.clientX-x0,dy=c.clientY-y0;x0=null;
-  if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))turn(dx<0?1:-1)},{passive:true});
+var x0=null,y0=0,dx=0,dy=0,TC=0;
+function suit(t){dx=t.clientX-x0;dy=t.clientY-y0}
+addEventListener('touchstart',function(e){if(BK&&e.touches.length===1){x0=e.touches[0].clientX;y0=e.touches[0].clientY;dx=dy=0;TC++}},{passive:true});
+addEventListener('touchmove',function(e){if(x0!==null&&e.touches.length===1)suit(e.touches[0])},{passive:true});
+function fini(e){if(!BK||x0===null)return;if(e&&e.changedTouches&&e.changedTouches[0])suit(e.changedTouches[0]);x0=null;
+  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))turn(dx<0?1:-1)}
+addEventListener('touchend',fini,{passive:true});
+addEventListener('touchcancel',fini,{passive:true});
+/* à la souris aussi : on attrape la page et on la tire */
+var mx=null,my=0;
+addEventListener('mousedown',function(e){if(BK&&e.button===0){mx=e.clientX;my=e.clientY}});
+addEventListener('mouseup',function(e){if(!BK||mx===null)return;var ax=e.clientX-mx,ay=e.clientY-my;mx=null;
+  if(Math.abs(ax)>60&&Math.abs(ax)>Math.abs(ay)&&!String(getSelection()||''))turn(ax<0?1:-1)});
+try{Object.defineProperty(window,'__touch',{get:function(){return TC}})}catch(e){}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
  if(h.charAt(0)==='#'){e.preventDefault();var el=document.getElementById(h.slice(1));var i=pfs.indexOf(el&&el.closest?el.closest('.pf'):null);if(i>=0)parent.postMessage({go:i+1},'*');return}
  var m=h.match(/claude\.ai\/artifact\/([A-Za-z0-9]+)/);if(m){e.preventDefault();parent.postMessage({qcm:m[1]},'*');return}
