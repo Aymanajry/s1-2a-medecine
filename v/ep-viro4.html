@@ -69,76 +69,82 @@ const REGLAGES = {
 
 /* S7ab Med 2, ÉPISODE 5 */
 const EPISODE = {"matiere": "Virologie", "cle": "viro4", "num": "Épisode 4", "numero": "4", "titre": "Les pathogènes viraux", "sousTitre": "Par où entre-t-il, qui fait le signe, peut-il rester ?", "icone": "steto", "fin": "S7ab Med 2 · Virologie · Épisode 4"};
-const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "Syndrome", "titre": "Syndrome, maladie, et qui fait le signe"}, {"num": "2", "court": "Respiratoire", "titre": "L'arbre respiratoire"}, {"num": "3", "court": "Grippe", "titre": "La grippe"}, {"num": "4", "court": "Digestif", "titre": "Les gastro-entérites"}, {"num": "5", "court": "Éruptions", "titre": "Les éruptions"}, {"num": "6", "court": "Arboviroses", "titre": "Arboviroses et fièvres hémorragiques"}, {"num": "7", "court": "Système nerveux", "titre": "Le système nerveux"}, {"num": "8", "court": "Prions", "titre": "Les prions"}, {"num": "9", "court": "Hépatites", "titre": "Les hépatites"}, {"num": "10", "court": "Mère-enfant", "titre": "Mère, enfant et greffé"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
+const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "Respiratoire", "titre": "Le pharynx et l'arbre respiratoire"}, {"num": "2", "court": "La grippe", "titre": "Focus : la grippe"}, {"num": "3", "court": "Coronavirus", "titre": "Les coronavirus"}, {"num": "4", "court": "Digestif", "titre": "Les gastro-entérites"}, {"num": "5", "court": "Éruptions", "titre": "Virus et éruptions cutanées"}, {"num": "6", "court": "Arbovirus", "titre": "Arbovirus et fièvres hémorragiques"}, {"num": "7", "court": "Le cerveau", "titre": "Le système nerveux central"}, {"num": "8", "court": "Les prions", "titre": "Les agents non conventionnels"}, {"num": "9", "court": "Mère-enfant", "titre": "Le contexte mère-enfant"}, {"num": "10", "court": "Le greffé", "titre": "Chez le greffé"}, {"num": "11", "court": "Hépatites", "titre": "Les hépatites"}, {"num": "12", "court": "VIH et EBV", "titre": "VIH et EBV"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
 const SCENES = [
 { id:"generique", t:"0:00.00", p:0, pause:0, txt:"" },
-{ id:"accroche", t:"0:09.45", p:0, pause:0, txt:"Une éruption, de la fièvre, un enfant. **Quel virus ?** La clinique te donnera un **syndrome**, presque jamais un **agent**." },
-{ id:"question", t:"0:17.74", p:0, pause:0, txt:"Alors comment s'y retrouver ? En posant **trois questions**, toujours les mêmes. **Par où est-il entré ? Qui fait le signe : le virus, ou l'immunité ? Et peut-il rester ?**" },
-{ id:"titre", t:"0:29.61", p:0, pause:1, txt:"Épisode 4 de virologie : **les pathogènes viraux**." },
-{ id:"plan", t:"0:34.43", p:0, pause:1, txt:"On descendra l'appareil **respiratoire**, puis le **digestif**. On regardera les **éruptions**, les **arboviroses**, le **système nerveux**, les **prions**, les **hépatites**, et on finira par la **mère**, l'**enfant** et le **greffé**." },
-{ id:"syndrome", t:"0:49.58", p:1, pause:0, txt:"Un **syndrome** est un ensemble de signes qui vont ensemble, **sans préjuger de la cause**. Un même syndrome, plusieurs virus : c'est ce qui rend le diagnostic étiologique difficile." },
-{ id:"quifait", t:"1:01.33", p:1, pause:0, txt:"Et la question clé : **qui fabrique le signe ?** Beaucoup de signes — l'écoulement nasal, la fièvre, l'éruption — sont produits par la **réaction de l'hôte**, pas par le virus. Il n'y a pas de maladie virale **sans hôte**." },
-{ id:"retenir1", t:"1:15.22", p:1, pause:0, txt:"À retenir : la clinique donne un **syndrome**, pas un **agent**. Et le signe est souvent fait par l'**hôte**, ce qui change le **prélèvement** et la **contagiosité**." },
-{ id:"respi", t:"1:24.96", p:2, pause:0, txt:"L'arbre respiratoire. Le virus détruit l'**épithélium cilié** : il ouvre la porte aux **bactéries**, d'où l'**otite** et la **pneumonie**. Le diagnostic est **direct**." },
-{ id:"agentsrespi", t:"1:35.87", p:2, pause:0, txt:"Les agents, de haut en bas. Le **rhinovirus** donne la **rhinite** ; son récepteur est **ICAM-1**. Le **para-influenza** donne la **laryngite**. Le **VRS** donne la **bronchiolite** du nourrisson." },
-{ id:"vrs", t:"1:48.63", p:2, pause:0, txt:"Le **VRS** mérite un arrêt : il forme des **syncytiums**, il revient chaque **hiver**, et il est grave aussi chez le **sujet âgé**. On prévient par le **nirsévimab** chez le nouveau-né, et par la vaccination de la **mère**." },
-{ id:"corona", t:"2:01.00", p:2, pause:1, txt:"Les **coronavirus** ont un génome de **30 kilobases**, le plus grand des virus à ARN. Les **alpha** sont bénins, les **bêta** sont graves. Tous viennent de la **chauve-souris**, par un hôte intermédiaire : la **civette** pour le SRAS, le **dromadaire** pour le MERS. Le SARS-CoV-2 se fixe à **ACE2** par le **RBD** de sa **Spike**." },
-{ id:"retenir2", t:"2:22.23", p:2, pause:0, txt:"À retenir : épithélium **cilié** détruit, donc **surinfection**. **Rhinovirus** et ICAM-1, **para-influenza** et laryngite, **VRS** et bronchiolite. Coronavirus : **30 kb**, chauve-souris, **ACE2**." },
-{ id:"grippe1", t:"2:37.93", p:3, pause:0, txt:"La grippe, maintenant. Types **A** et **B**. Le A se décline en **H1N1** et **H3N2** ; le réservoir, ce sont les **oiseaux aquatiques**. Seul le type **A** donne des **pandémies**." },
-{ id:"sialique", t:"2:50.15", p:3, pause:0, txt:"Tout tient à un sucre. L'**hémagglutinine** se lie à l'**acide sialique** : lié en **alpha 2,6** dans nos voies hautes, en **alpha 2,3** chez l'oiseau et dans notre **poumon profond**." },
-{ id:"porc", t:"3:01.28", p:3, pause:0, txt:"Et le **porc** porte les **deux** : il sert de **creuset**. Des segments aviaires, porcins et humains s'y mélangent et donnent une **hémagglutinine nouvelle** : c'est la **cassure**, donc la pandémie." },
-{ id:"drift4", t:"3:12.32", p:3, pause:0, txt:"Sans cassure, il reste le **glissement** : des mutations ponctuelles de **HA** et **NA** chaque année, d'où l'**épidémie** saisonnière et un vaccin **réactualisé**." },
-{ id:"cibles", t:"3:21.64", p:3, pause:1, txt:"Deux cibles médicamenteuses, à ne pas confondre : l'**amantadine** bloque le canal **M2**, donc la **pénétration** et la décapsidation ; l'**oseltamivir** bloque la **neuraminidase**, donc la **libération**, et doit être donné dans les **48 heures**." },
-{ id:"retenir3", t:"3:36.99", p:3, pause:0, txt:"À retenir : seul le type **A** fait les pandémies. **Alpha 2,6** chez l'homme, **alpha 2,3** chez l'oiseau. Le **porc** est le creuset. **M2** pour l'entrée, **neuraminidase** pour la sortie." },
-{ id:"gastro", t:"3:49.47", p:4, pause:0, txt:"Les gastro-entérites. Le risque, toujours le même : la **déshydratation**. Et aucun signe clinique ne dit l'agent." },
-{ id:"rotavirus", t:"3:57.84", p:4, pause:0, txt:"Le **rotavirus** touche l'enfant de **moins de trois ans**, surtout en **hiver**. Il tue les **entérocytes matures**, d'où une **malabsorption**, et sa protéine **NSP4** est une véritable **entérotoxine**, qui fait sécréter." },
-{ id:"norovirus", t:"4:10.55", p:4, pause:0, txt:"Le **norovirus**, un calicivirus, touche **tous les âges**, en **collectivité** : incubation **courte**, moins de douze heures, **vomissements** hivernaux, et très peu de particules suffisent." },
-{ id:"gravite", t:"4:21.98", p:4, pause:1, txt:"Et pourquoi est-ce grave chez le nourrisson ? Parce que son épithélium se **renouvelle lentement** : les cellules de crypte se divisent peu, la capacité d'absorption s'effondre. Chez l'adulte, le renouvellement est rapide, et la diarrhée reste modérée." },
-{ id:"retenir4", t:"4:38.56", p:4, pause:0, txt:"À retenir : risque de **déshydratation**. **Rotavirus** avant trois ans, **NSP4** entérotoxine. **Norovirus** en collectivité, incubation **courte**. Gravité liée au **renouvellement** de l'épithélium." },
-{ id:"eruptions", t:"4:52.55", p:5, pause:0, txt:"Les éruptions. D'abord le vocabulaire : la **macule** est plane, la **papule** est en relief, la **vésicule** contient un liquide **clair**, la **pustule** un liquide **trouble**. **Exanthème** pour la peau, **énanthème** pour les muqueuses." },
-{ id:"macules", t:"5:06.98", p:5, pause:0, txt:"Les éruptions **maculeuses** sont une maladie des **complexes immuns**. Conséquence majeure : on ne fait de macules **que si l'on fabrique des anticorps**. Un **immunodéprimé** peut faire une rougeole **sans éruption**." },
-{ id:"rougeole4", t:"5:19.08", p:5, pause:0, txt:"La **rougeole** : maculopapules **descendantes**, précédées du **catarrhe** fébrile et du signe de **Koplik**, ces points blancs en face des molaires. C'est le virus le plus **contagieux** : un R0 de **12 à 18**, qui impose **95 %** de couverture vaccinale." },
-{ id:"rubeole", t:"5:34.83", p:5, pause:0, txt:"La **rubéole** : des macules **pâles**, trois jours, avec des **adénopathies cervico-occipitales**. Le **parvovirus B19** : les joues **giflées**, puis un aspect en **carte de géographie**. Il arrête les **érythroblastes**, d'où une crise chez le drépanocytaire et une **anasarque** chez le fœtus." },
-{ id:"vesicules", t:"5:53.09", p:5, pause:0, txt:"Les **vésicules**, maintenant. La **varicelle** donne des lésions d'**âges différents**, y compris sur le **cuir chevelu**. L'**herpès** donne des **bouquets** de vésicules, toujours au **même endroit** lors des récurrences. Le **mpox** et la variole, au contraire, donnent des lésions **toutes du même âge**." },
-{ id:"ebv", t:"6:09.91", p:5, pause:1, txt:"Et l'**EBV**, par la salive, infecte les lymphocytes **B** : c'est la **mononucléose**, avec angine, fatigue, adénopathies et grosse rate. Le syndrome mononucléosique est fait de **CD8 activés**. L'**amoxicilline** y déclenche une éruption." },
-{ id:"retenir5", t:"6:26.97", p:5, pause:0, txt:"À retenir : macules égale **complexes immuns**, donc pas d'éruption sans **anticorps**. **Koplik** et R0 de **12 à 18** pour la rougeole. **Joues giflées** du B19. Varicelle : âges **différents**. Variole et mpox : **même âge**." },
-{ id:"arbo", t:"6:43.65", p:6, pause:0, txt:"Les arboviroses. Un **arbovirus** associe un **vecteur** et un **réservoir**, et il n'est pathogène **ni pour l'un ni pour l'autre** : c'est ce qui rend sa circulation durable. Le moustique devient infectant après environ **huit jours**." },
-{ id:"dengue", t:"6:57.66", p:6, pause:0, txt:"La **dengue** a **quatre sérotypes**, transmis par **Aedes**. L'homme en est le **réservoir**, contrairement aux autres arboviroses où il est un **cul-de-sac**. Une **seconde** infection par un **autre** sérotype est plus **grave**, à cause des **anticorps facilitants**." },
-{ id:"autresarbo", t:"7:11.93", p:6, pause:0, txt:"Les autres : le **chikungunya** et ses **arthralgies** durables ; le **Zika**, aussi transmissible **sexuellement**, responsable de **microcéphalie** ; la **fièvre jaune**, hépatonéphrite avec ictère et **vomito negro**, présente en Afrique et en Amérique mais **jamais en Asie**." },
-{ id:"hemorragiques", t:"7:28.33", p:6, pause:1, txt:"Et les fièvres hémorragiques : **Ebola** et **Marburg**, transmis par les **fluides**, la viande de brousse et les **funérailles** — **pas** par voie respiratoire. Les **hantavirus** et le virus **Lassa**, par les **déjections de rongeurs**." },
-{ id:"retenir6", t:"7:43.37", p:6, pause:0, txt:"À retenir : vecteur et réservoir **non malades**. Dengue : **4 sérotypes**, anticorps **facilitants**, homme **réservoir**. Fièvre jaune **jamais en Asie**. Ebola par les **fluides**, hantavirus par les **rongeurs**." },
-{ id:"snc", t:"7:57.22", p:7, pause:0, txt:"Le système nerveux. Deux routes : la voie **sanguine**, comme la polio, et la voie **axonale**, comme la rage et l'herpès." },
-{ id:"meningite", t:"8:05.68", p:7, pause:0, txt:"La **méningite** virale est le plus souvent due aux **entérovirus**, et elle est **bénigne**. L'**encéphalite** herpétique, elle, est une urgence : **HSV-1**, atteinte **temporale**, et **aciclovir intraveineux sans attendre** le résultat." },
-{ id:"autressnc", t:"8:19.46", p:7, pause:1, txt:"À distinguer encore : l'encéphalite **post-infectieuse**, de mécanisme **immunitaire**, où le virus est **absent** du cerveau. La **poliomyélite**, paralysie **flasque asymétrique sans trouble sensitif**. La **LEMP** du virus **JC**, chez l'immunodéprimé. Et la **PESS**, rougeole persistante." },
-{ id:"retenir7", t:"8:39.73", p:7, pause:0, txt:"À retenir : méningite **entérovirus**, bénigne. Encéphalite **HSV-1** temporale : **aciclovir tout de suite**. Polio : **flasque asymétrique**. LEMP : virus **JC**." },
-{ id:"prions", t:"8:52.43", p:8, pause:0, txt:"Les **prions**, décrits par **Prusiner**, donnent les **encéphalopathies spongiformes** transmissibles. Une protéine normale, la **PrPc**, riche en hélices alpha, se convertit en **PrPSc**, riche en feuillets bêta et **résistante** à la protéinase K." },
-{ id:"autocat", t:"9:09.30", p:8, pause:0, txt:"La conversion s'entretient **toute seule** : elle est **autocatalytique**. Et la lésion se fait **sans inflammation** ni réponse immunitaire : ce sont des encéphalo**pathies**, pas des encéphalites." },
-{ id:"mcj", t:"9:20.45", p:8, pause:1, txt:"Quatre situations : la **sporadique**, chez le sujet âgé, avec la protéine **14-3-3** ; la **variante**, chez le sujet **jeune**, venue des farines animales et de l'ESB ; la **familiale**, par le gène **PRNP** ; et l'**iatrogène**, par l'**hormone de croissance** et la **dure-mère**. Le **kuru** a disparu avec les rites funéraires." },
-{ id:"retenir8", t:"9:40.84", p:8, pause:0, txt:"À retenir : **PrPc** alpha, **PrPSc** bêta et résistante. Conversion **autocatalytique**. **Pas d'inflammation**. Variante chez le **jeune**, génotype **Met/Met** au codon 129." },
-{ id:"hepatites", t:"9:54.78", p:9, pause:0, txt:"Les hépatites. Cinq lettres, deux groupes. **A** et **E** passent par l'**eau** et les aliments : ce sont des virus **nus**, à transmission **féco-orale**, et ils ne deviennent **jamais chroniques** — sauf l'E chez le greffé." },
-{ id:"bcd", t:"10:07.32", p:9, pause:0, txt:"**B**, **C** et **D** passent par le **sang**, le **sexe** et la **mère**. Le **B** devient chronique chez **5 à 10 %** des adultes, mais chez **90 %** des nouveau-nés contaminés. Le **C** devient chronique dans **70 à 80 %** des cas, mais il se **guérit** par les antiviraux directs." },
-{ id:"profilb", t:"10:24.01", p:9, pause:0, txt:"Et le profil sérologique du B, qui tombe tout le temps. **Vacciné** : anti-HBs **seul**. **Guéri** : anti-HBs **et** anti-HBc. **Chronique** : antigène **HBs** plus de six mois. Et l'antigène **HBc** n'est **jamais** dans le sang." },
-{ id:"cancerfoie", t:"10:39.72", p:9, pause:1, txt:"Le **VHB** ne tue presque pas la cellule : ce sont les **lymphocytes T** qui lèsent le foie. Sa protéine **HBx** et son **intégration** favorisent le cancer. Un virus donne un cancer de deux façons : **directement**, comme HPV et EBV, ou par **agression chronique**, comme B et C." },
-{ id:"retenir9", t:"10:58.84", p:9, pause:0, txt:"À retenir : **A et E** par l'eau, jamais chroniques. **B, C, D** par le sang. **B** : 90 % de chronicité chez le nouveau-né. **C** : 70-80 %, mais **curable**. Vacciné égale **anti-HBs seul**." },
-{ id:"materno", t:"11:14.53", p:10, pause:0, txt:"La mère et l'enfant. Trois moments. **Congénital** : le virus passe le **placenta** pendant la **virémie** de primo-infection. Avant le **premier trimestre**, c'est une **embryopathie** ; après le quatrième mois, une **fœtopathie**." },
-{ id:"perinatal", t:"11:28.36", p:10, pause:0, txt:"**Périnatal** : la filière génitale et le sang — **herpès**, hépatite **B**, et les deux tiers des contaminations par le **VIH**. **Postnatal** : le contact et le **lait** — VIH, HTLV, CMV." },
-{ id:"cmv", t:"11:42.14", p:10, pause:0, txt:"Le **CMV** est la **première cause virale** de surdité et de retard chez l'enfant. On date par l'**avidité des IgG**, puis on confirme par **amniocentèse**. La prévention est une affaire d'**hygiène** : salive et urines des jeunes enfants." },
-{ id:"conduites", t:"11:56.89", p:10, pause:0, txt:"Trois conduites à retenir. **Rubéole** au premier trimestre : cœur, **cataracte**, **surdité** — on vaccine **hors** grossesse. **Hépatite B** : **sérovaccination** à la naissance, vaccin **plus** immunoglobulines. **Herpès** en primo-infection à l'accouchement : **césarienne** et aciclovir." },
-{ id:"greffe", t:"12:15.38", p:10, pause:1, txt:"Chez le **greffé**, enfin, les virus se **réactivent** : le **CMV** en premier, avec ses colites ulcérantes, le **BK** dans la vessie, le **JC** dans le cerveau, l'**EBV** dans les lymphocytes. On surveille par **PCR quantitative**, car la **sérologie n'a plus de valeur** : l'hôte ne répond plus." },
-{ id:"retenir10", t:"12:34.37", p:10, pause:0, txt:"À retenir : **congénital**, **périnatal**, **postnatal**. **CMV** première cause de surdité. **Sérovaccination** pour l'hépatite B. Chez le greffé : **PCR**, et non plus la **sérologie**." },
-{ id:"quiz0", t:"12:47.13", p:11, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête, et mets pause si tu veux plus de temps." },
-{ id:"quiz1", t:"12:54.60", p:11, pause:0, txt:"Question 1. Pourquoi un **immunodéprimé** peut-il faire une rougeole **sans éruption** ? [5] Parce que l'éruption est une maladie des **complexes immuns** : sans **anticorps**, pas de macules. Et c'est justement lui qui risque la forme **grave**." },
-{ id:"quiz2", t:"13:12.76", p:11, pause:0, txt:"Question 2. Pourquoi le **porc** est-il un creuset pour la grippe ? [5] Parce qu'il porte les **deux** formes d'acide sialique, **alpha 2,3** et **alpha 2,6**. Des segments **aviaires** et **humains** s'y mélangent : c'est la **cassure**, donc la pandémie." },
-{ id:"quiz3", t:"13:32.86", p:11, pause:0, txt:"Question 3. Pourquoi une **deuxième** dengue est-elle plus grave ? [5] À cause des **anticorps facilitants** : dirigés contre un **autre sérotype**, ils aident le virus à entrer. D'où la forme hémorragique, puis le **choc**." },
-{ id:"quiz4", t:"13:51.40", p:11, pause:0, txt:"Question 4. Devant une **encéphalite** fébrile, que fais-tu ? [5] Tu penses à **HSV-1**, atteinte **temporale**, et tu donnes l'**aciclovir intraveineux** **sans attendre** le résultat de la PCR." },
-{ id:"quiz5", t:"14:07.63", p:11, pause:0, txt:"Question 5. **PrPc** et **PrPSc** : quelle différence ? [5] La **PrPc** est normale, riche en **hélices alpha**, digérée par la protéinase K. La **PrPSc** est riche en **feuillets bêta** et **résistante**. La conversion est **autocatalytique**." },
-{ id:"quiz6", t:"14:30.11", p:11, pause:0, txt:"Question 6. Quelles hépatites deviennent **chroniques** ? [5] **B**, **C** et **D**. Jamais **A**, et l'**E** seulement chez le **greffé**. Chiffres : 5 à 10 % pour le B adulte, **90 %** chez le nouveau-né, **70 à 80 %** pour le C." },
-{ id:"quiz7", t:"14:51.09", p:11, pause:0, txt:"Question 7. Comment reconnaît-on un sujet **vacciné** contre l'hépatite B ? [5] Il a les **anti-HBs seuls**. Le sujet **guéri** a en plus les **anti-HBc**. Et l'antigène **HBc** n'est jamais détectable dans le **sang**." },
-{ id:"quiz8", t:"15:08.38", p:11, pause:0, txt:"Question 8. Pourquoi la **sérologie** ne vaut-elle plus rien chez le greffé ? [5] Parce qu'elle mesure la **réponse de l'hôte**, et que cet hôte est **immunodéprimé**. On surveille donc par **PCR quantitative** : CMV, BK, JC, EBV." },
-{ id:"fin", t:"15:28.01", p:11, pause:0, txt:"Voilà, tu as tout le cours. Bon courage pour tes partiels !" },
+{ id:"accroche", t:"0:09.45", p:0, pause:0, txt:"Trente virus, une dizaine de syndromes. Et pourtant **une seule question** permet de s'y retrouver : **par où entre-t-il, et où va-t-il ensuite ?**" },
+{ id:"question", t:"0:18.77", p:0, pause:0, txt:"Avec une deuxième, qui revient partout : **le virus est-il là où on voit le signe ?** Parce que souvent, le signe est fait par **nous**, pas par lui." },
+{ id:"titre", t:"0:27.46", p:0, pause:1, txt:"Virologie, épisode 4 : **les pathogènes viraux**." },
+{ id:"syndrome", t:"0:32.73", p:0, pause:1, txt:"Deux mots d'abord. Un **syndrome** est un **ensemble de signes** — plusieurs virus peuvent le donner. Une **maladie** a une **cause** précise. Et trois modes d'évolution : **aiguë**, **persistante**, et **latente avec réactivations**." },
+{ id:"respiratoire", t:"0:48.11", p:1, pause:0, txt:"**L'arbre respiratoire.** En haut : **rhinovirus** — le rhume —, **adénovirus**, **coronavirus saisonniers**. Plus bas : le **VRS**, le **para-influenza**, la **grippe**. Et la règle : **plus on descend, plus c'est grave**." },
+{ id:"vrs", t:"1:04.38", p:1, pause:0, txt:"Le **VRS** donne la **bronchiolite** du nourrisson : le virus provoque la **fusion** des cellules en **syncytiums**, d'où son nom. Épidémies **hivernales**, et prévention désormais par un **anticorps monoclonal**." },
+{ id:"cilie", t:"1:16.85", p:1, pause:1, txt:"Et le mécanisme commun : un virus respiratoire **détruit l'épithélium cilié**. Or ces cils **remontent** le mucus et les germes. Sans eux, la **surinfection bactérienne** devient possible — c'est pour cela qu'une grippe peut finir en **pneumonie à pneumocoque**." },
+{ id:"retenir1", t:"1:33.86", p:1, pause:0, txt:"À retenir : **haut** rhinovirus et adénovirus, **bas** VRS et grippe. **VRS** égale **bronchiolite** et **syncytiums**. L'**épithélium cilié** détruit ouvre la porte aux **bactéries**." },
+{ id:"structure", t:"1:46.80", p:2, pause:0, txt:"**La grippe.** Un virus à **ARN négatif**, **segmenté en huit**, **enveloppé**, de la famille des **Orthomyxoviridae**. Trois types : **A**, le plus **virulent**, qui **évolue sans cesse** ; **B**, cliniquement **indissociable** ; et **C**, peu ou **pas** pathogène." },
+{ id:"reservoirs", t:"2:03.17", p:2, pause:0, txt:"Les **réservoirs** : les **oiseaux** pour le type **A**, les **phoques** pour le **B**. Et chez les oiseaux, le type A existe en **16 hémagglutinines** et **9 neuraminidases** : **144 combinaisons** possibles. Chez l'homme circulent **H1N1** et **H3N2** ; **H5N1** est surveillé." },
+{ id:"mortalite", t:"2:21.24", p:2, pause:0, txt:"La mortalité : environ **500 000 décès par an** dans le monde — surtout les **personnes âgées**, les **comorbidités**, la **femme enceinte** et le **jeune enfant**. D'où l'intérêt de la **vaccination**." },
+{ id:"sialique", t:"2:33.02", p:2, pause:0, txt:"Et voici le point le plus fin du cours : la **barrière d'espèce**. L'**hémagglutinine** reconnaît l'**acide sialique**. Mais sa liaison au **galactose** diffère : chez l'homme, **alpha 2,6** dans les voies **supérieures** ; chez l'oiseau, **alpha 2,3** — et nous n'avons ces liaisons **que dans les voies profondes**." },
+{ id:"h5n1", t:"2:51.52", p:2, pause:0, txt:"Deux conséquences. Un virus **aviaire** peut infecter l'homme s'il atteint **directement** les voies **profondes** — il faut une **exposition massive**, typiquement un **élevage** : atteinte **pulmonaire basse**, mais **pas de transmission interhumaine**. Ou bien il **mute** et reconnaît l'**alpha 2,6** : alors il devient **transmissible d'homme à homme**." },
+{ id:"noyau", t:"3:11.51", p:2, pause:0, txt:"Autre particularité : la grippe va dans le **noyau**, alors que c'est un virus à ARN. **Deux raisons** : **voler la coiffe** des ARN messagers cellulaires — elle ne sait pas la fabriquer —, et **transcrire** son ARN **négatif** en positif, avec sa **propre polymérase**." },
+{ id:"drift", t:"3:27.42", p:2, pause:0, txt:"L'évolution, maintenant. Le **glissement** : des **mutations ponctuelles** de HA et NA. Les cellules **mémoires** reconnaissent encore une **partie** des épitopes : la maladie est **modérée** — ce sont les **épidémies saisonnières**." },
+{ id:"shift", t:"3:40.44", p:2, pause:0, txt:"La **cassure** : un **réassortiment** de segments entre virus **humain** et **animal**. L'hémagglutinine est **entièrement nouvelle**, **aucun** anticorps mémoire ne la reconnaît : la population est **entièrement réceptive** — c'est la **pandémie**. Et seul le type **A** en fait, parce que lui seul a le **réservoir aviaire**." },
+{ id:"porc", t:"3:58.03", p:2, pause:0, txt:"Pour que deux virus échangent, il faut une cellule portant **les deux** liaisons. Le **porc** les porte toutes les deux : c'est l'**hôte intermédiaire par excellence**. Les dates : **1918** H1N1, **1957** H2N2, **1968** H3N2, **1977** retour du H1N1, et **2009**, une souche **réassortante** — **porcine**, **aviaire** et **humaine** à la fois." },
+{ id:"diagnostic2", t:"4:22.81", p:2, pause:1, txt:"Le diagnostic : **test rapide** antigénique au lit du malade, **PCR** pour le **sous-typage**, **culture** pour **étudier les mutations** et **préparer le vaccin**. La **sérologie** n'a **pas** d'intérêt diagnostique — les anticorps arrivent **trop tard**. Et le vaccin est **tétravalent** depuis 2019 : deux **A**, et les deux lignées **B**, **Victoria** et **Yamagata**." },
+{ id:"retenir2", t:"4:44.60", p:2, pause:0, txt:"À retenir : **huit segments**, types **A, B, C**, réservoir **aviaire**. **16 fois 9**. **Alpha 2,6** chez nous, **alpha 2,3** chez l'oiseau. **Noyau** pour la **coiffe**. **Glissement** épidémie, **cassure** pandémie. Le **porc** porte les deux." },
+{ id:"corona", t:"5:01.10", p:3, pause:0, txt:"**Les coronavirus.** Virus à **ARN positif**, **enveloppés**, au **plus grand génome** des virus à ARN — ce qui leur impose une **relecture** partielle, donc une variabilité **moindre** que la grippe, mais **réelle**." },
+{ id:"emergence", t:"5:14.70", p:3, pause:1, txt:"Et le **schéma d'émergence** est **toujours le même** : un **réservoir animal** — souvent la **chauve-souris** —, parfois un **hôte intermédiaire**, puis un **franchissement** de la barrière d'espèce. **SARS** en 2002, **MERS** en 2012, **SARS-CoV-2** en 2019. Avec, ensuite, l'apparition de **variants** sélectionnés par l'**immunité** de la population." },
+{ id:"retenir3", t:"5:37.60", p:3, pause:0, txt:"À retenir : **ARN positif**, **plus grand génome**, **relecture** partielle. **Réservoir animal**, **hôte intermédiaire**, **franchissement**. **SARS**, **MERS**, **SARS-CoV-2**, puis les **variants**." },
+{ id:"gastro", t:"5:51.15", p:4, pause:0, txt:"**Les gastro-entérites.** Le **rotavirus** touche surtout l'enfant **avant trois ans** ; le **norovirus** frappe en **collectivité**, à tout âge. Et le risque, toujours, est la **déshydratation**." },
+{ id:"trois", t:"6:03.39", p:4, pause:1, txt:"Le rotavirus agit par **trois mécanismes**, et ils tombent en question. **Un** : la **destruction des entérocytes matures**, au sommet des villosités — d'où une **atrophie villositaire** et une **malabsorption**. **Deux** : l'**entérotoxine NSP4**, qui agit **aussi sur les cellules voisines** et provoque une **sécrétion**. **Trois** : la **stimulation du système nerveux entérique**, qui accélère le transit." },
+{ id:"retenir4", t:"6:28.01", p:4, pause:0, txt:"À retenir : **rotavirus** avant **trois ans**, **norovirus** en collectivité. Trois mécanismes : **entérocytes matures**, **NSP4**, **système nerveux entérique**. Risque : la **déshydratation**." },
+{ id:"question5", t:"6:42.14", p:5, pause:0, txt:"**Les éruptions.** Et ici revient la question centrale : **le virus est-il dans la lésion ?** S'il y est, la lésion est **contagieuse** et on peut l'y **chercher**. S'il n'y est pas, c'est l'**immunité** qui fait le signe." },
+{ id:"rougeole", t:"6:54.32", p:5, pause:0, txt:"La **rougeole** : un **Paramyxoviridae**, extrêmement **contagieux**. **Signe de Koplik** à la face interne des joues **avant** l'éruption. L'éruption est **maculopapuleuse**, **descendante**, et elle est faite par les **complexes immuns** : chez l'**immunodéprimé**, elle peut **manquer**." },
+{ id:"rubeole", t:"7:10.43", p:5, pause:0, txt:"La **rubéole** : éruption **discrète**, **adénopathies** cervicales postérieures — et toute la gravité est **chez la femme enceinte**. Le **parvovirus B19** : le **mégalérythème**, les **joues giflées**, puis un aspect **en carte de géographie** ; il détruit les **érythroblastes**, d'où l'**anémie** et, chez le fœtus, l'**anasarque**." },
+{ id:"hhv6", t:"7:30.63", p:5, pause:0, txt:"L'**HHV-6** donne l'**exanthème subit** : une **fièvre élevée** pendant trois jours, qui **tombe** — et l'éruption apparaît **quand la fièvre tombe**. Il survient typiquement **après six mois**, quand les **IgG maternelles** ont disparu." },
+{ id:"vesicules", t:"7:43.04", p:5, pause:1, txt:"Les éruptions **vésiculeuses** : la **varicelle**, avec des lésions **d'âges différents** — macule, vésicule, croûte **en même temps** —, puis le **zona**, réactivation **métamérique** du VZV resté **latent** dans un ganglion sensitif. L'**herpès**, en **bouquet** sur fond **érythémateux**. Et le **mpox**, dont les lésions sont **toutes du même âge**. Dans tous ces cas, le virus **est** dans la vésicule : elle est **contagieuse**, et c'est **là** qu'on prélève." },
+{ id:"retenir5", t:"8:09.84", p:5, pause:0, txt:"À retenir : **le virus est-il dans la lésion ?** **Koplik** avant l'éruption. **Joues giflées** et **anasarque** pour le B19. **Exanthème subit** quand la **fièvre tombe**. **Varicelle** âges **différents**, **mpox** **même âge**." },
+{ id:"arbovirus", t:"8:24.30", p:6, pause:0, txt:"**Les arboviroses.** Transmises par un **arthropode** : moustique, tique. La **dengue** a **quatre sérotypes** : une deuxième infection par un **autre** sérotype peut donner une forme **hémorragique**, par **anticorps facilitants** — les anticorps **aident** le virus à entrer dans les macrophages." },
+{ id:"chik", t:"8:40.16", p:6, pause:0, txt:"Le **chikungunya** donne des **arthralgies** parfois **prolongées**. Le **Zika** est redouté chez la **femme enceinte**, pour la **microcéphalie**. La **fièvre jaune** existe en **Afrique** et en **Amérique**, **jamais en Asie**, et son vaccin est **vivant atténué**, **une dose**." },
+{ id:"hemorragiques", t:"8:55.28", p:6, pause:1, txt:"Et les **fièvres hémorragiques** : **Ebola**, par contact avec les **liquides biologiques** ; les **arénavirus** comme **Lassa** et les **hantavirus**, par **aérosols de déjections de rongeurs** — et ceux-là ne sont donc **pas** des arbovirus, puisqu'il n'y a **pas de vecteur**." },
+{ id:"retenir6", t:"9:11.05", p:6, pause:0, txt:"À retenir : **arthropode** égale arbovirus. **Dengue** : quatre sérotypes et **anticorps facilitants**. **Zika** et **microcéphalie**. **Fièvre jaune jamais en Asie**. **Hantavirus** et **arénavirus** : **rongeurs**, pas de vecteur." },
+{ id:"deuxvoies", t:"9:27.10", p:7, pause:0, txt:"**Le système nerveux central.** Deux voies, et **seulement deux**. La voie **sanguine** : une **virémie**, puis le franchissement de la **barrière hémato-encéphalique**, ou le passage par le **plexus choroïde** vers le **LCR**." },
+{ id:"rage", t:"9:40.36", p:7, pause:0, txt:"Et la voie **nerveuse**, qui **se passe du sang** : le virus chemine **le long des axones** et **franchit les synapses**. Le modèle est la **rage**. Son circuit, dans l'ordre : **morsure**, le virus **disparaît** vite des tissus, entre dans les **filets nerveux**, passe les **synapses**, gagne le **cerveau**, s'y **multiplie**, puis **repart en sens inverse** — vers la **cornée**, les **glandes salivaires** et les **follicules pileux de la nuque**. C'est **là** qu'on prélève." },
+{ id:"intoxique", t:"10:07.76", p:7, pause:0, txt:"Et une nuance que le cours souligne : dans la rage, le cerveau n'est **pas détruit**, il est **intoxiqué**. Cela explique le **contraste** entre la gravité **absolue** du tableau et la **pauvreté** des lésions." },
+{ id:"polio", t:"10:19.49", p:7, pause:0, txt:"La **polio**, elle, prend la voie **sanguine** et atteint la **corne antérieure** de la moelle : destruction des **motoneurones**, **paralysie flasque**. **Trois sérotypes** : le **2 éradiqué**, le **1** encore sauvage en **Afghanistan** et au **Pakistan** — plus les **poliovirus dérivés de souche vaccinale**." },
+{ id:"syndromes", t:"10:37.10", p:7, pause:0, txt:"Les grands **syndromes**, classés par la **même question** : le virus est-il **dans** le SNC ? La **méningite** : **oui**, surtout des **entérovirus** — diagnostic **direct** par **PCR** dans le **LCR**. L'**encéphalite aiguë** : **oui** — **HSV**, **rage**, **arbovirus**." },
+{ id:"post", t:"10:53.44", p:7, pause:1, txt:"L'**encéphalite post-infectieuse** : **non**, le virus est **absent** — c'est une réaction **immunopathologique** de **démyélinisation**, après une **rougeole**, une **rubéole**, des **oreillons**. L'**encéphalite chronique** : **oui**, il **persiste** — le **virus JC** et la **LEMP** chez l'immunodéprimé, qui touche les **oligodendrocytes** ; et la **PESS**, des années après une rougeole. Enfin le piège : **polio** avec un **i** vient de **gris** ; **polyo** avec un **y** vient de **plusieurs**. Ils n'ont **rien à voir**." },
+{ id:"retenir7", t:"11:23.35", p:7, pause:0, txt:"À retenir : **deux voies**, sanguine ou **nerveuse**. **Rage** : follicules pileux de la **nuque**, cerveau **intoxiqué**. **Polio** : corne **antérieure**. **Post-infectieuse** égale virus **absent**. **LEMP** et **PESS**. **Polio** n'est pas **polyo**." },
+{ id:"prions", t:"11:39.85", p:8, pause:0, txt:"**Les agents transmissibles non conventionnels**, les **prions**. Selon l'hypothèse de **Prusiner** : de petites **protéines infectieuses**, **sans acide nucléique**, partiellement **résistantes aux protéases**." },
+{ id:"prpc", t:"11:51.52", p:8, pause:0, txt:"La **PrPc** est la forme **normale**, codée par **notre** gène, riche en **hélices alpha**, et **dégradée** par la protéinase K. La **PrPSc** a la **même séquence**, mais une **conformation différente** : riche en **feuillets bêta**, et **résistante** à la protéinase K." },
+{ id:"chaine", t:"12:07.80", p:8, pause:1, txt:"Au contact, la **PrPSc impose sa conformation** à la normale : c'est une **réaction en chaîne**, **autocatalytique**, **sans aucun acide nucléique**. L'accumulation provoque l'**apoptose** des neurones et l'aspect **spongiforme**. Et le piège classique : il n'y a **pas d'inflammation** — c'est une **encéphalopathie**, pas une **encéphalite**." },
+{ id:"retenir8", t:"12:29.23", p:8, pause:0, txt:"À retenir : **Prusiner**, protéine **sans acide nucléique**. **PrPc** hélices **alpha**, **dégradée** ; **PrPSc** feuillets **bêta**, **résistante**. **Réaction en chaîne**. **Spongiforme**, **sans inflammation** : encéphalo**pathie**." },
+{ id:"trois9", t:"12:45.54", p:9, pause:0, txt:"**Le contexte mère-enfant.** **Trois fenêtres**. La **congénitale**, **in utero** : elle suppose une **virémie maternelle**, donc presque toujours une **primo-infection** — lors d'une **réinfection**, l'immunité de la mère **bloque** la diffusion." },
+{ id:"terme", t:"12:59.18", p:9, pause:0, txt:"Et sa gravité dépend du **terme**. Au **premier trimestre**, pendant l'**organogenèse** : **avortement**, **mort in utero**, ou **embryopathie** avec **malformations**. À partir du **quatrième mois**, les organes sont **formés** : c'est une **fœtopathie**." },
+{ id:"perinatale", t:"13:13.92", p:9, pause:0, txt:"La **périnatale**, à l'accouchement ou dans les **deux jours** : par une **virémie de fin de grossesse**, une infection **ascendante**, ou le **contact** avec le sang et les sécrétions de la **filière génitale** — **HSV**, **entérovirus**, **VHB**, et **deux tiers** des transmissions du **VIH**." },
+{ id:"postnatale", t:"13:30.75", p:9, pause:1, txt:"Et la **postnatale** : l'**entourage**, et l'**allaitement** — **VIH**, **HTLV**, **CMV** dans le **lait maternel**. Deux notions transversales : le nourrisson est protégé par les **IgG maternelles** jusque vers **six mois** ; et on **date** une infection maternelle par l'**avidité** des anticorps — **forte** égale **ancienne**, **faible** égale **récente**." },
+{ id:"retenir9", t:"13:52.37", p:9, pause:0, txt:"À retenir : **congénitale**, **périnatale**, **postnatale**. Congénitale égale **primo-infection**. **Premier trimestre** : **embryopathie** ; après **quatre mois** : **fœtopathie**. **VIH** : **un tiers** in utero, **deux tiers** à l'accouchement. **IgG maternelles** : **six mois**." },
+{ id:"greffe", t:"14:10.83", p:10, pause:0, txt:"**Chez le greffé**, tout change : ce ne sont **pas** de nouvelles infections, mais des **réactivations** de virus **latents** — **CMV**, **EBV**, **virus BK**, les **herpèsvirus** en général." },
+{ id:"pcr", t:"14:21.68", p:10, pause:1, txt:"Et le diagnostic change aussi : la **sérologie ne sert plus**, puisque le patient ne fabrique plus bien d'anticorps. On surveille par **PCR quantitative** — la **charge virale** —, et on traite **avant** les signes, de façon **préemptive**, quand elle **franchit un seuil**. Le **CMV** est le grand pourvoyeur ; l'**EBV** peut donner un **syndrome lymphoprolifératif** ; le **virus BK**, une **néphropathie** chez le greffé rénal." },
+{ id:"retenir10", t:"14:46.68", p:10, pause:0, txt:"À retenir : chez le greffé, des **réactivations**. **Sérologie inutile**, **PCR quantitative**. Traitement **préemptif** sur un **seuil**. **CMV**, **EBV** et le lymphoprolifératif, **BK** et le rein." },
+{ id:"hepatites", t:"15:00.39", p:11, pause:0, txt:"**Les hépatites.** **A** et **E** : transmission **oro-fécale**, par l'**eau** ; elles ne deviennent **jamais chroniques**, et l'A a un **vaccin**. **B**, **C** et **D** : par le **sang** et le **sexe**." },
+{ id:"vhb", t:"15:11.59", p:11, pause:1, txt:"Et un point capital : dans le **VHB**, **toute la pathologie découle de la réponse immunitaire**, pas du virus lui-même — il n'est **pas cytopathogène**. Ce sont les **lymphocytes T** qui détruisent les hépatocytes infectés. D'où le paradoxe : **plus la réponse est forte, plus l'hépatite est bruyante — mais plus le virus est éliminé**. Et chez le **nouveau-né**, dont l'immunité est **immature**, l'infection est **silencieuse** mais devient **chronique dans 90 à 100 %** des cas." },
+{ id:"retenir11", t:"15:39.91", p:11, pause:0, txt:"À retenir : **A et E** par l'**eau**, jamais **chroniques**. **B, C, D** par le **sang**. Le **VHB** n'est **pas cytopathogène** : c'est l'**immunité** qui lèse. Nouveau-né : **silencieux** mais **chronique**." },
+{ id:"vih", t:"15:53.31", p:12, pause:0, txt:"**Le VIH.** Un **rétrovirus**, génome **diploïde**, qui infecte les lymphocytes **T CD4** et les **macrophages**. **Trois phases** : la **primo-infection**, souvent un syndrome **pseudo-grippal** ; la phase **asymptomatique**, qui dure des **années** mais où le virus **réplique en permanence** ; et le **sida**, quand les **CD4** s'effondrent." },
+{ id:"ebv", t:"16:14.86", p:12, pause:1, txt:"Et l'**EBV** : transmis par la **salive**, il infecte les lymphocytes **B** et y reste **à vie**. Il donne la **mononucléose infectieuse** — **angine**, **adénopathies**, **splénomégalie**, **asthénie** prolongée —, et il est lié au lymphome de **Burkitt**, au carcinome du **nasopharynx**, et aux **lymphomes de l'immunodéprimé**. Diagnostic : **IgM anti-VCA** sans **anti-EBNA**." },
+{ id:"retenir12", t:"16:38.29", p:12, pause:0, txt:"À retenir : **VIH** sur les **CD4**, trois phases, réplication **permanente**. **EBV** : **salive**, lymphocytes **B**, **mononucléose**, **Burkitt**, **nasopharynx**, **VCA sans EBNA**." },
+{ id:"quiz0", t:"16:50.96", p:13, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête, et mets pause si besoin." },
+{ id:"quiz1", t:"16:58.27", p:13, pause:0, txt:"Question 1. Pourquoi une **grippe** peut-elle finir en **pneumonie bactérienne** ? [5] Parce que le virus **détruit l'épithélium cilié**, qui **remonte** normalement le mucus et les germes : la **surinfection** devient possible." },
+{ id:"quiz2", t:"17:15.76", p:13, pause:0, txt:"Question 2. Pourquoi les virus **aviaires** n'infectent-ils pas facilement l'homme ? [5] Parce qu'ils reconnaissent l'acide sialique en **alpha 2,3**, que nous n'avons que dans les voies **profondes**. Nos voies **supérieures** portent de l'**alpha 2,6**." },
+{ id:"quiz3", t:"17:34.97", p:13, pause:0, txt:"Question 3. Pourquoi le **porc** est-il l'hôte intermédiaire ? [5] Parce que ses cellules respiratoires portent **les deux** liaisons, **alpha 2,3 et alpha 2,6** : un virus **aviaire** et un virus **humain** peuvent s'y rencontrer et **échanger des segments**." },
+{ id:"quiz4", t:"17:55.67", p:13, pause:0, txt:"Question 4. Les **trois mécanismes** de la diarrhée à rotavirus ? [5] La **destruction des entérocytes matures**, l'**entérotoxine NSP4**, et la **stimulation du système nerveux entérique**." },
+{ id:"quiz5", t:"18:12.38", p:13, pause:0, txt:"Question 5. Où est le virus dans une **éruption de rougeole** ? [5] Il n'y est **plus** : l'éruption est faite par les **complexes immuns**. C'est pourquoi l'**immunodéprimé** peut ne **pas** avoir d'éruption." },
+{ id:"quiz6", t:"18:28.30", p:13, pause:0, txt:"Question 6. Où prélève-t-on en cas de suspicion de **rage** ? [5] Sur les **follicules pileux de la nuque** : le virus y revient par **diffusion centrifuge** depuis le cerveau, comme dans la **cornée** et les **glandes salivaires**." },
+{ id:"quiz7", t:"18:45.80", p:13, pause:0, txt:"Question 7. **Encéphalite aiguë** ou **post-infectieuse** ? [5] Dans l'**aiguë**, le virus **est** dans le cerveau — HSV, rage, arbovirus. Dans la **post-infectieuse**, il est **absent** : c'est une **démyélinisation** immunopathologique." },
+{ id:"quiz8", t:"19:05.36", p:13, pause:0, txt:"Question 8. Pourquoi le VHB du **nouveau-né** devient-il chronique ? [5] Parce que son immunité est **immature** : elle ne détruit pas les hépatocytes infectés. L'infection est **silencieuse**, mais **chronique dans 90 à 100 %** des cas." },
+{ id:"fin", t:"19:23.89", p:13, pause:0, txt:"Voilà les pathogènes viraux. Bon courage pour tes partiels !" },
 ];
 const VOIX = {};
-REGLAGES.duree = 932.79;
+REGLAGES.duree = 1168.05;
 /* ============================================================
    2. MOTEUR : chaque image se calcule à partir du temps, donc on
    peut avancer, reculer ou sauter n'importe où sans décalage.
@@ -792,173 +798,182 @@ const plus = (q, d) => typeof q === 'number' ? q + d : q + '@+' + d.toFixed(2);
 const voieLevier = (o, q0, q5, q1, qL) => [ligne('M120 420H1600', P.gris, 14), trait('M760 420C860 420 900 690 1040 690H1600', P.gris, 14), o.la(q0, 330, 380, ico('tram', 0, 0, 1.7)), [0, 1, 2, 3, 4].map(i => o.pop(plus(q5, i * .08), 1270 + i * 72, 350, bonh(P.corail))), o.pop(plus(q5, .5), 1730, 370, pn('5', 70)), o.pop(q1, 1420, 622, bonh(P.turquoise)), o.pop(plus(q1, .2), 1730, 640, pn('1', 70)), o.pop(qL, 760, 610, ico('levier', 0, 0, 1.5))];
 const voiePont = (o, qP, q5) => [ligne('M120 690H1700', P.gris, 14), o.la(.05, 300, 650, ico('tram', 0, 0, 1.6)), [0, 1, 2, 3, 4].map(i => o.pop(.1 + i * .06, 1340 + i * 72, 620, bonh(P.corail))), rect(720, 420, 420, 26, P.nuit, 6) + rect(740, 440, 24, 244, P.nuit) + rect(1096, 440, 24, 244, P.nuit), o.pop(qP, 1040, 330, bonh(P.jaune, 1.5)), o.pop(.2, 840, 344, bonh(P.nuit, 1.2))];
 
-/* ---------- INTRODUCTION ---------- */vue('accroche', null, (o, s) => o.suite([0, 'clair', [o.pop(.2, 960, 220, pn('Une éruption, de la fièvre, un enfant', 62)), o.pop('Quel virus', 960, 580, fiche(880, 400, { i: 'question', t: 'Quel virus ?', d: 'la clinique donne un syndrome, presque jamais un agent', c: P.corail }))]],
-  ['syndrome', 'nuit', [o.mots('syndrome', 960, 460, 'Un *syndrome*,\npas un *agent*', { s: 120, c: P.blanc, acc: P.jaune })]]));
-vue('question', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Trois questions, toujours', { s: 70 }),
-  [['Par où', 'ouvert', 'Par où est-il entré ?'], ['Qui fait le signe', 'question', 'Qui fait le signe ?'], ['peut-il rester', 'horloge', 'Peut-il rester ?']]
-   .map((e, i) => o.pop(e[0], 440 + i * 520, 560, fiche(460, 420, { i: e[1], t: e[2], c: [P.turquoise, P.jaune, P.corail][i] })))]);
-VUES.titre = s => vueTitre(s, [['Les pathogènes', 128, P.nuit, 'pathogènes'], ['viraux', 128, P.corail, 'viraux']]);
-vue('plan', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Le plan', { s: 76, c: P.blanc }),
-  [['respiratoire', 'poumons', 'Respiratoire'], ['digestif', 'estomac', 'Digestif'], ['éruptions', 'main5', 'Éruptions'], ['arboviroses', 'mouche', 'Arboviroses'], ['système nerveux', 'cerveau', 'Nerveux'], ['prions', 'crane', 'Prions'], ['hépatites', 'foie', 'Hépatites'], ['greffé', 'bebe', 'Mère et greffé']]
-   .map((e, i) => o.pop(e[0], 380 + (i % 4) * 400, 420 + (i / 4 | 0) * 320, medaillon(e[1], 84, i % 2 ? P.jaune : P.turquoise, e[2], { s: 40 })))]);
+/* ---------- INTRODUCTION ---------- */vue('accroche', null, (o, s) => o.suite([0, 'nuit', [o.mots('une seule question', 960, 420, 'Trente virus —\net *une seule question*', { s: 86, c: P.blanc, acc: P.jaune })]],
+  ['où va-t-il', 'corail', [o.mots('où va-t-il', 960, 420, 'Par où entre-t-il,\net *où va-t-il ensuite ?*', { s: 80, c: P.blanc, acc: P.jaune })]]));
+vue('question', 'clair', (o, s) => [o.mots('par nous', 960, 390, 'Le virus est-il là\noù l’on voit le signe ?', { s: 76, acc: P.corail }),
+  o.pop('nous', 960, 770, pn('souvent, le signe est fait par nous', 50))]);
+VUES.titre = s => vueTitre(s, [['Les pathogènes', 112, P.nuit, 'pathogènes'], ['viraux', 150, P.corail, 'viraux']]);
+vue('syndrome', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Deux mots, trois évolutions', { s: 64 }),
+  o.pop('ensemble de signes', 620, 520, fiche(620, 400, { t: 'Syndrome', d: 'un ensemble de signes', s: 48, c: P.turquoise })),
+  o.pop('cause', 1340, 520, fiche(620, 400, { t: 'Maladie', d: 'une cause précise', s: 50, c: P.corail })),
+  o.pop('latente', 960, 870, pn('aiguë · persistante · latente avec réactivations', 44))]);
 /* 1 */
-vue('syndrome', 'clair', (o, s) => [o.mots(.2, 960, 200, 'Syndrome ≠ agent', { s: 92 }),
-  o.pop('plusieurs virus', 960, 600, fiche(900, 380, { i: 'puzzle', t: 'Un syndrome, plusieurs virus', d: 'c’est ce qui rend le diagnostic difficile', c: P.turquoise }))]);
-vue('quifait', 'corail', (o, s) => [o.mots('réaction de l’hôte', 960, 400, 'Le signe est souvent fait\npar *l’hôte*', { s: 86, c: P.blanc, acc: P.jaune }),
-  o.pop('sans hôte', 960, 760, pb('pas de maladie virale sans hôte', 56))]);
-VUES.retenir1 = s => retenir(s, [['La clinique donne un syndrome', 'syndrome'], ['Le signe est souvent fait par l’hôte', 'hôte'], ['Cela change le prélèvement', 'prélèvement'], ['Et la contagiosité', 'contagiosité']], 'question');
+vue('respiratoire', 'clair', (o, s) => [o.mots(.2, 960, 150, 'L’arbre respiratoire', { s: 76 }),
+  o.pop('rhinovirus', 620, 540, fiche(620, 400, { t: 'En haut', d: 'rhinovirus, adénovirus, coronavirus', s: 42, c: P.turquoise })),
+  o.pop('para-influenza', 1340, 540, fiche(620, 400, { t: 'Plus bas', d: 'VRS, para-influenza, grippe', s: 44, c: P.corail })),
+  o.pop('plus c’est grave', 960, 880, pn('plus on descend, plus c’est grave', 50))]);
+vue('vrs', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Le VRS', { s: 88, c: P.blanc }),
+  o.pop('bronchiolite', 620, 560, fiche(620, 400, { i: 'poumons', t: 'La bronchiolite', d: 'du nourrisson, l’hiver', s: 46, c: P.turquoise })),
+  o.pop('syncytiums', 1340, 560, fiche(620, 400, { t: 'Des syncytiums', d: 'd’où son nom', s: 50, c: P.corail }))]);
+vue('cilie', 'corail', (o, s) => [o.mots('épithélium cilié', 960, 390, 'Il détruit\nl’*épithélium cilié*', { s: 88, c: P.blanc, acc: P.jaune }),
+  o.pop('surinfection bactérienne', 960, 740, pb('d’où la surinfection bactérienne', 50)),
+  o.pop('pneumocoque', 960, 910, pj('une grippe peut finir en pneumonie à pneumocoque', 42))]);
+VUES.retenir1 = s => retenir(s, [['Haut : rhinovirus · bas : VRS', 'VRS'], ['Bronchiolite et syncytiums', 'bronchiolite'], ['L’épithélium cilié détruit', 'cilié'], ['D’où les bactéries', 'bactéries']], 'poumons');
 /* 2 */
-vue('respi', 'clair', (o, s) => [o.mots(.2, 960, 180, 'L’épithélium cilié détruit', { s: 72 }),
-  o.pop('bactéries', 620, 580, fiche(620, 400, { i: 'bacterie', t: 'La porte aux bactéries', d: 'otite, pneumonie', c: P.corail })),
-  o.pop('direct', 1340, 580, fiche(620, 400, { i: 'loupe', t: 'Diagnostic direct', d: 'on cherche le virus', c: P.turquoise }))]);
-vue('agentsrespi', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'De haut en bas', { s: 74 }),
-  [['rhinovirus', 'Rhinovirus', 'rhinite · récepteur ICAM-1'], ['para-influenza', 'Para-influenza', 'laryngite'], ['bronchiolite', 'VRS', 'bronchiolite du nourrisson']]
-   .map((e, i) => o.gg(e[0], 960, 420 + i * 175, rang(1320, ['goutte', 'mega', 'poumons'][i], e[1] + ' — ' + e[2], { h: 150, s: 48, f: i % 2 ? P.pur : P.blanc })))]);
-vue('vrs', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Le VRS', { s: 86, c: P.blanc }),
-  o.pop('syncytiums', 560, 520, pt('il forme des syncytiums', 50)),
-  o.pop('sujet âgé', 1360, 520, pc('grave aussi chez le sujet âgé', 48)),
-  o.pop('nirsévimab', 960, 820, pj('prévention : nirsévimab, et vaccin de la mère', 50))]);
-vue('corona', 'clair', (o, s) => [o.mots(.2, 960, 140, 'Les coronavirus', { s: 76 }),
-  o.pop('30 kilobases', 520, 460, medaillon('adn', 105, P.turquoise, '30 kb : le plus grand ARN', { s: 40 })),
-  o.pop('chauve-souris', 960, 460, medaillon('mouche', 105, P.jaune, 'Chauve-souris', { s: 44 })),
-  o.pop('ACE2', 1400, 460, medaillon('cle', 105, P.corail, 'Spike → ACE2', { s: 44 })),
-  o.pop('dromadaire', 960, 820, pb('SRAS : civette · MERS : dromadaire', 50))]);
-VUES.retenir2 = s => retenir(s, [['Épithélium cilié → surinfection', 'cilié'], ['Rhinovirus : ICAM-1', 'Rhinovirus'], ['VRS : bronchiolite', 'VRS'], ['Coronavirus : 30 kb, ACE2', 'ACE2']], 'poumons');
+vue('structure', 'clair', (o, s) => [o.mots(.2, 960, 130, 'La grippe', { s: 84 }),
+  [['huit', 'ARN négatif, 8 segments, enveloppé'], ['A', 'Type A : le plus virulent'], ['indissociable', 'Type B : cliniquement indissociable'], ['pas', 'Type C : peu ou pas pathogène']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['adn', 'alerte', 'puzzle', 'coche'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('reservoirs', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'Le réservoir', { s: 80, c: P.blanc }),
+  o.pop('oiseaux', 620, 520, fiche(620, 400, { i: 'oiseau', t: 'Les oiseaux', d: 'pour le type A', s: 50, c: P.turquoise })),
+  o.pop('144', 1340, 520, fiche(620, 400, { t: '16 HA × 9 NA', d: '144 combinaisons', s: 50, c: P.corail })),
+  o.pop('H5N1', 960, 870, pj('H1N1 et H3N2 chez l’homme · H5N1 surveillé', 46))]);
+vue('mortalite', 'menthe', (o, s) => [o.mots('500 000', 960, 390, 'Environ *500 000 décès*\npar an dans le monde', { s: 76, acc: P.corail }),
+  o.pop('jeune enfant', 960, 760, pn('âgés, comorbidités, femme enceinte, jeune enfant', 42))]);
+vue('sialique', 'clair', (o, s) => [o.mots(.2, 960, 130, 'La barrière d’espèce', { s: 74 }),
+  [['acide sialique', 'L’HA reconnaît l’acide sialique'], ['alpha 2,6', 'Chez l’homme : α2,6, voies supérieures'], ['alpha 2,3', 'Chez l’oiseau : α2,3'], ['voies profondes', 'Nous n’avons α2,3 que dans les voies profondes']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1560, ['cle', 'poumons', 'oiseau', 'loupe'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('h5n1', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Deux conséquences', { s: 76, c: P.blanc }),
+  [['exposition massive', 'Exposition massive : atteinte profonde'], ['pas de transmission interhumaine', 'Mais pas de transmission interhumaine'], ['mute', 'Ou bien il mute vers α2,6'], ['transmissible d’homme à homme', 'Et devient transmissible d’homme à homme']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['oiseau', 'stop', 'adn', 'alerte'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('noyau', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Pourquoi le noyau ?', { s: 76 }),
+  o.pop('voler la coiffe', 620, 540, fiche(620, 400, { t: 'Voler la coiffe', d: 'elle ne sait pas la fabriquer', s: 44, c: P.turquoise })),
+  o.pop('propre polymérase', 1340, 540, fiche(620, 400, { t: 'Transcrire l’ARN négatif', d: 'avec sa propre polymérase', s: 40, c: P.corail }))]);
+vue('drift', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Le glissement', { s: 80 }),
+  o.pop('mutations ponctuelles', 620, 540, fiche(620, 400, { t: 'Mutations ponctuelles', d: 'de HA et NA', s: 46, c: P.turquoise })),
+  o.pop('modérée', 1340, 540, fiche(620, 400, { t: 'Mémoire partielle', d: 'maladie modérée : épidémie', s: 42, c: P.corail }))]);
+vue('shift', 'corail', (o, s) => [o.mots('entièrement nouvelle', 960, 380, 'La cassure : une HA\n*entièrement nouvelle*', { s: 70, c: P.blanc, acc: P.jaune }),
+  o.pop('entièrement réceptive', 960, 720, pb('population entièrement réceptive : pandémie', 46)),
+  o.pop('réservoir aviaire', 960, 900, pj('et seul le type A en fait : le réservoir aviaire', 42))]);
+vue('porc', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Le porc, et les dates', { s: 74, c: P.blanc }),
+  [['les deux', 'Le porc porte les deux liaisons'], ['hôte intermédiaire par excellence', 'L’hôte intermédiaire par excellence'], ['1918', '1918 H1N1 · 1957 H2N2 · 1968 H3N2'], ['2009', '2009 : porcine, aviaire et humaine']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1520, ['cochon', 'puzzle', 'calendrier', 'terre'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('diagnostic2', 'clair', (o, s) => [o.mots(.2, 960, 120, 'Diagnostic et vaccin', { s: 74 }),
+  [['test rapide', 'Test rapide au lit du malade'], ['sous-typage', 'PCR : le sous-typage'], ['préparer le vaccin', 'Culture : étudier et préparer le vaccin'], ['trop tard', 'Sérologie : trop tard pour le diagnostic'], ['tétravalent', 'Vaccin tétravalent : 2 A, 2 lignées B']]
+   .map((e, i) => o.gg(e[0], 960, 320 + i * 125, rang(1540, ['loupe', 'adn', 'fiole', 'stop', 'seringue'][i], e[1], { h: 110, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir2 = s => retenir(s, [['8 segments, types A, B, C', 'huit segments'], ['16 × 9 chez l’oiseau', '16 fois 9'], ['α2,6 chez nous, α2,3 chez l’oiseau', 'alpha 2,3'], ['Le noyau : la coiffe', 'coiffe'], ['Glissement / cassure, et le porc', 'porc']], 'oiseau');
 /* 3 */
-vue('grippe1', 'nuit', (o, s) => [o.mots(.2, 960, 170, 'La grippe', { s: 90, c: P.blanc }),
-  o.pop('H1N1', 620, 520, pt('Type A : H1N1, H3N2', 54)),
-  o.pop('oiseaux aquatiques', 1340, 520, pj('réservoir : oiseaux aquatiques', 48)),
-  o.pop('pandémies', 960, 820, pc('seul le type A donne des pandémies', 54))]);
-vue('sialique', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Tout tient à un sucre', { s: 74 }),
-  o.pop('alpha 2,6', 620, 540, fiche(620, 420, { i: 'cle', t: 'α2,6', d: 'nos voies respiratoires hautes', c: P.turquoise })),
-  o.pop('alpha 2,3', 1340, 540, fiche(620, 420, { i: 'oiseau', t: 'α2,3', d: 'l’oiseau — et notre poumon profond', c: P.corail }))]);
-vue('porc', 'menthe', (o, s) => [o.mots(.2, 960, 200, 'Le porc, *creuset*', { s: 92, acc: P.corail }),
-  o.pop('hémagglutinine nouvelle', 960, 600, fiche(900, 380, { i: 'cochon', t: 'Il porte les deux', d: 'les segments se mélangent : HA nouvelle → cassure', c: P.jaune }))]);
-vue('drift4', 'clair', (o, s) => [o.mots(.2, 960, 180, 'Sans cassure : le glissement', { s: 70 }),
-  o.pop('mutations ponctuelles', 620, 560, pt('mutations de HA et NA', 52)),
-  o.pop('réactualisé', 1340, 560, pc('vaccin réactualisé chaque année', 48))]);
-vue('cibles', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Deux cibles, deux étapes', { s: 72, c: P.blanc }),
-  o.pop('amantadine', 620, 540, fiche(620, 420, { i: 'cadenas', t: 'Amantadine', d: 'canal M2 : la pénétration', c: P.turquoise })),
-  o.pop('oseltamivir', 1340, 540, fiche(620, 420, { i: 'ciseaux' in I ? 'ciseaux' : 'bistouri', t: 'Oseltamivir', d: 'neuraminidase : la libération — dans les 48 h', c: P.corail }))]);
-VUES.retenir3 = s => retenir(s, [['Seul le type A fait les pandémies', 'pandémies'], ['α2,6 chez l’homme, α2,3 chez l’oiseau', 'oiseau'], ['Le porc est le creuset', 'creuset'], ['M2 : entrée · neuraminidase : sortie', 'neuraminidase']], 'poumons');
+vue('corona', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Les coronavirus', { s: 80 }),
+  o.pop('plus grand génome', 620, 560, fiche(620, 400, { t: 'ARN positif', d: 'le plus grand génome à ARN', s: 44, c: P.turquoise })),
+  o.pop('relecture', 1340, 560, fiche(620, 400, { t: 'D’où une relecture', d: 'moins variable que la grippe', s: 42, c: P.corail }))]);
+vue('emergence', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Le schéma d’émergence', { s: 72, c: P.blanc }),
+  [['chauve-souris', 'Un réservoir animal : la chauve-souris'], ['hôte intermédiaire', 'Parfois un hôte intermédiaire'], ['franchissement', 'Puis le franchissement'], ['variants', 'SARS, MERS, SARS-CoV-2 — puis les variants']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1520, ['oiseau', 'cochon', 'ouvert', 'adn'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir3 = s => retenir(s, [['ARN positif, grand génome', 'génome'], ['Une relecture partielle', 'relecture'], ['Réservoir, intermédiaire, franchissement', 'franchissement'], ['Puis les variants', 'variants']], 'virus');
 /* 4 */
-vue('gastro', 'corail', (o, s) => [o.mots('déshydratation', 960, 420, 'Le risque, toujours :\n*la déshydratation*', { s: 86, c: P.blanc, acc: P.jaune }),
-  o.pop('aucun signe', 960, 780, pb('aucun signe clinique ne dit l’agent', 52))]);
-vue('rotavirus', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Le rotavirus', { s: 80 }),
-  o.pop('moins de trois ans', 560, 520, pt('moins de 3 ans, en hiver', 50)),
-  o.pop('entérocytes matures', 1360, 520, pc('il tue les entérocytes matures', 48)),
-  o.pop('NSP4', 960, 840, pj('NSP4 : une véritable entérotoxine', 54))]);
-vue('norovirus', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Le norovirus', { s: 80 }),
-  o.pop('tous les âges', 560, 520, pt('tous les âges, en collectivité', 48)),
-  o.pop('vomissements', 1360, 520, pc('vomissements, incubation < 12 h', 46)),
-  o.pop('peu de particules', 960, 840, pn('très peu de particules suffisent', 52))]);
-vue('gravite', 'nuit', (o, s) => [o.mots(.2, 960, 170, 'Pourquoi c’est grave chez le bébé', { s: 64, c: P.blanc }),
-  o.pop('renouvelle lentement', 620, 540, fiche(620, 420, { i: 'bebe', t: 'Nourrisson', d: 'épithélium renouvelé lentement : absorption effondrée', c: P.corail })),
-  o.pop('rapide', 1340, 540, fiche(620, 420, { i: 'personne', t: 'Adulte', d: 'renouvellement rapide : diarrhée modérée', c: P.turquoise }))]);
-VUES.retenir4 = s => retenir(s, [['Risque : la déshydratation', 'déshydratation'], ['Rotavirus < 3 ans, NSP4', 'NSP4'], ['Norovirus : collectivité, incubation courte', 'courte'], ['Gravité = renouvellement de l’épithélium', 'renouvellement']], 'estomac');
+vue('gastro', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Les gastro-entérites', { s: 76 }),
+  o.pop('trois ans', 620, 560, fiche(620, 400, { t: 'Rotavirus', d: 'avant trois ans', s: 50, c: P.turquoise })),
+  o.pop('collectivité', 1340, 560, fiche(620, 400, { t: 'Norovirus', d: 'en collectivité, à tout âge', s: 44, c: P.corail }))]);
+vue('trois', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Trois mécanismes', { s: 78 }),
+  [['entérocytes matures', 'Destruction des entérocytes matures'], ['atrophie villositaire', 'Atrophie villositaire : malabsorption'], ['NSP4', 'Entérotoxine NSP4 : sécrétion'], ['système nerveux entérique', 'Stimulation du système nerveux entérique']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1520, ['cellule', 'estomac', 'goutte', 'eclair'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir4 = s => retenir(s, [['Rotavirus avant 3 ans', 'trois ans'], ['Norovirus en collectivité', 'collectivité'], ['Entérocytes, NSP4, nerf entérique', 'NSP4'], ['Risque : la déshydratation', 'déshydratation']], 'estomac');
 /* 5 */
-vue('eruptions', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Le vocabulaire', { s: 72 }),
-  [['macule', 'Macule', 'plane'], ['papule', 'Papule', 'en relief'], ['vésicule', 'Vésicule', 'liquide clair'], ['pustule', 'Pustule', 'liquide trouble']]
-   .map((e, i) => o.pop(e[0], 420 + i * 380, 520, fiche(340, 330, { t: e[1], d: e[2], s: 50, c: [P.turquoise, P.jaune, P.corail, P.nuit2][i] }))),
-  o.pop('énanthème', 960, 860, pn('exanthème : la peau · énanthème : les muqueuses', 48))]);
-vue('macules', 'corail', (o, s) => [o.mots('complexes immuns', 960, 380, 'Une maladie des\n*complexes immuns*', { s: 84, c: P.blanc, acc: P.jaune }),
-  o.pop('sans éruption', 960, 760, pb('l’immunodéprimé peut faire une rougeole sans éruption', 48))]);
-vue('rougeole4', 'clair', (o, s) => [o.mots(.2, 960, 150, 'La rougeole', { s: 80 }),
-  o.pop('Koplik', 560, 520, fiche(620, 400, { i: 'oeil', t: 'Signe de Koplik', d: 'points blancs face aux molaires', c: P.turquoise })),
-  o.pop('12 à 18', 1360, 520, fiche(620, 400, { i: 'mega', t: 'R0 de 12 à 18', d: 'il faut 95 % de couverture', c: P.corail }))]);
-vue('rubeole', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'Rubéole et parvovirus B19', { s: 68 }),
-  o.pop('adénopathies', 560, 520, fiche(620, 400, { t: 'Rubéole', d: 'macules pâles, 3 jours, adénopathies cervico-occipitales', s: 48, c: P.turquoise })),
-  o.pop('giflées', 1360, 520, fiche(620, 400, { t: 'Parvovirus B19', d: 'joues giflées, puis carte de géographie', s: 48, c: P.corail })),
-  o.pop('érythroblastes', 960, 870, pj('il arrête les érythroblastes : anasarque du fœtus', 48))]);
-vue('vesicules', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Les vésicules', { s: 78, c: P.blanc }),
-  [['âges différents', 'Varicelle', 'âges différents, cuir chevelu'], ['bouquets', 'Herpès', 'bouquets, toujours au même endroit'], ['même âge', 'Mpox, variole', 'toutes du même âge']]
-   .map((e, i) => o.pop(e[0], 400 + i * 560, 560, fiche(500, 430, { t: e[1], d: e[2], s: 48, c: [P.turquoise, P.jaune, P.corail][i] })))]);
-vue('ebv', 'clair', (o, s) => [o.mots(.2, 960, 150, 'L’EBV', { s: 86 }),
-  o.pop('lymphocytes', 560, 520, pt('par la salive, il infecte les lymphocytes B', 46)),
-  o.pop('grosse rate', 1360, 520, pc('angine, fatigue, adénopathies, grosse rate', 46)),
-  o.pop('amoxicilline', 960, 840, pj('l’amoxicilline y déclenche une éruption', 52))]);
-VUES.retenir5 = s => retenir(s, [['Macules = complexes immuns', 'complexes immuns'], ['Koplik, R0 12-18', 'Koplik'], ['B19 : joues giflées', 'giflées'], ['Varicelle : âges différents', 'différents'], ['Variole et mpox : même âge', 'même âge']], 'main5');
+vue('question5', 'nuit', (o, s) => [o.mots('dans la lésion', 960, 400, 'Le virus est-il\n*dans la lésion ?*', { s: 90, c: P.blanc, acc: P.jaune }),
+  o.pop('immunité', 960, 770, pj('s’il n’y est pas, c’est l’immunité qui fait le signe', 42))]);
+vue('rougeole', 'clair', (o, s) => [o.mots(.2, 960, 130, 'La rougeole', { s: 80 }),
+  [['Koplik', 'Signe de Koplik, avant l’éruption'], ['descendante', 'Éruption maculopapuleuse, descendante'], ['complexes immuns', 'Faite par les complexes immuns'], ['manquer', 'Chez l’immunodéprimé, elle peut manquer']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['bulle', 'main5', 'bouclier', 'stop'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+vue('rubeole', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Rubéole et B19', { s: 78 }),
+  o.pop('adénopathies', 620, 540, fiche(620, 400, { t: 'Rubéole', d: 'discrète, adénopathies — et la grossesse', s: 38, c: P.turquoise })),
+  o.pop('joues giflées', 1340, 540, fiche(620, 400, { t: 'Parvovirus B19', d: 'joues giflées, puis carte de géographie', s: 38, c: P.corail })),
+  o.pop('anasarque', 960, 880, pn('il détruit les érythroblastes : anémie, anasarque', 42))]);
+vue('hhv6', 'clair', (o, s) => [o.mots('quand la fièvre tombe', 960, 390, 'L’exanthème subit :\nl’éruption vient *quand la fièvre tombe*', { s: 58, acc: P.corail }),
+  o.pop('IgG maternelles', 960, 770, pn('après six mois, quand les IgG maternelles ont disparu', 40))]);
+vue('vesicules', 'nuit', (o, s) => [o.mots(.2, 960, 120, 'Les vésicules', { s: 78, c: P.blanc }),
+  [['âges différents', 'Varicelle : des lésions d’âges différents'], ['métamérique', 'Zona : réactivation métamérique'], ['bouquet', 'Herpès : en bouquet'], ['même âge', 'Mpox : toutes du même âge'], ['contagieuse', 'Le virus y est : la vésicule est contagieuse']]
+   .map((e, i) => o.gg(e[0], 960, 320 + i * 125, rang(1560, ['goutte', 'nerf', 'main5', 'cible', 'alerte'][i], e[1], { h: 110, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir5 = s => retenir(s, [['Le virus est-il dans la lésion ?', 'lésion'], ['Koplik avant l’éruption', 'Koplik'], ['Joues giflées, anasarque', 'joues giflées'], ['Exanthème subit : la fièvre tombe', 'fièvre tombe'], ['Varicelle : âges différents', 'âges différents']], 'main5');
 /* 6 */
-vue('arbo', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Vecteur et réservoir', { s: 76 }),
-  o.pop('ni pour l’un ni pour l’autre', 960, 450, pn('le virus ne rend malade ni l’un ni l’autre', 52)),
-  o.pop('huit jours', 960, 720, medaillon('mouche', 120, P.jaune, 'le moustique devient infectant vers J8', { s: 40 }))]);
-vue('dengue', 'clair', (o, s) => [o.mots(.2, 960, 150, 'La dengue', { s: 80 }),
-  o.pop('quatre sérotypes', 560, 520, pt('4 sérotypes, transmis par Aedes', 48)),
-  o.pop('réservoir', 1360, 520, pc('l’homme en est le réservoir', 50)),
-  o.pop('anticorps facilitants', 960, 850, fiche(1000, 200, { t: 'Deuxième infection : plus grave', d: 'à cause des anticorps facilitants', s: 46, c: P.jaune }))]);
-vue('autresarbo', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Trois autres', { s: 76, c: P.blanc }),
-  [['chikungunya', 'Chikungunya', 'arthralgies durables'], ['Zika', 'Zika', 'microcéphalie, aussi sexuel'], ['vomito negro', 'Fièvre jaune', 'ictère, vomito negro — jamais en Asie']]
-   .map((e, i) => o.pop(e[0], 400 + i * 560, 560, fiche(500, 430, { t: e[1], d: e[2], s: 48, c: [P.turquoise, P.jaune, P.corail][i] })))]);
-vue('hemorragiques', 'corail', (o, s) => [o.mots(.2, 960, 160, 'Les fièvres hémorragiques', { s: 68, c: P.blanc }),
-  o.pop('funérailles', 620, 560, fiche(620, 420, { t: 'Ebola, Marburg', d: 'fluides, viande de brousse, funérailles — pas l’air', s: 46, c: P.jaune })),
-  o.pop('rongeurs', 1340, 560, fiche(620, 420, { t: 'Hantavirus, Lassa', d: 'déjections de rongeurs', s: 46, c: P.blanc }))]);
-VUES.retenir6 = s => retenir(s, [['Vecteur et réservoir non malades', 'non malades'], ['Dengue : 4 sérotypes, anticorps facilitants', 'facilitants'], ['Fièvre jaune : jamais en Asie', 'Asie'], ['Ebola : fluides, pas l’air', 'fluides']], 'mouche');
+vue('arbovirus', 'clair', (o, s) => [o.mots(.2, 960, 150, 'La dengue', { s: 82 }),
+  o.pop('quatre sérotypes', 620, 540, fiche(620, 400, { t: 'Quatre sérotypes', d: 'une deuxième infection est plus grave', s: 40, c: P.turquoise })),
+  o.pop('anticorps facilitants', 1340, 540, fiche(620, 400, { t: 'Anticorps facilitants', d: 'ils aident le virus à entrer', s: 42, c: P.corail }))]);
+vue('chik', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Les autres arbovirus', { s: 74, c: P.blanc }),
+  [['arthralgies', 'Chikungunya : arthralgies prolongées'], ['microcéphalie', 'Zika : microcéphalie'], ['jamais en Asie', 'Fièvre jaune : jamais en Asie'], ['une dose', 'Son vaccin : vivant atténué, une dose']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1500, ['os', 'bebe', 'terre', 'seringue'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+vue('hemorragiques', 'corail', (o, s) => [o.mots(.2, 960, 150, 'Les fièvres hémorragiques', { s: 66, c: P.blanc }),
+  o.pop('liquides biologiques', 620, 520, fiche(620, 400, { t: 'Ebola', d: 'par les liquides biologiques', s: 44, c: P.jaune })),
+  o.pop('rongeurs', 1340, 520, fiche(620, 400, { t: 'Lassa, hantavirus', d: 'aérosols de déjections de rongeurs', s: 38, c: P.blanc })),
+  o.pop('pas de vecteur', 960, 850, pj('donc pas des arbovirus : pas de vecteur', 46))]);
+VUES.retenir6 = s => retenir(s, [['Arthropode = arbovirus', 'arthropode'], ['Dengue : 4 sérotypes, facilitants', 'facilitants'], ['Zika : microcéphalie', 'microcéphalie'], ['Fièvre jaune jamais en Asie', 'Asie'], ['Hantavirus : rongeurs', 'rongeurs']], 'mouche');
 /* 7 */
-vue('snc', 'clair', (o, s) => [o.mots(.2, 960, 180, 'Deux routes', { s: 86 }),
-  o.pop('sanguine', 620, 560, fiche(620, 400, { i: 'sang', t: 'Voie sanguine', d: 'polio', c: P.turquoise })),
-  o.pop('axonale', 1340, 560, fiche(620, 400, { i: 'nerf', t: 'Voie axonale', d: 'rage, herpès', c: P.corail }))]);
-vue('meningite', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Méningite et encéphalite', { s: 70, c: P.blanc }),
-  o.pop('entérovirus', 620, 540, fiche(620, 420, { t: 'Méningite', d: 'entérovirus, bénigne', s: 50, c: P.turquoise })),
-  o.pop('aciclovir intraveineux', 1340, 540, fiche(620, 420, { t: 'Encéphalite HSV-1', d: 'temporale — aciclovir IV sans attendre', s: 48, c: P.corail }))]);
-vue('autressnc', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Quatre à distinguer', { s: 72 }),
-  [['post-infectieuse', 'Post-infectieuse : le virus est absent'], ['flasque asymétrique', 'Polio : paralysie flasque asymétrique'], ['LEMP', 'LEMP : virus JC, immunodéprimé'], ['PESS', 'PESS : rougeole persistante']]
-   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1320, ['bouclier', 'nerf', 'cerveau', 'horloge'][i], e[1], { h: 130, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
-VUES.retenir7 = s => retenir(s, [['Méningite : entérovirus, bénigne', 'entérovirus'], ['Encéphalite HSV-1 : aciclovir tout de suite', 'aciclovir'], ['Polio : flasque asymétrique', 'flasque'], ['LEMP : virus JC', 'JC']], 'cerveau');
+vue('deuxvoies', 'clair', (o, s) => [o.mots(.2, 960, 160, 'La voie sanguine', { s: 80 }),
+  o.pop('virémie', 620, 560, fiche(620, 400, { t: 'Une virémie', d: 'puis la barrière hémato-encéphalique', s: 40, c: P.turquoise })),
+  o.pop('plexus choroïde', 1340, 560, fiche(620, 400, { t: 'Ou le plexus choroïde', d: 'et le LCR', s: 46, c: P.corail }))]);
+vue('rage', 'nuit', (o, s) => [o.mots(.2, 960, 110, 'Le circuit de la rage', { s: 74, c: P.blanc }),
+  [['filets nerveux', 'Morsure, puis les filets nerveux'], ['synapses', 'Il passe les synapses'], ['s’y multiplie', 'Il gagne le cerveau et s’y multiplie'], ['sens inverse', 'Puis repart en sens inverse'], ['follicules pileux de la nuque', 'Cornée, salive, follicules pileux de la nuque']]
+   .map((e, i) => o.gg(e[0], 960, 320 + i * 125, rang(1580, ['chien', 'nerf', 'cerveau', 'boucle', 'loupe'][i], e[1], { h: 110, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+vue('intoxique', 'corail', (o, s) => [o.mots('intoxiqué', 960, 390, 'Le cerveau n’est pas détruit :\nil est *intoxiqué*', { s: 66, c: P.blanc, acc: P.jaune }),
+  o.pop('pauvreté', 960, 750, pb('d’où le contraste entre la gravité et la pauvreté des lésions', 38))]);
+vue('polio', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'La polio', { s: 84 }),
+  [['corne antérieure', 'La corne antérieure de la moelle'], ['paralysie flasque', 'Motoneurones détruits : paralysie flasque'], ['2 éradiqué', 'Type 2 éradiqué'], ['Pakistan', 'Type 1 : Afghanistan et Pakistan']]
+   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1520, ['nerf', 'os', 'coche', 'terre'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('syndromes', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Le virus est-il dans le SNC ?', { s: 60 }),
+  o.pop('entérovirus', 620, 540, fiche(620, 400, { t: 'Méningite : oui', d: 'entérovirus — PCR dans le LCR', s: 42, c: P.turquoise })),
+  o.pop('arbovirus', 1340, 540, fiche(620, 400, { t: 'Encéphalite aiguë : oui', d: 'HSV, rage, arbovirus', s: 42, c: P.corail }))]);
+vue('post', 'nuit', (o, s) => [o.mots(.2, 960, 120, 'Et quand il n’y est pas', { s: 72, c: P.blanc }),
+  [['immunopathologique', 'Post-infectieuse : réaction immunopathologique'], ['démyélinisation', 'Une démyélinisation, après rougeole ou oreillons'], ['oligodendrocytes', 'Chronique : JC virus, LEMP, oligodendrocytes'], ['PESS', 'Et la PESS, des années après une rougeole']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1600, ['bouclier', 'nerf', 'cerveau', 'horloge'][i], e[1], { h: 130, s: 32, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir7 = s => retenir(s, [['Deux voies : sanguine, nerveuse', 'nerveuse'], ['Rage : follicules de la nuque', 'nuque'], ['Cerveau intoxiqué', 'intoxiqué'], ['Polio : corne antérieure', 'corne'], ['Post-infectieuse : virus absent', 'absent']], 'cerveau');
 /* 8 */
-vue('prions', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'PrPc → PrPSc', { s: 86, c: P.blanc }),
-  o.pop('hélices alpha', 620, 540, fiche(620, 420, { t: 'PrPc', d: 'hélices α, digérée par la protéinase K', s: 50, c: P.turquoise })),
-  o.pop('feuillets bêta', 1340, 540, fiche(620, 420, { t: 'PrPSc', d: 'feuillets β, résistante', s: 50, c: P.corail }))]);
-vue('autocat', 'corail', (o, s) => [o.mots('autocatalytique', 960, 400, 'La conversion\n*s’entretient seule*', { s: 86, c: P.blanc, acc: P.jaune }),
-  o.pop('sans inflammation', 960, 760, pb('sans inflammation : encéphaloPATHIE, pas encéphalite', 48))]);
-vue('mcj', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Quatre situations', { s: 74 }),
-  [['sporadique', 'Sporadique : sujet âgé, protéine 14-3-3'], ['variante', 'Variante : sujet jeune, ESB'], ['familiale', 'Familiale : gène PRNP'], ['iatrogène', 'Iatrogène : hormone de croissance, dure-mère']]
-   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1320, ['personne', 'bebe', 'adn', 'seringue'][i], e[1], { h: 130, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
-VUES.retenir8 = s => retenir(s, [['PrPc : α · PrPSc : β et résistante', 'PrPSc'], ['Conversion autocatalytique', 'autocatalytique'], ['Pas d’inflammation', 'inflammation'], ['Variante : sujet jeune, Met/Met 129', 'jeune']], 'crane');
+vue('prions', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Les prions', { s: 86 }),
+  o.pop('sans acide nucléique', 960, 540, fiche(1060, 380, { t: 'Des protéines infectieuses', d: 'sans acide nucléique, résistantes aux protéases', s: 40, c: P.turquoise }))]);
+vue('prpc', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Deux conformations', { s: 76, c: P.blanc }),
+  o.pop('hélices alpha', 620, 560, fiche(620, 400, { t: 'PrPc', d: 'hélices α — dégradée', s: 50, c: P.turquoise })),
+  o.pop('feuillets bêta', 1340, 560, fiche(620, 400, { t: 'PrPSc', d: 'feuillets β — résistante', s: 48, c: P.corail }))]);
+vue('chaine', 'corail', (o, s) => [o.mots(.2, 960, 120, 'Une réaction en chaîne', { s: 72, c: P.blanc }),
+  [['impose sa conformation', 'La PrPSc impose sa conformation'], ['autocatalytique', 'Autocatalytique, sans acide nucléique'], ['spongiforme', 'Apoptose, puis aspect spongiforme'], ['encéphalopathie', 'Et pas d’inflammation : encéphalopathie']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['puzzle', 'boucle', 'crane', 'alerte'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir8 = s => retenir(s, [['Protéine sans acide nucléique', 'acide nucléique'], ['PrPc : hélices α', 'alpha'], ['PrPSc : feuillets β, résistante', 'bêta'], ['Spongiforme, sans inflammation', 'inflammation'], ['Encéphalopathie, pas encéphalite', 'encéphalopathie']], 'crane');
 /* 9 */
-vue('hepatites', 'clair', (o, s) => [o.mots(.2, 960, 170, 'A et E : par l’eau', { s: 76 }),
-  o.pop('féco-orale', 620, 560, fiche(620, 400, { i: 'goutte', t: 'Virus nus', d: 'transmission féco-orale', c: P.turquoise })),
-  o.pop('jamais chroniques', 1340, 560, fiche(620, 400, { i: 'coche', t: 'Jamais chroniques', d: 'sauf l’E chez le greffé', c: P.jaune }))]);
-vue('bcd', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'B, C et D : par le sang', { s: 74, c: P.blanc }),
-  o.pop('90', 620, 530, fiche(620, 420, { i: 'bebe', t: 'VHB', d: '5-10 % chez l’adulte, 90 % chez le nouveau-né', c: P.corail })),
-  o.pop('70 à 80', 1340, 530, fiche(620, 420, { i: 'foie', t: 'VHC', d: '70-80 % de chronicité, mais curable', c: P.turquoise }))]);
-vue('profilb', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'Lire une hépatite B', { s: 74 }),
-  [['Vacciné', 'Vacciné : anti-HBs SEUL'], ['Guéri', 'Guéri : anti-HBs + anti-HBc'], ['Chronique', 'Chronique : Ag HBs > 6 mois'], ['jamais', 'L’Ag HBc n’est jamais dans le sang']]
-   .map((e, i) => o.gg(e[0], 960, 390 + i * 150, rang(1300, ['seringue', 'coche', 'horloge', 'stop'][i], e[1], { h: 130, s: 48, f: i % 2 ? P.pur : P.blanc })))]);
-vue('cancerfoie', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Deux façons de donner un cancer', { s: 64 }),
-  o.pop('directement', 620, 540, fiche(620, 420, { i: 'cible', t: 'Directement', d: 'HPV, EBV', c: P.corail })),
-  o.pop('agression chronique', 1340, 540, fiche(620, 420, { i: 'foie', t: 'Par agression chronique', d: 'VHB (HBx, intégration), VHC', c: P.turquoise }))]);
-VUES.retenir9 = s => retenir(s, [['A et E : eau, jamais chroniques', 'jamais chroniques'], ['B, C, D : sang', 'sang'], ['VHB : 90 % chez le nouveau-né', '90'], ['VHC : 70-80 %, curable', 'curable'], ['Vacciné = anti-HBs seul', 'anti-HBs seul']], 'foie');
+vue('trois9', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Trois fenêtres', { s: 82 }),
+  o.pop('virémie maternelle', 620, 560, fiche(620, 400, { t: 'Congénitale', d: 'une virémie maternelle', s: 48, c: P.turquoise })),
+  o.pop('primo-infection', 1340, 560, fiche(620, 400, { t: 'Donc presque toujours', d: 'une primo-infection', s: 46, c: P.corail }))]);
+vue('terme', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'Tout dépend du terme', { s: 74, c: P.blanc }),
+  o.pop('embryopathie', 620, 540, fiche(620, 400, { t: '1er trimestre', d: 'avortement, mort in utero, embryopathie', s: 38, c: P.corail })),
+  o.pop('fœtopathie', 1340, 540, fiche(620, 400, { t: '≥ 4e mois', d: 'les organes sont formés : fœtopathie', s: 40, c: P.turquoise }))]);
+vue('perinatale', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'La périnatale', { s: 80 }),
+  [['deux jours', 'À l’accouchement, ou dans les deux jours'], ['ascendante', 'Virémie de fin de grossesse, ou infection ascendante'], ['filière génitale', 'Ou le contact avec la filière génitale'], ['deux tiers', 'HSV, entérovirus, VHB — et 2/3 du VIH']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1620, ['bebe', 'ouvert', 'goutte', 'virus'][i], e[1], { h: 130, s: 32, f: i % 2 ? P.pur : P.blanc })))]);
+vue('postnatale', 'clair', (o, s) => [o.mots(.2, 960, 130, 'La postnatale', { s: 80 }),
+  [['lait maternel', 'Entourage, allaitement : VIH, HTLV, CMV'], ['six mois', 'Le nourrisson est protégé jusque vers 6 mois'], ['avidité', 'Et on date par l’avidité des anticorps'], ['récente', 'Forte : ancienne · faible : récente']]
+   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1560, ['goutte', 'bebe', 'loupe', 'horloge'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir9 = s => retenir(s, [['Congénitale, périnatale, postnatale', 'postnatale'], ['Congénitale = primo-infection', 'primo-infection'], ['1er trimestre : embryopathie', 'embryopathie'], ['VIH : 1/3 et 2/3', 'deux tiers'], ['IgG maternelles : 6 mois', 'six mois']], 'bebe');
 /* 10 */
-vue('materno', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Congénital', { s: 84 }),
-  o.pop('placenta', 620, 560, fiche(620, 400, { i: 'bebe', t: 'Par le placenta', d: 'pendant la virémie de primo-infection', c: P.turquoise })),
-  o.pop('embryopathie', 1340, 560, fiche(620, 400, { i: 'calendrier', t: 'Avant / après', d: '1er trimestre : embryopathie · après 4 mois : fœtopathie', c: P.corail }))]);
-vue('perinatal', 'nuit', (o, s) => [o.mots(.2, 960, 170, 'Périnatal et postnatal', { s: 72, c: P.blanc }),
-  o.pop('filière génitale', 620, 540, fiche(620, 420, { t: 'Périnatal', d: 'filière génitale, sang — HSV, VHB, VIH', s: 48, c: P.corail })),
-  o.pop('lait', 1340, 540, fiche(620, 420, { t: 'Postnatal', d: 'contact, lait — VIH, HTLV, CMV', s: 48, c: P.turquoise }))]);
-vue('cmv', 'menthe', (o, s) => [o.mots(.2, 960, 180, 'Le CMV', { s: 90 }),
-  o.pop('première cause', 620, 560, pc('1re cause virale de surdité et de retard', 46)),
-  o.pop('avidité', 1340, 560, pt('avidité des IgG, puis amniocentèse', 46)),
-  o.pop('hygiène', 960, 880, pn('prévention : hygiène — salive et urines des enfants', 48))]);
-vue('conduites', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Trois conduites', { s: 74 }),
-  [['Rubéole', 'Rubéole : cœur, cataracte, surdité — vacciner hors grossesse'], ['sérovaccination', 'VHB : sérovaccination à la naissance'], ['césarienne', 'HSV en primo-infection : césarienne et aciclovir']]
-   .map((e, i) => o.gg(e[0], 960, 430 + i * 170, rang(1340, ['bebe', 'seringue', 'bistouri'][i], e[1], { h: 145, s: 44, f: i % 2 ? P.pur : P.blanc })))]);
-vue('greffe', 'corail', (o, s) => [o.mots(.2, 960, 160, 'Chez le greffé, ils se réveillent', { s: 64, c: P.blanc }),
-  [['CMV', 'CMV'], ['BK', 'BK : vessie'], ['JC', 'JC : LEMP'], ['EBV', 'EBV']].map((e, i) => o.pop(e[0], 420 + i * 380, 540, medaillon('virus', 92, [P.jaune, P.blanc, P.turquoiseClair, P.jauneClair][i], e[1], { s: 42 }))),
-  o.pop('sérologie n’a plus de valeur', 960, 870, pb('on surveille par PCR : la sérologie n’a plus de valeur', 48))]);
-VUES.retenir10 = s => retenir(s, [['Congénital, périnatal, postnatal', 'postnatal'], ['CMV : 1re cause de surdité', 'CMV'], ['VHB : sérovaccination', 'sérovaccination'], ['Greffé : PCR, pas sérologie', 'PCR']], 'bebe');
+vue('greffe', 'nuit', (o, s) => [o.mots('réactivations', 960, 400, 'Chez le greffé :\ndes *réactivations*', { s: 88, c: P.blanc, acc: P.jaune }),
+  o.pop('BK', 960, 770, pj('CMV, EBV, virus BK', 56))]);
+vue('pcr', 'clair', (o, s) => [o.mots(.2, 960, 120, 'Et le diagnostic change', { s: 70 }),
+  [['sérologie ne sert plus', 'La sérologie ne sert plus'], ['PCR quantitative', 'On surveille par PCR quantitative'], ['préemptive', 'On traite avant les signes : préemptif'], ['lymphoprolifératif', 'EBV : syndrome lymphoprolifératif · BK : le rein']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1620, ['stop', 'courbe', 'pilule', 'alerte'][i], e[1], { h: 130, s: 32, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir10 = s => retenir(s, [['Des réactivations', 'réactivations'], ['Sérologie inutile', 'Sérologie inutile'], ['PCR quantitative', 'PCR quantitative'], ['Traitement préemptif', 'préemptif']], 'lit');
+/* 11 */
+vue('hepatites', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'Deux groupes', { s: 82 }),
+  o.pop('oro-fécale', 620, 560, fiche(620, 400, { i: 'goutte', t: 'A et E', d: 'oro-fécale, jamais chroniques', c: P.turquoise })),
+  o.pop('sang', 1340, 560, fiche(620, 400, { i: 'sang', t: 'B, C et D', d: 'par le sang et le sexe', c: P.corail }))]);
+vue('vhb', 'corail', (o, s) => [o.mots('pas cytopathogène', 960, 380, 'Le VHB n’est *pas cytopathogène*', { s: 68, c: P.blanc, acc: P.jaune }),
+  o.pop('lymphocytes T', 960, 700, pb('ce sont les lymphocytes T qui lèsent le foie', 46)),
+  o.pop('90 à 100', 960, 890, pj('nouveau-né : silencieux, mais chronique à 90-100 %', 40))]);
+VUES.retenir11 = s => retenir(s, [['A et E par l’eau', 'eau'], ['B, C, D par le sang', 'sang'], ['Le VHB n’est pas cytopathogène', 'cytopathogène'], ['C’est l’immunité qui lèse', 'immunité'], ['Nouveau-né : chronique', 'chronique']], 'foie');
+/* 12 */
+vue('vih', 'clair', (o, s) => [o.mots(.2, 960, 120, 'Le VIH', { s: 84 }),
+  [['T CD4', 'Un rétrovirus, sur les T CD4'], ['pseudo-grippal', 'Primo-infection : pseudo-grippal'], ['années', 'Phase asymptomatique : des années'], ['réplique en permanence', 'Mais il réplique en permanence']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['virus', 'flamme', 'horloge', 'courbe'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('ebv', 'nuit', (o, s) => [o.mots(.2, 960, 120, 'L’EBV', { s: 86, c: P.blanc }),
+  [['salive', 'Salive, lymphocytes B, à vie'], ['splénomégalie', 'Mononucléose : angine, splénomégalie'], ['Burkitt', 'Burkitt, nasopharynx, immunodéprimé'], ['anti-EBNA', 'IgM anti-VCA sans anti-EBNA']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1520, ['goutte', 'cellule', 'alerte', 'loupe'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir12 = s => retenir(s, [['VIH : les CD4, trois phases', 'CD4'], ['Réplication permanente', 'permanente'], ['EBV : salive, lymphocytes B', 'salive'], ['Burkitt, nasopharynx', 'Burkitt'], ['VCA sans EBNA', 'VCA sans EBNA']], 'virus');
 /* questions */
 vue('quiz0', 'nuit', (o, s) => [o.mots(.2, 960, 300, 'Le quiz', { s: 150, c: P.blanc }),
   o.pop('Huit questions', 960, 600, pj('8 questions courtes', 72)),
   o.pop('Réponds', 960, 790, pb('réponds dans ta tête, mets pause si besoin', 52))]);
 ouvertes([
-  ['Rougeole *sans éruption* chez l’immunodéprimé ?', [['L’éruption = complexes immuns', 'complexes immuns'], ['Sans anticorps, pas de macules', 'anticorps'], ['Et c’est lui qui risque la forme grave', 'grave']]],
-  ['Pourquoi le *porc* est-il un creuset ?', [['Il porte α2,3 et α2,6', 'deux'], ['Les segments se mélangent', 'mélangent'], ['HA nouvelle = cassure = pandémie', 'cassure']]],
-  ['Pourquoi une *deuxième dengue* est plus grave ?', [['Anticorps facilitants', 'facilitants'], ['Dirigés contre un autre sérotype', 'autre sérotype'], ['Forme hémorragique, puis choc', 'choc']]],
-  ['Devant une *encéphalite* fébrile ?', [['Penser à HSV-1, temporale', 'temporale'], ['Aciclovir IV', 'aciclovir'], ['Sans attendre la PCR', 'sans attendre']]],
-  ['*PrPc* et *PrPSc* : la différence ?', [['PrPc : hélices α, digérée', 'hélices'], ['PrPSc : feuillets β, résistante', 'résistante'], ['Conversion autocatalytique', 'autocatalytique']]],
-  ['Quelles hépatites deviennent *chroniques* ?', [['B, C et D', 'D'], ['Jamais A ; E si greffé', 'greffé'], ['VHB nouveau-né : 90 %', '90'], ['VHC : 70-80 %', '70 à 80']]],
-  ['Comment reconnaître un *vacciné* contre le VHB ?', [['Anti-HBs seuls', 'seuls'], ['Guéri : + anti-HBc', 'guéri'], ['L’Ag HBc jamais dans le sang', 'jamais']]],
-  ['Pourquoi pas de *sérologie* chez le greffé ?', [['Elle mesure la réponse de l’hôte', 'réponse'], ['Cet hôte ne répond plus', 'immunodéprimé'], ['On surveille par PCR quantitative', 'PCR']]],
+  ['Pourquoi une grippe finit-elle en *pneumonie* ?', [['L’épithélium cilié est détruit', 'cilié'], ['Il remonte normalement les germes', 'remonte'], ['D’où la surinfection', 'surinfection']]],
+  ['Pourquoi les virus *aviaires* passent-ils mal ?', [['Ils reconnaissent l’α2,3', 'alpha 2,3'], ['Nous : α2,6 en haut', 'alpha 2,6'], ['α2,3 seulement en profondeur', 'profondes']]],
+  ['Pourquoi le *porc* ?', [['Il porte les deux liaisons', 'les deux'], ['Aviaire et humain s’y rencontrent', 'rencontrer'], ['Ils échangent des segments', 'échanger']]],
+  ['Les *trois mécanismes* du rotavirus ?', [['Destruction des entérocytes matures', 'entérocytes matures'], ['Entérotoxine NSP4', 'NSP4'], ['Système nerveux entérique', 'entérique']]],
+  ['Où est le virus dans une éruption de *rougeole* ?', [['Il n’y est plus', 'plus'], ['Ce sont les complexes immuns', 'complexes immuns'], ['D’où la rougeole sans éruption', 'immunodéprimé']]],
+  ['Où prélève-t-on en cas de *rage* ?', [['Les follicules pileux de la nuque', 'nuque'], ['Par diffusion centrifuge', 'centrifuge'], ['Comme la cornée et la salive', 'cornée']]],
+  ['*Aiguë* ou *post-infectieuse* ?', [['Aiguë : le virus est là', 'est'], ['HSV, rage, arbovirus', 'arbovirus'], ['Post-infectieuse : il est absent', 'absent']]],
+  ['Pourquoi le VHB du *nouveau-né* chronicise ?', [['Son immunité est immature', 'immature'], ['Elle ne détruit pas les hépatocytes', 'hépatocytes'], ['Silencieux, mais chronique', 'silencieuse']]],
 ]);
 
 /* ============================================================
