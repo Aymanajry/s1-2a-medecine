@@ -473,7 +473,7 @@ VUES.generique = s => {
   return fond('nuit') + g('tout', 960, 500, [0, 1].map(i => g('w' + i, 0, 0, `<circle r="330" fill="none" stroke="${P.turquoise}" stroke-width="9"/>`)).join('') +
     g('ecg', 0, 0, g('rid', 0, 0, '<clipPath id="cecg"><rect x="-1100" y="-400" width="0" height="800"/></clipPath><g clip-path="url(#cecg)">' + ligne('M-1000 0' + ECG(X(0) - 248, 0, 4, 420, 1.1).replace('M', 'L') + 'H1000', P.turquoise, 13) + '</g>') + BIP.map((_, i) => g('b' + i, X(i), -110, rond(0, 0, 70, P.turquoise, 'opacity=".55"') + rond(0, 0, 26, P.blanc))).join('') + g('tete', 0, 0, rond(0, 0, 13, P.blanc))) +
     g('logo', 0, 0, L.map(([c, cx], i) => g('l' + i, cx - x / 2, -70, texte(0, 0, c, { s: 235, c: i < 4 ? P.turquoise : P.blanc }))).join('')) +
-    g('ssh', -170, 130, pastille('SSH', { s: 56, f: P.corail, c: P.nuit })) + g('ep', 130, 130, pastille(EPISODE.num, { s: 56, f: P.jaune, c: P.nuit })) + g('sous', 0, 330, corps(0, 0, EPISODE.titre, { s: 46, c: P.blanc })));
+    g('ssh', -230, 130, pastille(EPISODE.matiere || 'SSH', { s: 56, f: P.corail, c: P.nuit })) + g('ep', 230, 130, pastille(EPISODE.num, { s: 56, f: P.jaune, c: P.nuit })) + g('sous', 0, 330, corps(0, 0, EPISODE.titre, { s: 46, c: P.blanc })));
 };
 /* Titre de l'épisode : lignes = [[texte, taille, couleur, expression dite], …] */
 function vueTitre(s, lignes) {
