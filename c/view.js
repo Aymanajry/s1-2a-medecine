@@ -11,8 +11,8 @@ function unclip(){[].forEach.call(document.querySelectorAll('.pf .in'),function(
 })}
 var pc=document.getElementById('page-container'),pfs=[].slice.call(document.querySelectorAll('.pf'));
 /* mode livre : deux pages côte à côte, on tourne de droite à gauche */
-var BK=0,PGS=2,SP=[],cur=0,G=18,PAD=12,st=document.createElement('style');
-st.textContent='body.bk{overflow:hidden;margin:0}body.bk #page-container{display:flex;align-items:flex-start;gap:'+G+'px;width:auto!important}body.bk .pf{margin:0;flex:none;box-shadow:0 3px 18px rgba(0,0,0,.42)}';
+var BK=0,PGS=2,SP=[],cur=0,G=18,PAD=12,tFin=0,base='',drag=null,st=document.createElement('style');
+st.textContent='body.bk{overflow:hidden;margin:0;touch-action:pan-y pinch-zoom}body.bk #page-container{display:flex;align-items:flex-start;gap:'+G+'px;width:auto!important}body.bk .pf{margin:0;flex:none;box-shadow:0 3px 18px rgba(0,0,0,.42)}';
 document.head.appendChild(st);
 function vw(){return document.documentElement.clientWidth||innerWidth}
 function vh(){return document.documentElement.clientHeight||innerHeight}
@@ -27,7 +27,8 @@ function zones(){
     zG=f(-1);zD=f(1)}
   zG.style.display=zD.style.display=BK?'block':'none'}
 function where(n){for(var i=0;i<SP.length;i++)if(SP[i].indexOf(n-1)>=0)return i;return 0}
-function blayout(){
+function masque(){pfs.forEach(function(p,i){var o=SP[cur].indexOf(i)<0;p.style.opacity=o?'0':'';p.style.pointerEvents=o?'none':''})}
+function blayout(anim){
   if(!SP.length)return;
   if(cur>=SP.length)cur=SP.length-1;if(cur<0)cur=0;
   var W=vw(),H=vh(),w=pfs[SP[cur][0]].offsetWidth||595,k=SP[cur].length,h=0;
@@ -36,16 +37,21 @@ function blayout(){
   var un=k===1&&W<760,
       s=un?(W-2*PAD)/w:Math.min((W-2*PAD)/(w*k+G*(k-1)),(H-2*PAD)/h,1.8),
       x=SP[cur][0]*(w+G),sw=(w*k+G*(k-1))*s,sh=h*s;
+  base='translate('+Math.max(0,(W-sw)/2).toFixed(1)+'px,'+(un?PAD:Math.max(0,(H-sh)/2)).toFixed(1)+'px) scale('+s.toFixed(4)+') translateX('+(-x)+'px)';
   pc.style.transformOrigin='0 0';
-  pc.style.transform='translate('+Math.max(0,(W-sw)/2).toFixed(1)+'px,'+(un?PAD:Math.max(0,(H-sh)/2)).toFixed(1)+'px) scale('+s.toFixed(4)+') translateX('+(-x)+'px)';
+  pc.style.transform=base;
   document.body.style.height=(un?Math.ceil(sh+2*PAD):H)+'px';
   document.body.style.overflowY=un?'auto':'hidden';
   if(un)scrollTo(0,0);
-  pfs.forEach(function(p,i){var o=SP[cur].indexOf(i)<0;p.style.opacity=o?'0':'';p.style.pointerEvents=o?'none':''});
+  /* le glissement : on montre tout le temps du mouvement, puis on remasque les voisines */
+  if(anim){pfs.forEach(function(p){p.style.opacity='';p.style.pointerEvents=''});
+    pc.style.transition='transform .34s cubic-bezier(.22,.61,.36,1)';
+    clearTimeout(tFin);tFin=setTimeout(function(){pc.style.transition='';masque()},380)}
+  else{pc.style.transition='';clearTimeout(tFin);masque()}
   parent.postMessage({bpage:SP[cur][0]+1,bi:cur+1,bn:SP.length,bk:SP[cur].length},'*');
 }
 var dern=0;
-function turn(d){var t=Date.now();if(t-dern<350)return;var n=cur+d;if(n<0||n>=SP.length)return;dern=t;cur=n;blayout()}
+function turn(d){var t=Date.now();if(t-dern<380)return;var n=cur+d;if(n<0||n>=SP.length){revient();return}dern=t;cur=n;blayout(1)}
 function fit(){unclip();
   if(BK){var p0=SP.length?SP[cur][0]+1:1;spreads();cur=where(p0);blayout();return}
   var w=0;pfs.forEach(function(p){w=Math.max(w,p.offsetWidth)});w=w||800;
@@ -70,20 +76,24 @@ addEventListener('message',function(e){var d=e.data;if(!d)return;
 addEventListener('keydown',function(e){if(!BK||e.altKey||e.ctrlKey||e.metaKey)return;
   if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){turn(1);e.preventDefault()}
   else if(e.key==='ArrowLeft'||e.key==='PageUp'){turn(-1);e.preventDefault()}});
-var x0=null,y0=0,dx=0,dy=0,TC=0;
-function suit(t){dx=t.clientX-x0;dy=t.clientY-y0}
-addEventListener('touchstart',function(e){if(BK&&e.touches.length===1){x0=e.touches[0].clientX;y0=e.touches[0].clientY;dx=dy=0;TC++}},{passive:true});
-addEventListener('touchmove',function(e){if(x0!==null&&e.touches.length===1)suit(e.touches[0])},{passive:true});
-function fini(e){if(!BK||x0===null)return;if(e&&e.changedTouches&&e.changedTouches[0])suit(e.changedTouches[0]);x0=null;
-  if(Math.abs(dx)>30&&Math.abs(dx)>Math.abs(dy))turn(dx<0?1:-1)}
-addEventListener('touchend',fini,{passive:true});
-addEventListener('touchcancel',fini,{passive:true});
-/* le pointeur couvre le doigt, le stylet et la souris */
-var px=null,py=0;
-addEventListener('pointerdown',function(e){if(BK&&e.isPrimary){px=e.clientX;py=e.clientY}});
-addEventListener('pointerup',function(e){if(!BK||px===null)return;var ax=e.clientX-px,ay=e.clientY-py;px=null;
-  if(Math.abs(ax)>30&&Math.abs(ax)>Math.abs(ay)&&!String(getSelection()||''))turn(ax<0?1:-1)});
-addEventListener('pointercancel',function(){px=null});
+var TC=0;try{Object.defineProperty(window,'__touch',{get:function(){return TC}})}catch(e){}
+addEventListener('touchstart',function(){TC++},{passive:true});
+/* le glissement : la page suit le doigt (ou la souris), puis se cale sur la voisine */
+function montreTout(){pfs.forEach(function(p){p.style.opacity='';p.style.pointerEvents=''})}
+function revient(){pc.style.transition='transform .22s ease-out';pc.style.transform=base;
+  clearTimeout(tFin);tFin=setTimeout(function(){pc.style.transition='';masque()},260)}
+addEventListener('pointerdown',function(e){if(BK&&e.isPrimary&&!String(getSelection()||''))drag={x:e.clientX,y:e.clientY,dx:0,on:0}});
+addEventListener('pointermove',function(e){if(!drag||!BK)return;
+  var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  if(!drag.on){ if(Math.abs(dx)<8)return;
+    if(Math.abs(dx)<=Math.abs(dy)){drag=null;return}
+    drag.on=1;clearTimeout(tFin);pc.style.transition='';montreTout()}
+  if((cur===0&&dx>0)||(cur===SP.length-1&&dx<0))dx*=.28;   // résistance aux deux bouts
+  drag.dx=dx;pc.style.transform='translateX('+dx.toFixed(1)+'px) '+base});
+function lache(){if(!drag)return;var d=drag;drag=null;if(!d.on)return;
+  var seuil=Math.min(90,vw()*.13);
+  if(Math.abs(d.dx)>seuil)turn(d.dx<0?1:-1);else revient()}
+addEventListener('pointerup',lache);addEventListener('pointercancel',lache);
 try{Object.defineProperty(window,'__touch',{get:function(){return TC}})}catch(e){}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
  if(h.charAt(0)==='#'){e.preventDefault();var el=document.getElementById(h.slice(1));var i=pfs.indexOf(el&&el.closest?el.closest('.pf'):null);if(i>=0)parent.postMessage({go:i+1},'*');return}
