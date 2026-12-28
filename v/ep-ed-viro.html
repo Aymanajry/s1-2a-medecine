@@ -39,9 +39,9 @@ body.app{min-height:0}body.app:not(.large) #film:not(:fullscreen){max-width:100%
 </style></head><body>
 <div id="film">
   <div id="cadre">
-    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : Éthique : donner la mort"></svg>
+    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : ED : le raisonnement virologique"></svg>
     <div id="grain"></div><div id="st" hidden><p></p></div>
-    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>Éthique : donner la mort</span><small>S7ab Med 2 · SSH · Épisode 5</small></button>
+    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>ED : le raisonnement virologique</span><small>S7ab Med 2 · Virologie · Épisode 6</small></button>
   </div>
   <nav>
     <div id="barre" role="slider" tabindex="0" aria-label="Avancement" aria-valuemin="0" aria-valuemax="900"><div><p id="fait" style="margin:0;width:0"></p></div><span id="reperes"></span></div>
@@ -69,55 +69,85 @@ const REGLAGES = {
 
 /* S7ab Med 2, ÉPISODE 5 */
 const EPISODE = {"matiere": "Virologie", "cle": "ed-viro", "num": "Épisode 6", "numero": "6", "titre": "ED : le raisonnement virologique", "sousTitre": "Vingt questions, une seule idée", "icone": "question", "fin": "S7ab Med 2 · Virologie · Épisode 6"};
-const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "Le génome", "titre": "Le génome commande tout"}, {"num": "2", "court": "Neutraliser", "titre": "Ce que voit l'immunité"}, {"num": "3", "court": "Diagnostiquer", "titre": "Le raisonnement diagnostique"}, {"num": "4", "court": "Prévenir", "titre": "Atténuer et vacciner"}, {"num": "5", "court": "Herpès et arbovirus", "titre": "Latence et géographie"}, {"num": "6", "court": "Hépatites", "titre": "Les hépatites"}, {"num": "7", "court": "VIH et EBV", "titre": "VIH et EBV"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
+const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "Le génome", "titre": "Le génome commande tout"}, {"num": "2", "court": "La variole", "titre": "La variole, et le vide immunitaire"}, {"num": "3", "court": "Segmenté", "titre": "Segmentation et réassortiment"}, {"num": "4", "court": "La polarité", "titre": "La polarité de l'ARN"}, {"num": "5", "court": "Neutraliser", "titre": "Les anticorps neutralisants"}, {"num": "6", "court": "Direct/indirect", "titre": "Direct, indirect, ELISA"}, {"num": "7", "court": "Dater", "titre": "Dater une infection"}, {"num": "8", "court": "La polio", "titre": "La poliomyélite et les vaccins"}, {"num": "9", "court": "Herpès", "titre": "Herpesviridae et arbovirus"}, {"num": "10", "court": "Hépatites", "titre": "Les hépatites"}, {"num": "11", "court": "VIH et EBV", "titre": "VIH, EBV, antiviraux"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
 const SCENES = [
 { id:"generique", t:"0:00.00", p:0, pause:0, txt:"" },
 { id:"accroche", t:"0:09.45", p:0, pause:0, txt:"Vingt questions, posées à la salle. Et une seule idée derrière toutes : **la nature du génome commande tout le reste**." },
-{ id:"question", t:"0:17.86", p:0, pause:0, txt:"La **variabilité**, les **réinfections**, la faisabilité d'un **vaccin**, le choix de la **PCR**, la **cible** du médicament : tout découle de l'acide nucléique." },
-{ id:"titre", t:"0:27.04", p:0, pause:1, txt:"Épisode 6 de virologie : **le raisonnement virologique**, l'ED en vingt questions." },
-{ id:"vivant", t:"0:33.82", p:0, pause:1, txt:"La séance s'ouvre d'ailleurs sur une question : **un virus est-il vivant ?** Il se réplique, il évolue, il subit la **sélection naturelle**. Mais il ne se réplique **jamais seul**. Répondre « je ne sais pas » est, ici, la bonne réponse." },
-{ id:"variabilite", t:"0:49.29", p:1, pause:0, txt:"Première question : quel élément explique la **variabilité** ? Pas l'**enveloppe**, que tous n'ont pas. Pas la **capside**. C'est le **génome**, et plus précisément la **polymérase** qui le recopie." },
-{ id:"correction", t:"1:01.16", p:1, pause:0, txt:"Les polymérases des virus à **ARN** n'ont **pas de correction d'erreur**. D'où un **taux de mutation** élevé, des **quasi-espèces**, des **réinfections** possibles, et un vaccin difficile. Les virus à **ADN**, eux, sont **stables** : on ne refait pas deux fois la rougeole." },
-{ id:"polarite2", t:"1:17.60", p:1, pause:0, txt:"Deuxième idée : la **polarité**. Un ARN **positif** est lu directement. Un ARN **négatif** doit être transcrit, donc le virion **embarque sa polymérase**. Et la **segmentation** autorise le **réassortiment**, donc les **cassures** antigéniques." },
-{ id:"adnpcr", t:"1:34.59", p:1, pause:1, txt:"Conséquence pratique immédiate, et c'est un piège de l'ED : le **parvovirus B19** est un virus à **ADN**. On demande donc une **PCR**, et **pas** une RT-PCR." },
-{ id:"retenir1", t:"1:46.50", p:1, pause:0, txt:"À retenir : la variabilité vient de la **polymérase sans correction** des virus à ARN. ADN égale **stable**. ARN négatif égale **polymérase embarquée**. Segmenté égale **réassortiment**. Et B19 : **PCR**, pas RT-PCR." },
-{ id:"neutralisants", t:"2:04.06", p:2, pause:0, txt:"Deuxième partie : ce que voit l'immunité. Tous les anticorps ne se valent pas. Seuls les anticorps **neutralisants** empêchent le virus d'**entrer** : ils visent les protéines de **surface**, celles qui servent à l'**attachement**." },
-{ id:"nonneutra", t:"2:17.03", p:2, pause:1, txt:"Les autres, **non neutralisants**, se fixent sur des protéines **internes** : ils signent le **contact**, mais ne protègent pas. D'où une conséquence vaccinale : un bon vaccin doit présenter la **bonne protéine**, dans la **bonne conformation** — comme la protéine **F préfusion** du VRS." },
-{ id:"retenir2", t:"2:34.85", p:2, pause:0, txt:"À retenir : **neutralisant** égale protéine de **surface** et blocage de l'**entrée**. **Non neutralisant** égale témoin de contact. Un vaccin vise la **bonne conformation**." },
-{ id:"directindirect", t:"2:45.85", p:3, pause:0, txt:"Troisième partie : le diagnostic. Deux colonnes. Le **direct** cherche le virus — antigène, génome, culture. L'**indirect** cherche les **anticorps**. Et le choix dépend du **moment** et du **terrain**." },
-{ id:"elisawb", t:"2:59.64", p:3, pause:0, txt:"Deux techniques reviennent. L'**ELISA**, très **sensible**, pour **dépister**. Le **Western blot**, très **spécifique**, pour **confirmer** : il montre **contre quelles protéines** sont dirigés les anticorps." },
-{ id:"igmigg", t:"3:11.69", p:3, pause:1, txt:"Et la chronologie, qu'il faut savoir lire : les **IgM** signent une infection **récente**, les **IgG** un contact **ancien** ou une **protection**. Chez le **nouveau-né**, les IgG sont **maternelles** : seules les **IgM** comptent." },
-{ id:"retenir3", t:"3:26.45", p:3, pause:0, txt:"À retenir : direct **tôt**, indirect **plus tard**. **ELISA** dépiste, **Western blot** confirme. **IgM** récent, **IgG** ancien. Nouveau-né : **IgM** seulement." },
-{ id:"attenuation", t:"3:38.31", p:4, pause:0, txt:"Quatrième partie : prévenir. **Atténuer** un virus, c'est le faire passer en série sur des cellules jusqu'à ce qu'il perde sa virulence **sans perdre son immunogénicité**. L'inconvénient est connu : il peut **réverter**." },
-{ id:"poliovac", t:"3:51.99", p:4, pause:0, txt:"Le cas de la **polio** résume le dilemme. Le vaccin **oral**, vivant, donne des **IgA intestinales** et bloque la circulation, mais il **réverte**. Le vaccin **injectable**, inactivé, est **sûr**, mais ne protège pas l'intestin." },
-{ id:"variole2", t:"4:07.85", p:4, pause:1, txt:"Et la **variole** reste le modèle du succès : mortalité d'environ **30 %** pour l'infection naturelle, éradication déclarée en **1980**, dernier cas naturel en **Somalie** en 1977. Des souches subsistent en **laboratoire**." },
-{ id:"retenir4", t:"4:24.96", p:4, pause:0, txt:"À retenir : atténuer, c'est perdre la **virulence** en gardant l'**immunogénicité**. Polio : **oral** vivant contre **injectable** inactivé. Variole : **30 %**, éradiquée en **1980**." },
-{ id:"herpes5", t:"4:38.44", p:5, pause:0, txt:"Cinquième partie. Les **Herpesviridae** illustrent la **co-évolution** : huit virus humains, tous capables de **latence**. Le génome persiste, n'exprime presque rien, et **échappe** ainsi au système immunitaire." },
-{ id:"reactivation", t:"4:52.14", p:5, pause:0, txt:"D'où les **réactivations** : le **zona** après la varicelle, l'**herpès labial** après la primo-infection, le **CMV** après une greffe. Et une règle : on ne **guérit jamais** d'une infection latente." },
-{ id:"arbogeo", t:"5:03.46", p:5, pause:1, txt:"Puis la question **géographique**, celle qui piège tout le monde : la **fièvre jaune** existe en **Afrique** et en **Amérique**, **jamais en Asie**. L'**encéphalite japonaise** est **asiatique**. L'**encéphalite à tiques** est **européenne**. Aucun continent ne réunit les trois." },
-{ id:"retenir5", t:"5:20.89", p:5, pause:0, txt:"À retenir : huit **Herpesviridae**, tous **latents**. Réactivations : **zona**, herpès labial, **CMV** du greffé. Fièvre jaune **jamais en Asie**, encéphalite **japonaise** en Asie." },
-{ id:"hepabc", t:"5:33.46", p:6, pause:0, txt:"Sixième partie : les hépatites. **A** et **E** passent par l'**eau**, ne deviennent **jamais chroniques**, et l'A a un **vaccin**. **B**, **C** et **D** passent par le **sang** et le **sexe**." },
-{ id:"marqueurs", t:"5:43.66", p:6, pause:0, txt:"Le raisonnement sur le **B** est le cœur de l'ED. Marqueur **direct précoce** : l'antigène **HBs**. Marqueur de **réplication** : l'antigène **HBe** et l'**ADN**. Trace de l'infection **naturelle** : l'anti-**HBc**." },
-{ id:"lire", t:"5:57.40", p:6, pause:1, txt:"D'où la lecture. Antigène HBs **plus de six mois** : **chronique**. Anti-HBs **et** anti-HBc : **guéri**. Anti-HBs **seul** : **vacciné**. Et la chronicité : **5 à 10 %** chez l'adulte, **90 à 100 %** chez le **nouveau-né**." },
-{ id:"retenir6", t:"6:15.07", p:6, pause:0, txt:"À retenir : **A et E** par l'eau, jamais chroniques. **Ag HBs** précoce, **Ag HBe** et ADN pour la réplication, **anti-HBc** pour l'infection naturelle. Vacciné : **anti-HBs seul**." },
-{ id:"vih7", t:"6:27.49", p:7, pause:0, txt:"Septième partie. Le **VIH** : un génome **diploïde** à ARN, trois gènes principaux — **gag** pour la matrice et la capside, **pol** pour les enzymes, **env** pour les glycoprotéines." },
-{ id:"cibles7", t:"6:40.06", p:7, pause:0, txt:"Et chaque étape donne une **cible** : l'**entrée** avec le maraviroc et l'enfuvirtide, la **rétrotranscription** avec le ténofovir, l'**intégration** avec les -gravir, la **maturation** avec les -navir." },
-{ id:"integre", t:"6:51.72", p:7, pause:0, txt:"Mais l'**intégration** explique pourquoi le traitement est **suspensif** : le provirus reste dans les cellules **mémoires**. Charge virale **indétectable** veut dire **pas de transmission**, pas **guérison**." },
-{ id:"ebv7", t:"7:03.33", p:7, pause:1, txt:"Enfin l'**EBV** : transmis par la **salive**, il infecte les lymphocytes **B**. Il donne la **mononucléose**, et il est lié au lymphome de **Burkitt**, au cancer du **nasopharynx** et aux lymphomes de l'**immunodéprimé**. Le diagnostic : **IgM anti-VCA** sans **anti-EBNA**." },
-{ id:"retenir7", t:"7:21.56", p:7, pause:0, txt:"À retenir : **gag**, **pol**, **env**. Une **cible** par étape. Traitement **suspensif** à cause de l'**intégration**. EBV : lymphocytes **B**, **Burkitt**, et **anti-VCA sans anti-EBNA**." },
-{ id:"quiz0", t:"7:34.38", p:8, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête, et mets pause si tu veux plus de temps." },
-{ id:"quiz1", t:"7:41.80", p:8, pause:0, txt:"Question 1. Quel élément explique la **variabilité** des virus ? [5] Le **génome**, et la **polymérase** qui le copie. Celles des virus à **ARN** n'ont **pas de correction d'erreur** : d'où les mutations, les quasi-espèces et les réinfections." },
-{ id:"quiz2", t:"8:01.10", p:8, pause:0, txt:"Question 2. **PCR** ou **RT-PCR** pour le parvovirus **B19** ? [5] Une **PCR**. Le B19 est un virus à **ADN** : il n'y a **rien à rétrotranscrire**." },
-{ id:"quiz3", t:"8:16.48", p:8, pause:0, txt:"Question 3. Qu'est-ce qu'un anticorps **neutralisant** ? [5] Un anticorps dirigé contre une protéine de **surface**, qui empêche l'**entrée** du virus. Les autres signent le **contact**, sans protéger." },
-{ id:"quiz4", t:"8:32.83", p:8, pause:0, txt:"Question 4. **ELISA** ou **Western blot** : qui fait quoi ? [5] L'ELISA **dépiste**, parce qu'il est **sensible**. Le Western blot **confirme**, parce qu'il est **spécifique** : il dit **contre quelles protéines**." },
-{ id:"quiz5", t:"8:50.19", p:8, pause:0, txt:"Question 5. Le dilemme des deux vaccins **polio** ? [5] L'**oral**, vivant, donne des **IgA** et bloque la circulation, mais il **réverte**. L'**injectable**, inactivé, est **sûr**, mais ne protège pas l'intestin." },
-{ id:"quiz6", t:"9:09.39", p:8, pause:0, txt:"Question 6. Où ne trouve-t-on **jamais** la **fièvre jaune** ? [5] En **Asie**. Elle existe en **Afrique** et en **Amérique**. L'encéphalite **japonaise**, elle, est asiatique." },
-{ id:"quiz7", t:"9:25.01", p:8, pause:0, txt:"Question 7. Comment lire une sérologie d'**hépatite B** ? [5] **Ag HBs** plus de 6 mois : **chronique**. **Anti-HBs et anti-HBc** : **guéri**. **Anti-HBs seul** : **vacciné**. Réplication : **Ag HBe** et **ADN**." },
-{ id:"quiz8", t:"9:45.41", p:8, pause:0, txt:"Question 8. Pourquoi le traitement du **VIH** est-il **suspensif** ? [5] Parce que le provirus est **intégré** dans les cellules **mémoires**. Indétectable veut dire **pas de transmission**, mais **pas** guérison." },
-{ id:"fin", t:"10:02.75", p:8, pause:0, txt:"Voilà, tu as tout l'ED. Bon courage pour tes partiels !" },
+{ id:"question", t:"0:17.41", p:0, pause:0, txt:"La **variabilité**, les **réinfections**, la faisabilité d'un **vaccin**, le choix de la **PCR**, la **cible** du médicament : tout en découle." },
+{ id:"titre", t:"0:25.79", p:0, pause:1, txt:"Virologie, épisode 6 : **le raisonnement virologique**, l'ED en vingt questions." },
+{ id:"vivant", t:"0:32.99", p:0, pause:1, txt:"La séance s'ouvre sur une question : **un virus est-il vivant ?** Il se **réplique**, il **évolue**, il subit la **sélection naturelle**. Mais il ne se réplique **jamais seul**. Répondre « **je ne sais pas** » est, ici, la bonne réaction." },
+{ id:"variabilite", t:"0:48.33", p:1, pause:0, txt:"**Question 1 : quel élément structurel explique la variabilité ?** Deux réponses de la salle sont **écartées**. L'**enveloppe** : tous les virus n'en ont pas, et ce n'est qu'un **fragment de membrane** emporté au bourgeonnement. L'**hémagglutinine** : elle ne concerne qu'**une famille**." },
+{ id:"genome", t:"1:04.49", p:1, pause:0, txt:"La bonne réponse est le **génome** : le **seul** élément que **tous** partagent. Et sa nature — **ADN ou ARN**, polarité **positive ou négative**, **segmenté ou non** — commande **tout** le comportement." },
+{ id:"correction", t:"1:17.81", p:1, pause:0, txt:"Pourquoi ? Parce que nos cellules ont des systèmes de **relecture** et de **réparation**. Sans eux, l'image de la séance est frappante : nous serions « **une boule de cancer** ». Les virus à **ADN** profitent de cette machinerie **fidèle** et mutent **très peu**." },
+{ id:"arn", t:"1:33.60", p:1, pause:1, txt:"Les virus à **ARN**, eux, utilisent une **ARN polymérase ARN-dépendante** dépourvue de **toute activité de correction**. L'écart de fidélité est de **sept ordres de grandeur**. D'où les **quasi-espèces**, les **réinfections** — et la difficulté de faire un **vaccin**." },
+{ id:"retenir1", t:"1:50.84", p:1, pause:0, txt:"À retenir : ni l'**enveloppe** ni l'**hémagglutinine** : le **génome**. **ADN** égale **fidèle**, **ARN** égale **pas de correction**. **Sept ordres de grandeur** d'écart." },
+{ id:"epidemies", t:"2:02.16", p:2, pause:0, txt:"**Questions 2 et 3.** Des épidémies à virus à **ARN** ? **VIH**, **SARS-CoV-2**, **grippe**, **rougeole**, **oreillons**, **rubéole**, **dengue**, **fièvre jaune**. Et la **rage** ? La réponse est **nuancée** : elle circule en permanence chez l'**animal**, avec des cas **sporadiques** — c'est une **endémie**, pas une épidémie." },
+{ id:"variole", t:"2:23.06", p:2, pause:0, txt:"Un virus à **ADN**, responsable d'épidémies, aujourd'hui **disparu** ? Le **poliovirus** est proposé : **faux à double titre** — c'est un virus à **ARN**, et la polio n'est **pas tout à fait éradiquée**. La réponse est la **variole**." },
+{ id:"histoire", t:"2:37.29", p:2, pause:0, txt:"La variole, c'est **trois mille ans** d'histoire : on retrouve ses cicatrices sur des **momies**. Mortalité d'environ **30 %** — une personne sur **trois** —, et elle touchait **presque toute** la population." },
+{ id:"variolisation", t:"2:49.41", p:2, pause:0, txt:"La **variolisation**, pratiquée en **Chine** et en **Inde** dès les **troisième et quatrième siècles**, consistait à **insuffler** dans le nez des enfants des croûtes de malades. Sa mortalité, environ **2 %**, était **bien inférieure** aux 30 % : le **rapport bénéfice-risque** était déjà **favorable**, **avant Jenner**." },
+{ id:"eradication", t:"3:07.59", p:2, pause:0, txt:"Et c'est la **première** maladie humaine **éradiquée** par la vaccination : dernier cas naturel en **Somalie** en **1977**, éradication déclarée le **8 mai 1980**. Quelques **souches** subsistent en laboratoire de très haute sécurité." },
+{ id:"lien", t:"3:21.92", p:2, pause:0, txt:"Le **lien** à faire : c'est **parce que** la variole est un virus à **ADN**, donc **stable**, qu'un vaccin a pu l'éradiquer — **la cible ne changeait pas**. Le même raisonnement, **en sens inverse**, explique qu'il n'y ait **pas** de vaccin contre le **VHC** ni le **VIH**." },
+{ id:"vide", t:"3:38.03", p:2, pause:1, txt:"Puis la question **redoutable** : quelle conséquence a un **déficit d'immunité** contre les **Poxviridae** ? Plus d'immunité **naturelle**, puisque la variole ne circule plus ; plus d'immunité **vaccinale**, puisqu'on ne vaccine plus. La population est **redevenue réceptive** — et « **la nature a horreur du vide** ». Le **mpox** de **2022** en est l'illustration. La règle générale : **éradiquer un agent crée une niche** que des agents **apparentés** peuvent occuper." },
+{ id:"retenir2", t:"4:06.50", p:2, pause:0, txt:"À retenir : la **rage** est **endémique**. La **variole** : **30 %** de mortalité, **variolisation à 2 %**, éradication en **1980**. **ADN stable** égale vaccin **possible**. Et le **vide immunitaire** explique le **mpox**." },
+{ id:"segmente", t:"4:22.06", p:3, pause:0, txt:"**Question 4 : les génomes segmentés.** Ce n'est **pas** une longue molécule unique, mais une information **répartie** entre plusieurs molécules. Deux exemples attendus : la **grippe**, **huit segments** d'ARN **négatif** ; et le **rotavirus**, **onze segments** d'ARN **double brin**, dans une capside **à double couche** qui lui donne son aspect **en roue**." },
+{ id:"reassortiment", t:"4:42.27", p:3, pause:0, txt:"Ce que la segmentation rend possible : le **réassortiment**. Deux virus différents infectent la **même cellule** — un virus **humain** et un virus **aviaire** chez le **porc**, hôte intermédiaire — et les segments sont **redistribués**. Il en sort un virus **entièrement nouveau**." },
+{ id:"drift", t:"4:59.04", p:3, pause:0, txt:"D'où les **deux mécanismes** d'évolution du virus grippal. Le **glissement** : des **mutations ponctuelles**, **continu**, à chaque saison, le virus change **un peu** — d'où l'**épidémie saisonnière** et le **vaccin reformulé chaque année**." },
+{ id:"shift", t:"5:12.33", p:3, pause:0, txt:"La **cassure** : un **réassortiment**, **brutal** et **imprévisible**, et seulement si le génome est **segmenté**. Le virus devient **totalement nouveau** pour l'immunité humaine — d'où la **pandémie** : **1918**, **2009**. Et la conséquence pratique : **surveiller les réservoirs animaux**." },
+{ id:"rota", t:"5:30.38", p:3, pause:1, txt:"Et l'ED va plus loin : on a **retourné la segmentation contre le virus**. Le vaccin **rotavirus** est né d'un **réassortiment** entre un rotavirus **bovin** et un rotavirus **humain** : il a les antigènes **humains**, mais une machinerie de réplication **bovine**, qui ne marche pas bien chez l'homme. C'est un vivant atténué **par construction**, et non par passages." },
+{ id:"retenir3", t:"5:52.67", p:3, pause:0, txt:"À retenir : grippe **huit** segments, rotavirus **onze**. **Réassortiment** si **segmenté**. **Glissement** continu égale épidémie ; **cassure** brutale égale **pandémie**. Vaccin rotavirus : atténué **par construction**." },
+{ id:"polarite", t:"6:06.80", p:4, pause:0, txt:"**Question 5 : la polarité.** Le **poliovirus** et le virus **Influenza** ont tous deux besoin d'une **ARN polymérase ARN-dépendante**, enzyme qui **n'existe pas** dans nos cellules. Pourquoi est-elle **non structurale** chez l'un, et **structurale** — donc **embarquée** — chez l'autre ?" },
+{ id:"positif", t:"6:25.19", p:4, pause:0, txt:"Parce que « **positif** » se définit par rapport à **nos ARN messagers**. Un ARN **positif** est dans le **même sens** : il est **directement traduisible** par le **ribosome**. Le poliovirus peut donc **arriver nu** : sa première action est de **faire traduire** son génome, et la polymérase sera **fabriquée sur place**." },
+{ id:"negatif", t:"6:43.60", p:4, pause:1, txt:"Un ARN **négatif** est le **complémentaire** : le ribosome **ne peut pas le lire**. Il faut d'abord le **transcrire** en positif — et l'enzyme qui le fait **n'existe pas** dans la cellule. Donc la grippe **doit l'emporter dans le virion** : elle est **structurale**. Un ARN négatif **nu** est **non infectieux**." },
+{ id:"retenir4", t:"7:02.92", p:4, pause:0, txt:"À retenir : **positif** égale **traduisible**, polymérase **fabriquée sur place**. **Négatif** égale **polymérase embarquée**, sinon **rien ne démarre**." },
+{ id:"neutralisants", t:"7:12.43", p:5, pause:0, txt:"**Question 6 : pourquoi les anticorps neutralisants visent-ils toujours des structures externes ?** Glycoprotéines d'**enveloppe** chez les enveloppés, protéines de **capside** chez les nus. Parce que ce sont **elles** qui reconnaissent le **récepteur cellulaire**." },
+{ id:"cles", t:"7:25.88", p:5, pause:0, txt:"L'image de la séance : un **ballon hérissé de clés** — les protéines de surface — et un **cadenas** — le récepteur. Un anticorps qui **masque la clé** empêche le virus d'infecter la **toute première cellule**." },
+{ id:"sterilisante", t:"7:38.71", p:5, pause:0, txt:"D'où la notion d'**immunité stérilisante** : elle empêche l'**infection elle-même**, et pas seulement la **maladie**. Le modèle est l'**hépatite B** : le vaccin cible l'**antigène HBs**, protéine de **surface**, les **anti-HBs** sont **neutralisants**, et le vacciné ne fera **jamais** la maladie." },
+{ id:"grippe5", t:"7:55.15", p:5, pause:1, txt:"Et la nuance la plus utile : **tous les vaccins ne produisent pas d'anticorps neutralisants**. Ceux de la **grippe** et de la **Covid** induisent des anticorps contre **beaucoup** de protéines, **pas tous neutralisants** — le virus y trouve même son **avantage**. Ces anticorps restent **utiles** : **complément**, **phagocytose**, **cytotoxicité**. Un vacciné qui fait la grippe la fera **moins sévèrement** — mais il n'en est **pas immunisé** au sens strict." },
+{ id:"retenir5", t:"8:21.02", p:5, pause:0, txt:"À retenir : neutralisant égale **structure externe** qui sert à l'**attachement**. **Immunité stérilisante** : **anti-HBs**. Grippe et Covid : protection **de la forme grave**, pas de l'**infection**." },
+{ id:"direct", t:"8:34.67", p:6, pause:0, txt:"**Question 7 : direct ou indirect ?** Le **direct** cherche un **constituant du virus** — antigène, génome, culture. Il prouve une **infection en cours**. L'**indirect** cherche la **réponse de l'hôte** — la sérologie. Il prouve un **contact**, passé **ou** actuel." },
+{ id:"igg", t:"8:52.41", p:6, pause:0, txt:"L'exemple est éclairant : des **IgG anti-parvovirus B19** positives **dix ans** après le seront **toujours**. Elles disent un **contact ancien**, et **rien** d'une infection actuelle. C'est au **direct** de répondre." },
+{ id:"elisa", t:"9:06.17", p:6, pause:0, txt:"**Question 8 : l'ELISA sert-il aux deux ?** **Oui** — et tout dépend de ce qu'on **fixe au fond du puits**. Un **anticorps de capture** au fond : on cherche un **antigène**. Un **antigène** au fond : on cherche des **anticorps**." },
+{ id:"p24", t:"9:20.40", p:6, pause:0, txt:"**Question 9 : deux ELISA directs.** L'**antigène HBs** du **VHB** : sa présence signifie que le virus **se réplique**. Et l'**antigène p24** du **VIH**, protéine de **capside**, produite **en abondance** : les tests de dépistage cherchent **en même temps** les anticorps **et** p24 — c'est l'**ELISA combiné de quatrième génération**, qui **raccourcit la fenêtre sérologique**." },
+{ id:"depistage", t:"9:44.26", p:6, pause:1, txt:"Et la logique **dépistage-confirmation** : un test de dépistage doit être **très sensible**, parce que le risque à éviter est de **ne pas voir** un patient infecté. On accepte donc des **faux positifs**. Un ELISA positif **n'affirme jamais** l'infection : il impose une **confirmation** plus **spécifique**, le **Western blot**." },
+{ id:"retenir6", t:"10:04.72", p:6, pause:0, txt:"À retenir : **direct** égale constituant, infection **en cours**. **Indirect** égale contact. **ELISA** fait les **deux**, selon ce qu'on fixe au fond. **Ag HBs**, **p24**, **quatrième génération**. Dépistage **sensible**, confirmation **spécifique**." },
+{ id:"igm", t:"10:22.06", p:7, pause:0, txt:"**Question 10 : dater une infection.** On cherche les **IgM**. Mais il faut comprendre leur **défaut** : le lymphocyte B **naïf** produit d'abord des **IgM** — réponse **rapide**, mais **peu spécifique**." },
+{ id:"maturation", t:"10:34.83", p:7, pause:0, txt:"Puis le lymphocyte gagne les **centres germinatifs**, **affine** son récepteur, et réalise une **commutation de classe** vers les **IgG**, qui apparaissent vers le **quinzième jour** et sont **hautement spécifiques**." },
+{ id:"croise", t:"10:46.58", p:7, pause:0, txt:"Le défaut est **visible au laboratoire** : des **IgM anti-EBV** peuvent être positives au cours d'une **primo-infection à CMV**, et **inversement**. D'où la conduite devant des **IgM isolées** : **refaire une sérologie à quinze jours**. Si les IgM **s'éteignent** et que les **IgG apparaissent**, il y a eu **séroconversion**. Si les IgM **disparaissent sans IgG**, c'était un **faux positif**." },
+{ id:"b19", t:"11:09.69", p:7, pause:1, txt:"L'exemple clinique est le **parvovirus B19** chez la **femme enceinte** : il détruit les **érythroblastes**, d'où une **anémie fœtale**, puis un **anasarque fœto-placentaire**. En cas de doute, on complète par un **diagnostic direct** — et c'est une **PCR**, **pas** une RT-PCR : le B19 est un virus à **ADN**. La règle : **RT-PCR pour les virus à ARN**, **PCR simple pour les virus à ADN**." },
+{ id:"retenir7", t:"11:36.32", p:7, pause:0, txt:"À retenir : **IgM** rapides mais **peu spécifiques**, **IgG** vers **J15** et spécifiques. IgM isolées : **contrôle à quinze jours**. **B19** et **anasarque**. **PCR** pour l'ADN, **RT-PCR** pour l'ARN." },
+{ id:"polio", t:"11:51.20", p:8, pause:0, txt:"**Question 11 : la poliomyélite.** Le poliovirus est un **entérovirus**, ARN **positif**, de la famille des **Picornaviridae**, à tropisme d'abord **digestif**. Depuis l'intestin, il peut **remonter** jusqu'à la **moelle** et léser les **motoneurones**." },
+{ id:"sequelles", t:"12:06.50", p:8, pause:0, txt:"Et quand cela survient chez un enfant de **sept ou huit ans**, le membre qui perd son **innervation motrice** **cesse de grandir** avec l'autre : la **séquelle** est **définitive**. Voilà ce qui **justifie** l'effort d'éradication." },
+{ id:"att\u00e9nuer", t:"12:18.62", p:8, pause:0, txt:"**Atténuer**, c'est faire **perdre la virulence** en **gardant l'immunogénicité** — par **passages successifs** en culture, par **mutants thermosensibles**, par **réassortiment**, ou en empruntant un virus d'une **autre espèce**." },
+{ id:"deuxvaccins", t:"12:32.26", p:8, pause:1, txt:"D'où les **deux vaccins**. L'**oral**, **vivant**, donne des **IgA intestinales**, **bloque la circulation** du virus et **vaccine l'entourage** par excrétion — mais il peut **réverter**. L'**injectable**, **inactivé**, est **sûr** mais **ne protège pas l'intestin**. Les deux formes existent aussi pour l'**encéphalite japonaise** et le **VZV**." },
+{ id:"retenir8", t:"12:53.88", p:8, pause:0, txt:"À retenir : **entérovirus**, ARN positif, **moelle** et **motoneurones**. Séquelle **définitive**. **Oral** égale IgA mais **réversion**, **injectable** égale sûr mais **pas d'IgA**." },
+{ id:"herpes", t:"13:06.66", p:9, pause:0, txt:"**Question 12 : les Herpesviridae.** **Huit** virus humains, tous capables de **latence** : le génome **persiste**, n'exprime **presque rien**, et **échappe** ainsi au système immunitaire. C'est une **co-évolution** longue avec l'espèce humaine." },
+{ id:"reactivation", t:"13:21.99", p:9, pause:0, txt:"D'où les **réactivations** : le **zona** après la varicelle, l'**herpès labial**, le **CMV** chez le **greffé**. Et la règle : **on ne guérit jamais** d'une infection **latente** — on ne fait que **suspendre**." },
+{ id:"arbo", t:"13:33.74", p:9, pause:1, txt:"**Question 13, la question piège : la géographie des arbovirus.** La **fièvre jaune** existe en **Afrique** et en **Amérique**, **jamais en Asie**. L'**encéphalite japonaise** est **asiatique**. L'**encéphalite à tiques** est **européenne**. **Aucun continent** ne réunit les trois — et c'est exactement ce que teste la question." },
+{ id:"retenir9", t:"13:54.63", p:9, pause:0, txt:"À retenir : **huit** Herpesviridae, tous **latents**. **Zona**, **herpès labial**, **CMV du greffé**. **Fièvre jaune jamais en Asie**, **encéphalite japonaise** en Asie." },
+{ id:"hepatites", t:"14:05.88", p:10, pause:0, txt:"**Questions 14 à 16 : les hépatites.** **A** et **E** passent par l'**eau**, ne deviennent **jamais chroniques**, et l'**A** a un **vaccin**. **B**, **C** et **D** passent par le **sang** et le **sexe**." },
+{ id:"marqueurs", t:"14:16.80", p:10, pause:0, txt:"Le raisonnement sur le **B** est le cœur. Marqueur **direct précoce** : l'**antigène HBs**. Marqueurs de **réplication** : l'**antigène HBe** et l'**ADN viral**. Trace de l'infection **naturelle** : l'**anti-HBc**, qu'un **vacciné n'a jamais**." },
+{ id:"lire", t:"14:31.50", p:10, pause:0, txt:"D'où la lecture. **Ag HBs plus de six mois** : **chronique**. **Anti-HBs et anti-HBc** : **guéri**. **Anti-HBs seul** : **vacciné**." },
+{ id:"chronicite", t:"14:41.76", p:10, pause:1, txt:"Et le chiffre à retenir : le risque de **chronicité** est de **5 à 10 %** chez l'**adulte**, mais de **90 à 100 %** chez le **nouveau-né** — d'où la **sérovaccination** à la naissance quand la mère est porteuse. Plus l'infection est **précoce**, plus elle **chronicise** : c'est l'immaturité du système immunitaire." },
+{ id:"retenir10", t:"15:01.26", p:10, pause:0, txt:"À retenir : **A et E** par l'eau. **Ag HBs** précoce, **HBe** et **ADN** pour la réplication, **anti-HBc** pour l'infection naturelle. **Vacciné** : anti-HBs **seul**. **90 à 100 %** chez le nouveau-né." },
+{ id:"vih", t:"15:14.77", p:11, pause:0, txt:"**Questions 17 et 18 : le VIH.** Un génome **diploïde** à ARN, **deux copies**. Trois gènes principaux : **gag** pour la matrice et la capside, **pol** pour les **enzymes**, **env** pour les **glycoprotéines**." },
+{ id:"cibles", t:"15:29.46", p:11, pause:0, txt:"Et chaque étape donne une **cible** : l'**entrée** avec le maraviroc et l'enfuvirtide, la **rétrotranscription** avec les analogues, l'**intégration** avec les **-gravir**, la **maturation** avec les **-navir**." },
+{ id:"integration", t:"15:40.65", p:11, pause:0, txt:"Mais l'**intégration** explique pourquoi le traitement est **suspensif** : le **provirus** reste dans les **cellules mémoires**. **Charge virale indétectable** veut dire **pas de transmission** — **pas** guérison." },
+{ id:"ebv", t:"15:52.76", p:11, pause:0, txt:"**Question 19 : l'EBV et l'oncogenèse.** Transmis par la **salive**, il infecte les lymphocytes **B** et y **persiste à vie**. Il donne la **mononucléose**, et il est lié au lymphome de **Burkitt**, au carcinome du **nasopharynx** et aux lymphomes de l'**immunodéprimé**. Le diagnostic : **IgM anti-VCA** sans **anti-EBNA**." },
+{ id:"q20", t:"16:13.54", p:11, pause:1, txt:"**Question 20**, enfin : **antiviraux et vaccins, étape par étape**. Un antiviral vise une **enzyme propre au virus** — d'où la **sélectivité**. Un vaccin s'éloigne **pas à pas** du virus entier : **vivant**, **inactivé**, **antigène**, **pseudo-particule**, **acide nucléique**. Et le choix dépend toujours de **qui** on vaccine." },
+{ id:"retenir11", t:"16:34.68", p:11, pause:0, txt:"À retenir : **gag**, **pol**, **env**. Une **cible** par étape. **Suspensif** à cause de l'**intégration**. **EBV** : lymphocytes **B**, **Burkitt**, **anti-VCA sans anti-EBNA**." },
+{ id:"quiz0", t:"16:46.75", p:12, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête." },
+{ id:"quiz1", t:"16:52.53", p:12, pause:0, txt:"Question 1. Quel élément explique la **variabilité** ? [5] Le **génome** — ni l'enveloppe, ni l'hémagglutinine. Les polymérases à **ARN** n'ont **aucune correction** : **sept ordres de grandeur** d'écart avec l'ADN." },
+{ id:"quiz2", t:"17:11.23", p:12, pause:0, txt:"Question 2. Pourquoi a-t-on pu **éradiquer la variole** ? [5] Parce que c'est un virus à **ADN**, donc **stable** : **la cible ne changeait pas**. À l'inverse, la variabilité du **VIH** et du **VHC** empêche un vaccin." },
+{ id:"quiz3", t:"17:31.08", p:12, pause:0, txt:"Question 3. **Glissement** ou **cassure** ? [5] Le **glissement** : des **mutations ponctuelles**, continu, **épidémie** saisonnière. La **cassure** : un **réassortiment**, brutal, **pandémie** — et il faut un génome **segmenté**." },
+{ id:"quiz4", t:"17:49.50", p:12, pause:0, txt:"Question 4. Pourquoi la grippe **embarque**-t-elle sa polymérase ? [5] Parce que son ARN est **négatif** : le **ribosome ne peut pas le lire**, et l'enzyme pour le transcrire **n'existe pas** dans la cellule." },
+{ id:"quiz5", t:"18:06.94", p:12, pause:0, txt:"Question 5. Pourquoi peut-on faire la **grippe** en étant **vacciné** ? [5] Parce que tous les anticorps produits ne sont **pas neutralisants**. On est protégé de la **forme grave**, mais l'immunité n'est **pas stérilisante** — contrairement à l'**anti-HBs**." },
+{ id:"quiz6", t:"18:25.68", p:12, pause:0, txt:"Question 6. Que faire devant des **IgM isolées** ? [5] **Refaire une sérologie à quinze jours**. Si les IgM s'éteignent et que les **IgG** apparaissent : **séroconversion**. Sinon : **faux positif**." },
+{ id:"quiz7", t:"18:44.25", p:12, pause:0, txt:"Question 7. Le risque de **chronicité** du VHB ? [5] **5 à 10 %** chez l'**adulte**, **90 à 100 %** chez le **nouveau-né** — d'où la **sérovaccination** à la naissance." },
+{ id:"quiz8", t:"19:00.73", p:12, pause:0, txt:"Question 8. Pourquoi le traitement du **VIH** est-il **suspensif** ? [5] Parce que le **provirus** est **intégré** dans les **cellules mémoires**. **Indétectable** veut dire **pas de transmission**, mais **pas** guérison." },
+{ id:"fin", t:"19:18.09", p:12, pause:0, txt:"Voilà tout l'ED. Bon courage pour tes partiels !" },
 ];
 const VOIX = {};
-REGLAGES.duree = 607.58;
+REGLAGES.duree = 1162.22;
 /* ============================================================
    2. MOTEUR : chaque image se calcule à partir du temps, donc on
    peut avancer, reculer ou sauter n'importe où sans décalage.
@@ -444,6 +474,14 @@ const fait = (t, e, o = {}) => { const s = o.s || 44, w = larg(t, s) + 170, c = 
 /* ============================================================
    5. SCÈNES COMMUNES À TOUS LES ÉPISODES
    ============================================================ */
+Object.assign(I, {
+  champignon: (c = P.corail) => forme('M-78 -6C-78 -62 -36 -92 0 -92C36 -92 78 -62 78 -6C78 4 70 10 58 10H-58C-70 10 -78 4 -78 -6Z', c) + rond(-34, -40, 11, P.pur) + rond(22, -52, 9, P.pur) + rond(44, -24, 8, P.pur) + forme('M-26 10H26C26 44 20 70 14 86H-14C-20 70 -26 44 -26 10Z', '#EBE3D2', `stroke="${P.nuit}" stroke-width="6"`),
+  ver: (c = P.turquoise) => ligne('M-86 36C-60 -22 -34 54 -6 0C20 -50 46 34 76 -16', c, 26, 'stroke-linecap="round"') + rond(76, -16, 17, c) + rond(82, -22, 5, P.nuit) + rond(70, -22, 5, P.nuit),
+  amibe: (c = P.turquoise) => forme('M-58 -34C-74 -66 -30 -84 -4 -70C18 -58 42 -92 62 -66C80 -42 56 -24 68 2C80 28 50 60 22 52C-2 44 -14 76 -42 62C-70 48 -56 18 -64 2C-70 -10 -68 -22 -58 -34Z', c) + rond(10, -6, 22, P.nuit, 'opacity=".55"') + rond(-24, 20, 10, P.pur, 'opacity=".6"'),
+  flagelle: (c = P.turquoise) => forme('M-18 0C-18 -34 4 -56 30 -56C56 -56 74 -34 74 0C74 34 56 56 30 56C4 56 -18 34 -18 0Z', c) + rond(34, 0, 18, P.nuit, 'opacity=".5"') + ligne('M-18 0C-44 -28 -62 24 -92 -10', c, 11, 'stroke-linecap="round"'),
+  parasite: (c = P.corail) => forme('M-52 10C-52 -40 -22 -74 10 -74C44 -74 72 -42 72 -2C72 36 44 64 8 64C-26 64 -52 44 -52 10Z', c) + rond(-6, -14, 20, P.pur, 'opacity=".85"') + ligne('M-52 -4L-92 -26M-46 32L-88 40M14 64L4 100M60 44L88 72', c, 12, 'stroke-linecap="round"'),
+});
+
 const VUES = {}, MARQUE = 'S7ab Med 2';
 const nbMots = t => insec(t).replace(/\*/g, '').split(/ |\n/).length;
 /* texte cinétique qui apparaît mot par mot */
@@ -764,7 +802,7 @@ const voieLevier = (o, q0, q5, q1, qL) => [ligne('M120 420H1600', P.gris, 14), t
 const voiePont = (o, qP, q5) => [ligne('M120 690H1700', P.gris, 14), o.la(.05, 300, 650, ico('tram', 0, 0, 1.6)), [0, 1, 2, 3, 4].map(i => o.pop(.1 + i * .06, 1340 + i * 72, 620, bonh(P.corail))), rect(720, 420, 420, 26, P.nuit, 6) + rect(740, 440, 24, 244, P.nuit) + rect(1096, 440, 24, 244, P.nuit), o.pop(qP, 1040, 330, bonh(P.jaune, 1.5)), o.pop(.2, 840, 344, bonh(P.nuit, 1.2))];
 
 /* ---------- INTRODUCTION ---------- */vue('accroche', null, (o, s) => o.suite([0, 'nuit', [o.mots('Vingt questions', 960, 380, '*20 questions*', { s: 140, c: P.blanc, acc: P.jaune }), o.pop('une seule idée', 960, 700, pb('et une seule idée derrière', 58))]],
-  ['la nature du génome', 'corail', [o.mots('la nature du génome', 960, 460, 'Le *génome*\ncommande tout', { s: 110, c: P.blanc, acc: P.jaune })]]));
+  ['la nature du génome', 'corail', [o.mots('la nature du génome', 960, 460, 'La *nature du génome*\ncommande tout', { s: 92, c: P.blanc, acc: P.jaune })]]));
 vue('question', 'clair', (o, s) => [o.mots(.2, 960, 140, 'Tout en découle', { s: 76 }),
   [['variabilité', 'La variabilité'], ['réinfections', 'Les réinfections'], ['vaccin', 'Le vaccin'], ['PCR', 'PCR ou RT-PCR'], ['cible', 'La cible du médicament']]
    .map((e, i) => o.gg(e[0], 960, 350 + i * 125, rang(1240, ['adn', 'boucle', 'seringue', 'loupe', 'cible'][i], e[1], { h: 110, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
@@ -773,99 +811,180 @@ vue('vivant', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'Un virus est-il vivant 
   o.pop('sélection naturelle', 620, 540, fiche(620, 420, { i: 'feuille', t: 'Pour', d: 'il se réplique, évolue, subit la sélection', c: P.turquoise })),
   o.pop('jamais seul', 1340, 540, fiche(620, 420, { i: 'cellule', t: 'Contre', d: 'il ne se réplique jamais seul', c: P.corail }))]);
 /* 1 */
-vue('variabilite', 'clair', (o, s) => [o.mots(.2, 960, 160, 'D’où vient la variabilité ?', { s: 70 }),
-  o.pop('enveloppe', 560, 520, fait('L’enveloppe', 0, { s: 50 })),
-  o.pop('capside', 960, 520, fait('La capside', 0, { s: 50 })),
-  o.pop('polymérase', 1400, 520, fait('La polymérase', 1, { s: 50 })),
-  o.pop('génome', 960, 820, pn('c’est le génome, et l’enzyme qui le copie', 52))]);
-vue('correction', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'Pas de correction d’erreur', { s: 70, c: P.blanc }),
-  o.pop('quasi-espèces', 620, 520, fiche(620, 420, { t: 'Virus à ARN', d: 'mutations, quasi-espèces, réinfections', s: 48, c: P.corail })),
-  o.pop('stables', 1340, 520, fiche(620, 420, { t: 'Virus à ADN', d: 'stables : on ne refait pas deux fois la rougeole', s: 46, c: P.turquoise }))]);
-vue('polarite2', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'Polarité et segmentation', { s: 70 }),
-  [['positif', 'ARN + : lu directement'], ['négatif', 'ARN − : polymérase embarquée'], ['réassortiment', 'Segmenté : réassortiment → cassure']]
-   .map((e, i) => o.gd(e[0], 960, 420 + i * 175, rang(1300, ['ouvert', 'boite', 'puzzle'][i], e[1], { h: 150, s: 48, f: i % 2 ? P.pur : P.blanc })))]);
-vue('adnpcr', 'corail', (o, s) => [o.mots('PCR', 960, 400, 'Parvovirus B19 : un virus à *ADN*', { s: 76, c: P.blanc, acc: P.jaune }),
-  o.pop('pas', 960, 740, pb('donc une PCR, et pas une RT-PCR', 56))]);
-VUES.retenir1 = s => retenir(s, [['ARN : polymérase sans correction', 'correction'], ['ADN : stable', 'stable'], ['ARN − : polymérase embarquée', 'embarquée'], ['Segmenté : réassortiment', 'réassortiment'], ['B19 : PCR', 'PCR']], 'adn');
+vue('variabilite', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Deux réponses écartées', { s: 70 }),
+  o.pop('fragment de membrane', 620, 560, fiche(620, 400, { t: 'L’enveloppe', d: 'un fragment de membrane — et tous n’en ont pas', s: 36, c: P.corail })),
+  o.pop('une famille', 1340, 560, fiche(620, 400, { t: 'L’hémagglutinine', d: 'elle ne concerne qu’une famille', s: 40, c: P.corail }))]);
+vue('genome', 'nuit', (o, s) => [o.mots('le génome', 960, 400, 'La bonne réponse :\n*le génome*', { s: 92, c: P.blanc, acc: P.jaune }),
+  o.pop('tous', 960, 770, pj('le seul élément que tous partagent', 50))]);
+vue('correction', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Nos cellules relisent', { s: 74 }),
+  o.pop('boule de cancer', 960, 480, pn('sans cela : « une boule de cancer »', 50)),
+  o.pop('très peu', 960, 800, pc('les virus à ADN en profitent : ils mutent très peu', 42))]);
+vue('arn', 'corail', (o, s) => [o.mots('sept ordres de grandeur', 960, 380, 'Aucune correction :\n*7 ordres de grandeur* d’écart', { s: 62, c: P.blanc, acc: P.jaune }),
+  o.pop('quasi-espèces', 960, 740, pb('d’où les quasi-espèces et les réinfections', 46)),
+  o.pop('vaccin', 960, 910, pj('et la difficulté de faire un vaccin', 48))]);
+VUES.retenir1 = s => retenir(s, [['Ni enveloppe, ni hémagglutinine', 'hémagglutinine'], ['Le génome', 'génome'], ['ADN : fidèle', 'fidèle'], ['ARN : pas de correction', 'correction'], ['7 ordres de grandeur', 'ordres de grandeur']], 'adn');
 /* 2 */
-vue('neutralisants', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Tous les anticorps ne se valent pas', { s: 62 }),
-  o.pop('neutralisants', 960, 560, fiche(900, 420, { i: 'bouclier', t: 'Neutralisants', d: 'contre les protéines de surface : ils bloquent l’entrée', c: P.turquoise }))]);
-vue('nonneutra', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Les autres', { s: 82, c: P.blanc }),
-  o.pop('internes', 620, 540, fiche(620, 420, { t: 'Non neutralisants', d: 'protéines internes : ils signent le contact', s: 48, c: P.corail })),
-  o.pop('F préfusion', 1340, 540, fiche(620, 420, { t: 'D’où le vaccin', d: 'la bonne protéine, dans la bonne conformation — F préfusion', s: 44, c: P.turquoise }))]);
-VUES.retenir2 = s => retenir(s, [['Neutralisant : surface, entrée bloquée', 'surface'], ['Non neutralisant : témoin de contact', 'contact'], ['Le vaccin vise la bonne conformation', 'conformation']], 'bouclier');
+vue('epidemies', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Des épidémies à ARN', { s: 74 }),
+  [['SARS-CoV-2', 'VIH, SARS-CoV-2, grippe'], ['rougeole', 'Rougeole, oreillons, rubéole'], ['dengue', 'Dengue, fièvre jaune'], ['endémie', 'Mais la rage : une endémie']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1380, ['virus', 'visage', 'mouche', 'chien'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('variole', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Un virus à ADN, disparu', { s: 70, c: P.blanc }),
+  o.pop('faux à double titre', 620, 560, fiche(620, 400, { t: 'Poliovirus ?', d: 'faux à double titre', s: 46, c: P.corail })),
+  o.pop('variole', 1340, 560, fiche(620, 400, { t: 'La variole', d: 'la bonne réponse', s: 50, c: P.turquoise }))]);
+vue('histoire', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Trois mille ans', { s: 80 }),
+  o.pop('momies', 620, 560, pt('des cicatrices sur les momies', 44)),
+  o.pop('30', 1340, 560, pc('≈ 30 % de mortalité', 50))]);
+vue('variolisation', 'clair', (o, s) => [o.mots(.2, 960, 130, 'La variolisation', { s: 78 }),
+  [['Chine', 'Chine et Inde, dès les IIIe-IVe siècles'], ['insuffler', 'Insuffler des croûtes dans le nez'], ['2', 'Mortalité ≈ 2 %'], ['bénéfice-risque', 'Le bénéfice-risque était déjà favorable']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['terre', 'main5', 'courbe', 'balance'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+vue('eradication', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'La première éradiquée', { s: 74, c: P.blanc }),
+  o.pop('Somalie', 620, 560, fiche(620, 400, { t: 'Dernier cas', d: 'Somalie, 1977', s: 50, c: P.turquoise })),
+  o.pop('8 mai 1980', 1340, 560, fiche(620, 400, { t: 'Déclarée', d: 'le 8 mai 1980', s: 50, c: P.corail }))]);
+vue('lien', 'menthe', (o, s) => [o.mots('la cible ne changeait pas', 960, 390, 'Un virus à ADN :\n*la cible ne changeait pas*', { s: 66, acc: P.corail }),
+  o.pop('VHC', 960, 760, pn('en sens inverse : ni VHC, ni VIH', 50))]);
+vue('vide', 'corail', (o, s) => [o.mots(.2, 960, 120, 'Le vide immunitaire', { s: 72, c: P.blanc }),
+  [['naturelle', 'Plus d’immunité naturelle'], ['vaccinale', 'Plus d’immunité vaccinale'], ['horreur du vide', '« La nature a horreur du vide »'], ['mpox', 'Le mpox de 2022 — une niche occupée']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1460, ['stop', 'seringue', 'alerte', 'terre'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir2 = s => retenir(s, [['La rage : endémique', 'rage'], ['Variole : 30 %, variolisation 2 %', 'variolisation'], ['Éradiquée en 1980', '1980'], ['ADN stable : vaccin possible', 'stable'], ['Le vide immunitaire : le mpox', 'mpox']], 'terre');
 /* 3 */
-vue('directindirect', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'Deux colonnes', { s: 82 }),
-  o.pop('antigène', 620, 560, fiche(620, 400, { t: 'Direct', d: 'antigène, génome, culture', s: 50, c: P.turquoise })),
-  o.pop('anticorps', 1340, 560, fiche(620, 400, { t: 'Indirect', d: 'les anticorps', s: 50, c: P.corail }))]);
-vue('elisawb', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Dépister, puis confirmer', { s: 72 }),
-  o.pop('ELISA', 620, 560, medaillon('loupe', 120, P.turquoise, 'ELISA : sensible', { s: 44 })),
-  o.pop('Western blot', 1340, 560, medaillon('coche', 120, P.jaune, 'Western blot : spécifique', { s: 42 }))]);
-vue('igmigg', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Lire la chronologie', { s: 76, c: P.blanc }),
-  o.pop('récente', 620, 540, fiche(620, 400, { t: 'IgM', d: 'infection récente', s: 52, c: P.corail })),
-  o.pop('ancien', 1340, 540, fiche(620, 400, { t: 'IgG', d: 'contact ancien, ou protection', s: 48, c: P.turquoise })),
-  o.pop('maternelles', 960, 900, pj('nouveau-né : les IgG sont maternelles', 50))]);
-VUES.retenir3 = s => retenir(s, [['Direct tôt, indirect plus tard', 'tard'], ['ELISA dépiste', 'ELISA'], ['Western blot confirme', 'Western'], ['IgM récent, IgG ancien', 'IgM']], 'loupe');
+vue('segmente', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Les génomes segmentés', { s: 72 }),
+  o.pop('huit segments', 620, 560, fiche(620, 400, { t: 'Grippe', d: '8 segments d’ARN négatif', s: 48, c: P.turquoise })),
+  o.pop('onze segments', 1340, 560, fiche(620, 400, { t: 'Rotavirus', d: '11 segments, aspect en roue', s: 44, c: P.corail }))]);
+vue('reassortiment', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Le réassortiment', { s: 78, c: P.blanc }),
+  [['même cellule', 'Deux virus dans la même cellule'], ['porc', 'Humain et aviaire, chez le porc'], ['redistribués', 'Les segments sont redistribués'], ['entièrement nouveau', 'Il en sort un virus entièrement nouveau']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1460, ['cellule', 'cochon', 'puzzle', 'alerte'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('drift', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Le glissement', { s: 80 }),
+  o.pop('mutations ponctuelles', 620, 560, fiche(620, 400, { t: 'Des mutations ponctuelles', d: 'continu, chaque saison', s: 42, c: P.turquoise })),
+  o.pop('reformulé', 1340, 560, fiche(620, 400, { t: 'Épidémie saisonnière', d: 'vaccin reformulé chaque année', s: 42, c: P.corail }))]);
+vue('shift', 'corail', (o, s) => [o.mots(.2, 960, 150, 'La cassure', { s: 82, c: P.blanc }),
+  o.pop('imprévisible', 620, 520, fiche(620, 400, { t: 'Brutale, imprévisible', d: 'et seulement si segmenté', s: 42, c: P.jaune })),
+  o.pop('1918', 1340, 520, fiche(620, 400, { t: 'Pandémie', d: '1918, 2009', s: 54, c: P.blanc })),
+  o.pop('réservoirs animaux', 960, 850, pj('d’où la surveillance des réservoirs animaux', 44))]);
+vue('rota', 'clair', (o, s) => [o.mots('contre le virus', 960, 380, 'On a retourné la segmentation\n*contre le virus*', { s: 62, acc: P.corail }),
+  o.pop('bovine', 960, 700, pn('antigènes humains, machinerie bovine', 48)),
+  o.pop('par construction', 960, 890, pc('un vivant atténué par construction', 48))]);
+VUES.retenir3 = s => retenir(s, [['Grippe : 8 segments', 'huit'], ['Rotavirus : 11', 'onze'], ['Glissement : épidémie', 'épidémie'], ['Cassure : pandémie', 'pandémie'], ['Vaccin rotavirus : par construction', 'construction']], 'puzzle');
 /* 4 */
-vue('attenuation', 'clair', (o, s) => [o.mots(.2, 960, 180, 'Atténuer', { s: 96 }),
-  o.pop('immunogénicité', 960, 560, fiche(1000, 380, { i: 'flamme', t: 'Perdre la virulence', d: 'sans perdre l’immunogénicité', c: P.turquoise })),
-  o.pop('réverter', 960, 880, pc('mais il peut réverter', 54))]);
-vue('poliovac', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Le dilemme de la polio', { s: 74, c: P.blanc }),
-  o.pop('IgA intestinales', 620, 540, fiche(620, 420, { t: 'Oral, vivant', d: 'IgA intestinales, bloque la circulation', s: 48, c: P.turquoise })),
-  o.pop('sûr', 1340, 540, fiche(620, 420, { t: 'Injectable, inactivé', d: 'sûr, mais pas d’immunité intestinale', s: 48, c: P.corail }))]);
-vue('variole2', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'La variole, modèle du succès', { s: 66 }),
-  o.pop('30', 560, 540, medaillon('crane', 110, P.corail, '≈ 30 % de mortalité', { s: 44 })),
-  o.pop('1980', 960, 540, medaillon('calendrier', 110, P.turquoise, 'Éradiquée en 1980', { s: 44 })),
-  o.pop('Somalie', 1400, 540, medaillon('terre', 110, P.jaune, 'Dernier cas : Somalie, 1977', { s: 38 }))]);
-VUES.retenir4 = s => retenir(s, [['Atténuer : virulence − / immunogénicité +', 'immunogénicité'], ['Oral vivant vs injectable inactivé', 'oral'], ['Variole : 30 %, 1980', '1980']], 'seringue');
+vue('polarite', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'La même enzyme', { s: 78, c: P.blanc }),
+  o.pop('n’existe pas', 960, 450, pj('une ARN polymérase ARN-dépendante — absente de nos cellules', 40)),
+  o.pop('structurale', 960, 760, fiche(1000, 320, { t: 'Non structurale chez l’un', d: 'structurale chez l’autre : pourquoi ?', s: 42, c: P.corail }))]);
+vue('positif', 'clair', (o, s) => [o.mots(.2, 960, 130, 'ARN positif', { s: 82 }),
+  [['nos ARN messagers', 'Le même sens que nos ARN messagers'], ['directement traduisible', 'Directement traduisible'], ['fabriquée sur place', 'La polymérase est fabriquée sur place']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1480, ['adn', 'coche', 'usine'][i], e[1], { h: 145, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('negatif', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'ARN négatif', { s: 82 }),
+  [['complémentaire', 'C’est le complémentaire'], ['ne peut pas le lire', 'Le ribosome ne peut pas le lire'], ['emporter', 'Il faut l’emporter dans le virion'], ['non infectieux', 'Un ARN négatif nu est non infectieux']]
+   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1480, ['puzzle', 'stop', 'boite', 'alerte'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir4 = s => retenir(s, [['Positif : traduisible', 'traduisible'], ['Polymérase fabriquée sur place', 'sur place'], ['Négatif : polymérase embarquée', 'embarquée'], ['Sinon rien ne démarre', 'démarre']], 'adn');
 /* 5 */
-vue('herpes5', 'clair', (o, s) => [o.mots(.2, 960, 180, 'Huit herpèsvirus, tous latents', { s: 66 }),
-  o.pop('n’exprime presque rien', 960, 580, fiche(960, 400, { i: 'lune', t: 'Le génome persiste', d: 'il n’exprime presque rien, donc il échappe', c: P.turquoise }))]);
-vue('reactivation', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'Les réactivations', { s: 78, c: P.blanc }),
-  [['zona', 'Zona'], ['herpès labial', 'Herpès labial'], ['CMV', 'CMV du greffé']].map((e, i) => o.pop(e[0], 440 + i * 520, 540, medaillon(['nerf', 'main5', 'virus'][i], 100, [P.turquoise, P.jaune, P.corail][i], e[1], { s: 46 }))),
-  o.pop('guérit jamais', 960, 860, pj('on ne guérit jamais d’une infection latente', 50))]);
-vue('arbogeo', 'corail', (o, s) => [o.mots(.2, 960, 160, 'La question géographique', { s: 68, c: P.blanc }),
-  [['Afrique', 'Fièvre jaune', 'Afrique, Amérique — jamais l’Asie'], ['japonaise', 'Encéphalite japonaise', 'Asie'], ['européenne', 'Encéphalite à tiques', 'Europe']]
-   .map((e, i) => o.pop(e[0], 400 + i * 560, 580, fiche(500, 400, { t: e[1], d: e[2], s: 46, c: [P.jaune, P.blanc, P.turquoiseClair][i] })))]);
-VUES.retenir5 = s => retenir(s, [['8 Herpesviridae, tous latents', 'latents'], ['Zona, herpès labial, CMV du greffé', 'zona'], ['Fièvre jaune : jamais en Asie', 'Asie'], ['Encéphalite japonaise : Asie', 'japonaise']], 'terre');
+vue('neutralisants', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Toujours à la surface', { s: 74 }),
+  o.pop('enveloppe', 620, 560, fiche(620, 400, { t: 'Enveloppés', d: 'les glycoprotéines d’enveloppe', s: 44, c: P.turquoise })),
+  o.pop('capside', 1340, 560, fiche(620, 400, { t: 'Nus', d: 'les protéines de capside', s: 48, c: P.corail }))]);
+vue('cles', 'nuit', (o, s) => [o.mots('masque la clé', 960, 390, 'Un ballon hérissé de *clés*,\nun *cadenas* — et l’anticorps *masque la clé*', { s: 54, c: P.blanc, acc: P.jaune }),
+  o.pop('toute première cellule', 960, 780, pj('le virus n’infecte pas la toute première cellule', 44))]);
+vue('sterilisante', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'L’immunité stérilisante', { s: 70 }),
+  o.pop('infection elle-même', 620, 560, fiche(620, 400, { t: 'Elle empêche l’infection', d: 'et pas seulement la maladie', s: 42, c: P.turquoise })),
+  o.pop('anti-HBs', 1340, 560, fiche(620, 400, { t: 'Le modèle', d: 'l’Ag HBs, et les anti-HBs', s: 46, c: P.corail }))]);
+vue('grippe5', 'corail', (o, s) => [o.mots(.2, 960, 120, 'Mais tous ne le sont pas', { s: 68, c: P.blanc }),
+  [['pas tous neutralisants', 'Grippe et Covid : pas tous neutralisants'], ['avantage', 'Le virus y trouve son avantage'], ['complément', 'Ils restent utiles : complément, phagocytose'], ['moins sévèrement', 'Le vacciné la fera moins sévèrement']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['alerte', 'virus', 'bouclier', 'coche'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir5 = s => retenir(s, [['Neutralisant : structure externe', 'externe'], ['Celle qui sert à l’attachement', 'attachement'], ['Stérilisante : les anti-HBs', 'stérilisante'], ['Grippe : la forme grave', 'forme grave']], 'bouclier');
 /* 6 */
-vue('hepabc', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Deux groupes', { s: 82 }),
+vue('direct', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Deux colonnes', { s: 80 }),
+  o.pop('constituant du virus', 620, 560, fiche(620, 400, { t: 'Direct', d: 'un constituant : infection en cours', s: 42, c: P.turquoise })),
+  o.pop('réponse de l’hôte', 1340, 560, fiche(620, 400, { t: 'Indirect', d: 'la réponse de l’hôte : un contact', s: 42, c: P.corail }))]);
+vue('igg', 'nuit', (o, s) => [o.mots('dix ans', 960, 400, 'Des IgG anti-B19\n*dix ans après* : toujours positives', { s: 62, c: P.blanc, acc: P.jaune }),
+  o.pop('rien', 960, 780, pj('elles ne disent rien d’une infection actuelle', 46))]);
+vue('elisa', 'menthe', (o, s) => [o.mots('fond du puits', 960, 390, 'Tout dépend de ce qu’on fixe\nau *fond du puits*', { s: 66, acc: P.corail }),
+  o.pop('anticorps de capture', 620, 760, pt('un anticorps : on cherche un antigène', 38)),
+  o.pop('antigène', 1340, 760, pc('un antigène : on cherche des anticorps', 38))]);
+vue('p24', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Deux ELISA directs', { s: 76 }),
+  [['se réplique', 'Ag HBs : le virus se réplique'], ['p24', 'Ag p24 du VIH : protéine de capside'], ['quatrième génération', 'ELISA combiné de 4e génération'], ['fenêtre sérologique', 'Il raccourcit la fenêtre sérologique']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1500, ['foie', 'virus', 'loupe', 'horloge'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+vue('depistage', 'corail', (o, s) => [o.mots(.2, 960, 130, 'Dépister, puis confirmer', { s: 68, c: P.blanc }),
+  [['très sensible', 'Le dépistage doit être très sensible'], ['ne pas voir', 'Le risque : ne pas voir un infecté'], ['faux positifs', 'On accepte des faux positifs'], ['Western blot', 'Puis la confirmation : Western blot']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1500, ['loupe', 'alerte', 'balance', 'coche'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir6 = s => retenir(s, [['Direct : infection en cours', 'en cours'], ['Indirect : un contact', 'contact'], ['ELISA fait les deux', 'ELISA'], ['Ag HBs, p24, 4e génération', 'p24'], ['Dépistage sensible, confirmation spécifique', 'spécifique']], 'loupe');
+/* 7 */
+vue('igm', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Les IgM', { s: 88 }),
+  o.pop('rapide', 620, 560, pt('réponse rapide', 50)),
+  o.pop('peu spécifique', 1340, 560, pc('mais peu spécifique', 48))]);
+vue('maturation', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Puis la maturation', { s: 76, c: P.blanc }),
+  [['centres germinatifs', 'Les centres germinatifs'], ['affine', 'Il affine son récepteur'], ['commutation de classe', 'Commutation de classe vers les IgG'], ['quinzième jour', 'Vers le 15e jour, et très spécifiques']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1440, ['cellule', 'cible', 'puzzle', 'calendrier'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('croise', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'D’où les croisements', { s: 74 }),
+  [['inversement', 'IgM anti-EBV positives dans un CMV'], ['quinze jours', 'Devant des IgM isolées : contrôle à 15 jours'], ['séroconversion', 'IgM qui s’éteignent, IgG qui montent : séroconversion'], ['faux positif', 'Rien ensuite : c’était un faux positif']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1620, ['alerte', 'calendrier', 'courbe', 'stop'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+vue('b19', 'corail', (o, s) => [o.mots(.2, 960, 120, 'Le parvovirus B19', { s: 74, c: P.blanc }),
+  [['érythroblastes', 'Il détruit les érythroblastes'], ['anémie fœtale', 'D’où l’anémie fœtale'], ['anasarque', 'Puis l’anasarque fœto-placentaire'], ['PCR', 'Et c’est une PCR : le B19 est un virus à ADN']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['sang', 'bebe', 'goutte', 'adn'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir7 = s => retenir(s, [['IgM rapides, peu spécifiques', 'peu spécifiques'], ['IgG vers J15', 'J15'], ['IgM isolées : contrôle à 15 jours', 'quinze jours'], ['B19 : anasarque', 'anasarque'], ['PCR pour l’ADN', 'PCR']], 'loupe');
+/* 8 */
+vue('polio', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Le poliovirus', { s: 80 }),
+  [['Picornaviridae', 'Un entérovirus, ARN positif'], ['digestif', 'Tropisme d’abord digestif'], ['moelle', 'Il remonte jusqu’à la moelle'], ['motoneurones', 'Et lèse les motoneurones']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1400, ['virus', 'estomac', 'nerf', 'eclair'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('sequelles', 'nuit', (o, s) => [o.mots('cesse de grandir', 960, 390, 'Le membre dénervé\n*cesse de grandir*', { s: 80, c: P.blanc, acc: P.jaune }),
+  o.pop('définitive', 960, 760, pj('la séquelle est définitive', 54))]);
+vue('atténuer', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'Atténuer', { s: 84 }),
+  [['gardant l’immunogénicité', 'Perdre la virulence, garder l’immunogénicité'], ['passages successifs', 'Par passages successifs'], ['thermosensibles', 'Par mutants thermosensibles'], ['autre espèce', 'Par réassortiment, ou une autre espèce']]
+   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1580, ['balance', 'boucle', 'flamme', 'mouton'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+vue('deuxvaccins', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Les deux vaccins', { s: 78 }),
+  o.pop('vaccine l’entourage', 620, 540, fiche(620, 420, { t: 'Oral, vivant', d: 'IgA, il vaccine l’entourage — mais réverte', s: 38, c: P.turquoise })),
+  o.pop('ne protège pas l’intestin', 1340, 540, fiche(620, 420, { t: 'Injectable', d: 'sûr, mais pas l’intestin', s: 44, c: P.corail }))]);
+VUES.retenir8 = s => retenir(s, [['Entérovirus, ARN positif', 'positif'], ['Moelle et motoneurones', 'motoneurones'], ['Séquelle définitive', 'définitive'], ['Oral : IgA, mais réversion', 'IgA'], ['Injectable : sûr, pas d’IgA', 'injectable']], 'nerf');
+/* 9 */
+vue('herpes', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'Huit herpèsvirus, tous latents', { s: 64, c: P.blanc }),
+  o.pop('presque rien', 960, 540, fiche(1000, 380, { i: 'lune', t: 'Le génome persiste', d: 'il n’exprime presque rien, donc il échappe', s: 40, c: P.turquoise }))]);
+vue('reactivation', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Les réactivations', { s: 78 }),
+  [['zona', 'Zona'], ['herpès labial', 'Herpès labial'], ['CMV', 'CMV du greffé']].map((e, i) => o.pop(e[0], 440 + i * 520, 540, medaillon(['nerf', 'main5', 'virus'][i], 100, [P.turquoise, P.jaune, P.corail][i], e[1], { s: 46 }))),
+  o.pop('guérit jamais', 960, 880, pn('on ne guérit jamais d’une infection latente', 48))]);
+vue('arbo', 'corail', (o, s) => [o.mots(.2, 960, 150, 'La question piège', { s: 74, c: P.blanc }),
+  [['Afrique', 'Fièvre jaune', 'Afrique, Amérique — jamais l’Asie'], ['japonaise', 'Encéphalite japonaise', 'Asie'], ['européenne', 'Encéphalite à tiques', 'Europe']]
+   .map((e, i) => o.pop(e[0], 400 + i * 560, 580, fiche(500, 400, { t: e[1], d: e[2], s: 44, c: [P.jaune, P.blanc, P.turquoiseClair][i] })))]);
+VUES.retenir9 = s => retenir(s, [['8 Herpesviridae, tous latents', 'latents'], ['Zona, herpès labial, CMV', 'zona'], ['CMV du greffé', 'CMV du greffé'], ['Fièvre jaune : jamais en Asie', 'Asie']], 'terre');
+/* 10 */
+vue('hepatites', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Deux groupes', { s: 82 }),
   o.pop('eau', 620, 560, fiche(620, 400, { i: 'goutte', t: 'A et E', d: 'par l’eau, jamais chroniques', c: P.turquoise })),
   o.pop('sang', 1340, 560, fiche(620, 400, { i: 'sang', t: 'B, C et D', d: 'par le sang et le sexe', c: P.corail }))]);
 vue('marqueurs', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Les marqueurs du B', { s: 76, c: P.blanc }),
-  [['HBs', 'Ag HBs : marqueur direct précoce'], ['HBe', 'Ag HBe et ADN : la réplication'], ['anti-HBc', 'Anti-HBc : l’infection naturelle']]
-   .map((e, i) => o.gg(e[0], 960, 420 + i * 175, rang(1320, ['loupe', 'courbe', 'coche'][i], e[1], { h: 150, s: 48, f: i % 2 ? P.pur : P.blanc })))]);
-vue('lire', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'Lire le profil', { s: 74 }),
-  [['six mois', 'Ag HBs > 6 mois → chronique'], ['guéri', 'Anti-HBs + anti-HBc → guéri'], ['vacciné', 'Anti-HBs seul → vacciné'], ['nouveau-né', 'Chronicité : 5-10 % adulte, 90-100 % nouveau-né']]
-   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1320, ['horloge', 'coche', 'seringue', 'bebe'][i], e[1], { h: 130, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
-VUES.retenir6 = s => retenir(s, [['A et E : eau, jamais chroniques', 'eau'], ['Ag HBs : précoce', 'HBs'], ['Ag HBe et ADN : réplication', 'réplication'], ['Anti-HBs seul : vacciné', 'vacciné']], 'foie');
-/* 7 */
-vue('vih7', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Trois gènes', { s: 84 }),
+  [['antigène HBs', 'Ag HBs : le marqueur direct précoce'], ['ADN viral', 'Ag HBe et ADN : la réplication'], ['anti-HBc', 'Anti-HBc : l’infection naturelle']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1480, ['loupe', 'courbe', 'coche'][i], e[1], { h: 145, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('lire', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Lire le profil', { s: 78 }),
+  [['six mois', 'Ag HBs > 6 mois → chronique'], ['guéri', 'Anti-HBs + anti-HBc → guéri'], ['vacciné', 'Anti-HBs seul → vacciné']]
+   .map((e, i) => o.gd(e[0], 960, 430 + i * 165, rang(1420, ['horloge', 'coche', 'seringue'][i], e[1], { h: 145, s: 44, f: i % 2 ? P.pur : P.blanc })))]);
+vue('chronicite', 'corail', (o, s) => [o.mots('90 à 100 %', 960, 380, 'Nouveau-né :\n*90 à 100 %* de chronicité', { s: 72, c: P.blanc, acc: P.jaune }),
+  o.pop('5 à 10 %', 960, 720, pb('contre 5 à 10 % chez l’adulte', 50)),
+  o.pop('sérovaccination', 960, 900, pj('d’où la sérovaccination à la naissance', 48))]);
+VUES.retenir10 = s => retenir(s, [['A et E par l’eau', 'eau'], ['Ag HBs précoce', 'HBs'], ['Anti-HBc : infection naturelle', 'anti-HBc'], ['Anti-HBs seul : vacciné', 'vacciné'], ['Nouveau-né : 90 à 100 %', '90 à 100']], 'foie');
+/* 11 */
+vue('vih', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Le VIH', { s: 88 }),
   [['gag', 'gag', 'matrice, capside'], ['pol', 'pol', 'les enzymes'], ['env', 'env', 'les glycoprotéines']]
-   .map((e, i) => o.pop(e[0], 440 + i * 520, 560, fiche(460, 400, { t: e[1], d: e[2], s: 56, c: [P.turquoise, P.jaune, P.corail][i] })))]);
-vue('cibles7', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Une cible par étape', { s: 76, c: P.blanc }),
-  [['entrée', 'Entrée : maraviroc, enfuvirtide'], ['rétrotranscription', 'Rétrotranscription : ténofovir'], ['intégration', 'Intégration : les -gravir'], ['maturation', 'Maturation : les -navir']]
-   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1320, ['ouvert', 'adn', 'chaine', 'bistouri'][i], e[1], { h: 130, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
-vue('integre', 'corail', (o, s) => [o.mots('suspensif', 960, 400, 'Intégré : le traitement est\n*suspensif*', { s: 82, c: P.blanc, acc: P.jaune }),
-  o.pop('pas', 960, 760, pb('indétectable = pas de transmission, pas guérison', 50))]);
-vue('ebv7', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'L’EBV', { s: 86 }),
-  o.pop('lymphocytes', 560, 520, pt('salive → lymphocytes B', 50)),
-  o.pop('Burkitt', 1360, 520, pc('Burkitt, nasopharynx, immunodéprimé', 44)),
-  o.pop('anti-EBNA', 960, 840, pn('IgM anti-VCA sans anti-EBNA : primo-infection', 48))]);
-VUES.retenir7 = s => retenir(s, [['gag, pol, env', 'gag'], ['Une cible par étape', 'cible'], ['Suspensif : l’intégration', 'intégration'], ['EBV : B, Burkitt, anti-VCA sans EBNA', 'EBV']], 'virus');
+   .map((e, i) => o.pop(e[0], 440 + i * 520, 560, fiche(460, 400, { t: e[1], d: e[2], s: 56, c: [P.turquoise, P.jaune, P.corail][i] }))),
+  o.pop('diploïde', 960, 900, pn('un génome diploïde : deux copies', 48))]);
+vue('cibles', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Une cible par étape', { s: 76, c: P.blanc }),
+  [['entrée', 'Entrée : maraviroc, enfuvirtide'], ['rétrotranscription', 'Rétrotranscription : les analogues'], ['-gravir', 'Intégration : les -gravir'], ['-navir', 'Maturation : les -navir']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1400, ['ouvert', 'adn', 'chaine', 'bistouri'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('integration', 'menthe', (o, s) => [o.mots('cellules mémoires', 960, 390, 'Le provirus reste dans les\n*cellules mémoires*', { s: 66, acc: P.corail }),
+  o.pop('pas de transmission', 960, 740, pn('indétectable = pas de transmission', 50)),
+  o.pop('pas guérison', 960, 910, pc('mais pas guérison', 54))]);
+vue('ebv', 'clair', (o, s) => [o.mots(.2, 960, 130, 'L’EBV', { s: 86 }),
+  [['salive', 'Salive, lymphocytes B, à vie'], ['mononucléose', 'La mononucléose'], ['Burkitt', 'Burkitt, nasopharynx, immunodéprimé'], ['anti-EBNA', 'IgM anti-VCA sans anti-EBNA']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1460, ['goutte', 'cellule', 'alerte', 'loupe'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('q20', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'La dernière question', { s: 74, c: P.blanc }),
+  o.pop('enzyme propre au virus', 620, 560, fiche(620, 400, { t: 'Un antiviral', d: 'vise une enzyme propre au virus', s: 42, c: P.turquoise })),
+  o.pop('pas à pas', 1340, 560, fiche(620, 400, { t: 'Un vaccin', d: 's’éloigne pas à pas du virus entier', s: 42, c: P.corail }))]);
+VUES.retenir11 = s => retenir(s, [['gag, pol, env', 'gag'], ['Une cible par étape', 'cible'], ['Suspensif : l’intégration', 'intégration'], ['EBV : B, Burkitt', 'Burkitt'], ['VCA sans EBNA', 'anti-EBNA']], 'virus');
 /* questions */
 vue('quiz0', 'nuit', (o, s) => [o.mots(.2, 960, 300, 'Le quiz', { s: 150, c: P.blanc }),
   o.pop('Huit questions', 960, 600, pj('8 questions courtes', 72)),
   o.pop('Réponds', 960, 790, pb('réponds dans ta tête, mets pause si besoin', 52))]);
 ouvertes([
-  ['D’où vient la *variabilité* des virus ?', [['Du génome et de sa polymérase', 'polymérase'], ['Pas de correction d’erreur (ARN)', 'correction'], ['Mutations, quasi-espèces, réinfections', 'réinfections']]],
-  ['*PCR* ou *RT-PCR* pour le parvovirus B19 ?', [['Une PCR', 'PCR'], ['C’est un virus à ADN', 'ADN'], ['Rien à rétrotranscrire', 'rétrotranscrire']]],
-  ['Qu’est-ce qu’un anticorps *neutralisant* ?', [['Il vise une protéine de surface', 'surface'], ['Il empêche l’entrée', 'entrée'], ['Les autres signent le contact', 'contact']]],
-  ['*ELISA* ou *Western blot* : qui fait quoi ?', [['ELISA : sensible, il dépiste', 'dépiste'], ['Western blot : spécifique, il confirme', 'confirme'], ['Il dit contre quelles protéines', 'protéines']]],
-  ['Le dilemme des deux vaccins *polio* ?', [['Oral : IgA, bloque la circulation', 'IgA'], ['Mais il réverte', 'réverte'], ['Injectable : sûr, pas d’IgA', 'sûr']]],
-  ['Où ne trouve-t-on *jamais* la fièvre jaune ?', [['En Asie', 'Asie'], ['Afrique et Amérique', 'Amérique'], ['L’encéphalite japonaise, elle, est asiatique', 'japonaise']]],
-  ['Lire une sérologie d’*hépatite B* ?', [['Ag HBs > 6 mois : chronique', 'chronique'], ['Anti-HBs + anti-HBc : guéri', 'guéri'], ['Anti-HBs seul : vacciné', 'vacciné'], ['Ag HBe et ADN : réplication', 'ADN']]],
-  ['Pourquoi le traitement du VIH est-il *suspensif* ?', [['Le provirus est intégré', 'intégré'], ['Dans les cellules mémoires', 'mémoires'], ['Indétectable ≠ guérison', 'guérison']]],
+  ['Quel élément explique la *variabilité* ?', [['Le génome', 'génome'], ['Pas de correction en ARN', 'correction'], ['7 ordres de grandeur', 'sept ordres']]],
+  ['Pourquoi a-t-on pu *éradiquer la variole* ?', [['C’est un virus à ADN', 'ADN'], ['Donc stable : la cible ne changeait pas', 'ne changeait pas'], ['À l’inverse : VIH et VHC', 'VHC']]],
+  ['*Glissement* ou *cassure* ?', [['Glissement : mutations, épidémie', 'épidémie'], ['Cassure : réassortiment, pandémie', 'pandémie'], ['Il faut un génome segmenté', 'segmenté']]],
+  ['Pourquoi la grippe *embarque* sa polymérase ?', [['Son ARN est négatif', 'négatif'], ['Le ribosome ne peut pas le lire', 'ne peut pas le lire'], ['Et l’enzyme n’existe pas chez nous', 'n’existe pas']]],
+  ['Pourquoi faire la *grippe* en étant vacciné ?', [['Tous les anticorps ne sont pas neutralisants', 'pas neutralisants'], ['Protection de la forme grave', 'forme grave'], ['Pas d’immunité stérilisante', 'stérilisante']]],
+  ['Que faire devant des *IgM isolées* ?', [['Refaire à quinze jours', 'quinze jours'], ['IgG qui montent : séroconversion', 'séroconversion'], ['Sinon : faux positif', 'faux positif']]],
+  ['Le risque de *chronicité* du VHB ?', [['5 à 10 % chez l’adulte', '5 à 10'], ['90 à 100 % chez le nouveau-né', '90 à 100'], ['D’où la sérovaccination', 'sérovaccination']]],
+  ['Pourquoi le traitement du VIH est *suspensif* ?', [['Le provirus est intégré', 'intégré'], ['Dans les cellules mémoires', 'mémoires'], ['Indétectable ≠ guérison', 'guérison']]],
 ]);
 
 /* ============================================================

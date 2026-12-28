@@ -39,9 +39,9 @@ body.app{min-height:0}body.app:not(.large) #film:not(:fullscreen){max-width:100%
 </style></head><body>
 <div id="film">
   <div id="cadre">
-    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : Éthique : donner la mort"></svg>
+    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : Les virus et l'hôte"></svg>
     <div id="grain"></div><div id="st" hidden><p></p></div>
-    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>Éthique : donner la mort</span><small>S7ab Med 2 · SSH · Épisode 5</small></button>
+    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>Les virus et l'hôte</span><small>S7ab Med 2 · Virologie · Épisode 2</small></button>
   </div>
   <nav>
     <div id="barre" role="slider" tabindex="0" aria-label="Avancement" aria-valuemin="0" aria-valuemax="900"><div><p id="fait" style="margin:0;width:0"></p></div><span id="reperes"></span></div>
@@ -471,6 +471,14 @@ const fait = (t, e, o = {}) => { const s = o.s || 44, w = larg(t, s) + 170, c = 
 /* ============================================================
    5. SCÈNES COMMUNES À TOUS LES ÉPISODES
    ============================================================ */
+Object.assign(I, {
+  champignon: (c = P.corail) => forme('M-78 -6C-78 -62 -36 -92 0 -92C36 -92 78 -62 78 -6C78 4 70 10 58 10H-58C-70 10 -78 4 -78 -6Z', c) + rond(-34, -40, 11, P.pur) + rond(22, -52, 9, P.pur) + rond(44, -24, 8, P.pur) + forme('M-26 10H26C26 44 20 70 14 86H-14C-20 70 -26 44 -26 10Z', '#EBE3D2', `stroke="${P.nuit}" stroke-width="6"`),
+  ver: (c = P.turquoise) => ligne('M-86 36C-60 -22 -34 54 -6 0C20 -50 46 34 76 -16', c, 26, 'stroke-linecap="round"') + rond(76, -16, 17, c) + rond(82, -22, 5, P.nuit) + rond(70, -22, 5, P.nuit),
+  amibe: (c = P.turquoise) => forme('M-58 -34C-74 -66 -30 -84 -4 -70C18 -58 42 -92 62 -66C80 -42 56 -24 68 2C80 28 50 60 22 52C-2 44 -14 76 -42 62C-70 48 -56 18 -64 2C-70 -10 -68 -22 -58 -34Z', c) + rond(10, -6, 22, P.nuit, 'opacity=".55"') + rond(-24, 20, 10, P.pur, 'opacity=".6"'),
+  flagelle: (c = P.turquoise) => forme('M-18 0C-18 -34 4 -56 30 -56C56 -56 74 -34 74 0C74 34 56 56 30 56C4 56 -18 34 -18 0Z', c) + rond(34, 0, 18, P.nuit, 'opacity=".5"') + ligne('M-18 0C-44 -28 -62 24 -92 -10', c, 11, 'stroke-linecap="round"'),
+  parasite: (c = P.corail) => forme('M-52 10C-52 -40 -22 -74 10 -74C44 -74 72 -42 72 -2C72 36 44 64 8 64C-26 64 -52 44 -52 10Z', c) + rond(-6, -14, 20, P.pur, 'opacity=".85"') + ligne('M-52 -4L-92 -26M-46 32L-88 40M14 64L4 100M60 44L88 72', c, 12, 'stroke-linecap="round"'),
+});
+
 const VUES = {}, MARQUE = 'S7ab Med 2';
 const nbMots = t => insec(t).replace(/\*/g, '').split(/ |\n/).length;
 /* texte cinétique qui apparaît mot par mot */

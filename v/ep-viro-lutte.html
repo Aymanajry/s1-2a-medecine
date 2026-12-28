@@ -39,9 +39,9 @@ body.app{min-height:0}body.app:not(.large) #film:not(:fullscreen){max-width:100%
 </style></head><body>
 <div id="film">
   <div id="cadre">
-    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : Éthique : donner la mort"></svg>
+    <svg id="scene" viewBox="0 0 1920 1080" role="img" aria-label="Vidéo animée : La lutte contre les pathogènes viraux"></svg>
     <div id="grain"></div><div id="st" hidden><p></p></div>
-    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>Éthique : donner la mort</span><small>S7ab Med 2 · SSH · Épisode 5</small></button>
+    <button id="depart"><i><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></i><span>La lutte contre les pathogènes viraux</span><small>S7ab Med 2 · Virologie · Épisode 5</small></button>
   </div>
   <nav>
     <div id="barre" role="slider" tabindex="0" aria-label="Avancement" aria-valuemin="0" aria-valuemax="900"><div><p id="fait" style="margin:0;width:0"></p></div><span id="reperes"></span></div>
@@ -69,63 +69,83 @@ const REGLAGES = {
 
 /* S7ab Med 2, ÉPISODE 5 */
 const EPISODE = {"matiere": "Virologie", "cle": "viro-lutte", "num": "Épisode 5", "numero": "5", "titre": "La lutte contre les pathogènes viraux", "sousTitre": "Viser le virus sans se viser soi-même", "icone": "pilule", "fin": "S7ab Med 2 · Virologie · Épisode 5"};
-const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "Hors du corps", "titre": "Détruire le virus hors du corps"}, {"num": "2", "court": "Le principe", "titre": "Le principe des antiviraux"}, {"num": "3", "court": "Les molécules", "titre": "Les molécules, cible par cible"}, {"num": "4", "court": "Résistance", "titre": "Toxicité, résistance, stratégie"}, {"num": "5", "court": "Les vaccins", "titre": "Les types de vaccins"}, {"num": "6", "court": "Vaccin par vaccin", "titre": "Les vaccins un par un"}, {"num": "7", "court": "Polio", "titre": "La poliomyélite"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
+const PARTIES = [{"court": "Introduction"}, {"num": "1", "court": "Hors du corps", "titre": "Hors du corps"}, {"num": "2", "court": "Le principe", "titre": "Le principe, et les six étapes"}, {"num": "3", "court": "Entrer", "titre": "Attachement, pénétration, décapsidation"}, {"num": "4", "court": "L'ADN polymérase", "titre": "La règle du -OH en 3'"}, {"num": "5", "court": "L'ARN et les ARNm", "titre": "ARN polymérase et ARNm"}, {"num": "6", "court": "Les protéines", "titre": "Protéase, intégrase, sortie"}, {"num": "7", "court": "Les limites", "titre": "Limites et perspectives"}, {"num": "8", "court": "L'immunothérapie", "titre": "Aider l'hôte"}, {"num": "9", "court": "Les vaccins", "titre": "Les sept types de vaccins"}, {"num": "10", "court": "Vaccin par vaccin", "titre": "Vaccin par vaccin"}, {"num": "11", "court": "Les idées", "titre": "Les idées à emporter"}, {"num": "?", "court": "Questions", "titre": "Questions"}];
 const SCENES = [
 { id:"generique", t:"0:00.00", p:0, pause:0, txt:"" },
-{ id:"accroche", t:"0:09.45", p:0, pause:0, txt:"Un virus se multiplie **dans** nos cellules, avec **nos** enzymes. Alors comment le viser **sans** nous viser ?" },
-{ id:"question", t:"0:15.68", p:0, pause:0, txt:"Toute la pharmacologie antivirale tient dans cette phrase : **une étape n'est attaquable sans danger que si elle dépend d'une molécule virale**." },
-{ id:"titre", t:"0:23.48", p:0, pause:1, txt:"Épisode 5 de virologie : **la lutte contre les pathogènes viraux**." },
-{ id:"plan", t:"0:28.89", p:0, pause:1, txt:"On verra d'abord comment détruire un virus **hors du corps**, puis le **principe** des antiviraux, les **molécules** cible par cible, la **résistance**, et enfin les **vaccins**, avec la **polio** en exemple." },
-{ id:"troisniveaux", t:"0:42.52", p:1, pause:0, txt:"Hors du corps, trois mots à distinguer. L'**antisepsie** s'applique sur un **tissu vivant**. La **désinfection** sur un **objet inerte**. La **stérilisation** détruit **tous** les germes." },
-{ id:"nettoyer", t:"0:54.07", p:1, pause:0, txt:"Et une règle avant tout : il faut **nettoyer d'abord**. Les souillures font **bouclier**, d'où la **prédésinfection** obligatoire. Antisepsie et désinfection ne donnent qu'une inactivation **momentanée**." },
-{ id:"alcool", t:"1:06.61", p:1, pause:0, txt:"L'**alcool**, éthanol à **70 %**, **solubilise l'enveloppe** : il suffit contre un virus **enveloppé**, mais pas contre un virus **nu**." },
-{ id:"javel", t:"1:15.07", p:1, pause:0, txt:"Contre les virus **nus**, il faut un **oxydant** : l'eau de **Javel**, qui entre dans la capside — elle n'est pas hermétique — et **clive l'ARN**. Également les **aldéhydes** et les dérivés **iodés**. Et contre les **entérovirus** nosocomiaux : le **lavage des mains**." },
-{ id:"prions2", t:"1:30.90", p:1, pause:1, txt:"Les **prions**, eux, résistent à la stérilisation habituelle : il faut la **soude**, l'autoclave à **134 degrés**, et surtout l'**usage unique**." },
-{ id:"retenir1", t:"1:41.27", p:1, pause:0, txt:"À retenir : **antisepsie** sur le vivant, **désinfection** sur l'inerte, **stérilisation** pour tout. **Nettoyer d'abord**. **Alcool** pour les enveloppés, **Javel** pour les nus, **soude et 134 degrés** pour les prions." },
-{ id:"virucide", t:"1:55.08", p:2, pause:0, txt:"Deux mots à ne jamais confondre. Les désinfectants et les antiseptiques **détruisent** le virus : ils sont **virucides**. Les antiviraux **bloquent sa multiplication** : ils sont **virostatiques**." },
-{ id:"latent", t:"2:07.52", p:2, pause:0, txt:"Et aucun antiviral n'agit sur un virus **latent** : un génome qui n'exprime rien n'offre **aucune cible**. C'est pourquoi les traitements des virus persistants sont **longs**, parfois à vie." },
-{ id:"selectivite", t:"2:18.16", p:2, pause:1, txt:"La **sélectivité** vient de la cible. L'**aciclovir** n'est activé que par la **thymidine kinase virale** de l'herpès : il ne fait donc presque rien dans une cellule saine. À l'inverse, la **ribavirine**, peu sélective, est **toxique**." },
-{ id:"retenir2", t:"2:34.10", p:2, pause:0, txt:"À retenir : **virucide** détruit, **virostatique** bloque. Rien contre un virus **latent**. Et la sélectivité vient d'une **molécule virale** : c'est la leçon de l'**aciclovir**." },
-{ id:"noms", t:"2:45.32", p:3, pause:0, txt:"Les noms aident à retrouver la cible. Suffixe **-navir** : la **protéase**. **-gravir** : l'**intégrase**. **-buvir** : la **polymérase**. **-asvir** : la protéine **NS5A** du VHC." },
-{ id:"entree", t:"2:59.54", p:3, pause:0, txt:"Cible par cible, maintenant. À l'**entrée** : le **maraviroc** bloque le corécepteur **CCR5**, donc une molécule **cellulaire** ; l'**enfuvirtide** se fixe à la **gp41**, donc une molécule **virale**, et empêche le repliement qui fusionne les membranes." },
-{ id:"decapsidation", t:"3:15.87", p:3, pause:0, txt:"À la **pénétration** : l'**amantadine** bloque le canal **M2** de la grippe. Et le **pléconaril** se loge dans la **poche de VP1** de l'entérovirus : un grain de sable dans le rouage." },
-{ id:"polymerases", t:"3:26.65", p:3, pause:0, txt:"Sur la **réplication** : l'**aciclovir** et le **ganciclovir** pour les herpèsvirus, les **analogues nucléosidiques** du VIH comme l'**AZT** et le **ténofovir** — qui agit aussi sur le **VHB**, puisque les deux utilisent une **transcriptase inverse**." },
-{ id:"sortie", t:"3:41.53", p:3, pause:1, txt:"Et à la **sortie** : les inhibiteurs de la **neuraminidase**, **oseltamivir** et **zanamivir**, qui empêchent le virus grippal de se **décrocher**. Sans oublier la **capside** du VIH, visée par le **lénacapavir**, en injection tous les **six mois**." },
-{ id:"retenir3", t:"3:57.78", p:3, pause:0, txt:"À retenir : **-navir** protéase, **-gravir** intégrase, **-buvir** polymérase, **-asvir** NS5A. **Maraviroc** cellulaire, **enfuvirtide** viral. **M2** à l'entrée, **neuraminidase** à la sortie." },
-{ id:"toxicites", t:"4:11.20", p:4, pause:0, txt:"Les toxicités à connaître. L'**AZT** touche la **moelle**. Le **cidofovir**, le **foscarnet** et le **ténofovir** touchent le **rein**. L'**aciclovir intraveineux** cristallise dans le rein : il faut **hydrater**. Et le **ritonavir** donne des **interactions** par le cytochrome P450." },
-{ id:"resistance", t:"4:28.23", p:4, pause:0, txt:"La **résistance** ne naît pas du traitement : elle vient de **variants préexistants**, que le traitement **sélectionne** s'il est insuffisant. D'où une règle : on **associe** toujours les molécules contre le **VIH** et le **VHC**." },
-{ id:"suspensif", t:"4:41.98", p:4, pause:0, txt:"On la suspecte quand la **charge virale remonte**, et on la prouve par un test **génotypique** ou **phénotypique**. Et un traitement est **suspensif** quand le génome persiste — VIH, VHB, herpès — mais **curatif** quand le virus disparaît : c'est le cas du **VHC**." },
-{ id:"prep", t:"4:59.04", p:4, pause:1, txt:"Trois points de stratégie. Contre le VIH : **trithérapie à vie**, **PrEP** avant l'exposition, **traitement post-exposition** dans les 48 heures. Une charge virale **indétectable** signifie **pas de transmission sexuelle**, mais **pas** la guérison. Contre la grippe : **oseltamivir dans les 48 heures**." },
-{ id:"retenir4", t:"5:19.28", p:4, pause:0, txt:"À retenir : **AZT** moelle, **cidofovir** et **foscarnet** rein, aciclovir IV : **hydrater**. Résistance par **variants préexistants**, d'où l'**association**. **Suspensif** pour le VIH, **curatif** pour le VHC." },
-{ id:"types", t:"5:34.55", p:5, pause:0, txt:"Les vaccins, maintenant. Le **vivant atténué** se multiplie : très **immunogène**, peu de doses, et des **IgA** s'il est muqueux. Mais il est **contre-indiqué** pendant la **grossesse** et chez l'**immunodéprimé**, et il peut **réverter**." },
-{ id:"inactive", t:"5:47.58", p:5, pause:0, txt:"L'**inactivé** est **sûr pour tous**, mais il demande des **rappels** et des **adjuvants**, et il donne peu d'**IgA**. On inactive par le **formol**, la **bêta-propiolactone** ou la **chaleur**, et chaque lot est **testé**." },
-{ id:"recombinant", t:"5:59.80", p:5, pause:0, txt:"Viennent ensuite les **protéines recombinantes** : l'antigène **HBs** de l'hépatite B, la protéine **F préfusion** du VRS, la **gE** du zona. Puis les **pseudo-particules** : la protéine **L1** du papillomavirus, une capside **vide** très immunogène." },
-{ id:"arnm", t:"6:15.86", p:5, pause:1, txt:"Et les plateformes récentes. L'**ARN messager** est fragile et inflammatoire : on le corrige par la **N1-méthyl-pseudouridine**, des **nanoparticules lipidiques** et une **Spike stabilisée par deux prolines**. Il **ne va pas dans le noyau**. Les **vecteurs** sont des adénovirus, dont l'immunité anti-vecteur gêne les rappels." },
-{ id:"retenir5", t:"6:37.27", p:5, pause:0, txt:"À retenir : **vivant** très immunogène mais **contre-indiqué** chez la femme enceinte et l'immunodéprimé. **Inactivé** sûr mais à rappels. **L1** pour le HPV, **gE** pour le zona, **F préfusion** pour le VRS. L'ARNm **ne va pas dans le noyau**." },
-{ id:"ror", t:"6:53.30", p:6, pause:0, txt:"Vaccin par vaccin. Le **ROR**, vivant : **12 mois**, puis **16 à 18 mois**, obligatoire pour les enfants nés depuis **janvier 2018**. Après un contact avec la rougeole : vacciner dans les **72 heures**." },
-{ id:"zona", t:"7:07.76", p:6, pause:0, txt:"Le **zona** : **Shingrix**, une protéine **gE** avec adjuvant, deux doses, dès **65 ans** et chez l'**immunodéprimé**. Il remplace l'ancien vaccin vivant. Le but : éviter les **douleurs post-zostériennes**." },
-{ id:"hpvvac", t:"7:22.26", p:6, pause:0, txt:"Le **papillomavirus** : des **VLP** de **L1**, neuf valences, à **11-14 ans**, **filles et garçons**. Il est **préventif**, jamais curatif. Rappel : **E6** détruit **p53**, **E7** bloque **pRb** ; les types **16 et 18** donnent le cancer du col, les types **6 et 11** les verrues génitales." },
-{ id:"vhbvac", t:"7:40.45", p:6, pause:0, txt:"L'**hépatite B** : l'antigène **HBs** recombinant. Il protège si les **anti-HBs dépassent 10 milli-unités** par millilitre, et il protège **aussi du virus delta**, qui a besoin de l'enveloppe du B." },
-{ id:"dengue2", t:"7:51.94", p:6, pause:1, txt:"La **dengue** enfin : un vaccin doit protéger contre les **quatre** sérotypes, sinon il **facilite** l'infection. **Dengvaxia** a été retiré, car il aggravait les formes chez le **séronégatif** ; **Qdenga** le remplace. Et il n'existe **aucun vaccin** contre l'**hépatite C** : le virus varie trop." },
-{ id:"retenir6", t:"8:11.18", p:6, pause:0, txt:"À retenir : **ROR** à 12 mois, rattrapage en **72 heures**. **Shingrix** dès 65 ans. **HPV** à 11-14 ans, filles et garçons. **Anti-HBs > 10**. Et **pas de vaccin** contre l'hépatite C." },
-{ id:"polio2", t:"8:25.11", p:7, pause:0, txt:"La **poliomyélite**, pour finir. C'est un **entérovirus** : intestin, ganglions, **virémie**, puis la **corne antérieure**. Environ **une infection sur 200** paralyse." },
-{ id:"sabin", t:"8:36.36", p:7, pause:0, txt:"Deux vaccins. Le **vaccin oral**, de **Sabin**, est **vivant** : il donne des **IgA intestinales**, réduit l'excrétion et protège l'entourage. Mais il peut **réverter** : environ **deux paralysies par million** de doses." },
-{ id:"salk", t:"8:50.29", p:7, pause:0, txt:"Le **vaccin injectable**, de **Salk**, est **inactivé** : parfaitement **sûr**, mais sans **immunité intestinale**. C'est le seul utilisé en **France depuis 1982**, et il est **obligatoire** chez le nourrisson." },
-{ id:"eradication", t:"9:03.31", p:7, pause:1, txt:"Où en est-on ? Les types **2 et 3** sauvages sont **éradiqués**. Le type **1** circule encore dans **deux pays** : l'**Afghanistan** et le **Pakistan**. Et la règle qui résume tout : **là où le vaccin recule, le virus revient**." },
-{ id:"retenir7", t:"9:18.82", p:7, pause:0, txt:"À retenir : **1 sur 200** paralyse. **Sabin** oral, vivant, **IgA**, mais **réversion**. **Salk** injectable, inactivé, sûr. **Types 2 et 3 éradiqués**, type 1 en Afghanistan et au Pakistan." },
-{ id:"quiz0", t:"9:34.21", p:8, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête, et mets pause si tu veux plus de temps." },
-{ id:"quiz1", t:"9:41.95", p:8, pause:0, txt:"Question 1. **Antisepsie**, **désinfection**, **stérilisation** ? [5] L'antisepsie sur un **tissu vivant**. La désinfection sur un **objet inerte**. La stérilisation détruit **tous** les germes. Et on **nettoie d'abord**." },
-{ id:"quiz2", t:"10:01.06", p:8, pause:0, txt:"Question 2. Pourquoi l'**alcool** ne suffit-il pas toujours ? [5] Parce qu'il **solubilise l'enveloppe**. Contre un virus **nu**, il faut un **oxydant** : la **Javel**, qui clive l'ARN dans la capside." },
-{ id:"quiz3", t:"10:17.47", p:8, pause:0, txt:"Question 3. Qu'est-ce qui rend l'**aciclovir** sélectif ? [5] Il doit être activé par la **thymidine kinase virale**. Dans une cellule **saine**, il reste inactif. C'est la règle générale : viser une **molécule virale**." },
-{ id:"quiz4", t:"10:36.11", p:8, pause:0, txt:"Question 4. Que visent les suffixes **-navir**, **-gravir**, **-buvir** ? [5] **-navir** : la **protéase**. **-gravir** : l'**intégrase**. **-buvir** : la **polymérase**. Et **-asvir** : la protéine **NS5A** du VHC." },
-{ id:"quiz5", t:"10:57.01", p:8, pause:0, txt:"Question 5. D'où vient la **résistance** aux antiviraux ? [5] De **variants préexistants**, que le traitement **sélectionne**. D'où l'**association** de molécules contre le VIH et le VHC." },
-{ id:"quiz6", t:"11:13.26", p:8, pause:0, txt:"Question 6. Chez qui ne donne-t-on **jamais** de vaccin **vivant** ? [5] Chez la **femme enceinte** et chez l'**immunodéprimé**. Et pas non plus après des **immunoglobulines** récentes." },
-{ id:"quiz7", t:"11:28.04", p:8, pause:0, txt:"Question 7. Comment sait-on qu'un vaccin contre l'**hépatite B** protège ? [5] Les **anti-HBs** dépassent **10 milli-unités** par millilitre. Et ce vaccin protège **aussi** du virus **delta**." },
-{ id:"quiz8", t:"11:44.61", p:8, pause:0, txt:"Question 8. **Sabin** ou **Salk** : avantages et risques ? [5] **Sabin**, oral et vivant : **IgA intestinales**, protège l'entourage, mais **réversion**, environ 2 paralysies par million. **Salk**, injectable et inactivé : **sûr**, mais pas d'immunité intestinale." },
-{ id:"fin", t:"12:08.80", p:8, pause:0, txt:"Voilà, tu as tout le cours. Bon courage pour tes partiels !" },
+{ id:"accroche", t:"0:09.45", p:0, pause:0, txt:"Il se multiplie **dans nos cellules**, avec **nos enzymes**. Comment le viser **sans nous viser** ?" },
+{ id:"question", t:"0:15.00", p:0, pause:0, txt:"Trois questions structurent tout le cours. **Où est le virus** au moment où j'agis ? **Comment aider l'hôte** ? Et **quel vaccin choisir** ?" },
+{ id:"titre", t:"0:23.38", p:0, pause:1, txt:"Virologie, épisode 5 : **la lutte contre les pathogènes viraux**." },
+{ id:"troisniveaux", t:"0:29.20", p:1, pause:0, txt:"Quand le virus est **hors du corps**, trois mots, et trois supports. L'**antisepsie** s'applique à un **tissu vivant**. La **désinfection**, à un **objet inerte**. Et la **stérilisation** élimine **tous** les germes, **spores comprises**." },
+{ id:"nettoyer", t:"0:43.31", p:1, pause:0, txt:"Et une étape **obligatoire** avant tout : la **prédésinfection**, c'est-à-dire le **nettoyage**. Les **souillures** — sang, matière organique — font **écran** : le désinfectant n'atteint pas le virus." },
+{ id:"alcool", t:"0:55.48", p:1, pause:0, txt:"L'**alcool à 70 %** **solubilise l'enveloppe** : il est donc efficace sur les virus **enveloppés**, et **inefficace** sur les virus **nus**. C'est pour cela que le **gel hydroalcoolique** ne suffit pas contre les **entérovirus** : il faut le **lavage des mains**." },
+{ id:"javel", t:"1:09.71", p:1, pause:1, txt:"L'**eau de Javel** est un **oxydant** : elle entre dans la **capside** et **clive l'acide nucléique** — elle agit donc aussi sur les **nus**. On ajoute les **aldéhydes** et les **dérivés iodés**. Et les **prions** résistent à tout : il faut la **soude**, l'autoclave à **134 degrés**, ou l'**usage unique**." },
+{ id:"retenir1", t:"1:28.00", p:1, pause:0, txt:"À retenir : **antisepsie** sur le vivant, **désinfection** sur l'inerte, **stérilisation** pour tout. **Nettoyer d'abord**. **Alcool** pour les enveloppés, **Javel** pour les nus. **Prions** : soude et **134 degrés**." },
+{ id:"virucide", t:"1:42.13", p:2, pause:0, txt:"Deux mots à ne pas confondre. Les **virucides** — antiseptiques et désinfectants — **détruisent** la particule. Les **virostatiques** — les antiviraux — **bloquent** une étape du cycle : ils **empêchent** la multiplication, sans **tuer** ce qui est déjà là." },
+{ id:"latent", t:"1:57.07", p:2, pause:0, txt:"D'où une conséquence majeure : **un virus latent n'offre aucune cible**. Il n'exprime presque rien, il ne réplique pas. On ne peut donc **pas** l'éliminer — d'où des traitements **longs**, parfois **à vie**." },
+{ id:"selectivite", t:"2:09.22", p:2, pause:0, txt:"Et le principe de la **sélectivité** : une étape n'est **attaquable** que si elle dépend d'une **molécule virale**. Si la cible est **cellulaire**, la molécule agit **partout** — et devient **toxique**." },
+{ id:"six", t:"2:20.34", p:2, pause:1, txt:"Le cycle offre **six étapes**. **Attachement**, **pénétration**, **décapsidation**, **réplication** — la plus **riche**, parce qu'elle fait apparaître des **enzymes virales** —, **assemblage et maturation**, et **libération**." },
+{ id:"retenir2", t:"2:34.04", p:2, pause:0, txt:"À retenir : **virucide** détruit, **virostatique** bloque. Rien contre le **latent**. La sélectivité vient d'une **molécule virale**. **Six étapes**, et la **réplication** est la plus riche." },
+{ id:"maraviroc", t:"2:45.67", p:3, pause:0, txt:"**Première cible : l'attachement.** Le **VIH** s'attache au **CD4**, puis à un **corécepteur** : **CCR5** ou **CXCR4**. On ne peut pas viser le **CD4**, qui est **indispensable** au lymphocyte. On vise donc le corécepteur : le **maraviroc** bloque **CCR5**." },
+{ id:"tropisme", t:"3:04.43", p:3, pause:0, txt:"Mais c'est une cible **cellulaire**, et il faut une précaution : un virus qui utilise **CXCR4** lui **échappe**. Il faut donc **déterminer le tropisme** du virus **avant** de prescrire." },
+{ id:"fusion", t:"3:15.72", p:3, pause:0, txt:"**Deuxième cible : la pénétration et la fusion.** L'**amantadine** bouche le **canal M2** de la grippe — mais les résistances l'ont **abandonnée**. Et l'**enfuvirtide** se fixe à la **gp41** du VIH et **empêche le repliement** qui rapproche les deux membranes : la fusion **n'a pas lieu**." },
+{ id:"pleconaril", t:"3:33.37", p:3, pause:1, txt:"**Troisième cible : la décapsidation.** Le **pléconaril** se loge dans une **poche** de la protéine **VP1** des **entérovirus** et **rigidifie** la capside : le génome ne **sort** plus. Il n'est **pas commercialisé** — c'est un **modèle de mécanisme**." },
+{ id:"retenir3", t:"3:49.10", p:3, pause:0, txt:"À retenir : **maraviroc** sur **CCR5**, cible **cellulaire**, donc **tropisme** à déterminer. **Enfuvirtide** sur la **gp41**, cible **virale**. **Amantadine** sur **M2**. **Pléconaril** sur **VP1**." },
+{ id:"oh", t:"4:03.40", p:4, pause:0, txt:"**Quatrième cible : l'ADN polymérase.** Et tout tient dans une règle. Un acide nucléique se construit de **5 prime vers 3 prime**, et pour ajouter le nucléotide suivant, il faut **impérativement un groupement hydroxyle libre en 3 prime**. **Sans ce -OH : terminaison de chaîne.**" },
+{ id:"aciclovir", t:"4:21.72", p:4, pause:0, txt:"L'**aciclovir** est, selon le cours, « **le meilleur de tous les antiviraux** ». C'est un **analogue de la guanosine** qui n'a **pas de -OH en 3 prime** — il n'a même **pas de cycle complet** sur le sucre, d'où son nom. Et c'est une **prodrogue** : il entre dans **toutes** les cellules, mais ne devient actif que dans **certaines**." },
+{ id:"verrous", t:"4:39.47", p:4, pause:0, txt:"Il a **deux verrous**. **Premier verrou, l'activation** : la **première phosphorylation** est assurée **exclusivement** par une **kinase virale**, la **thymidine kinase** de **HSV** ou du **VZV**. Les deux suivantes sont **cellulaires**. **Second verrou, la cible** : l'**ADN polymérase virale** a une **affinité particulière** pour la forme triphosphatée." },
+{ id:"atoxique", t:"5:00.36", p:4, pause:0, txt:"Résultat : il est **pratiquement atoxique**. Dans une cellule **saine**, il n'est **pas phosphorylé**, il reste **inactif**, et il n'interfère **pas** avec notre ADN polymérase. Pour le **CMV**, qui n'a pas cette kinase, il faut le **ganciclovir**, activé par la protéine kinase **UL97**." },
+{ id:"azt", t:"5:18.83", p:4, pause:0, txt:"L'**AZT**, lui, n'a **aucune kinase virale** : il est phosphorylé **trois fois** par des kinases **cellulaires**, dans **toutes** les cellules. Il est incorporé par la **transcriptase inverse** et **bloque l'élongation** — mais il est **toxique** : **moelle** pour l'AZT, **pancréas** pour la **ddI**, **nerfs** pour la **ddC**." },
+{ id:"nucleotide", t:"5:36.25", p:4, pause:0, txt:"D'où la distinction qui tombe en examen. Un **nucléoside** est une **base plus un sucre** : il lui manque les **trois** phosphorylations, donc la **première peut être réservée** à une enzyme virale. Un **nucléotide** porte **déjà un phosphate** : **aucun verrou viral** n'est possible, il s'active **partout**. **Pas de kinase virale, pas de sélectivité, toxicité possible** — le **cidofovir** est **néphrotoxique**." },
+{ id:"foscarnet", t:"6:00.85", p:4, pause:1, txt:"Deux familles qui **ne sont pas incorporées**. Le **foscarnet**, un **analogue de pyrophosphate**, se fixe dans le **domaine des phosphates** de l'enzyme : elle ne peut plus **prendre en charge** les nucléotides. Comme il n'a besoin d'**aucune activation**, il reste actif sur un **HSV résistant à l'aciclovir**, qui a **perdu sa thymidine kinase**. Et les **INNTI** — **névirapine**, **éfavirenz** — se fixent **à côté** du site actif et le **déforment** : actifs sur le **VIH-1 seulement**." },
+{ id:"retenir4", t:"6:30.10", p:4, pause:0, txt:"À retenir : **pas de -OH en 3 prime** égale **terminaison**. **Aciclovir** : **deux verrous**, **thymidine kinase virale**, **atoxique**. **Ganciclovir** : **UL97**. **Nucléoside** sélectif, **nucléotide** non. **Foscarnet** et **INNTI** ne sont **pas incorporés**." },
+{ id:"favipiravir", t:"6:48.10", p:5, pause:0, txt:"**Cinquième cible : l'ARN polymérase** — avec une idée **nouvelle**, la **mutagenèse**. On peut **terminer** la chaîne, ou la laisser **se faire fausse** jusqu'à ce que les génomes ne soient **plus viables**. On exploite la **faible fidélité** des polymérases à ARN." },
+{ id:"remdesivir", t:"7:03.61", p:5, pause:0, txt:"Les molécules : le **favipiravir**, sur les virus à ARN **négatif** — grippe, arénavirus, bunyavirus, **Ebola** ; le **remdésivir**, **terminateur de chaîne** contre le **SARS-CoV-2**, par voie **intraveineuse** ; les **-buvir** — **sofosbuvir**, **dasabuvir** — sur **NS5B** du **VHC** ; et le **molnupiravir**, qui agit par **mutagenèse**." },
+{ id:"ribavirine", t:"7:25.41", p:5, pause:1, txt:"**Sixième cible : les ARN messagers.** La **ribavirine** a **trois mécanismes**. **Un** : elle empêche la **coiffe en 5 prime** — donc elle agit sur les virus qui en ont besoin, comme la **grippe**. **Deux** : elle inhibe l'enzyme **cellulaire IMPDH** et **épuise le GTP** — d'où un **large spectre**, mais aussi la **toxicité**. **Trois** : sa forme triphosphatée inhibe directement la **polymérase du VHC**. Et retenez-le : **son large spectre et sa toxicité ont la même cause**." },
+{ id:"retenir5", t:"7:57.29", p:5, pause:0, txt:"À retenir : **terminer** ou **muter**. **Favipiravir** ARN négatif, **remdésivir** SARS-CoV-2, **-buvir** VHC, **molnupiravir** mutagène. **Ribavirine** : **coiffe**, **IMPDH**, **polymérase** — spectre **large** et **toxicité**, même cause." },
+{ id:"protease", t:"8:15.40", p:6, pause:0, txt:"Les **protéines virales**, maintenant. La **protéase** coupe les **polyprotéines** en protéines **fonctionnelles** : les **-navir** l'inhibent, et le **nirmatrelvir** inhibe celle du **coronavirus**. Sans protéase, les particules sont **immatures** et **non infectieuses**." },
+{ id:"integrase", t:"8:31.15", p:6, pause:0, txt:"L'**intégrase** insère l'ADN proviral dans le génome : ce sont les **-gravir**. La **capside** du VIH est visée par le **lénacapavir**, une **injection tous les six mois**. Et le **técovirimat** vise la **sortie** des **orthopoxvirus**." },
+{ id:"neuraminidase", t:"8:45.56", p:6, pause:1, txt:"Enfin la **libération**. L'**oseltamivir** et le **zanamivir** inhibent la **neuraminidase** de la grippe : les virions **ne se détachent plus** de la cellule. Et il faut les donner **dans les 48 heures** — sinon, le pic de réplication est **déjà passé**." },
+{ id:"retenir6", t:"9:01.68", p:6, pause:0, txt:"À retenir : **-navir** protéase, **-gravir** intégrase, **-buvir** polymérase, **-asvir** NS5A. **Lénacapavir** sur la capside. **Neuraminidase** à la sortie, **dans les 48 heures**." },
+{ id:"toxicites", t:"9:14.46", p:7, pause:0, txt:"Les **limites**. D'abord les **toxicités** : **AZT** sur la **moelle** ; **cidofovir**, **foscarnet** et **ténofovir** sur le **rein** ; l'**aciclovir intraveineux** peut **cristalliser** — il faut **hydrater** ; et le **ritonavir** donne de nombreuses **interactions**, par le **cytochrome P450**." },
+{ id:"resistance", t:"9:32.08", p:7, pause:0, txt:"Ensuite la **résistance**. Elle vient de **variants préexistants**, que le traitement **sélectionne** — surtout quand la **réplication est forte** et le **génome variable**. D'où le principe de l'**association** des molécules." },
+{ id:"suspensif", t:"9:44.81", p:7, pause:0, txt:"Puis la distinction **suspensif** ou **curatif**. On **suspend** sans guérir dans le **VIH**, le **VHB** et l'**herpès** — parce que le génome **persiste**. On **guérit** le **VHC**, parce qu'il **ne s'intègre pas**. Et on suspecte une résistance quand la **charge virale remonte** sous traitement." },
+{ id:"strategie", t:"10:02.75", p:7, pause:1, txt:"La stratégie, enfin. **Trithérapie à vie** dans le VIH ; **PrEP** avant l'exposition ; **traitement post-exposition** dans les **48 heures** ; **indétectable égale pas de transmission** — mais **pas** guérison. Et les perspectives : **thérapie génique**, et molécules visant à **réveiller** puis **éliminer** les réservoirs." },
+{ id:"retenir7", t:"10:23.99", p:7, pause:0, txt:"À retenir : **moelle**, **rein**, **cristaux**, **interactions**. Résistance par **variants préexistants**, d'où l'**association**. **Suspensif** pour VIH, VHB, herpès ; **curatif** pour le **VHC**." },
+{ id:"passive", t:"10:37.96", p:8, pause:0, txt:"**Aider l'hôte.** L'immunothérapie **passive** apporte des **anticorps tout faits** : des **immunoglobulines spécifiques** anti-**VZV**, anti-**HBs** — pour le nouveau-né de mère porteuse —, **antirabiques**. C'est la **séroprophylaxie** : une protection **immédiate**, mais **brève**." },
+{ id:"vrs", t:"10:53.81", p:8, pause:0, txt:"Et les **anticorps monoclonaux** contre le **VRS** chez le nourrisson : le **palivizumab**, **mensuel**, puis le **nirsévimab**, **une seule injection** pour toute la saison, proposé à **tous** les nourrissons depuis **2023**. L'anticorps doit couvrir les **deux sous-types**, **A** et **B**." },
+{ id:"interferons", t:"11:10.60", p:8, pause:0, txt:"Les **cytokines**. Les **interférons de type 1**, **alpha** et **bêta**, sont produits par la cellule **infectée** et induisent un **état antiviral** chez les **voisines** — un état qui ne se déclenche **que si un virus arrive**. L'interféron **gamma**, de type 2, est surtout **immunomodulateur**. En thérapeutique : les interférons **pégylés**, à demi-vie **prolongée**." },
+{ id:"imiquimod", t:"11:32.57", p:8, pause:1, txt:"Un **inducteur** d'interféron : l'**imiquimod**, en **crème**, sur les **condylomes** à HPV — il stimule le récepteur **TLR7** de l'épiderme. Et l'immunothérapie **cellulaire** : chez un **immunodéprimé**, on prélève des lymphocytes, on les **stimule in vitro** contre les protéines virales, et on réinjecte des **lymphocytes T cytotoxiques spécifiques**." },
+{ id:"retenir8", t:"11:54.33", p:8, pause:0, txt:"À retenir : **passive** égale anticorps **tout faits**, immédiats mais **brefs**. **Nirsévimab** : une injection, toute la saison. **Interféron alpha** : état antiviral chez les **voisines**. **Imiquimod** : **TLR7**. **Cellulaire** : lymphocytes **T cytotoxiques**." },
+{ id:"sept", t:"12:12.13", p:9, pause:0, txt:"Les **vaccins**, enfin — l'immunothérapie **active**. Il y a **sept types**, et ils s'éloignent **pas à pas** du virus entier." },
+{ id:"types", t:"12:19.94", p:9, pause:0, txt:"**Vivant atténué** : il se **réplique** encore. **Inactivé** : il est **tué**. **Antigène recombinant** : une **protéine** purifiée. **Pseudo-particules** : des protéines **auto-assemblées**, **sans génome**. **Virus recombinant** ou **chimère** : un virus vivant **porteur d'un gène** d'un autre. **Vecteur non réplicatif**. Et les **acides nucléiques** : **ADN** ou **ARN messager**." },
+{ id:"attenuer", t:"12:45.59", p:9, pause:0, txt:"Comment **atténue**-t-on ? De **quatre** façons. Par **passages successifs** en culture. En sélectionnant des **mutants thermosensibles**, qui poussent à **33-35 degrés** — les voies respiratoires **supérieures** — mais **pas à 37**. Par **réassortiment**, pour les génomes **segmentés**. Ou en empruntant un virus d'une **autre espèce**." },
+{ id:"avantages", t:"13:05.52", p:9, pause:0, txt:"Le **vivant atténué** : il se réplique, donc **beaucoup d'antigène** pour une **petite dose**, une immunité **forte** et **durable**, **sans adjuvant**, **humorale et cellulaire**, en **une ou deux doses**. Et il peut **vacciner l'entourage** par **excrétion**." },
+{ id:"limites9", t:"13:20.23", p:9, pause:1, txt:"Mais : **chaîne du froid** indispensable, risque de **trop atténuer**, **contre-indication** chez la **femme enceinte** et l'**immunodéprimé**, et surtout risque de **réversion** — les **poliovirus dérivés de souche vaccinale**. L'**inactivé**, lui, est **sûr chez tous**, mais **moins immunogène** : **rappels**, **adjuvants**, peu d'**IgA**." },
+{ id:"retenir9", t:"13:40.75", p:9, pause:0, txt:"À retenir : **sept types**, du virus **entier** à l'**information**. Atténuation : **passages**, **thermosensibles**, **réassortiment**, **autre espèce**. **Vivant** fort mais **contre-indiqué** et **réversible** ; **inactivé** sûr mais à **rappels**." },
+{ id:"jenner", t:"13:57.03", p:10, pause:0, txt:"**Vaccin par vaccin.** La **variole** : Jenner remarque que les **trayeuses**, en contact avec le **cowpox**, font **beaucoup moins** de variole. Il utilise donc un virus d'une **autre espèce**, la **vaccine**. Ce vaccin protège contre plusieurs **orthopoxvirus** — variole, **mpox**, cowpox. La variole est déclarée **éradiquée en 1980**, la vaccination **arrêtée** : les générations nées depuis ne sont **plus protégées**, ce qui explique en partie le **retour du mpox**." },
+{ id:"ror", t:"14:25.86", p:10, pause:0, txt:"Le **ROR**, vivant atténué : **première dose à 12 mois**, **deuxième entre 16 et 18 mois**, parce que le très jeune enfant peut **ne pas répondre** à la première. **Obligatoire** pour les enfants nés depuis **janvier 2018**. Contre-indications : **grossesse**, **immunodépression**, allergie vraie à l'**œuf**, **infection en cours**, et **gammaglobulines récentes**, qui **neutralisent** le virus vaccinal." },
+{ id:"oreillons", t:"14:48.93", p:10, pause:0, txt:"Les **oreillons** : un **Paramyxoviridae** à ARN négatif **non segmenté**, tropisme pour **toutes les glandes**. La **parotidite** **décolle le lobe de l'oreille**. Mais les formes **trompeuses** sont fréquentes : **méningite lymphocytaire** — le virus ourlien est une **grande cause virale de méningite** —, **orchite** après la puberté, **pancréatite**, **surdité**." },
+{ id:"rougeole", t:"15:10.23", p:10, pause:0, txt:"La **rougeole** : extrêmement **contagieuse**, contagieuse de la **fin de l'incubation** au **troisième-quatrième jour** de l'éruption. Et la **vaccination post-exposition** est possible, **dans les 72 heures** — parce que l'**incubation** est assez **longue** pour devancer le virus. C'est aussi vrai pour la **rage**." },
+{ id:"rota", t:"15:27.28", p:10, pause:0, txt:"Le **rotavirus** : vaccin **vivant atténué oral**, parce que l'immunité utile est **intestinale** — il faut des **IgA** locales. Même logique que pour la **polio orale**. Le **HPV** : des **pseudo-particules**, la protéine **L1** auto-assemblée, **sans génome** — structure **répétitive**, donc très **immunogène**. **11 à 14 ans**, filles **et** garçons, **préventif** seulement." },
+{ id:"polio", t:"15:50.40", p:10, pause:0, txt:"La **polio** résume le dilemme. Le vaccin **oral**, vivant, donne des **IgA intestinales** et **bloque la circulation**, mais il **réverte**. Le vaccin **injectable**, inactivé, est **sûr** mais ne protège **pas l'intestin**. En France, seul l'**injectable** depuis **1982**. Et les derniers foyers sauvages : **Afghanistan** et **Pakistan**." },
+{ id:"autres", t:"16:13.10", p:10, pause:1, txt:"Les autres. **Hépatite B** : un **antigène recombinant**, l'**Ag HBs** — protection si **anti-HBs supérieur à 10**. **Fièvre jaune** : vivant atténué, **une dose suffit**. **Varicelle et zona** : les deux formes existent — vivant atténué pour la varicelle, **protéine gE** avec **adjuvant** pour le zona. **Dengue** : un **virus chimère**, et il faut couvrir les **quatre sérotypes**, sinon le vaccin **facilite** l'infection. Et l'**ARN messager** : **nucléoside modifié** pour éviter les détecteurs **TLR** et **RIG-I**, **nanoparticules lipidiques** pour entrer, et **deux prolines** pour stabiliser la protéine **S**." },
+{ id:"retenir10", t:"16:51.74", p:10, pause:0, txt:"À retenir : **Jenner** et la **vaccine**, **éradication 1980**. **ROR** à **12 mois**, **obligatoire depuis 2018**. **Rougeole** : post-exposition à **72 heures**. **Rotavirus** et **polio orale** : **IgA**. **HPV** : **L1**. **Dengue** : les **quatre sérotypes**." },
+{ id:"idees", t:"17:10.86", p:11, pause:0, txt:"Les **idées à emporter**. **Un** : la **sélectivité** vient d'une **cible virale**. **Deux** : **réplication égale immunogénicité maximale, mais aussi risque**. **Trois** : **choisir un vaccin, c'est choisir une population** — on ne donne pas le même à un nourrisson, à une femme enceinte et à un immunodéprimé." },
+{ id:"idees2", t:"17:29.06", p:11, pause:1, txt:"**Quatre** : **la voie décide de l'immunité** — orale pour les **IgA**, intramusculaire pour les **IgG**. **Cinq** : une **réponse immunitaire peut nuire** — les **anticorps facilitants** de la dengue. **Six** : **tous les vaccins visent la cellule présentatrice d'antigène**. Et **sept** : quand le **réservoir est strictement humain**, l'**éradication est concevable**." },
+{ id:"retenir11", t:"17:51.89", p:11, pause:0, txt:"À retenir : **sélectivité** virale. **Réplication** égale force **et** risque. Choisir un vaccin, c'est choisir une **population**. La **voie** décide de l'immunité. **Réservoir humain** égale **éradication** concevable." },
+{ id:"quiz0", t:"18:06.72", p:12, pause:0, txt:"Et maintenant, **passons au quiz**. **Huit questions**. **Réponds** dans ta tête, et mets pause si besoin." },
+{ id:"quiz1", t:"18:13.88", p:12, pause:0, txt:"Question 1. Pourquoi l'**alcool** ne suffit-il pas toujours ? [5] Parce qu'il **solubilise l'enveloppe** : un virus **nu** y résiste. Il faut la **Javel**, qui **clive l'acide nucléique** — ou le **lavage des mains** pour les entérovirus." },
+{ id:"quiz2", t:"18:31.91", p:12, pause:0, txt:"Question 2. Qu'est-ce que la **règle du -OH en 3 prime** ? [5] Sans **hydroxyle libre en 3 prime**, on ne peut **pas ajouter** le nucléotide suivant : c'est la **terminaison de chaîne**." },
+{ id:"quiz3", t:"18:47.15", p:12, pause:0, txt:"Question 3. Les **deux verrous** de l'aciclovir ? [5] L'**activation** par une **thymidine kinase virale**, et l'**affinité** de l'**ADN polymérase virale** pour sa forme triphosphatée. D'où une toxicité **quasi nulle**." },
+{ id:"quiz4", t:"19:05.24", p:12, pause:0, txt:"Question 4. **Nucléoside** ou **nucléotide** ? [5] Le **nucléoside** n'a **aucun phosphate** : la **première phosphorylation** peut être **virale**, donc **sélective**. Le **nucléotide** en a **déjà un** : **pas de verrou**, donc **toxicité possible**." },
+{ id:"quiz5", t:"19:25.80", p:12, pause:0, txt:"Question 5. Pourquoi le **foscarnet** marche-t-il sur un herpès **résistant à l'aciclovir** ? [5] Parce qu'il n'a besoin d'**aucune activation** : un HSV qui a **perdu sa thymidine kinase** échappe à l'aciclovir, **pas** au foscarnet." },
+{ id:"quiz6", t:"19:43.95", p:12, pause:0, txt:"Question 6. Pourquoi la **ribavirine** est-elle à la fois **large** et **toxique** ? [5] Parce qu'elle inhibe une enzyme **cellulaire**, l'**IMPDH**, et **épuise le GTP** : la même cause donne le **spectre** et la **toxicité**." },
+{ id:"quiz7", t:"20:01.40", p:12, pause:0, txt:"Question 7. Les **quatre façons** d'atténuer un virus ? [5] Les **passages** en culture, les **mutants thermosensibles**, le **réassortiment**, et l'emprunt d'un virus d'une **autre espèce**." },
+{ id:"quiz8", t:"20:17.25", p:12, pause:0, txt:"Question 8. Pourquoi un vaccin **oral** contre le rotavirus ou la polio ? [5] Parce que l'immunité utile est **intestinale** : il faut des **IgA** locales, que la voie **injectable** ne donne pas." },
+{ id:"fin", t:"20:33.95", p:12, pause:0, txt:"Voilà la lutte contre les virus. Bon courage pour tes partiels !" },
 ];
 const VOIX = {};
-REGLAGES.duree = 733.61;
+REGLAGES.duree = 1238.62;
 /* ============================================================
    2. MOTEUR : chaque image se calcule à partir du temps, donc on
    peut avancer, reculer ou sauter n'importe où sans décalage.
@@ -452,6 +472,14 @@ const fait = (t, e, o = {}) => { const s = o.s || 44, w = larg(t, s) + 170, c = 
 /* ============================================================
    5. SCÈNES COMMUNES À TOUS LES ÉPISODES
    ============================================================ */
+Object.assign(I, {
+  champignon: (c = P.corail) => forme('M-78 -6C-78 -62 -36 -92 0 -92C36 -92 78 -62 78 -6C78 4 70 10 58 10H-58C-70 10 -78 4 -78 -6Z', c) + rond(-34, -40, 11, P.pur) + rond(22, -52, 9, P.pur) + rond(44, -24, 8, P.pur) + forme('M-26 10H26C26 44 20 70 14 86H-14C-20 70 -26 44 -26 10Z', '#EBE3D2', `stroke="${P.nuit}" stroke-width="6"`),
+  ver: (c = P.turquoise) => ligne('M-86 36C-60 -22 -34 54 -6 0C20 -50 46 34 76 -16', c, 26, 'stroke-linecap="round"') + rond(76, -16, 17, c) + rond(82, -22, 5, P.nuit) + rond(70, -22, 5, P.nuit),
+  amibe: (c = P.turquoise) => forme('M-58 -34C-74 -66 -30 -84 -4 -70C18 -58 42 -92 62 -66C80 -42 56 -24 68 2C80 28 50 60 22 52C-2 44 -14 76 -42 62C-70 48 -56 18 -64 2C-70 -10 -68 -22 -58 -34Z', c) + rond(10, -6, 22, P.nuit, 'opacity=".55"') + rond(-24, 20, 10, P.pur, 'opacity=".6"'),
+  flagelle: (c = P.turquoise) => forme('M-18 0C-18 -34 4 -56 30 -56C56 -56 74 -34 74 0C74 34 56 56 30 56C4 56 -18 34 -18 0Z', c) + rond(34, 0, 18, P.nuit, 'opacity=".5"') + ligne('M-18 0C-44 -28 -62 24 -92 -10', c, 11, 'stroke-linecap="round"'),
+  parasite: (c = P.corail) => forme('M-52 10C-52 -40 -22 -74 10 -74C44 -74 72 -42 72 -2C72 36 44 64 8 64C-26 64 -52 44 -52 10Z', c) + rond(-6, -14, 20, P.pur, 'opacity=".85"') + ligne('M-52 -4L-92 -26M-46 32L-88 40M14 64L4 100M60 44L88 72', c, 12, 'stroke-linecap="round"'),
+});
+
 const VUES = {}, MARQUE = 'S7ab Med 2';
 const nbMots = t => insec(t).replace(/\*/g, '').split(/ |\n/).length;
 /* texte cinétique qui apparaît mot par mot */
@@ -771,131 +799,182 @@ const plus = (q, d) => typeof q === 'number' ? q + d : q + '@+' + d.toFixed(2);
 const voieLevier = (o, q0, q5, q1, qL) => [ligne('M120 420H1600', P.gris, 14), trait('M760 420C860 420 900 690 1040 690H1600', P.gris, 14), o.la(q0, 330, 380, ico('tram', 0, 0, 1.7)), [0, 1, 2, 3, 4].map(i => o.pop(plus(q5, i * .08), 1270 + i * 72, 350, bonh(P.corail))), o.pop(plus(q5, .5), 1730, 370, pn('5', 70)), o.pop(q1, 1420, 622, bonh(P.turquoise)), o.pop(plus(q1, .2), 1730, 640, pn('1', 70)), o.pop(qL, 760, 610, ico('levier', 0, 0, 1.5))];
 const voiePont = (o, qP, q5) => [ligne('M120 690H1700', P.gris, 14), o.la(.05, 300, 650, ico('tram', 0, 0, 1.6)), [0, 1, 2, 3, 4].map(i => o.pop(.1 + i * .06, 1340 + i * 72, 620, bonh(P.corail))), rect(720, 420, 420, 26, P.nuit, 6) + rect(740, 440, 24, 244, P.nuit) + rect(1096, 440, 24, 244, P.nuit), o.pop(qP, 1040, 330, bonh(P.jaune, 1.5)), o.pop(.2, 840, 344, bonh(P.nuit, 1.2))];
 
-/* ---------- INTRODUCTION ---------- */vue('accroche', null, (o, s) => o.suite([0, 'nuit', [o.mots('nos cellules', 960, 400, 'Il se multiplie\n*dans nos cellules*', { s: 110, c: P.blanc, acc: P.jaune }), o.pop('nos enzymes', 960, 760, pb('avec nos enzymes', 58))]],
-  ['sans nous viser', 'corail', [o.mots('sans nous viser', 960, 460, 'Le viser\n*sans nous viser ?*', { s: 110, c: P.blanc, acc: P.jaune })]]));
-vue('question', 'clair', (o, s) => [o.mots('molécule virale', 960, 460, 'Attaquable seulement si l’étape dépend\nd’une *molécule virale*', { s: 72, acc: P.corail })]);
+/* ---------- INTRODUCTION ---------- */vue('accroche', null, (o, s) => o.suite([0, 'nuit', [o.mots('nos cellules', 960, 400, 'Il se multiplie\n*dans nos cellules*', { s: 104, c: P.blanc, acc: P.jaune }), o.pop('nos enzymes', 960, 760, pb('avec nos enzymes', 58))]],
+  ['sans nous viser', 'corail', [o.mots('sans nous viser', 960, 460, 'Le viser\n*sans nous viser ?*', { s: 104, c: P.blanc, acc: P.jaune })]]));
+vue('question', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Trois questions', { s: 78 }),
+  [['Où est le virus', 'Où est le virus quand j’agis ?'], ['Comment aider l’hôte', 'Comment aider l’hôte ?'], ['quel vaccin choisir', 'Et quel vaccin choisir ?']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1420, ['loupe', 'bouclier', 'seringue'][i], e[1], { h: 145, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
 VUES.titre = s => vueTitre(s, [['La lutte', 140, P.nuit, 'lutte'], ['contre les virus', 96, P.corail, 'pathogènes']]);
-vue('plan', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'Le plan', { s: 78, c: P.blanc }),
-  [['hors du corps', 'fiole', 'Hors du corps'], ['principe', 'cle', 'Le principe'], ['molécules', 'pilule', 'Les molécules'], ['résistance', 'bouclier', 'La résistance'], ['vaccins', 'seringue', 'Les vaccins'], ['polio', 'nerf', 'La polio']]
-   .map((e, i) => o.pop(e[0], 440 + (i % 3) * 520, 430 + (i / 3 | 0) * 330, medaillon(e[1], 92, i % 2 ? P.jaune : P.turquoise, e[2], { s: 44 })))]);
 /* 1 */
 vue('troisniveaux', 'clair', (o, s) => [o.mots(.2, 960, 140, 'Trois mots, trois supports', { s: 70 }),
-  [['antisepsie', 'Antisepsie', 'tissu vivant'], ['désinfection', 'Désinfection', 'objet inerte'], ['stérilisation', 'Stérilisation', 'tous les germes']]
+  [['tissu vivant', 'Antisepsie', 'tissu vivant'], ['objet inerte', 'Désinfection', 'objet inerte'], ['tous', 'Stérilisation', 'tous les germes']]
    .map((e, i) => o.pop(e[0], 440 + i * 520, 560, fiche(460, 430, { i: ['main5', 'boite', 'flamme'][i], t: e[1], d: e[2], c: [P.turquoise, P.jaune, P.corail][i] })))]);
-vue('nettoyer', 'corail', (o, s) => [o.mots('bouclier', 960, 400, 'Les souillures font\n*bouclier*', { s: 92, c: P.blanc, acc: P.jaune }),
+vue('nettoyer', 'corail', (o, s) => [o.mots('écran', 960, 400, 'Les souillures font\n*écran*', { s: 92, c: P.blanc, acc: P.jaune }),
   o.pop('prédésinfection', 960, 740, pb('d’où la prédésinfection, obligatoire', 54))]);
-vue('alcool', 'menthe', (o, s) => [o.mots(.2, 960, 180, 'L’alcool à 70 %', { s: 82 }),
-  o.pop('solubilise l’enveloppe', 620, 560, pt('il solubilise l’enveloppe', 52)),
-  o.pop('nu', 1340, 560, pc('inefficace sur un virus nu', 52))]);
-vue('javel', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'La Javel, un oxydant', { s: 76, c: P.blanc }),
-  o.pop('clive l’ARN', 960, 450, pj('elle entre dans la capside et clive l’ARN', 52)),
-  o.pop('aldéhydes', 620, 740, pb('aldéhydes, dérivés iodés', 48)),
-  o.pop('lavage des mains', 1340, 740, pb('entérovirus : lavage des mains', 46))]);
-vue('prions2', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Les prions résistent', { s: 76 }),
-  [['soude', 'Soude'], ['134 degrés', 'Autoclave 134 °C'], ['usage unique', 'Usage unique']].map((e, i) => o.pop(e[0], 440 + i * 520, 560, medaillon(['fiole', 'flamme', 'poubelle'][i], 105, [P.turquoise, P.jaune, P.corail][i], e[1], { s: 44 })))]);
+vue('alcool', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'L’alcool à 70 %', { s: 82 }),
+  o.pop('solubilise l’enveloppe', 620, 540, pt('il solubilise l’enveloppe', 50)),
+  o.pop('nus', 1340, 540, pc('inefficace sur un virus nu', 48)),
+  o.pop('lavage des mains', 960, 870, pn('entérovirus : lavage des mains', 48))]);
+vue('javel', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'La Javel, un oxydant', { s: 74, c: P.blanc }),
+  [['clive l’acide nucléique', 'Elle entre dans la capside et clive'], ['aldéhydes', 'Aldéhydes, dérivés iodés'], ['134 degrés', 'Prions : soude, 134 °C, usage unique']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1440, ['fiole', 'goutte', 'crane'][i], e[1], { h: 145, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
 VUES.retenir1 = s => retenir(s, [['Antisepsie / désinfection / stérilisation', 'antisepsie'], ['Nettoyer d’abord', 'Nettoyer'], ['Alcool : enveloppés', 'Alcool'], ['Javel : les nus', 'Javel'], ['Prions : soude, 134 °C', 'soude']], 'fiole');
 /* 2 */
 vue('virucide', 'clair', (o, s) => [o.mots(.2, 960, 160, 'Deux mots', { s: 82 }),
-  o.pop('virucides', 620, 540, fiche(620, 420, { i: 'eclair', t: 'Virucide', d: 'antiseptiques et désinfectants : ils détruisent', c: P.corail })),
-  o.pop('virostatiques', 1340, 540, fiche(620, 420, { i: 'stop', t: 'Virostatique', d: 'les antiviraux : ils bloquent', c: P.turquoise }))]);
+  o.pop('détruisent', 620, 540, fiche(620, 420, { i: 'eclair', t: 'Virucide', d: 'il détruit la particule', c: P.corail })),
+  o.pop('bloquent', 1340, 540, fiche(620, 420, { i: 'stop', t: 'Virostatique', d: 'il bloque une étape', c: P.turquoise }))]);
 vue('latent', 'nuit', (o, s) => [o.mots('aucune cible', 960, 420, 'Un virus latent\n*n’offre aucune cible*', { s: 86, c: P.blanc, acc: P.jaune }),
   o.pop('à vie', 960, 780, pb('d’où des traitements longs, parfois à vie', 52))]);
-vue('selectivite', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'La sélectivité', { s: 80 }),
-  o.pop('thymidine kinase virale', 620, 540, fiche(620, 420, { i: 'cle', t: 'Aciclovir', d: 'activé par la thymidine kinase virale', c: P.turquoise })),
-  o.pop('ribavirine', 1340, 540, fiche(620, 420, { i: 'alerte', t: 'Ribavirine', d: 'peu sélective, donc toxique', c: P.corail }))]);
-VUES.retenir2 = s => retenir(s, [['Virucide détruit, virostatique bloque', 'virostatique'], ['Rien contre un virus latent', 'latent'], ['La sélectivité vient d’une molécule virale', 'molécule virale'], ['Leçon de l’aciclovir', 'aciclovir']], 'cle');
+vue('selectivite', 'menthe', (o, s) => [o.mots('molécule virale', 960, 400, 'Attaquable seulement si l’étape\ndépend d’une *molécule virale*', { s: 64, acc: P.corail }),
+  o.pop('toxique', 960, 790, pn('si la cible est cellulaire : toxique', 50))]);
+vue('six', 'clair', (o, s) => [o.mots(.2, 960, 120, 'Six étapes', { s: 80 }),
+  [['Attachement', 'Attachement'], ['pénétration', 'Pénétration'], ['décapsidation', 'Décapsidation'], ['la plus', 'Réplication : la plus riche'], ['libération', 'Assemblage · libération']]
+   .map((e, i) => o.gg(e[0], 960, 330 + i * 125, rang(1340, ['main5', 'ouvert', 'boite', 'adn', 'ouvert'][i], e[1], { h: 110, s: 44, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir2 = s => retenir(s, [['Virucide détruit, virostatique bloque', 'virostatique'], ['Rien contre un virus latent', 'latent'], ['La sélectivité vient d’une molécule virale', 'molécule virale'], ['Six étapes', 'Six étapes'], ['La réplication est la plus riche', 'riche']], 'cle');
 /* 3 */
-vue('noms', 'clair', (o, s) => [o.mots(.2, 960, 140, 'Les noms disent la cible', { s: 70 }),
-  [['-navir', '-navir', 'protéase'], ['-gravir', '-gravir', 'intégrase'], ['-buvir', '-buvir', 'polymérase'], ['-asvir', '-asvir', 'NS5A']]
-   .map((e, i) => o.pop(e[0], 420 + (i % 2) * 1080, 450 + (i / 2 | 0) * 300, fiche(620, 250, { t: e[1], d: e[2], s: 54, c: i % 2 ? P.corail : P.turquoise })))]);
-vue('entree', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'À l’entrée', { s: 82, c: P.blanc }),
-  o.pop('maraviroc', 620, 540, fiche(620, 420, { t: 'Maraviroc', d: 'CCR5 : une molécule cellulaire', s: 50, c: P.turquoise })),
-  o.pop('enfuvirtide', 1340, 540, fiche(620, 420, { t: 'Enfuvirtide', d: 'gp41 : une molécule virale', s: 50, c: P.corail }))]);
-vue('decapsidation', 'clair', (o, s) => [o.mots(.2, 960, 170, 'À la pénétration', { s: 78 }),
-  o.pop('amantadine', 620, 560, fiche(620, 400, { t: 'Amantadine', d: 'canal M2 de la grippe', s: 50, c: P.jaune })),
-  o.pop('pléconaril', 1340, 560, fiche(620, 400, { t: 'Pléconaril', d: 'poche de VP1 : un grain de sable', s: 48, c: P.turquoise }))]);
-vue('polymerases', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Sur la réplication', { s: 76 }),
-  o.pop('ganciclovir', 620, 540, fiche(620, 420, { t: 'Aciclovir, ganciclovir', d: 'les herpèsvirus', s: 48, c: P.turquoise })),
-  o.pop('ténofovir', 1340, 540, fiche(620, 420, { t: 'AZT, ténofovir', d: 'VIH — et VHB : même transcriptase inverse', s: 46, c: P.corail }))]);
-vue('sortie', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'À la sortie', { s: 82, c: P.blanc }),
-  o.pop('neuraminidase', 620, 540, fiche(620, 420, { t: 'Oseltamivir, zanamivir', d: 'la neuraminidase : il ne se décroche plus', s: 46, c: P.turquoise })),
-  o.pop('lénacapavir', 1340, 540, fiche(620, 420, { t: 'Lénacapavir', d: 'la capside du VIH — une injection tous les 6 mois', s: 46, c: P.corail }))]);
-VUES.retenir3 = s => retenir(s, [['-navir, -gravir, -buvir, -asvir', '-navir'], ['Maraviroc cellulaire, enfuvirtide viral', 'maraviroc'], ['M2 à l’entrée', 'M2'], ['Neuraminidase à la sortie', 'neuraminidase']], 'pilule');
+vue('maraviroc', 'clair', (o, s) => [o.mots(.2, 960, 140, 'L’attachement', { s: 78 }),
+  [['CD4', 'Le VIH s’attache au CD4'], ['corécepteur', 'Puis à un corécepteur'], ['indispensable', 'Le CD4 est indispensable : on ne le vise pas'], ['maraviroc', 'Le maraviroc bloque CCR5']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1440, ['cle', 'puzzle', 'stop', 'pilule'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('tropisme', 'corail', (o, s) => [o.mots('CXCR4', 960, 390, 'Un virus qui utilise *CXCR4*\nlui échappe', { s: 72, c: P.blanc, acc: P.jaune }),
+  o.pop('déterminer le tropisme', 960, 750, pb('il faut déterminer le tropisme avant', 50))]);
+vue('fusion', 'nuit', (o, s) => [o.mots(.2, 960, 160, 'La pénétration', { s: 80, c: P.blanc }),
+  o.pop('amantadine', 620, 560, fiche(620, 400, { t: 'Amantadine', d: 'le canal M2 — abandonnée', s: 46, c: P.corail })),
+  o.pop('gp41', 1340, 560, fiche(620, 400, { t: 'Enfuvirtide', d: 'la gp41 : la fusion n’a pas lieu', s: 44, c: P.turquoise }))]);
+vue('pleconaril', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'La décapsidation', { s: 80 }),
+  o.pop('VP1', 620, 560, fiche(620, 400, { t: 'Pléconaril', d: 'une poche de VP1 : la capside se rigidifie', s: 40, c: P.turquoise })),
+  o.pop('modèle de mécanisme', 1340, 560, fiche(620, 400, { t: 'Non commercialisé', d: 'c’est un modèle de mécanisme', s: 42, c: P.corail }))]);
+VUES.retenir3 = s => retenir(s, [['Maraviroc : CCR5, cible cellulaire', 'cellulaire'], ['D’où le tropisme à déterminer', 'tropisme'], ['Enfuvirtide : la gp41', 'gp41'], ['Amantadine : M2', 'M2'], ['Pléconaril : VP1', 'VP1']], 'pilule');
 /* 4 */
-vue('toxicites', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Les toxicités', { s: 74 }),
-  [['AZT', 'AZT → moelle'], ['foscarnet', 'Cidofovir, foscarnet, ténofovir → rein'], ['hydrater', 'Aciclovir IV → cristaux : hydrater'], ['ritonavir', 'Ritonavir → interactions (P450)']]
-   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1320, ['sang', 'goutte', 'verre', 'engrenage'][i], e[1], { h: 130, s: 48, f: i % 2 ? P.pur : P.blanc })))]);
-vue('resistance', 'corail', (o, s) => [o.mots('variants préexistants', 960, 400, 'Elle vient de\n*variants préexistants*', { s: 82, c: P.blanc, acc: P.jaune }),
-  o.pop('associe', 960, 760, pb('d’où l’association des molécules', 54))]);
-vue('suspensif', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Suspensif, ou curatif', { s: 76 }),
-  o.pop('charge virale remonte', 960, 400, pn('on la suspecte quand la charge virale remonte', 48)),
-  o.pop('suspensif', 620, 720, fiche(620, 300, { t: 'Suspensif', d: 'VIH, VHB, herpès', s: 48, c: P.turquoise })),
-  o.pop('VHC', 1340, 720, fiche(620, 300, { t: 'Curatif', d: 'le VHC', s: 48, c: P.corail }))]);
-vue('prep', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Trois points de stratégie', { s: 70, c: P.blanc }),
-  [['trithérapie', 'Trithérapie à vie'], ['PrEP', 'PrEP avant · TPE dans les 48 h'], ['indétectable', 'Indétectable = pas de transmission'], ['oseltamivir dans les 48 heures', 'Grippe : oseltamivir dans les 48 h']]
-   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1320, ['pilule', 'bouclier', 'coche', 'horloge'][i], e[1], { h: 130, s: 46, f: i % 2 ? P.pur : P.blanc })))]);
-VUES.retenir4 = s => retenir(s, [['AZT : moelle · foscarnet : rein', 'moelle'], ['Aciclovir IV : hydrater', 'hydrater'], ['Résistance : variants préexistants', 'préexistants'], ['Suspensif (VIH) / curatif (VHC)', 'suspensif']], 'bouclier');
+vue('oh', 'nuit', (o, s) => [o.mots('terminaison de chaîne', 960, 400, 'Sans -OH en 3′ :\n*terminaison de chaîne*', { s: 80, c: P.blanc, acc: P.jaune }),
+  o.pop('5 prime vers 3 prime', 960, 780, pj('on construit de 5′ vers 3′', 52))]);
+vue('aciclovir', 'clair', (o, s) => [o.mots(.2, 960, 130, 'L’aciclovir', { s: 82 }),
+  [['le meilleur de tous les antiviraux', '« Le meilleur de tous les antiviraux »'], ['guanosine', 'Un analogue de la guanosine'], ['pas de cycle complet', 'Pas même de cycle complet sur le sucre'], ['prodrogue', 'Et c’est une prodrogue']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1520, ['trophee', 'adn', 'puzzle', 'fiole'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+vue('verrous', 'menthe', (o, s) => [o.mots(.2, 960, 150, 'Deux verrous', { s: 80 }),
+  o.pop('thymidine kinase', 620, 540, fiche(620, 420, { i: 'cadenas', t: '1 — l’activation', d: 'thymidine kinase virale (HSV, VZV)', s: 40, c: P.turquoise })),
+  o.pop('affinité particulière', 1340, 540, fiche(620, 420, { i: 'cible', t: '2 — la cible', d: 'l’ADN polymérase virale a une affinité', s: 40, c: P.corail }))]);
+vue('atoxique', 'clair', (o, s) => [o.mots('pratiquement atoxique', 960, 390, 'Résultat :\n*pratiquement atoxique*', { s: 78, acc: P.corail }),
+  o.pop('inactif', 960, 740, pn('dans une cellule saine, il reste inactif', 48)),
+  o.pop('ganciclovir', 960, 910, pc('pour le CMV : ganciclovir, par UL97', 46))]);
+vue('azt', 'nuit', (o, s) => [o.mots(.2, 960, 120, 'L’AZT', { s: 86, c: P.blanc }),
+  [['aucune kinase virale', 'Aucune kinase virale'], ['toutes les cellules', 'Trois kinases cellulaires, partout'], ['transcriptase inverse', 'Incorporé par la transcriptase inverse'], ['moelle', 'Toxique : moelle, pancréas, nerfs']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1440, ['stop', 'cellule', 'adn', 'sang'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('nucleotide', 'corail', (o, s) => [o.mots(.2, 960, 130, 'Nucléoside, ou nucléotide ?', { s: 64, c: P.blanc }),
+  [['base plus un sucre', 'Nucléoside : base + sucre'], ['première peut être réservée', 'La 1re phosphorylation peut être virale'], ['déjà un phosphate', 'Nucléotide : déjà un phosphate'], ['Pas de kinase virale', 'Pas de kinase virale = pas de sélectivité']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['puzzle', 'cadenas', 'eclair', 'alerte'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+vue('foscarnet', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Non incorporés', { s: 78 }),
+  [['domaine des phosphates', 'Foscarnet : le domaine des phosphates'], ['aucune activation', 'Aucune activation nécessaire'], ['perdu sa thymidine kinase', 'D’où l’herpès qui a perdu sa TK'], ['déforment', 'INNTI : ils déforment le site — VIH-1']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['cadenas', 'coche', 'cle', 'puzzle'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir4 = s => retenir(s, [['Pas de -OH en 3′ : terminaison', 'terminaison'], ['Aciclovir : deux verrous', 'verrous'], ['Thymidine kinase virale', 'thymidine kinase'], ['Nucléoside sélectif, nucléotide non', 'nucléotide'], ['Foscarnet et INNTI : non incorporés', 'incorporés']], 'adn');
 /* 5 */
-vue('types', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Le vivant atténué', { s: 78 }),
-  o.pop('immunogène', 620, 560, fiche(620, 400, { i: 'flamme', t: 'Très immunogène', d: 'peu de doses, IgA si muqueux', c: P.turquoise })),
-  o.pop('contre-indiqué', 1340, 560, fiche(620, 400, { i: 'stop', t: 'Contre-indiqué', d: 'grossesse, immunodépression · réversion', c: P.corail }))]);
-vue('inactive', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'L’inactivé', { s: 82 }),
-  o.pop('sûr pour tous', 620, 560, pt('sûr pour tous', 54)),
-  o.pop('rappels', 1340, 560, pc('rappels, adjuvants, peu d’IgA', 48)),
-  o.pop('formol', 960, 870, pn('formol, β-propiolactone ou chaleur — chaque lot est testé', 46))]);
-vue('recombinant', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Protéines et particules vides', { s: 68, c: P.blanc }),
-  [['HBs', 'Ag HBs', 'hépatite B'], ['F préfusion', 'F préfusion', 'VRS'], ['gE', 'gE', 'zona'], ['L1', 'L1 (VLP)', 'papillomavirus']]
-   .map((e, i) => o.pop(e[0], 400 + (i % 2) * 1120, 450 + (i / 2 | 0) * 300, fiche(620, 250, { t: e[1], d: e[2], s: 52, c: i % 2 ? P.corail : P.turquoise })))]);
-vue('arnm', 'clair', (o, s) => [o.mots(.2, 960, 140, 'L’ARN messager', { s: 76 }),
-  [['N1-méthyl-pseudouridine', 'N1-méthyl-pseudouridine'], ['nanoparticules lipidiques', 'Nanoparticules lipidiques'], ['deux prolines', 'Spike stabilisée par 2 prolines'], ['ne va pas dans le noyau', 'Il ne va PAS dans le noyau']]
-   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1320, ['adn', 'goutte', 'puzzle', 'stop'][i], e[1], { h: 130, s: 48, f: i % 2 ? P.pur : P.blanc })))]);
-VUES.retenir5 = s => retenir(s, [['Vivant : immunogène, mais contre-indiqué', 'contre-indiqué'], ['Inactivé : sûr, mais rappels', 'Inactivé'], ['L1 (HPV), gE (zona), F (VRS)', 'L1'], ['L’ARNm ne va pas dans le noyau', 'noyau']], 'seringue');
+vue('favipiravir', 'nuit', (o, s) => [o.mots('mutagenèse', 960, 400, 'Une idée nouvelle :\nla *mutagenèse*', { s: 88, c: P.blanc, acc: P.jaune }),
+  o.pop('faible fidélité', 960, 770, pj('on exploite la faible fidélité des polymérases', 44))]);
+vue('remdesivir', 'clair', (o, s) => [o.mots(.2, 960, 120, 'Les molécules', { s: 78 }),
+  [['favipiravir', 'Favipiravir : ARN négatif, Ebola'], ['remdésivir', 'Remdésivir : terminateur, SARS-CoV-2'], ['-buvir', 'Les -buvir : NS5B du VHC'], ['molnupiravir', 'Molnupiravir : mutagenèse']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1480, ['pilule', 'seringue', 'foie', 'adn'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('ribavirine', 'menthe', (o, s) => [o.mots(.2, 960, 110, 'La ribavirine : trois mécanismes', { s: 60 }),
+  [['coiffe en 5 prime', '1 — la coiffe en 5′ : la grippe'], ['IMPDH', '2 — l’IMPDH cellulaire : le GTP s’épuise'], ['polymérase du VHC', '3 — la polymérase du VHC'], ['même cause', 'Spectre large et toxicité : même cause']]
+   .map((e, i) => o.gg(e[0], 960, 370 + i * 150, rang(1540, ['cible', 'alerte', 'foie', 'balance'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir5 = s => retenir(s, [['Terminer, ou muter', 'muter'], ['Favipiravir, remdésivir, -buvir', '-buvir'], ['Molnupiravir : mutagenèse', 'Molnupiravir'], ['Ribavirine : coiffe, IMPDH, polymérase', 'IMPDH'], ['Spectre et toxicité, même cause', 'toxicité']], 'adn');
 /* 6 */
-vue('ror', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'Le ROR', { s: 86 }),
-  o.pop('12 mois', 620, 560, pt('12 mois, puis 16-18 mois', 52)),
-  o.pop('72 heures', 1340, 560, pc('après contact : dans les 72 h', 50)),
-  o.pop('janvier 2018', 960, 880, pn('obligatoire pour les nés depuis janvier 2018', 48))]);
-vue('zona', 'clair', (o, s) => [o.mots(.2, 960, 170, 'Shingrix', { s: 90 }),
-  o.pop('gE', 620, 560, fiche(620, 400, { t: 'Protéine gE + adjuvant', d: '2 doses, dès 65 ans, et chez l’immunodéprimé', s: 46, c: P.turquoise })),
-  o.pop('post-zostériennes', 1340, 560, fiche(620, 400, { t: 'Le but', d: 'éviter les douleurs post-zostériennes', s: 48, c: P.corail }))]);
-vue('hpvvac', 'nuit', (o, s) => [o.mots(.2, 960, 150, 'Le vaccin HPV', { s: 80, c: P.blanc }),
-  o.pop('11-14 ans', 620, 500, pt('11-14 ans, filles et garçons', 50)),
-  o.pop('préventif', 1340, 500, pc('préventif, jamais curatif', 50)),
-  o.pop('16 et 18', 960, 810, pj('16 et 18 : cancer du col · 6 et 11 : verrues', 48))]);
-vue('vhbvac', 'clair', (o, s) => [o.mots(.2, 960, 180, 'Anti-HBs > 10', { s: 86 }),
-  o.pop('10 milli-unités', 620, 580, pt('protection si > 10 mUI/mL', 52)),
-  o.pop('delta', 1340, 580, pc('il protège aussi du virus delta', 50))]);
-vue('dengue2', 'corail', (o, s) => [o.mots(.2, 960, 160, 'Dengue, et hépatite C', { s: 72, c: P.blanc }),
-  o.pop('quatre', 620, 560, fiche(620, 420, { t: 'Les 4 sérotypes', d: 'sinon le vaccin facilite l’infection — Dengvaxia retiré', s: 46, c: P.jaune })),
-  o.pop('aucun vaccin', 1340, 560, fiche(620, 420, { t: 'Hépatite C', d: 'aucun vaccin : le virus varie trop', s: 48, c: P.blanc }))]);
-VUES.retenir6 = s => retenir(s, [['ROR : 12 mois · contact : 72 h', '72 heures'], ['Shingrix dès 65 ans', 'Shingrix'], ['HPV : 11-14 ans, filles et garçons', 'filles'], ['Anti-HBs > 10 mUI/mL', '10'], ['Pas de vaccin contre l’hépatite C', 'hépatite C']], 'calendrier');
+vue('protease', 'clair', (o, s) => [o.mots(.2, 960, 160, 'La protéase', { s: 84 }),
+  o.pop('polyprotéines', 620, 560, fiche(620, 400, { t: 'Elle coupe les polyprotéines', d: 'les -navir l’inhibent', s: 42, c: P.turquoise })),
+  o.pop('immatures', 1340, 560, fiche(620, 400, { t: 'Sans elle', d: 'des particules immatures', s: 46, c: P.corail }))]);
+vue('integrase', 'nuit', (o, s) => [o.mots(.2, 960, 140, 'Et les autres', { s: 80, c: P.blanc }),
+  [['-gravir', 'Intégrase : les -gravir'], ['lénacapavir', 'Capside : lénacapavir, tous les 6 mois'], ['técovirimat', 'Sortie des poxvirus : técovirimat']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1420, ['chaine', 'seringue', 'boite'][i], e[1], { h: 145, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('neuraminidase', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'La libération', { s: 82 }),
+  o.pop('ne se détachent plus', 620, 560, fiche(620, 400, { t: 'Oseltamivir, zanamivir', d: 'les virions ne se détachent plus', s: 40, c: P.turquoise })),
+  o.pop('48 heures', 1340, 560, fiche(620, 400, { t: 'Dans les 48 heures', d: 'sinon le pic est passé', s: 46, c: P.corail }))]);
+VUES.retenir6 = s => retenir(s, [['-navir protéase', '-navir'], ['-gravir intégrase', '-gravir'], ['-buvir polymérase', '-buvir'], ['Lénacapavir : la capside', 'Lénacapavir'], ['Neuraminidase : 48 heures', '48 heures']], 'pilule');
 /* 7 */
-vue('polio2', 'clair', (o, s) => [o.mots(.2, 960, 170, 'La poliomyélite', { s: 80 }),
-  o.pop('corne antérieure', 960, 440, pn('intestin → ganglions → virémie → corne antérieure', 48)),
-  o.pop('une infection sur 200', 960, 740, medaillon('nerf', 120, P.corail, '1 infection sur 200 paralyse', { s: 44 }))]);
-vue('sabin', 'nuit', (o, s) => [o.mots(.2, 960, 170, 'Sabin, le vaccin oral', { s: 74, c: P.blanc }),
-  o.pop('IgA intestinales', 620, 540, fiche(620, 420, { t: 'Vivant, oral', d: 'IgA intestinales, protège l’entourage', s: 48, c: P.turquoise })),
-  o.pop('deux paralysies par million', 1340, 540, fiche(620, 420, { t: 'Mais réversion', d: '≈ 2 paralysies par million de doses', s: 48, c: P.corail }))]);
-vue('salk', 'menthe', (o, s) => [o.mots(.2, 960, 170, 'Salk, le vaccin injectable', { s: 70 }),
-  o.pop('sûr', 620, 560, pt('inactivé : sûr', 56)),
-  o.pop('immunité intestinale', 1340, 560, pc('mais pas d’immunité intestinale', 48)),
-  o.pop('1982', 960, 880, pn('seul utilisé en France depuis 1982', 50))]);
-vue('eradication', 'corail', (o, s) => [o.mots('le virus revient', 960, 420, 'Là où le vaccin recule,\n*le virus revient*', { s: 80, c: P.blanc, acc: P.jaune }),
-  o.pop('Pakistan', 960, 780, pb('type 1 : Afghanistan et Pakistan', 54))]);
-VUES.retenir7 = s => retenir(s, [['1 infection sur 200 paralyse', '200'], ['Sabin : IgA, mais réversion', 'Sabin'], ['Salk : sûr, pas d’IgA', 'Salk'], ['Types 2 et 3 éradiqués', 'éradiqués']], 'nerf');
+vue('toxicites', 'clair', (o, s) => [o.mots(.2, 960, 120, 'Les toxicités', { s: 78 }),
+  [['moelle', 'AZT → moelle'], ['rein', 'Cidofovir, foscarnet, ténofovir → rein'], ['hydrater', 'Aciclovir IV → cristaux : hydrater'], ['P450', 'Ritonavir → interactions (P450)']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1400, ['sang', 'goutte', 'verre', 'engrenage'][i], e[1], { h: 130, s: 44, f: i % 2 ? P.pur : P.blanc })))]);
+vue('resistance', 'corail', (o, s) => [o.mots('variants préexistants', 960, 400, 'Elle vient de\n*variants préexistants*', { s: 82, c: P.blanc, acc: P.jaune }),
+  o.pop('association', 960, 760, pb('d’où l’association des molécules', 54))]);
+vue('suspensif', 'menthe', (o, s) => [o.mots(.2, 960, 160, 'Suspensif, ou curatif', { s: 76 }),
+  o.pop('persiste', 620, 540, fiche(620, 400, { t: 'VIH, VHB, herpès', d: 'le génome persiste : suspensif', s: 42, c: P.corail })),
+  o.pop('ne s’intègre pas', 1340, 540, fiche(620, 400, { t: 'VHC', d: 'il ne s’intègre pas : curatif', s: 46, c: P.turquoise })),
+  o.pop('charge virale remonte', 960, 880, pn('résistance suspectée si la charge virale remonte', 42))]);
+vue('strategie', 'nuit', (o, s) => [o.mots(.2, 960, 120, 'La stratégie', { s: 78, c: P.blanc }),
+  [['Trithérapie à vie', 'Trithérapie à vie'], ['PrEP', 'PrEP avant · TPE dans les 48 h'], ['indétectable', 'Indétectable = pas de transmission'], ['thérapie génique', 'Et demain : thérapie génique']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1420, ['pilule', 'bouclier', 'coche', 'adn'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir7 = s => retenir(s, [['AZT : moelle · foscarnet : rein', 'moelle'], ['Aciclovir IV : hydrater', 'cristaux'], ['Résistance : variants préexistants', 'préexistants'], ['Suspensif (VIH) / curatif (VHC)', 'suspensif']], 'bouclier');
+/* 8 */
+vue('passive', 'clair', (o, s) => [o.mots(.2, 960, 150, 'L’immunothérapie passive', { s: 68 }),
+  o.pop('anticorps tout faits', 620, 540, fiche(620, 400, { t: 'Des anticorps tout faits', d: 'VZV, anti-HBs, antirabiques', s: 40, c: P.turquoise })),
+  o.pop('brève', 1340, 540, fiche(620, 400, { t: 'Séroprophylaxie', d: 'immédiate, mais brève', s: 46, c: P.corail }))]);
+vue('vrs', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Les anticorps anti-VRS', { s: 72, c: P.blanc }),
+  [['palivizumab', 'Palivizumab : mensuel'], ['nirsévimab', 'Nirsévimab : une seule injection'], ['2023', 'Tous les nourrissons depuis 2023'], ['A', 'Et il doit couvrir A et B']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1420, ['seringue', 'bebe', 'calendrier', 'puzzle'][i], e[1], { h: 130, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('interferons', 'menthe', (o, s) => [o.mots(.2, 960, 130, 'Les interférons', { s: 78 }),
+  [['état antiviral', 'Type 1 : un état antiviral chez les voisines'], ['si un virus arrive', 'Qui ne se déclenche que si un virus arrive'], ['immunomodulateur', 'Gamma : surtout immunomodulateur'], ['pégylés', 'En thérapeutique : les pégylés']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1540, ['ondes', 'eclair', 'bouclier', 'seringue'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('imiquimod', 'clair', (o, s) => [o.mots(.2, 960, 150, 'Deux de plus', { s: 80 }),
+  o.pop('TLR7', 620, 540, fiche(620, 400, { t: 'Imiquimod', d: 'en crème sur les condylomes — TLR7', s: 40, c: P.turquoise })),
+  o.pop('T cytotoxiques spécifiques', 1340, 540, fiche(620, 400, { t: 'Cellulaire', d: 'des lymphocytes T cytotoxiques réinjectés', s: 38, c: P.corail }))]);
+VUES.retenir8 = s => retenir(s, [['Passive : anticorps tout faits', 'tout faits'], ['Nirsévimab : une injection', 'Nirsévimab'], ['Interféron : état antiviral', 'état antiviral'], ['Imiquimod : TLR7', 'TLR7'], ['Cellulaire : T cytotoxiques', 'cytotoxiques']], 'bouclier');
+/* 9 */
+vue('sept', 'nuit', (o, s) => [o.mots('pas à pas', 960, 400, 'Sept types —\non s’éloigne *pas à pas* du virus', { s: 66, c: P.blanc, acc: P.jaune })]);
+vue('types', 'clair', (o, s) => [o.mots(.2, 960, 110, 'Les sept', { s: 78 }),
+  [['Vivant atténué', 'Vivant atténué'], ['Inactivé', 'Inactivé'], ['Antigène recombinant', 'Antigène recombinant'], ['Pseudo-particules', 'Pseudo-particules'], ['acides nucléiques', 'Chimère · vecteur · acides nucléiques']]
+   .map((e, i) => o.gg(e[0], 960, 330 + i * 125, rang(1400, ['virus', 'stop', 'puzzle', 'de', 'adn'][i], e[1], { h: 110, s: 42, f: i % 2 ? P.pur : P.blanc })))]);
+vue('attenuer', 'menthe', (o, s) => [o.mots(.2, 960, 120, 'Quatre façons d’atténuer', { s: 66 }),
+  [['passages successifs', 'Des passages successifs en culture'], ['thermosensibles', 'Des mutants thermosensibles : 33-35 °C'], ['réassortiment', 'Le réassortiment, si le génome est segmenté'], ['autre espèce', 'Ou un virus d’une autre espèce']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1560, ['boucle', 'thermo'.replace('thermo','flamme'), 'puzzle', 'mouton'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('avantages', 'clair', (o, s) => [o.mots(.2, 960, 130, 'Le vivant atténué', { s: 76 }),
+  [['petite dose', 'Beaucoup d’antigène, petite dose'], ['sans adjuvant', 'Forte et durable, sans adjuvant'], ['humorale et cellulaire', 'Humorale et cellulaire'], ['excrétion', 'Et il vaccine l’entourage par excrétion']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1460, ['eclair', 'coche', 'bouclier', 'famille'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('limites9', 'corail', (o, s) => [o.mots(.2, 960, 120, 'Mais', { s: 86, c: P.blanc }),
+  [['chaîne du froid', 'Chaîne du froid indispensable'], ['trop atténuer', 'Risque de trop atténuer'], ['immunodéprimé', 'Contre-indiqué : enceinte, immunodéprimé'], ['réversion', 'Et la réversion : poliovirus dérivés']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1500, ['goutte', 'balance', 'stop', 'alerte'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir9 = s => retenir(s, [['Sept types', 'Sept types'], ['Passages, thermosensibles, réassortiment', 'réassortiment'], ['Vivant : fort, mais contre-indiqué', 'contre-indiqué'], ['Et réversible', 'réversible'], ['Inactivé : sûr, mais rappels', 'rappels']], 'seringue');
+/* 10 */
+vue('jenner', 'clair', (o, s) => [o.mots(.2, 960, 120, 'La variole', { s: 80 }),
+  [['trayeuses', 'Les trayeuses, le cowpox'], ['vaccine', 'Jenner utilise la vaccine'], ['orthopoxvirus', 'Protection croisée : variole, mpox'], ['plus protégées', '1980 : éradiquée — les nouvelles générations ne sont plus protégées']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1560, ['mouton', 'seringue', 'bouclier', 'alerte'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+vue('ror', 'nuit', (o, s) => [o.mots(.2, 960, 120, 'Le ROR', { s: 86, c: P.blanc }),
+  [['12 mois', '12 mois, puis 16-18 mois'], ['janvier 2018', 'Obligatoire depuis janvier 2018'], ['œuf', 'CI : grossesse, immunodépression, œuf'], ['gammaglobulines récentes', 'Et gammaglobulines récentes']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1460, ['bebe', 'calendrier', 'oeuf', 'seringue'][i], e[1], { h: 130, s: 40, f: i % 2 ? P.pur : P.blanc })))]);
+vue('oreillons', 'menthe', (o, s) => [o.mots(.2, 960, 120, 'Les oreillons', { s: 80 }),
+  [['toutes les glandes', 'Toutes les glandes'], ['décolle le lobe', 'La parotidite décolle le lobe'], ['méningite lymphocytaire', 'Mais souvent : méningite lymphocytaire'], ['orchite', 'Orchite, pancréatite, surdité']]
+   .map((e, i) => o.gd(e[0], 960, 380 + i * 150, rang(1480, ['goutte', 'oreille', 'cerveau', 'alerte'][i], e[1], { h: 130, s: 38, f: i % 2 ? P.pur : P.blanc })))]);
+vue('rougeole', 'clair', (o, s) => [o.mots('72 heures', 960, 390, 'Rougeole : vacciner\n*dans les 72 heures*', { s: 78, acc: P.corail }),
+  o.pop('longue', 960, 740, pn('parce que l’incubation est assez longue', 48)),
+  o.pop('troisième-quatrième jour', 960, 910, pc('contagieux jusqu’au 3e-4e jour de l’éruption', 42))]);
+vue('rota', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Rotavirus, et HPV', { s: 76, c: P.blanc }),
+  [['intestinale', 'Rotavirus : oral, car l’immunité est intestinale'], ['IgA', 'Il faut des IgA locales'], ['L1', 'HPV : des pseudo-particules L1'], ['11 à 14 ans', '11-14 ans, filles et garçons']]
+   .map((e, i) => o.gg(e[0], 960, 380 + i * 150, rang(1560, ['estomac', 'bouclier', 'puzzle', 'famille'][i], e[1], { h: 130, s: 36, f: i % 2 ? P.pur : P.blanc })))]);
+vue('polio', 'menthe', (o, s) => [o.mots(.2, 960, 140, 'Le dilemme de la polio', { s: 72 }),
+  o.pop('bloque la circulation', 620, 540, fiche(620, 400, { t: 'Oral, vivant', d: 'IgA, il bloque la circulation — mais réverte', s: 36, c: P.turquoise })),
+  o.pop('pas l’intestin', 1340, 540, fiche(620, 400, { t: 'Injectable', d: 'sûr, mais pas l’intestin', s: 44, c: P.corail })),
+  o.pop('1982', 960, 880, pn('en France : injectable seul depuis 1982', 46))]);
+vue('autres', 'clair', (o, s) => [o.mots(.2, 960, 110, 'Les autres', { s: 80 }),
+  [['Ag HBs', 'Hépatite B : l’Ag HBs recombinant'], ['une dose suffit', 'Fièvre jaune : une dose suffit'], ['gE', 'Zona : la protéine gE avec adjuvant'], ['quatre sérotypes', 'Dengue : couvrir les quatre sérotypes'], ['deux prolines', 'ARNm : nucléosides modifiés, lipides, deux prolines']]
+   .map((e, i) => o.gg(e[0], 960, 330 + i * 125, rang(1620, ['foie', 'soleil', 'nerf', 'mouche', 'adn'][i], e[1], { h: 110, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+VUES.retenir10 = s => retenir(s, [['Jenner et la vaccine', 'Jenner'], ['ROR : 12 mois, obligatoire 2018', '12 mois'], ['Rougeole : 72 heures', '72 heures'], ['Rotavirus et polio orale : IgA', 'IgA'], ['HPV : L1 · dengue : 4 sérotypes', 'L1']], 'calendrier');
+/* 11 */
+vue('idees', 'nuit', (o, s) => [o.mots(.2, 960, 130, 'Les idées à emporter', { s: 74, c: P.blanc }),
+  [['cible virale', '1 — la sélectivité vient d’une cible virale'], ['risque', '2 — réplication = immunogénicité et risque'], ['choisir une population', '3 — choisir un vaccin, c’est choisir une population']]
+   .map((e, i) => o.gg(e[0], 960, 430 + i * 165, rang(1620, ['cible', 'balance', 'famille'][i], e[1], { h: 145, s: 34, f: i % 2 ? P.pur : P.blanc })))]);
+vue('idees2', 'corail', (o, s) => [o.mots(.2, 960, 110, 'Et encore', { s: 76, c: P.blanc }),
+  [['voie décide', '4 — la voie décide de l’immunité'], ['anticorps facilitants', '5 — une réponse peut nuire : facilitants'], ['cellule présentatrice', '6 — tous visent la cellule présentatrice'], ['éradication est concevable', '7 — réservoir humain : éradication concevable']]
+   .map((e, i) => o.gg(e[0], 960, 370 + i * 150, rang(1620, ['ouvert', 'alerte', 'cellule', 'terre'][i], e[1], { h: 130, s: 34, f: i % 2 ? P.pur : P.blanc, c: P.nuit })))]);
+VUES.retenir11 = s => retenir(s, [['La sélectivité est virale', 'sélectivité'], ['Réplication : force et risque', 'risque'], ['Choisir un vaccin = choisir une population', 'population'], ['La voie décide de l’immunité', 'voie'], ['Réservoir humain : éradication', 'éradication']], 'trophee');
 /* questions */
-vue('quiz0', 'nuit', (o, s) => [o.mots(.2, 960, 300, 'Le quiz', { s: 150, c: P.blanc }),
+vue('quiz0', 12 && 'nuit', (o, s) => [o.mots(.2, 960, 300, 'Le quiz', { s: 150, c: P.blanc }),
   o.pop('Huit questions', 960, 600, pj('8 questions courtes', 72)),
   o.pop('Réponds', 960, 790, pb('réponds dans ta tête, mets pause si besoin', 52))]);
 ouvertes([
-  ['*Antisepsie*, *désinfection*, *stérilisation* ?', [['Antisepsie : tissu vivant', 'vivant'], ['Désinfection : objet inerte', 'inerte'], ['Stérilisation : tous les germes', 'tous'], ['Nettoyer d’abord', 'nettoie']]],
-  ['Pourquoi l’*alcool* ne suffit pas toujours ?', [['Il solubilise l’enveloppe', 'enveloppe'], ['Un virus nu y résiste', 'nu'], ['Javel : elle clive l’ARN', 'Javel']]],
-  ['Pourquoi l’*aciclovir* est-il sélectif ?', [['Activé par la thymidine kinase virale', 'thymidine'], ['Inactif dans une cellule saine', 'saine'], ['Viser une molécule virale', 'virale']]],
-  ['Que visent *-navir*, *-gravir*, *-buvir* ?', [['-navir : protéase', 'protéase'], ['-gravir : intégrase', 'intégrase'], ['-buvir : polymérase', 'polymérase'], ['-asvir : NS5A', 'NS5A']]],
-  ['D’où vient la *résistance* ?', [['De variants préexistants', 'préexistants'], ['Le traitement les sélectionne', 'sélectionne'], ['D’où l’association', 'association']]],
-  ['À qui ne donne-t-on *jamais* un vaccin vivant ?', [['À la femme enceinte', 'enceinte'], ['À l’immunodéprimé', 'immunodéprimé'], ['Après des immunoglobulines récentes', 'immunoglobulines']]],
-  ['Le vaccin *hépatite B* protège : comment le sait-on ?', [['Anti-HBs > 10 mUI/mL', '10'], ['Il protège aussi du virus delta', 'delta']]],
-  ['*Sabin* ou *Salk* ?', [['Sabin : oral, vivant, IgA', 'IgA'], ['Mais réversion : 2 par million', 'réversion'], ['Salk : injectable, sûr', 'sûr'], ['Pas d’immunité intestinale', 'intestinale']]],
+  ['Pourquoi l’*alcool* ne suffit pas toujours ?', [['Il solubilise l’enveloppe', 'enveloppe'], ['Un virus nu y résiste', 'nu'], ['Javel : elle clive l’acide nucléique', 'Javel']]],
+  ['La règle du *-OH en 3′* ?', [['Sans lui, pas de nucléotide suivant', 'nucléotide suivant'], ['C’est la terminaison de chaîne', 'terminaison']]],
+  ['Les *deux verrous* de l’aciclovir ?', [['L’activation : une kinase virale', 'thymidine kinase virale'], ['La cible : l’ADN polymérase virale', 'ADN polymérase virale'], ['D’où une toxicité quasi nulle', 'quasi nulle']]],
+  ['*Nucléoside* ou *nucléotide* ?', [['Nucléoside : aucun phosphate', 'aucun phosphate'], ['La 1re peut être virale : sélectif', 'sélective'], ['Nucléotide : déjà un, donc toxicité', 'toxicité possible']]],
+  ['Pourquoi le *foscarnet* marche-t-il quand même ?', [['Il n’a besoin d’aucune activation', 'aucune activation'], ['L’HSV a perdu sa thymidine kinase', 'perdu sa thymidine kinase']]],
+  ['Pourquoi la *ribavirine* est large et toxique ?', [['Elle inhibe l’IMPDH, enzyme cellulaire', 'IMPDH'], ['Elle épuise le GTP', 'GTP'], ['Même cause pour les deux', 'même cause']]],
+  ['Les *quatre façons* d’atténuer ?', [['Les passages en culture', 'passages'], ['Les mutants thermosensibles', 'thermosensibles'], ['Le réassortiment', 'réassortiment'], ['Une autre espèce', 'autre espèce']]],
+  ['Pourquoi un vaccin *oral* (rotavirus, polio) ?', [['L’immunité utile est intestinale', 'intestinale'], ['Il faut des IgA locales', 'IgA']]],
 ]);
 
 /* ============================================================
