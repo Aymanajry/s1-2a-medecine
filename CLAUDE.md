@@ -66,5 +66,6 @@ Dans les **cours**, marquer d'une **étoile dorée** les notions déjà tombées
 - Le compte se fait par **année d'examen distincte**, pas par item : deux items de la même année sur la même notion valent une étoile.
 - L'étoile se place **à la fin de la phrase du cours qui a été interrogée**, jamais à côté d'un titre de section ni en marge de la page.
 - Elle **ne remplace jamais** les pastilles de **rang A et B** des items : les deux coexistent.
-- Méthode : chaque item d'annale cite le cours et la page ; on cherche la phrase du cours qui recouvre le mieux la citation (ou, à défaut, le texte de l'item) et on étoile cette phrase. Script : `/tmp/.../et3.py` — à reconstruire si besoin, la logique est décrite ici.
+- Méthode : chaque item cite le cours et souvent la page. On cherche dans **cette page d'abord** (deux numérotations : celle imprimée en pied de page et l'ordre des pages), puis dans toute la fiche avec un seuil plus exigeant. Le rapprochement pèse les **mots rares** plus que les mots courants. Les items sans cours cité sont cherchés dans toute leur matière. Les entrées de **sommaire** et les fiches synthèse d'**annales** (`fa-*`) ne sont jamais étoilées.
+- Les fiches synthèse, « par agent » et « par traitement » reçoivent les mêmes étoiles que les cours.
 - Mettre à jour quand une nouvelle annale entre dans l'application.
