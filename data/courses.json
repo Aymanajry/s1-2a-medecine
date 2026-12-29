@@ -2279,7 +2279,10 @@
    "q/para-agents.html#para-agents"
   ],
   "nq": 105,
-  "d": null
+  "d": null,
+  "v": [
+   "ep-para-agents"
+  ]
  },
  {
   "id": "para-traitements",
@@ -2797,7 +2800,10 @@
    "q/viro-agents.html#viro-agents"
   ],
   "nq": 105,
-  "d": null
+  "d": null,
+  "v": [
+   "ep-viro-agents"
+  ]
  },
  {
   "id": "viro-traitements",
