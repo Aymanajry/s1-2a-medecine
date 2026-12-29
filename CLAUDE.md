@@ -70,3 +70,8 @@ Dans les **cours**, marquer d'une **étoile dorée** les notions déjà tombées
 - Les fiches synthèse, « par agent » et « par traitement » reçoivent les mêmes étoiles que les cours.
 - **Notions redondantes** : quand une phrase étoilée est reprise dans une **autre** fiche (même notion, autre cours ou synthèse), l'étoile y est propagée, avec le même compte d'années. Les en-têtes et pieds de page répétés sont exclus, et la propagation ne se fait jamais à l'intérieur d'une même fiche.
 - Mettre à jour quand une nouvelle annale entre dans l'application.
+
+## Illustrer les réponses (demande permanente)
+
+- Par défaut, s'appuyer sur de **vraies images médicales trouvées en ligne** (photos cliniques, microscopie, imagerie), **libres de droits** et citées : auteur, source, licence.
+- Les **schémas dessinés** (SVG/HTML) sont appréciés mais coûteux : n'en produire **que sur demande explicite**.

@@ -128,3 +128,17 @@ div.et1::after{content:'★'}div.et2::after{content:'★★'}div.et3::after{cont
 html[data-theme=dark] div.et1::after,html[data-theme=dark] div.et2::after,html[data-theme=dark] div.et3::after,
 html[data-theme=royal] div.et1::after,html[data-theme=royal] div.et2::after,html[data-theme=royal] div.et3::after,
 html[data-theme=vert] div.et1::after,html[data-theme=vert] div.et2::after,html[data-theme=vert] div.et3::after{color:#f0d48a}
+
+/* arbres décisionnels */
+.arb{--ab:var(--a-card,#fff);--al:var(--a-line,#e6dfcf);--ag:var(--a-gold2,#8a6514);--am:var(--a-mute,#5b564c);--ai:var(--a-ink,#141414);margin:10px 0 2px}
+.arb .q{background:var(--a-goldl,#f6efdd);border:1px solid var(--al);border-left:4px solid var(--a-gold,#b8892b);border-radius:9px;padding:8px 12px;font-weight:700;color:var(--ag);font-size:14.5px}
+.arb .br{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:8px 0 2px}
+.arb .nd{border:1px solid var(--al);border-top:3px solid var(--a-gold,#b8892b);border-radius:9px;padding:9px 11px;background:var(--ab);font-size:14px;line-height:1.42}
+.arb .nd b{color:var(--ag)}
+.arb .nd .r{display:block;margin-top:5px;color:var(--ai);font-weight:700}
+.arb .nd .w{display:block;margin-top:4px;color:var(--am);font-size:13.2px}
+.arb .lv{margin-left:16px;padding-left:12px;border-left:2px dashed var(--al)}
+.arb .fin{background:var(--a-okbg,#eaf4ee);border-top-color:var(--a-ok,#2f8257)}
+.arb .fin b{color:var(--a-ok2,#216d46)}
+.arb .pig{background:var(--a-nobg,#fdeeee);border-top-color:var(--a-no,#c0392b)}
+.arb .pig b{color:var(--a-no2,#a53030)}
