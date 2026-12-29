@@ -142,3 +142,8 @@ html[data-theme=vert] div.et1::after,html[data-theme=vert] div.et2::after,html[d
 .arb .fin b{color:var(--a-ok2,#216d46)}
 .arb .pig{background:var(--a-nobg,#fdeeee);border-top-color:var(--a-no,#c0392b)}
 .arb .pig b{color:var(--a-no2,#a53030)}
+
+/* tableaux réels dans les encadrés d'annexe */
+table.anx-tab{display:table;width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
+table.anx-tab th{background:var(--a-goldl,#f6efdd);color:var(--a-gold2,#8a6514);font-weight:700;font-size:13.5px;text-align:left;padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf)}
+table.anx-tab td{padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf);vertical-align:top}
