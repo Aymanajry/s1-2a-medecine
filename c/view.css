@@ -117,3 +117,18 @@ html[data-theme=vert]{--a-bg:#0d261c;--a-card:#113225;--a-ink:#f6ead2;--a-mute:#
 .anx-step{display:grid;grid-template-columns:32px 1fr;gap:11px;margin:11px 0;font-size:15px}
 .anx-n{width:28px;height:28px;border-radius:50%;background:var(--a-gold);color:var(--a-card);font:700 14px/28px "DejaVu Sans";text-align:center}
 .anx svg{display:block;background:none!important;padding:0!important;border-radius:0!important}
+
+/* étoiles « déjà tombé en annales » — elles ne remplacent pas les pastilles de rang A et B */
+.et1,.et2,.et3{color:#d9a81f}
+h2 .et1,h2 .et2,h2 .et3,h3 .et1,h3 .et2,h3 .et3{font-size:.8em;letter-spacing:.02em;margin-left:.35em;white-space:nowrap;vertical-align:.1em}
+html[data-theme=dark] .et1,html[data-theme=dark] .et2,html[data-theme=dark] .et3,
+html[data-theme=royal] .et1,html[data-theme=royal] .et2,html[data-theme=royal] .et3,
+html[data-theme=vert] .et1,html[data-theme=vert] .et2,html[data-theme=vert] .et3{color:#f0d48a}
+div.et1,div.et2,div.et3{position:relative}
+div.et1:not(.etpage)::before,div.et2:not(.etpage)::before,div.et3:not(.etpage)::before{position:absolute;right:100%;top:.05em;margin-right:.3em;color:#d9a81f;font-size:.74em;white-space:nowrap;letter-spacing:.5px}
+div.et1:not(.etpage)::before{content:'★'}div.et2:not(.etpage)::before{content:'★★'}div.et3:not(.etpage)::before{content:'★★★'}
+html[data-theme=dark] div.et1:not(.etpage)::before,html[data-theme=dark] div.et2:not(.etpage)::before,html[data-theme=dark] div.et3:not(.etpage)::before,
+html[data-theme=royal] div.et1:not(.etpage)::before,html[data-theme=royal] div.et2:not(.etpage)::before,html[data-theme=royal] div.et3:not(.etpage)::before,
+html[data-theme=vert] div.et1:not(.etpage)::before,html[data-theme=vert] div.et2:not(.etpage)::before,html[data-theme=vert] div.et3:not(.etpage)::before{color:#f0d48a}
+.pf .etpage{position:absolute!important;top:5px;right:7px;z-index:12;color:#b8892b!important;font:11px/1.2 "DejaVu Sans",sans-serif!important;letter-spacing:1.5px;background:rgba(255,255,255,.86);border:1px solid rgba(184,137,43,.45);border-radius:10px;padding:1px 7px}
+html[data-theme=dark] .pf .etpage,html[data-theme=royal] .pf .etpage,html[data-theme=vert] .pf .etpage{color:#f0d48a!important;background:rgba(0,0,0,.45);border-color:rgba(240,212,138,.4)}

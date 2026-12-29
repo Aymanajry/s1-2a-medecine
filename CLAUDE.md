@@ -57,3 +57,12 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 - Sujets : ids `an-<matière>-<année>` (page `q/`), espace `#annales`. Fiches synthèse d'annales : ids `fa-…` (`c/fa-*.html`), une par matière, trois pour BMCP (imagerie, biologie cellulaire, biochimie).
 - Les fiches `fa-` suivent un ordre logique et ne contiennent **que du programme**. Les items hors programme sont signalés dans les annales corrigées, pas dans les fiches.
 - Polices partagées dans `c/i/`. La version Claude est limitée à 256 Mio (hors PDF et vidéos, stockés à part) ; certaines images de cours y sont aussi sorties dans `c/i/` : ne pas y envoyer l'`index.html` du dépôt.
+
+## Étoiles « déjà tombé » (demande permanente)
+
+Dans les **cours**, marquer d'une **étoile dorée** les notions déjà tombées en annales, d'après les citations des sujets d'annales (chaque item d'annale cite le cours et la page) :
+
+- **★** tombée **une** fois · **★★** **deux** fois · **★★★** **trois fois ou plus**.
+- Le compte se fait par **année d'examen distincte**, pas par item : deux items de la même année sur la même notion valent une étoile.
+- L'étoile s'ajoute **à côté du titre de la section** concernée, et **ne remplace jamais** les pastilles de **rang A et B** des items : les deux coexistent.
+- Mettre à jour quand une nouvelle annale entre dans l'application.
