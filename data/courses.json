@@ -3,7 +3,7 @@
   "id": "synth-bioch",
   "s": "biochimie",
   "t": "Fiche synthèse · Biochimie",
-  "n": 28,
+  "n": 29,
   "w": 794,
   "ph": [
    1123,
@@ -436,7 +436,7 @@
   "id": "synth-bcell",
   "s": "biocell",
   "t": "Fiche synthèse · Biologie cellulaire",
-  "n": 27,
+  "n": 28,
   "w": 794,
   "ph": [
    1123,
@@ -845,7 +845,7 @@
   "id": "synth-imag",
   "s": "imagerie",
   "t": "Fiche synthèse · Imagerie",
-  "n": 16,
+  "n": 17,
   "w": 794,
   "ph": [
    1123,
@@ -2218,7 +2218,7 @@
   "id": "synth-para",
   "s": "parasito",
   "t": "Fiche synthèse · Parasitologie-mycologie",
-  "n": 24,
+  "n": 25,
   "w": 794,
   "ph": [
    1123,
@@ -2260,7 +2260,7 @@
   "id": "para-agents",
   "s": "parasito",
   "t": "Fiches par agent · structure, cycle, clinique, traitement",
-  "n": 12,
+  "n": 13,
   "w": 794,
   "ph": [
    1123,
@@ -2649,7 +2649,7 @@
   "id": "synth-viro",
   "s": "viro",
   "t": "Fiche synthèse · Virologie",
-  "n": 25,
+  "n": 26,
   "w": 794,
   "ph": [
    1123,
@@ -2775,7 +2775,7 @@
   "id": "viro-agents",
   "s": "viro",
   "t": "Fiches par virus · capside, génome, clinique, traitement",
-  "n": 18,
+  "n": 19,
   "w": 794,
   "ph": [
    1123,
