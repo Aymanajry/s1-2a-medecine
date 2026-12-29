@@ -80,3 +80,40 @@ html[data-theme=vert] svg.sv{--p1:#184332;--p2:#1f5a43;--ac:#e7c873;--ad:#1c6b4c
 :is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv :is([stroke="#eceaf8"]){stroke:var(--p1)}
 :is(html[data-theme=dark],html[data-theme=royal],html[data-theme=vert]) svg.sv.sg [fill="#3d3a8c"]{fill:var(--ac)}
 /* fin schémas */
+
+/* annexes illustrées : schémas ajoutés, adaptés aux quatre thèmes */
+html{--a-bg:#fffdf7;--a-card:#fff;--a-ink:#141414;--a-mute:#5b564c;--a-line:#e6dfcf;--a-gold:#b8892b;--a-gold2:#8a6514;--a-goldl:#f6efdd;
+ --a-ok:#2f8257;--a-ok2:#216d46;--a-okbg:#eaf4ee;--a-no:#c0392b;--a-no2:#a53030;--a-nobg:#fdeeee;--a-ct:#0b0b0b;--a-sc:#fbf7ee;
+ --a-blue:#3d3a8c;--a-red:#d14b4b;--a-redbg:#f3d7d7;--a-grey:#8a95a2;--a-fill1:#ffffff;--a-fill2:#cfd6dd;--a-fill3:#9aa6b2}
+html[data-theme=dark]{--a-bg:#1a1922;--a-card:#211f2b;--a-ink:#ece9f5;--a-mute:#b9b4cc;--a-line:#34324a;--a-gold:#d9b45a;--a-gold2:#e7c873;--a-goldl:#2c2a3a;
+ --a-ok:#4fae84;--a-ok2:#7fd4ab;--a-okbg:#163528;--a-no:#e4746a;--a-no2:#ff9c90;--a-nobg:#3a1f1f;--a-sc:#15141c;--a-blue:#a9a3ec;--a-red:#e4746a;--a-redbg:#3a1f1f;--a-grey:#6f7a88}
+html[data-theme=royal]{--a-bg:#36101a;--a-card:#45121d;--a-ink:#f6ead2;--a-mute:#d9c3a3;--a-line:#6b2a33;--a-gold:#d9b24c;--a-gold2:#f0d48a;--a-goldl:#521722;
+ --a-ok:#58b188;--a-ok2:#86d9ae;--a-okbg:#163a2b;--a-no:#e88a7e;--a-no2:#ffab9e;--a-nobg:#4d1a1f;--a-sc:#2b0a12;--a-blue:#e0b8e8;--a-red:#e4746a;--a-redbg:#4d1a1f;--a-grey:#8a6b72}
+html[data-theme=vert]{--a-bg:#0d261c;--a-card:#113225;--a-ink:#f6ead2;--a-mute:#d9c3a3;--a-line:#285846;--a-gold:#d9b24c;--a-gold2:#f0d48a;--a-goldl:#184332;
+ --a-ok:#58b188;--a-ok2:#86d9ae;--a-okbg:#14402f;--a-no:#e88a7e;--a-no2:#ffab9e;--a-nobg:#4a1426;--a-sc:#0b231a;--a-blue:#8fdcd8;--a-red:#e4746a;--a-redbg:#4a1426;--a-grey:#5d7f71}
+.anx{background:var(--a-bg);color:var(--a-ink);font:16px/1.45 "DejaVu Sans",sans-serif;padding:26px 30px}
+.anx-t{font:700 32px/1.1 "DejaVu Serif",Georgia,serif;color:var(--a-gold);margin:0}
+.anx-s{color:var(--a-mute);margin:6px 0 20px;font-size:16.5px}
+.anx-g2,.anx-g3,.anx-g21{display:grid;gap:18px}
+.anx-g2{grid-template-columns:1fr 1fr}.anx-g3{grid-template-columns:repeat(3,1fr)}.anx-g21{grid-template-columns:1.25fr 1fr}
+.anx-c{border:1px solid var(--a-line);border-top:4px solid var(--a-gold);border-radius:12px;padding:16px 18px;background:var(--a-card)}
+.anx-h{font:700 21px "DejaVu Serif",Georgia,serif;color:var(--a-gold2);margin:0 0 8px}
+.anx-p{font-size:15px;color:var(--a-ink);margin:0 0 8px}
+.anx-m{font-size:14.5px;color:var(--a-mute);margin:0 0 10px}
+.anx-lbl{font:700 13px "DejaVu Sans";color:var(--a-gold2);letter-spacing:.04em;margin:12px 0 6px;text-transform:uppercase}
+.anx-ul{margin:8px 0 0;padding-left:20px;font-size:15px}.anx-ul li{margin:5px 0}
+.anx-ok,.anx-no{font-size:14.5px;margin-top:10px;padding:9px 12px;border-radius:8px}
+.anx-ok{background:var(--a-okbg);border-left:3px solid var(--a-ok)}.anx-ok b{color:var(--a-ok2)}
+.anx-no{background:var(--a-nobg);border-left:3px solid var(--a-no)}.anx-no b{color:var(--a-no2)}
+.anx-note{margin-top:18px;background:var(--a-goldl);border-left:4px solid var(--a-gold);border-radius:8px;padding:12px 16px;font-size:15.5px}
+.anx-note b{color:var(--a-gold2)}
+.anx-tab{display:grid;font-size:14.5px;margin-top:10px;border-top:1px solid var(--a-line)}
+.anx-tab>div{padding:8px 10px;border-bottom:1px solid var(--a-line)}
+.anx-tab .hd{background:var(--a-goldl);color:var(--a-gold2);font-weight:700;font-size:13.5px;border-bottom:0}
+.anx-tab .k{font-weight:700}
+.anx-ct{border-radius:8px;overflow:hidden;border:1px solid var(--a-line);background:var(--a-ct)}
+.anx-foot{margin-top:14px;font-size:13px;color:var(--a-mute)}
+.anx-big{font:700 19px "DejaVu Serif",Georgia,serif;color:var(--a-ink);margin-top:12px}
+.anx-step{display:grid;grid-template-columns:32px 1fr;gap:11px;margin:11px 0;font-size:15px}
+.anx-n{width:28px;height:28px;border-radius:50%;background:var(--a-gold);color:var(--a-card);font:700 14px/28px "DejaVu Sans";text-align:center}
+.anx svg{display:block;background:none!important;padding:0!important;border-radius:0!important}
