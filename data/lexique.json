@@ -95,6 +95,14 @@
 [
 "Hypoxie",
 "<b>Dans les tissus</b> : les cellules manquent d’oxygène. C’est une <b>conséquence</b>. Les deux ne vont pas toujours ensemble : on peut être hypoxémique sans hypoxie (l’organisme compense en augmentant le débit cardiaque ou l’hémoglobine), et en hypoxie avec une PaO₂ normale — anémie profonde, choc, intoxication au monoxyde de carbone ou au cyanure. Repère : l’hypoxémie se lit sur une <b>machine</b>, l’hypoxie se voit sur le <b>patient</b> (lactates, conscience, diurèse)."
+],
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
 ]
 ],
 "parasitisme": [
@@ -120,7 +128,7 @@
 ],
 [
 "Impasse parasitaire",
-"L’homme s’infeste mais le parasite ne peut pas y accomplir son cycle : il erre dans les tissus sans jamais devenir adulte (exemple de <i>Toxocara</i>, la larva migrans)."
+"Situation où le parasite entre chez l’Homme mais n’y accomplit <b>jamais</b> son cycle : il n’atteint pas le stade adulte et ne pond pas. On ne trouve donc <b>aucun œuf</b> dans les selles, et le diagnostic est <b>sérologique</b> : toxocarose, larva migrans cutanée, échinococcose. En virologie, l’homme est de même un <b>cul-de-sac épidémiologique</b> pour le West Nile."
 ],
 [
 "Kyste",
@@ -161,6 +169,14 @@
 [
 "Ergostérol",
 "Le <b>stérol de la membrane des champignons</b> : il y joue le rôle que le <b>cholestérol</b> joue dans nos membranes — il les rend à la fois souples et étanches. C’est une cible idéale, puisque nous n’en fabriquons pas : les <b>azolés</b> bloquent sa synthèse (14-α-déméthylase), la <b>terbinafine</b> plus en amont (squalène époxydase), et l’<b>amphotéricine B</b> s’y fixe et perce la membrane. D’où le piège du cours : <i>Pneumocystis</i> n’a pas d’ergostérol mais du cholestérol, donc les azolés sont <b>inefficaces</b> sur lui."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
 ]
 ],
 "toxo": [
@@ -203,6 +219,14 @@
 [
 "Embryopathie",
 "Atteinte survenue pendant l’organogenèse, donc avant la fin du premier trimestre : elle donne des malformations. Plus tard, les organes étant formés, on parle de fœtopathie."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
 ]
 ],
 "palu": [
@@ -257,6 +281,22 @@
 [
 "Primaquine",
 "Seule molécule active sur les <b>hypnozoïtes</b> du foie : elle évite les rechutes de <i>P. vivax</i> et <i>P. ovale</i>, après avoir vérifié l’absence de déficit en G6PD."
+],
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
 ]
 ],
 "mycoses-sup": [
@@ -389,6 +429,18 @@
 [
 "Endémique",
 "Présent <b>en permanence</b> dans une région donnée, à un niveau stable : la rage en Asie, le paludisme en Afrique. Ce n’est pas la même chose que cosmopolite (partout) ni qu’épidémique (poussée inhabituelle)."
+],
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Impasse parasitaire",
+"Situation où le parasite entre chez l’Homme mais n’y accomplit <b>jamais</b> son cycle : il n’atteint pas le stade adulte et ne pond pas. On ne trouve donc <b>aucun œuf</b> dans les selles, et le diagnostic est <b>sérologique</b> : toxocarose, larva migrans cutanée, échinococcose. En virologie, l’homme est de même un <b>cul-de-sac épidémiologique</b> pour le West Nile."
 ]
 ],
 "ed-palu": [
@@ -569,6 +621,14 @@
 [
 "Quasi-espèce",
 "Nuage de variants proches coexistant chez un même patient, conséquence de l’absence de relecture des polymérases à ARN."
+],
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
 ]
 ],
 "viro3": [
@@ -729,6 +789,22 @@
 [
 "Sérovaccination",
 "Associer, à la naissance d’un enfant de mère Ag HBs positive, les immunoglobulines (protection immédiate) et le vaccin (protection durable)."
+],
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
 ]
 ],
 "viro-lutte": [
@@ -2889,6 +2965,86 @@
 [
 "Témoignage",
 "Parole d’un sujet qui engage sa présence aux faits : elle vaut par la position de celui qui parle, non par la preuve."
+]
+],
+"synth-viro": [
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
+]
+],
+"viro-agents": [
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
+]
+],
+"para-agents": [
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
+],
+[
+"Impasse parasitaire",
+"Situation où le parasite entre chez l’Homme mais n’y accomplit <b>jamais</b> son cycle : il n’atteint pas le stade adulte et ne pond pas. On ne trouve donc <b>aucun œuf</b> dans les selles, et le diagnostic est <b>sérologique</b> : toxocarose, larva migrans cutanée, échinococcose. En virologie, l’homme est de même un <b>cul-de-sac épidémiologique</b> pour le West Nile."
+]
+],
+"synth-para": [
+[
+"Autochtone",
+"Se dit d’une infection contractée <b>sur place</b>, sans voyage : le cycle de transmission — vecteur, réservoir ou aliment — existe localement. En France : hépatite E (porc, gibier), West Nile en Camargue, hantavirus du nord-est, leishmaniose méditerranéenne, et désormais quelques cas de dengue et de chikungunya dans le sud, depuis l’installation du moustique tigre."
+],
+[
+"Exotique (importé)",
+"Se dit d’une infection <b>importée</b> : le patient s’est contaminé à l’étranger, en zone d’endémie, et arrive avec sa maladie ; l’agent ne circule pas ici. Paludisme, histoplasmose, trypanosomiases. C’est pourquoi la première question devant une fièvre au retour est celle du <b>voyage</b>."
+],
+[
+"Zoonose",
+"Maladie <b>transmise de l’animal à l’Homme</b>. Le réservoir est animal : l’agent s’y maintient même sans cas humain, ce qui rend l’éradication très difficile. Rage, grippe aviaire, SARS-CoV-2, hantavirus, Ebola, mpox, toxoplasmose, leishmaniose, échinococcose, trichinellose."
+],
+[
+"Anthroponose",
+"Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
+],
+[
+"Impasse parasitaire",
+"Situation où le parasite entre chez l’Homme mais n’y accomplit <b>jamais</b> son cycle : il n’atteint pas le stade adulte et ne pond pas. On ne trouve donc <b>aucun œuf</b> dans les selles, et le diagnostic est <b>sérologique</b> : toxocarose, larva migrans cutanée, échinococcose. En virologie, l’homme est de même un <b>cul-de-sac épidémiologique</b> pour le West Nile."
 ]
 ]
 }
