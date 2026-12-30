@@ -148,3 +148,7 @@ table.anx-tab{display:table;width:100%;border-collapse:collapse;font-size:14.5px
 table.anx-tab th{background:var(--a-goldl,#f6efdd);color:var(--a-gold2,#8a6514);font-weight:700;font-size:13.5px;text-align:left;padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf)}
 table.anx-tab td{padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf);vertical-align:top}
 
+
+/* encadrés entre les pages : couleurs écrites en dur pour le thème clair, inversées en thème foncé (images épargnées) */
+html[data-theme=dark] .addx,html[data-theme=royal] .addx,html[data-theme=vert] .addx{filter:invert(.89) hue-rotate(180deg)}
+html[data-theme=dark] .addx img,html[data-theme=royal] .addx img,html[data-theme=vert] .addx img{filter:invert(1) hue-rotate(180deg)}

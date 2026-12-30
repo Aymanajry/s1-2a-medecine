@@ -1,6 +1,6 @@
 const CACHE = 's1-2a-v1';
-const SHELL = ['./', 'index.html', 'manifest.json', 'files.json', 'data/courses.json', 'data/text.json', 'data/qcm.json', 'data/rappels.json', 'data/pdfs.json', 'pdf.js', 'c/view.css', 'c/view.js', 'icon-192.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
+const SHELL = ['./', 'index.html', 'manifest.json', 'files.json', 'data/courses.json', 'data/text.json', 'data/qcm.json', 'data/rappels.json', 'data/pdfs.json', 'data/marges.json', 'pdf.js', 'c/view.css', 'c/view.js', 'icon-192.png'];
+self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 /* Mises à jour dès la première ouverture : au lancement, on lit files.json sur le réseau (3 s au plus).
    Si sa version a changé, les fichiers listés dans « chg » sont « périmés » : le réseau passe d'abord, le cache sert de secours. */
@@ -25,6 +25,7 @@ async function neuf(c, r, n) { // copie fraîche, puis le fichier n'est plus pé
 }
 self.addEventListener('fetch', e => {
   const r = e.request; if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
+  if (r.cache === 'no-store') return; // vérification de version : toujours le réseau
   const n = nom(r.url);
   if (/^(v\/[^/]+\.mp4|pdf\/[^/]+\.pdf)$/.test(n)) return; // vidéos et PDF : lecture directe (requêtes partielles), hors du cache
   e.respondWith(caches.open(CACHE).then(async c => {

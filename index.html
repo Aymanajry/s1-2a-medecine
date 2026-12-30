@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="light">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>S1 2A médecine 2026/2027</title>
 <meta name="claude:search" content="Application de révision qui regroupe des fiches de cours de deuxième année de médecine par matière (biochimie, biologie cellulaire, SSH, imagerie, neurosciences, génétique, parasitologie-mycologie, virologie) avec leurs pages de QCM, une banque de QCM commune pour des examens blancs notés au barème EDN, la liste des questions ratées et un planning de relecture à J+1, J+7 et J+30 synchronisé entre appareils. On choisit une matière, on lit la fiche page par page, on ouvre ses QCM intégrés et on coche sa progression. Fond blanc, titres dorés et touches de noir, cartes de matières, recherche plein texte dans tous les cours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -211,6 +211,12 @@ html[data-theme=vert] .qframe{background:#0b231a}html[data-theme=vert]{color-sch
 .bnav{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:46px;height:92px;border-radius:14px;border:1px solid var(--gold);background:var(--black);color:#d9b45a;font:700 30px/1 var(--sans);cursor:pointer;opacity:.9}
 .bnav:disabled{opacity:.2;cursor:default}
 .bnav.prev{left:8px}.bnav.next{right:8px}
+.bzo{position:absolute;left:10px;bottom:10px;z-index:7;display:flex;border:1px solid var(--gold);border-radius:12px;overflow:hidden;background:var(--black);opacity:.92}
+.bzo button{min-width:44px;min-height:40px;padding:0 9px;border:0;background:none;color:var(--ond,#e9c877);font:700 19px/1 var(--sans);cursor:pointer}.bzo button+button{border-left:1px solid #d9b45a55}.bzo .bzv{font-size:13.5px;min-width:60px}.bzo button:disabled{opacity:.35;cursor:default}.bzo button:focus-visible{outline:2px solid var(--ond,#e9c877);outline-offset:-3px}
+html[data-plein] header.top,html[data-plein] .cbar,html[data-plein] .bhint{display:none!important}@supports (padding:env(safe-area-inset-top)){header.top{padding-top:env(safe-area-inset-top)}}
+html[data-plein] body{overflow:hidden}
+html[data-plein] .book{padding-top:env(safe-area-inset-top)}html[data-plein] .bnav{width:26px;height:74px;font-size:19px;border-radius:9px;opacity:.5}html[data-plein] .bnav:disabled{opacity:.12}html[data-plein] .bnav.prev{left:1px}html[data-plein] .bnav.next{right:1px}
+html[data-plein] .bzo,html[data-plein] .pgn{opacity:.72}html[data-plein] .bzo:focus-within,html[data-plein] .pgn:focus-within{opacity:1}html[data-plein] .pgn{right:10px;bottom:10px;padding:5px 12px}html[data-plein] .bzo button{min-height:36px}
 .bhint{position:absolute;left:0;right:0;bottom:2px;margin:0;text-align:center;font-size:11.5px;color:var(--mute);pointer-events:none}
 @media (max-width:760px){html[data-lire] .cbar .status{display:none}html[data-lire] .cbar h1{font-size:15px}html[data-lire] .cbar .wrap{padding-block:6px}}
 @media (max-width:760px){.bnav{width:34px;height:62px;font-size:21px;border-radius:10px}.bnav.prev{left:2px}.bnav.next{right:2px}.bhint{display:none}}
@@ -608,7 +614,7 @@ function course(id, mode, page){
   pageObs?.disconnect();
   if (bookRz) { removeEventListener('resize', bookRz); bookRz = null; }
   if (bookKey) { removeEventListener('keydown', bookKey); bookKey = null; }
-  delete document.documentElement.dataset.lire;
+  delete document.documentElement.dataset.lire; delete document.documentElement.dataset.plein;
   const target = page || 0;
   if (mode === 'qcm') { body.append(qzone(c)); scrollTo(0,0); return; }
   if (mode === 'video' && c.v) { body.append(vzone(c)); scrollTo(0,0); return; }
@@ -646,6 +652,8 @@ function course(id, mode, page){
 let vjsP = null;
 const vjsFrais = () => vjsP ||= fetch('c/view.js', {cache:'reload'}).then(() => {}, () => {});
 
+let margesP; const marges = () => margesP ||= fetch('data/marges.json').then(r => r.json()).catch(() => { margesP = null; return {}; });
+
 /* lecture en livre : deux pages visibles, on tourne de droite à gauche */
 function lectMode(){ try { const m = localStorage.getItem('lecture'); return m === 'book' || m === 'page' ? m : 'scroll'; } catch { return 'scroll'; } }
 function bookView(c, id, p, target, pages){
@@ -654,18 +662,29 @@ function bookView(c, id, p, target, pages){
     <button class="bnav prev" type="button" aria-label="Pages précédentes" disabled>‹</button>
     <iframe class="fiche" data-src="c/${id}.html" title="${esc(c.t)}"></iframe>
     <button class="bnav next" type="button" aria-label="Pages suivantes">›</button>
-    <p class="bhint">${pages === 2 ? 'Deux pages à la fois' : 'Une page à la fois'} · flèches ← → du clavier, boutons ‹ ›, ou glisse le doigt pour tourner les pages.</p></div>
+    <div class="bzo" role="group" aria-label="Taille des pages"><button type="button" class="bzm" aria-label="Réduire">−</button><button type="button" class="bzv" aria-label="Revenir à la page entière"></button><button type="button" class="bzp" aria-label="Agrandir">+</button><button type="button" class="bzf" aria-pressed="false" aria-label="Plein écran" title="Plein écran">⛶</button></div>
+    <p class="bhint">${pages === 2 ? 'Deux pages à la fois' : 'Une page à la fois'} · flèches ← → du clavier, boutons ‹ ›, ou glisse le doigt pour tourner les pages · + et − pour la taille.</p></div>
     <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="${n0}"> / ${c.n}</form>`;
   document.documentElement.dataset.lire = pages;
   const fr = body.querySelector('iframe.fiche'), pgi = $('#pgi');
   vjsFrais().then(() => { if (fr.isConnected) fr.src = fr.dataset.src; });
   const prev = body.querySelector('.bnav.prev'), next = body.querySelector('.bnav.next');
   const post = m => { try { fr.contentWindow.postMessage(m, '*'); } catch {} };
-  const fitH = () => { fr.style.height = Math.max(320, innerHeight - fr.getBoundingClientRect().top - 10) + 'px'; };
+  const root = document.documentElement, fitH = () => { fr.style.height = Math.max(320, innerHeight - fr.getBoundingClientRect().top - (root.dataset.plein ? 0 : 10)) + 'px'; };
   scrollTo(0, 0); fitH();
   bookRz = () => fitH(); addEventListener('resize', bookRz);
-  fr.addEventListener('load', () => { fitH(); setTimeout(fitH, 250); post({book:1, pages, page:n0}); });
+  fr.addEventListener('load', () => { fitH(); setTimeout(fitH, 250); marges().then(m => post({book:1, pages, page:n0, z, crop:m[id]})); });
   prev.onclick = () => post({bnav:-1}); next.onclick = () => post({bnav:1});
+  /* taille des pages : 100 % = page entière à l'écran ; le choix est retenu, séparément pour une et deux pages */
+  const ZS = [1, 1.25, 1.5, 1.75, 2, 2.5, 3, 4], zk = 'zoom' + pages, zv = body.querySelector('.bzv'), zp = body.querySelector('.bzp'), zm = body.querySelector('.bzm'), zf = body.querySelector('.bzf');
+  let z = 1; try { z = ZS.includes(+localStorage.getItem(zk)) ? +localStorage.getItem(zk) : 1; } catch {}
+  const zset = (v, dit) => { z = v; zv.textContent = Math.round(z * 100) + ' %'; zm.disabled = z === ZS[0]; zp.disabled = z === ZS.at(-1); if (dit) { try { localStorage.setItem(zk, z); } catch {} post({bz:z}); } };
+  const zstep = d => zset(ZS[Math.max(0, Math.min(ZS.length - 1, ZS.indexOf(z) + d))], 1);
+  zset(z); zp.onclick = () => zstep(1); zm.onclick = () => zstep(-1); zv.onclick = () => zset(1, 1);
+  const plein = on => { if (on) root.dataset.plein = 1; else delete root.dataset.plein; zf.setAttribute('aria-pressed', !!on); zf.textContent = on ? '☰' : '⛶'; zf.title = on ? 'Afficher le menu' : 'Plein écran'; zf.setAttribute('aria-label', zf.title); scrollTo(0, 0); fitH(); };
+  zf.onclick = () => { const on = !root.dataset.plein; try { localStorage.setItem('plein', on ? 1 : 0); } catch {} plein(on); };
+  const zkey = k => { if (k === '+' || k === '=') zstep(1); else if (k === '-') zstep(-1); else if (k === '0') zset(1, 1); else if (k === 'Escape' && root.dataset.plein) plein(0); };
+  let gp = '1'; try { gp = localStorage.getItem('plein') ?? '1'; } catch {} if (gp !== '0') plein(1); // plein écran d'office en lecture, sauf si on a rouvert le menu
   let sx = null, sy = 0;   // glissé sur les marges, hors du cadre de la fiche
   const zone = body.querySelector('.book');
   zone.addEventListener('pointerdown', e => { sx = e.clientX; sy = e.clientY; });
@@ -673,7 +692,8 @@ function bookView(c, id, p, target, pages){
     if (Math.abs(dx) > 30 && Math.abs(dx) > Math.abs(dy)) post({bnav: dx < 0 ? 1 : -1}); });
   bookKey = e => { if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown') { post({bnav:1}); e.preventDefault(); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { post({bnav:-1}); e.preventDefault(); } };
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { post({bnav:-1}); e.preventDefault(); }
+    else if (!e.ctrlKey && !e.metaKey && !e.altKey) zkey(e.key); };
   addEventListener('keydown', bookKey);
   $('#pgn').onsubmit = e => { e.preventDefault(); post({bgo: Math.max(1, Math.min(c.n, parseInt(pgi.value) || 1))}); pgi.blur(); };
   ficheMsg = e => {
@@ -684,6 +704,7 @@ function bookView(c, id, p, target, pages){
       if (p.page !== d.bpage) { p.page = d.bpage; persist(); }
       prev.disabled = d.bi <= 1; next.disabled = d.bi >= d.bn;
     }
+    if (d.bkey) zkey(d.bkey);
     if (d.go) post({bgo:d.go});
     if (d.qcm) location.hash = 'c-' + id + '-qcm';
   };
@@ -886,7 +907,7 @@ async function search(q){
 }
 
 function route(){
-  clearInterval(timerI);
+  clearInterval(timerI); delete document.documentElement.dataset.plein;
   const h = decodeURIComponent(location.hash.slice(1)).replace(/^c-fc[1-4](?=$|-)(-p\d+)?/, 'c-viro-lutte');
   $$('.nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h || (h === 'session' && a.getAttribute('href') === '#banque')));
   let m;
@@ -937,6 +958,9 @@ addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.q
   navigator.serviceWorker.register('sw.js').then(async()=>{
     await navigator.serviceWorker.ready;
     let v=null,F; try{ F=await (await fetch('files.json',{cache:'no-store'})).json(); v=F.v; }catch(e){ return; }
+    // nouvelle version pendant que l'application restait ouverte : on recharge au retour, sauf pendant une série de QCM
+    document.addEventListener('visibilitychange',async()=>{ if(document.hidden||/^session|-qcm$/.test(location.hash.slice(1))) return;
+      try{ const n=(await (await fetch('files.json',{cache:'no-store'})).json()).v; if(n!==v) location.reload(); }catch(e){} });
     if(String(localStorage.getItem(KEY))===String(v)) return;
     show(''+(localStorage.getItem(KEY)?'Mise à jour des cours disponible. Télécharger ?':'Télécharger les cours et QCM (≈ '+Math.round(F.bytes/1048576)+' Mo) pour les avoir hors ligne ?')+' <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
     box.querySelector('#ofgo').onclick=download; box.querySelector('#ofx').onclick=()=>box.hidden=true;

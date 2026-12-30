@@ -75,3 +75,9 @@ Dans les **cours**, marquer d'une **étoile dorée** les notions déjà tombées
 
 - Par défaut, s'appuyer sur de **vraies images médicales trouvées en ligne** (photos cliniques, microscopie, imagerie), **libres de droits** et citées : auteur, source, licence.
 - Les **schémas dessinés** (SVG/HTML) sont appréciés mais coûteux : n'en produire **que sur demande explicite**.
+
+## Taille des pages en lecture
+
+En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-tête masqué (`html[data-plein]`, bouton ☰ pour le revoir, choix retenu), marges vides rognées, page simple grossie sur écran large, boutons − / % / + (`.bzo` dans `index.html`, `zoome` dans `c/view.js`). L'utilisateur lit surtout sur **iPad, application installée** : tester en 1366 × 1000 et 1024 × 1342.
+- `data/marges.json` = `{id: [gauche, haut, droite, bas]}`, mesuré au pixel. **Après toute création ou modification de `c/<id>.html`, relancer `node tools/marges.js $PWD <id>`**, sinon du contenu peut être coupé.
+- `sw.js` laisse passer les requêtes `no-store` ; au retour dans l'application, elle se recharge si `files.json` a changé de version (sauf pendant des QCM). Tout fichier de `SHELL` doit exister.
