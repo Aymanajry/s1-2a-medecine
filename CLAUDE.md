@@ -81,3 +81,11 @@ Dans les **cours**, marquer d'une **étoile dorée** les notions déjà tombées
 En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-tête masqué (`html[data-plein]`, bouton ☰ pour le revoir, choix retenu), marges vides rognées, page simple grossie sur écran large, boutons − / % / + (`.bzo` dans `index.html`, `zoome` dans `c/view.js`). L'utilisateur lit surtout sur **iPad, application installée** : tester en 1366 × 1000 et 1024 × 1342.
 - `data/marges.json` = `{id: [gauche, haut, droite, bas]}`, mesuré au pixel. **Après toute création ou modification de `c/<id>.html`, relancer `node tools/marges.js $PWD <id>`**, sinon du contenu peut être coupé.
 - `sw.js` laisse passer les requêtes `no-store` ; au retour dans l'application, elle se recharge si `files.json` a changé de version (sauf pendant des QCM). Tout fichier de `SHELL` doit exister.
+
+## Thèmes (mêmes couleurs que l'application du S2)
+
+- **Clair** : page beige `#f3ede1`, cadres `#faf6ec`, bandeaux noirs `#171310`, titres et filets or/brun. **Sombre** : marron mat `#2c231b`, texte crème, or mat. Bordeaux (`royal`) et vert inchangés. Ne pas remettre d'indigo, de violet ni de blanc pur.
+- **Encadrés de clarification et de correction en turquoise dans les quatre thèmes** (`.rose`, `.clr`, et les encadrés équivalents des cours convertis depuis un PDF).
+- Dans les figures, un élément qui doit rester rouge porte `rgs` (trait), `rgf` (fond vif), `rgp` (fond pâle) ou `rgt` (texte). Si une légende nomme une couleur, vérifier qu'elle correspond au dessin.
+- Accueil : vignettes de matière avec anneau d'avancement. Vérifier toute nouvelle page dans les quatre thèmes.
+- Les PDF gardent les anciennes couleurs (demande de l'utilisateur) tant qu'ils ne sont pas régénérés.
