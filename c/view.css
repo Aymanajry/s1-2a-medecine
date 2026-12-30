@@ -147,3 +147,16 @@ html[data-theme=vert] div.et1::after,html[data-theme=vert] div.et2::after,html[d
 table.anx-tab{display:table;width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px}
 table.anx-tab th{background:var(--a-goldl,#f6efdd);color:var(--a-gold2,#8a6514);font-weight:700;font-size:13.5px;text-align:left;padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf)}
 table.anx-tab td{padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf);vertical-align:top}
+
+/* thème azur : blanc, azur et doré */
+html[data-theme=azur] body{color:#0f2742}
+html[data-theme=azur] .pf{background:#ffffff}
+html[data-theme=azur] h1{color:#07497d}
+html[data-theme=azur] h2{background:#0b63a6;border-bottom:2px solid #d9b45a}
+html[data-theme=azur] h3,html[data-theme=azur] h4{color:#07497d}
+html[data-theme=azur] .sub,html[data-theme=azur] .ft,html[data-theme=azur] .cap{color:#4e6782}
+html[data-theme=azur] th{background:#e6f1fb;color:#07497d;border-color:#cde0f5}
+html[data-theme=azur] td{border-color:#dce7f3}
+html[data-theme=azur] span.et1,html[data-theme=azur] span.et2,html[data-theme=azur] span.et3,
+html[data-theme=azur] div.et1::after,html[data-theme=azur] div.et2::after,html[data-theme=azur] div.et3::after{color:#bf8b2c}
+html[data-theme=azur]{--a-bg:#f7fbff;--a-card:#fff;--a-ink:#0f2742;--a-mute:#4e6782;--a-line:#cde0f5;--a-gold:#bf8b2c;--a-gold2:#8f6616;--a-goldl:#fcf3e0;--a-blue:#07497d;--a-sc:#eef6fe}
