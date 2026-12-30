@@ -89,3 +89,4 @@ En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-têt
 - Dans les figures, un élément qui doit rester rouge porte `rgs` (trait), `rgf` (fond vif), `rgp` (fond pâle) ou `rgt` (texte). Si une légende nomme une couleur, vérifier qu'elle correspond au dessin.
 - Accueil : vignettes de matière avec anneau d'avancement. Vérifier toute nouvelle page dans les quatre thèmes.
 - Les PDF gardent les anciennes couleurs (demande de l'utilisateur) tant qu'ils ne sont pas régénérés.
+- Mise en page : après conversion d'un cours, chercher les grands vides sous un bloc à deux colonnes ; `<style id="serre">` (toxo, ed-candidoses) remonte ce qui est dessous.
