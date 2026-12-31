@@ -28,7 +28,7 @@
 | **CED-9** | Famille **Bcl-2** | **Protecteur** | **Plus de mort** |
 | **CED-4** | **Apaf-1** | Adaptateur | Moins de mort |
 | **CED-3** | **Caspases** | **Exécuteurs** (« ciseaux ») | Moins de mort |
->> Stress > **BH3-only** neutralisent Bcl-2 > **Bax, Bak** percent la **membrane mitochondriale externe** > **Cytochrome c** ★ dans le cytosol > **Apoptosome** ★★ avec Apaf-1 > **Caspase 9** > **Caspases 3 et 7** ★★
+>> Stress > **BH3-only** neutralisent Bcl-2 > **Bax, Bak** percent la **membrane mitochondriale externe** > **Cytochrome c** ★ dans le cytosol > **Apoptosome** ★★ avec Apaf-1 > **Caspase 9**, puis **3 et 7** ★★
 - **Anti-apoptotiques** : Bcl-2, Bcl-xL, Mcl-1. **Pro-apoptotiques** : Bax, Bak, BH3-only.
 - Voie **extrinsèque** (complément) : FasL ou TNF → récepteur de mort → FADD → **caspase 8** ★★ → caspase 3.
 ! Chez le ver : Le protecteur CED-9 n'a que ce rôle, et la **mitochondrie n'intervient pas**. La famille Bcl-2 de l'homme contient des protecteurs **et** des tueurs.
