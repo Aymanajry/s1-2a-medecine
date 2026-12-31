@@ -1,0 +1,90 @@
+# Les quatre champignons du cours | p. 1-2, 26
+| | **Dermatophytes** | **Malassezia** | **Candida** | **Cryptococcus** |
+| Type | **Filamenteux**, aiment la **kératine** | Levure, aime les **graisses** | Levure qui bourgeonne | Levure **encapsulée** |
+| Origine | Sol, animal, homme | Commensal de la peau | Commensal : **notre propre souche** | Environnement, **inhalation** |
+| Atteinte | Cheveux, peau, ongles | Peau grasse | Muqueuses, plis, **sang** | **Méninges**, poumon |
+| Terrain | Enfant, sportif | Chaleur, séborrhée | Antibiotiques, diabète, réanimation | **VIH, CD4 < 100** |
+| Examen clé | Examen direct, culture | **Scotch-test** | **Milieu chromogène, hémoculture** | **Encre de Chine**, antigène |
+# Dermatophytes : généralités | p. 2-4
+- **Trois genres** : __Microsporum__, __Trichophyton__, __Epidermophyton__. ★★ Forme sexuée : **Arthroderma**. ★★
+| Origine | Réaction | Exemples |
+| **Géophile** (sol) | Très inflammatoire | __M. gypseum__ |
+| **Zoophile** (animal) | Très inflammatoire | **M. canis** (chat, chien), __T. verrucosum__, __T. mentagrophytes__ |
+| **Anthropophile** (homme) ★ | Peu inflammatoire, chronique | **T. rubrum**, __E. floccosum__, __T. interdigitale__ |
+# Les teignes | p. 4-6
+: Teigne : atteinte des **cheveux ou des poils** par un dermatophyte. Surtout l'**enfant**.
+| | **Microsporique** | **Trichophytique** | **Favus** | **Kérion** |
+| Agent | **M. canis** (80 % en France) | __T. violaceum__, __T. tonsurans__ | **T. schoenleinii** seul | __T. mentagrophytes__, __T. verrucosum__ |
+| Spores | Dedans **et** autour | **Dedans** seulement | Peu ; **godets** | Dedans et autour |
+| Plaques | **Grandes**, peu nombreuses | **Petites**, nombreuses | Croûtes jaunes | Placard **suppuré** |
+| Lampe de Wood | **Verte** | **Négative** | Verte | Négative |
+| Repousse | Oui | Oui | **Non** : cicatrice | En général oui |
+- Teignes microsporique et trichophytique = **tondantes** : le cheveu casse, le **bulbe est respecté**.
+- **Sycosis** : équivalent du kérion sur la **barbe**, souvent pris à tort pour une infection bactérienne.
+# Peau et ongles | p. 6-8
+| Lésion | À reconnaître | Agents |
+| **Herpès circiné** (peau glabre) | **Anneau** à bord rouge et squameux, centre clair ; on prélève **en périphérie** | __M. canis__, __T. rubrum__ |
+| **Eczéma marginé de Hébra** | **Grands plis**, en papillon | **E. floccosum**, __T. rubrum__ |
+| **Pied d'athlète** | Entre les orteils ; chaleur et humidité | __T. rubrum__, __T. interdigitale__ |
+| **Onychomycose** | Part du **bord libre**, sans inflammation autour ; traitement de **plusieurs mois** ★ | __T. rubrum__ |
+! Ongle : **dermatophyte** = début au **bord libre**. **Candida** = début par un **périonyxis** (bourrelet rouge autour de l'ongle).
+# Diagnostic et traitement des dermatophyties | p. 9-11
+>> Prélever avant de traiter > Examen direct (minutes) > Culture (jusqu'à 4 semaines) > Espèce
+- Culture sur **Sabouraud + antibiotiques + actidione** ★, 20-30 °C. L'examen direct dit « un champignon » ; la culture dit **lequel**.
+| Espèce | Indice au laboratoire |
+| __M. canis__ | Macroconidies en **navette**, rugueuses |
+| __T. rubrum__ | **Pigment rouge** au verso |
+| __T. mentagrophytes__ | **Vrilles** |
+| __T. schoenleinii__ | **Chandeliers** |
+| __E. floccosum__ | **Régime de bananes** |
+- Traitement : **griséofulvine** ou **terbinafine** ; **itraconazole** si forme étendue. **T. indotineae** : émergent, étendu, **résistant à la terbinafine**, transmis entre humains.
+# Malassezioses | p. 11-13
+- Levures **commensales** des zones grasses. Facteurs : chaleur, humidité, corps gras, grossesse, corticoïdes, immunodépression.
+| Forme | Aspect |
+| **Pityriasis versicolor** | Macules **chamois**, finement squameuses, haut du tronc |
+| **Dermite séborrhéique** | Rougeurs squameuses, ailes du nez |
+| **Pityriasis capitis** | Pellicules |
+| **Folliculite** | Papules du dos |
+| **Fongémie** | Prématuré ou patient nourri par perfusion de lipides |
+- Diagnostic : lampe de Wood **jaune** ; **scotch-test** : levures **en grappes** et **filaments courts**. Culture sur milieu **enrichi en lipides**.
+- Traitement : **kétoconazole** local ★ ; imidazolés pour la dermite ; voie orale si récidives.
+# Candida : espèces et formes superficielles | p. 13-16
+| Espèce | À retenir |
+| **C. albicans** | La plus fréquente ; tube digestif, muqueuses |
+| **C. glabrata** | Tube digestif, voies urinaires |
+| **C. parapsilosis** | **Peau**, cathéters |
+| **C. tropicalis** | Environnement |
+| **C. krusei** | Produits laitiers |
+| **C. auris** | **Multirésistant**, transmission **entre patients**, épidémies hospitalières |
+- Terrain : macération, âges extrêmes, **grossesse, diabète, VIH**, **antibiotiques à large spectre**, corticoïdes.
+- Formes : **muguet**, **perlèche**, vulvovaginite, balanite, intertrigo, siège du nourrisson, périonyxis.
+- **VIH** : la candidose **oro-pharyngée** est la mycose la plus fréquente, quasi constante sous 400 CD4.
+- Diagnostic : **examen direct**, culture sur Sabouraud et **milieu chromogène** (une couleur par espèce).
+| Leucorrhées | **Candida** | **Trichomonas** |
+| Aspect | Blanches, **lait caillé** | Mousseuses, verdâtres, **malodorantes** |
+| Sexuellement transmise ? | **Non** | **Oui** |
+| Traitement | Antifongique | **Métronidazole**, avec le partenaire |
+# Candidoses invasives | p. 16-21
+>> Colonisation > Invasion (filaments, enzymes) > Candidémie > Œil, peau, foie, rate, rein
+- Portes d'entrée : **tube digestif** d'abord, **cathéter**, site opératoire, greffon.
+- **C. albicans** : 5e agent des infections **nosocomiales**. Jusqu'à **40 % de décès** en réanimation.
+- Signe d'appel : **fièvre qui résiste aux antibiotiques** chez un patient à risque.
+| Examen | Ce qu'il apporte |
+| **Hémoculture** | **Référence** ; espèce et sensibilité ; **négative une fois sur deux** |
+| **Mannane** | Antigène de Candida, parfois positif avant l'hémoculture |
+| **Bêta-1,3-glucane** | Presque tous les champignons, **sauf cryptocoque et Mucorales** |
+| **Anticorps** | Présomption ; peu utiles chez le neutropénique |
+| **PCR** | Utile dans les **tissus** |
+| **MALDI-TOF** | Nomme l'espèce à partir d'une colonie |
+= Le délai compte : **10 % de décès si le diagnostic est fait à 12 h, 37 % à 48 h**. On cherche toujours une atteinte de l'**œil** (fond d'œil).
+# Cryptococcose | p. 21-25
+- **C. neoformans** : fientes de **pigeon**. Mycose opportuniste majeure du **VIH** (Afrique subsaharienne).
+>> Inhalation > Poumon : dormance dans les macrophages > Immunodépression > Méningo-encéphalite
+- **Capsule** ★ : facteur de virulence n° 1. Elle **bloque la phagocytose**, résiste au complément et aux anticorps, oriente la réponse vers le profil **Th2**.
+- Clinique : début **insidieux et progressif**, associé à une forme disséminée ★★★ ; **hypertension intracrânienne** ; signes méningés souvent discrets.
+| Examen | Résultat |
+| **Encre de Chine** sur le liquide cérébro-spinal | Levure entourée d'un **halo clair** ; en urgence |
+| **Antigène capsulaire** | Sang et liquide cérébro-spinal ; très performant |
+| **Culture** | Confirme ; Sabouraud **sans actidione** |
+| **Hémocultures** ★ | Positives dans la forme disséminée |
+>> Induction 2 semaines : amphotéricine B + 5-FC > Consolidation 8 semaines : fluconazole 400 mg > Maintenance 6 à 12 mois : fluconazole 200 mg

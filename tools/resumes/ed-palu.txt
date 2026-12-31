@@ -1,0 +1,55 @@
+# Le cas en une minute | p. 1-3
+- Patient de retour de **Guinée**, sous **abatacept** (immunosuppresseur) pour une polyarthrite, **sans traitement préventif**.
+>> J0 : retour, aucun signe > J5 : gêne respiratoire, prise pour de l'asthme > J12 : fièvre toutes les 48 h > J15 : parasitémie 43,2 % > Nuit : convulsions, réanimation
+= **Fièvre au retour d'une zone d'endémie** = paludisme jusqu'à preuve du contraire. **Avec des troubles neurologiques** = **neuropaludisme** jusqu'à preuve du contraire.
+# Que demander, que chercher | p. 3-7
+| Interrogatoire | Pourquoi |
+| **Pays, dates** | L'incubation dépend de l'espèce |
+| **Traitement préventif** | Pris ? correctement ? |
+| **Autres traitements, terrain** | Immunodépression, interactions |
+| **Signes associés** | Conscience, respiration, **diarrhée** (3 examens de selles sur 10 jours) |
+
+| Examen | Apport | Limite |
+| **Frottis mince** | **Espèce, parasitémie** | Moins sensible |
+| **Goutte épaisse** | **Plus sensible** | Espèce difficile |
+| **Test rapide** (antigène) | Rapide | Appoint ; reste positif des semaines |
+| **PCR** | La plus sensible | **Pas pour le suivi** : ADN de parasites morts |
+- Tube **EDTA**, résultat en **moins de 2 heures**, **téléphoné** au clinicien. Toujours des **hémocultures** en plus.
+# Du cycle aux signes | p. 4-6
+| Étape | Signe |
+| **Foie** | Silence (incubation), parfois cytolyse |
+| **Éclatement des hématies** | **Fièvre tierce**, hémolyse |
+| **Adhésion aux capillaires** | **Défaillance** du cerveau, du poumon, du rein |
+| **Rate** | **Thrombopénie** |
+# Lire le bilan du patient | p. 8-10
+| Anomalie | Mécanisme |
+| **Plaquettes basses** | Retenues par la **rate** |
+| **LDH et bilirubine hautes**, puis hémoglobine en baisse | **Hémolyse** |
+| **ASAT, ALAT, γGT hautes** | Atteinte du **foie** (et hémolyse pour les ASAT) |
+| **Créatinine 115 µmol/L** | Rein touché, mais **sous le seuil** de gravité (265) |
+| **Lactates 5,2 mmol/L, acidose** | Manque d'**oxygène** dans les tissus |
+| **CRP 278 mg/L** | Inflammation majeure |
+# Critères de gravité | p. 11-12
+| Critère | Seuil | Patient |
+| **Neurologique** | Confusion, coma, convulsions | **Oui** |
+| **Respiratoire** | Détresse respiratoire | **Oui** |
+| **Circulatoire** | Choc, drogues vasoactives | **Oui** |
+| **Acidose** | Bicarbonates < 15 mmol/L ou pH < 7,35 | **Oui** |
+| **Lactates** | > 2 mmol/L | **Oui** |
+| **Parasitémie** | **> 4 %** | **Oui** : 43,2 % |
+| **Ictère** | Bilirubine > 50 µmol/L | **Oui** : 56 |
+| Rein | Créatinine > 265 µmol/L | Non |
+| Anémie | Hémoglobine < 7 g/dL | Non |
+| Hypoglycémie | < 2,2 mmol/L | Non |
+! Piège : **un seul critère suffit**. La **thrombopénie** et une anémie modérée **n'en sont pas**.
+# Traiter et suivre | p. 12-14
+>> Artésunate IV à H0, H12, H24 > Puis 1 dose par jour (3 à 9 doses) > Relais oral 3 jours
+| Suivi | Objectif |
+| **J3** | Parasitémie **< 25 % de la valeur initiale** |
+| **J7, J28** | Parasitémie **nulle** |
+| **J3, J7, J28** | Numération : **hémolyse retardée** après artésunate |
+- On suit la parasitémie car des **résistances** existent. Les **gamétocytes** ne se comptent pas.
+- **Sans critère de gravité** : combinaison à base d'artémisinine **par la bouche**, d'emblée.
+# Prochain voyage | p. 14-15
+- **Moustiquaire imprégnée**, vêtements longs, **répulsif après la crème solaire**. Bracelets et huiles essentielles : inefficaces.
+- **Atovaquone-proguanil** en premier choix ; **doxycycline** : **photosensibilité** ; **méfloquine** : troubles neuropsychiques, abandonnée. Consultation spécialisée si traitement immunosuppresseur.

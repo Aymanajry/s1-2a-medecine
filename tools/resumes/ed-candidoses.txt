@@ -1,0 +1,52 @@
+# Le cas en une minute | p. 1-3
+>> J0 : né à 30 SA, réanimation > J13 : plis rouges à enduit blanc, sous antibiotiques > J34 : fièvre qui persiste sous antibiotiques
+= La **même levure**, avec les **mêmes facteurs**, passe de la **peau** au **sang**.
+# Pourquoi Candida devient pathogène | p. 3-5
+- **Levure commensale et opportuniste** (tube digestif, muqueuses). **C. albicans** domine. **C. krusei** résiste **naturellement au fluconazole**.
+| Équilibre rompu | Exemple |
+| **Flore** détruite | **Antibiotiques à large spectre** |
+| **Barrière** rompue | Macération, **cathéter**, chirurgie abdominale |
+| **Immunité** affaiblie | Prématurité, VIH, neutropénie |
+
+| Défense | Protège surtout | Si elle manque |
+| **Lymphocytes T CD4** | Les **muqueuses** | Muguet, œsophagite (**VIH**) |
+| **Polynucléaires neutrophiles** | Le **sang et les organes** | Candidose **invasive** |
+# Candidose cutanéo-muqueuse | p. 5-10
+| Forme | Signes | Terrain |
+| **Cutanée** | **Érythème des plis** + **enduit blanchâtre** | Couches, chaleur, humidité, prématurité |
+| **Muguet** | Dépôts blancs **crémeux** dans la bouche | VIH, nourrisson, **corticoïdes inhalés** (se rincer la bouche) |
+| **Œsophagienne** | Douleur en avalant | **VIH, CD4 autour de 200** : classe au stade **SIDA** |
+| **Vaginale** | Prurit, pertes en **lait caillé** | Environ **70 %** des femmes au moins une fois |
+- Diagnostic **clinique** ; un écouvillon montre les levures si besoin.
+- Traitement **local** : **éconazole** en crème, et **sécher les plis**. Par la bouche si la lésion persiste.
+# La fongémie | p. 10-13
+: Fongémie / candidémie : **champignon** dans le sang / **Candida** dans le sang.
+- **99 %** des hémocultures positives à champignon sont dues à **Candida**. Environ **un patient sur deux meurt dans le mois**. 4e cause d'infection nosocomiale du sang aux États-Unis.
+| Devant une fièvre persistante | On cherche |
+| **Numération, CRP, procalcitonine** | Infection, inflammation |
+| **Hémocultures** | Bactérie **ou** levure |
+| **Mannane, bêta-D-glucane** | Champignon |
+| **PCR virales** | Virus |
+# L'hémoculture | p. 13-16
+| Bien prélever | |
+| **Avant** tout traitement | Après **antisepsie** de la peau |
+| Flacons **bien remplis** | Le **volume** fait la sensibilité |
+| Flacons **identifiés** | Envoi **rapide** au laboratoire |
+
+| | **Avantages** | **Limites** |
+| **Hémoculture** | **Référence** ; donne l'espèce et la sensibilité | Sensibilité **50 %** ; 24 à 72 h |
+| **Mannane** | Rapide, propre à **Candida** | Sensibilité moyenne |
+| **Bêta-D-glucane** | Rapide, **presque tous les champignons** | **Faux positifs** (dialyse, compresses) |
+>> Flacon positif > Examen direct : levures > Appel du clinicien > Culture > Espèce et antifongigramme
+! Piège : **un seul flacon positif à levure suffit** : on traite, même si les autres sont négatifs. À l'inverse, une hémoculture **négative n'élimine pas** le diagnostic.
+# Traiter une candidémie | p. 16-18
+| Étape | Action |
+| **1. Dès l'appel du laboratoire** | **Échinocandine** : **caspofungine** ; **micafungine** chez le bébé |
+| **2. Espèce et sensibilité connues** | Relais par **fluconazole** si sensible ; **jamais** pour __C. krusei__ |
+| **3. Durée** | **14 jours** après la première hémoculture négative |
+| **4. En plus** | Retirer le **cathéter**, **fond d'œil**, échographie du cœur |
+
+| Famille | Cible | Exemples |
+| **Échinocandines** | **Paroi** : bêta-glucane | Caspofungine, micafungine |
+| **Azolés** | Synthèse de l'**ergostérol** | Éconazole, fluconazole, voriconazole |
+| **Polyènes** | **Ergostérol** de la membrane | Amphotéricine B, nystatine |

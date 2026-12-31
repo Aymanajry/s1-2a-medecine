@@ -1,0 +1,70 @@
+# Trois terrains, trois maladies | p. 1, 21
+| | **Immunocompétent** | **Immunodéprimé** | **Congénitale** |
+| Mécanisme | Primo-infection | Surtout **réactivation des kystes** ★★★ | **Primo-infection de la mère** ★ |
+| Gravité | **Bénigne**, 80-90 % sans signe ★★ | **Mortelle sans traitement** ★★★ | Dépend du **terme** |
+| Diagnostic | **Sérologie** | **PCR** ★ | Sérologie de la mère, **PCR** du liquide amniotique ★ |
+| Traitement | **Aucun** | Pyriméthamine + sulfadiazine | Spiramycine, puis pyriméthamine + sulfadiazine |
+# Le parasite et ses trois formes | p. 2-4
+- **Toxoplasma gondii** : **protozoaire** ★★★, sporozoaire (Apicomplexa), **intracellulaire obligatoire**, présent dans le monde entier. En France : génotype **II**.
+| Forme ★★★ | Où | Rôle | Sensible aux médicaments |
+| **Tachyzoïte** (rapide) | Toutes les cellules nucléées | **Phase aiguë**, dissémination | **Oui, la seule** |
+| **Bradyzoïte** (lent), en **kyste** | **Cerveau, muscles, rétine** ★ | **Latence à vie**, réactivation, viande | **Non** |
+| **Oocyste** | Intestin du **chat**, puis sol | **Contamination** du milieu | |
+- L'oocyste mûr contient **2 sporocystes × 4 sporozoïtes**, soit **8 sporozoïtes**. Le tachyzoïte se multiplie par **endodyogénie** (asexuée), dans une **vacuole parasitophore**.
+# Cycle et contamination | p. 5-6
+>> Chat : oocystes dans les selles > Maturation dans le sol > Proie ou homme : tachyzoïtes > Kystes à vie > Le chat mange la proie
+- **Hôte définitif** : **chat et félidés** ★★★ (reproduction sexuée). **Hôtes intermédiaires** : mammifères, **homme**, oiseaux. ★★★
+- Moins de 1 % des chats excrètent des oocystes, pendant 7 à 14 jours seulement.
+| L'homme avale ou reçoit | Source |
+| Des **kystes** | **Viande** de mammifère ou d'oiseau mal cuite ★★★ |
+| Des **oocystes** | Crudités, eau, terre, litière |
+| Des **tachyzoïtes** | **Placenta** |
+| Des **kystes** du greffon | Greffe, surtout **cœur** |
+- Détruire les kystes : **cuisson à 65 °C** ou **congélation sous −12 °C pendant 3 jours**. Fumer, saler ou micro-ondes : **pas fiables**.
+# Immunocompétent | p. 6-8
+- Signes éventuels ★ : **fièvre, adénopathies cervicales postérieures, asthénie** : **syndrome mononucléosique**. Guérison spontanée.
+| **IgM** | **IgG** | Interprétation |
+| − | − | **Non immunisé** ★ : prévention |
+| − | + | Infection **ancienne**, protégé |
+| + | − | Début d'infection ou IgM non spécifiques : **contrôle à 2-3 semaines** |
+| + | + | Récente ou non : **avidité** des IgG |
+- **IgM** : dès 7-10 jours, parfois jusqu'à **1 ou 2 ans**. **IgG** : vers 3 semaines, **à vie**.
+! Piège : ici, des **IgM ne prouvent pas** une infection récente. Une **avidité forte** exclut une infection de moins de 4 mois ; une avidité faible ne permet pas de conclure.
+# Immunodéprimé | p. 9-11
+- Terrain : **VIH avec CD4 < 100/mm³** ★, greffe (cœur, moelle), corticoïdes, maladie de Hodgkin.
+| Forme | Signes |
+| **Cérébrale**, la plus fréquente ★★ | Céphalées, **fièvre**, **déficit focal** ★ ; IRM : abcès en **cocarde** |
+| **Oculaire** | Baisse de vision, œil rouge |
+| **Pulmonaire** ★ | Pneumopathie fébrile |
+| **Disséminée** | Fièvre, atteinte de plusieurs organes |
+- La **sérologie est peu informative**. On cherche le parasite par **PCR** ★ : sang, liquide cérébro-spinal, lavage broncho-alvéolaire, humeur aqueuse.
+- Prévention : sérologie du **donneur et du receveur** (risque maximal : **donneur + / receveur −**) ; **cotrimoxazole** si IgG + et CD4 < 100.
+# Toxoplasmose oculaire | p. 11-12
+- **1re cause infectieuse d'uvéite postérieure**. **Choriorétinite** : foyer **blanc** à côté d'une **cicatrice pigmentée**. Le diagnostic repose sur le **fond d'œil** ; PCR et anticorps de l'humeur aqueuse si l'aspect est atypique.
+# Toxoplasmose congénitale | p. 12-16
+| | **Début de grossesse** | **Fin de grossesse** |
+| **Transmission** ★ | **Faible** (environ 6 % à 13 SA) | **Élevée** (environ 70 % à 36 SA) |
+| **Gravité** ★★★ | **Forte** | **Faible** |
+| Forme | Grave : avortement, atteinte cérébrale | Latente (**90 %** des cas en France) |
+- Forme grave ★ : **macrocéphalie** par hydrocéphalie, **calcifications intracrâniennes**, **choriorétinite pigmentaire**, convulsions, avortement.
+- La **choriorétinite** est l'atteinte la plus fréquente ★ ; elle peut apparaître **à tout âge** : fond d'œil **annuel**.
+# Suivre une grossesse | p. 16-19
+>> Sérologie dès la 1re consultation > Non immunisée : contrôle mensuel > Séroconversion : spiramycine > Amniocentèse et PCR
+- Sérologie **dès le début de la grossesse** ★ ; si négative, **tous les mois** jusqu'à 3 semaines après l'accouchement environ. ★★★
+- **Mesures de prévention** ★★★ : viande **bien cuite** ; **laver** légumes et fruits ; **se laver les mains** (viande crue, terre) ; éviter la **litière du chat** ; jardiner avec des gants.
+- **Amniocentèse** : à partir de **18 SA** **et** au moins **4 semaines** après la séroconversion. ★ PCR **positive** = infection confirmée ; **négative** = **n'exclut pas**.
+! Piège : devant une femme **non immunisée** sans séroconversion, on ne fait **ni spiramycine, ni amniocentèse, ni échographie mensuelle** : seulement prévention et sérologie. ★
+| À la naissance | On cherche |
+| **PCR** | Placenta (faux positifs possibles), sang de cordon, sang du bébé |
+| **IgM** de l'enfant | Elles **ne passent pas** le placenta : infection de l'enfant |
+| **Western blot comparé** | Des **bandes propres à l'enfant** |
+| **IgG** | Celles de la mère disparaissent avant **1 an** ; si elles persistent, l'enfant est infecté |
+# Traitement | p. 20-21
+| Situation | Traitement |
+| Immunocompétent | Aucun ; spiramycine si asthénie profonde |
+| **Séroconversion** chez la mère ★ | **Spiramycine** : réduit le passage au fœtus |
+| **Infection du fœtus prouvée** | **Pyriméthamine + sulfadiazine** |
+| **Enfant infecté** | Les mêmes, **1 à 2 ans** |
+| **Immunodéprimé** ★ | Les mêmes, **3 à 6 semaines**, puis **demi-dose** tant que dure l'immunodépression |
+- Toujours **acide folinique** avec la pyriméthamine : il protège la **moelle osseuse**. Surveillance de la numération sanguine.
+= Tous ces médicaments n'agissent que sur les **tachyzoïtes** : les **kystes restent** toute la vie.

@@ -1,0 +1,79 @@
+# Aspergillose et pneumocystose : le face-à-face | p. 2, 17
+| | **Aspergillose invasive** | **Pneumocystose** |
+| Agent | Moisissure, **Aspergillus fumigatus** ★ | **Pneumocystis jirovecii**, champignon atypique |
+| Réservoir | **Environnement** | **Homme** seul ★★ |
+| Transmission | Spores **inhalées** | **Interhumaine**, par l'air |
+| Terrain | **Neutropénie** ★ | **Lymphocytes CD4 < 200** ★★ |
+| Signe | **Fièvre résistante aux antibiotiques** | **Dyspnée, toux sèche, fièvre** |
+| Scanner | **Halo**, puis croissant gazeux | **Verre dépoli** bilatéral ★ |
+| Culture | **Oui** | **Impossible** ★★ |
+| Marqueur | **Galactomannane** | Bêta-D-glucane |
+| Traitement | **Voriconazole** | **Cotrimoxazole** |
+: Infection opportuniste : due à un microbe peu dangereux, qui profite d'un **déficit immunitaire**.
+# Aspergillus | p. 3-7
+- **Moisissure de l'environnement** ★ : air, poussière, terre des plantes, travaux, poivre, thé. Filaments **cloisonnés**, transparents.
+- **Tête aspergillaire** : conidiophore, vésicule, phialides, conidies. Porte d'entrée **respiratoire** : **sinus et alvéoles** ★ ; parfois peau ou œil.
+- Virulence : **petites spores** ★, pousse à **37 °C**, toxines, adhérence, **angio-invasion**. Le **polynucléaire neutrophile** est la défense clé. ★
+| Immunité | Maladie |
+| **Déficit** | **Aspergillose invasive** ★ |
+| **Normale**, avec une **cavité** (ancienne tuberculose) | **Aspergillome** : boule de filaments, risque d'**hémoptysie** |
+| **Excessive** (asthme, mucoviscidose) | **Formes allergiques** : aspergillose bronchopulmonaire allergique ★ |
+# Aspergillose invasive | p. 7-11
+- Terrain : neutropénie **< 500/mm³** pendant plus de **7 à 10 jours** ★ : leucémie aiguë, allogreffe.
+>> J0-J5 : signe du halo (angio-invasion) > J5-J10 : condensation > J10-J20 : croissant gazeux
+! Piège : le **croissant gazeux** traduit le **retour des neutrophiles**, pas une aggravation. Le halo est évocateur mais **non spécifique**.
+| Examen | À savoir |
+| **Lavage broncho-alvéolaire** ★ | Examen direct et culture ; une culture seule peut être une **colonisation** |
+| **Galactomannane** ★ | Antigène libéré par le champignon qui pousse ; **sérum et lavage** |
+| **PCR** | Argument de plus |
+| **Biopsie** | **Seule preuve** ; souvent impossible (plaquettes basses) |
+| **Sérologie** | **Inutile** chez l'immunodéprimé : pas d'anticorps ★ |
+- Diagnostic sur un **faisceau d'arguments** : hôte, scanner, mycologie. **Prouvée** : champignon vu dans le tissu. **Probable** : terrain, imagerie et argument mycologique.
+- Traitement : **voriconazole**, des semaines à des mois. Des souches **résistent aux azolés** (usage agricole). Dans le doute, **on traite**.
+- Prévention : **air filtré**, pas de plantes ni de travaux à proximité, **posaconazole** chez les plus à risque.
+# Pneumocystis | p. 11-13
+- Champignon **unicellulaire**, uniquement **pulmonaire**, longtemps pris pour un parasite. Chaque mammifère a **son espèce** : __P. carinii__ est celle du **rat**. ★★
+| Particularité | Conséquence |
+| **Pas d'ergostérol** (cholestérol) | **Azolés inefficaces** |
+| Paroi riche en **bêta-1,3-glucane** | Dosage sanguin utile |
+| **Non cultivable** ★★ | Diagnostic par examen direct et PCR |
+- Terrains : **VIH avec CD4 < 200**, **hémopathies**, **greffés rénaux** ★★, corticoïdes, biothérapies, chimiothérapie.
+- Transmission **interhumaine**, y compris par les **soignants** ★ : isolement **gouttelettes** (masque).
+- Lésion : il adhère aux **pneumocytes de type I**, épaissit les cloisons : **pneumopathie interstitielle, hypoxémie**. ★★
+# Pneumocystose : clinique et prise en charge | p. 14-17
+| | **Patient VIH** | **Autre immunodéprimé** |
+| Début | **Progressif**, en semaines | **Brutal**, détresse respiratoire |
+| Nombre de champignons | **Très élevé** | **Faible** |
+| Examen direct | Souvent positif | Souvent négatif : **PCR** |
+| Pronostic | Plutôt bon | **Plus grave** |
+- Radiographie : opacités **interstitielles bilatérales autour des hiles**, parfois **normale au début**. ★ Complication : **pneumothorax**.
+- Gravité : **gaz du sang** (PaO₂ < 60 mmHg), **LDH** élevées, CD4 bas.
+- Examen de choix : **lavage broncho-alvéolaire** ★, avec colorations (certitude) **et PCR** (très sensible ; une charge faible peut être une colonisation). Bêta-D-glucane **négatif** : diagnostic peu probable.
+- Traitement : **cotrimoxazole**, 3 semaines. **Corticoïdes** en plus : seulement si **VIH et hypoxémie**.
+- Prévention par **cotrimoxazole** : CD4 < 200, greffe rénale.
+# La gale | p. 18-22
+- **Sarcoptes scabiei** ★, **acarien** strictement humain, 4 paires de pattes, invisible à l'œil nu. La **femelle fécondée** creuse un **sillon** dans la **couche cornée** ; sa **salive** lyse la kératine. ★★
+- Transmission : contact cutané **prolongé**, rapports sexuels, literie et vêtements.
+| Prurit | Délai |
+| **1re infestation** | Environ **3 semaines** (hypersensibilité **retardée, type IV**) |
+| **Réinfestation** | **Moins de 24 heures** ★ |
+
+| Forme | Terrain | Signes |
+| **Commune** | Tous | Prurit **nocturne** ★★ et **familial** ; **sillons, vésicules perlées** entre les doigts ★★★ ; poignets, aisselles, verge, aréoles |
+| **Nourrisson** | Pleurs, sommeil agité | **Paumes et plantes** atteintes ★★★ |
+| **Profuse** (croûteuse) | **Immunodéprimé**, sujet âgé | Croûtes épaisses, prurit parfois absent, **extrêmement contagieuse** ★ : isolement |
+- Diagnostic **clinique**. ★ Le **grattage** (sarcopte, œufs, déjections) donne la **certitude** mais est peu sensible. ★ **Hyperéosinophilie** modérée possible. ★★ Dermatoscopie : image en **deltaplane**.
+# Traiter la gale | p. 23
+| Qui | Quoi |
+| **Le patient** | **Benzoate de benzyle** ou **perméthrine** sur la peau, **ou ivermectine** par la bouche |
+| **L'entourage** | Traité **le même jour**, même sans signe |
+| **L'environnement** | Linge à **60 °C**, ou enfermé avec un acaricide |
+= Toujours **deux cures à 7-10 jours** : la première ne tue pas les œufs. Le prurit peut durer après guérison : ce n'est pas un échec.
+# Les poux | p. 24-25
+- **Insectes** hématophages, propres à l'homme, 3 à 4 repas par jour. ★ Diagnostic : **poux vivants ou lentes**. ★
+| | **Pou de tête** | **Pou de corps** | **Morpion** ★ |
+| Où | Cheveux, nuque | **Vêtements** | **Pubis**, cils |
+| Qui | **Enfant scolarisé** | **Précarité** | Adulte |
+| Transmission | Têtes, bonnets, brosses | Vêtements, literie | **Rapports sexuels** |
+| Risque | Épidémies à l'école | **Typhus**, fièvre des tranchées | Chercher d'**autres infections sexuelles** |
+| Traitement | **Diméticone**, peigne fin | Laver le linge | **Rasage** |

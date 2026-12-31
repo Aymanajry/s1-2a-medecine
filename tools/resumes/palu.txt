@@ -1,0 +1,100 @@
+# Les quatre maladies du cours | p. 1, 25
+| | **Paludisme** | **Amoebose** | **Anguillulose** | **Schistosomose** |
+| Agent | **Plasmodium** : protozoaire ★ | **Entamoeba histolytica** : protozoaire | **Strongyloides stercoralis** : ver rond | **Schistosoma** : ver plat non segmenté |
+| Contamination | **Anophèle femelle**, la nuit | **Bouche** : kystes | **Peau** : larves du sol ★★ | **Peau** : eau douce ★ |
+| Éosinophilie | **Non** ★★ | **Non** ★★ | **Oui**, oscillante ★★ | **Oui** ★ |
+| Traitement | Dérivés de l'**artémisinine** | **Métronidazole**, puis amoebicide de contact | **Ivermectine** | **Praziquantel** |
+# Paludisme : l'essentiel | p. 2-4
+- Environ 282 millions de cas et **610 000 décès** par an, dont **95 % en Afrique**, surtout les **moins de 5 ans**.
+: Prémunition : immunité **partielle**, acquise par des piqûres répétées. Elle protège des **formes graves**, pas de l'infection, et **se perd en 1 à 2 ans** hors de la zone.
+| Espèce | Fièvre | À retenir |
+| **P. falciparum** ★ | Tierce, souvent irrégulière | **La seule qui donne le neuropaludisme** ; incubation 7-12 jours ; gamétocytes en **banane** |
+| **P. vivax** | Tierce (**48 h**) | **Hypnozoïtes** : rechutes ; rare en Afrique (antigène Duffy) |
+| **P. ovale** | Tierce (48 h) | **Hypnozoïtes** : rechutes ; Afrique |
+| **P. malariae** | **Quarte (72 h)** | Recrudescences des années après, sans hypnozoïte |
+| **P. knowlesi** | Toutes les 24 h | Singe, Asie du Sud-Est |
+# Paludisme : le cycle | p. 5-6
+>> Anophèle : sporozoïtes > Foie : schizonte, silencieux > Mérozoïtes dans le sang > Globule rouge : éclatement, fièvre > Gamétocytes > Anophèle
+| Lieu | Reproduction | Signes |
+| **Foie** | Asexuée | **Aucun** : c'est l'incubation |
+| **Globules rouges** ★ | Asexuée, devient **synchrone** | **Fièvre, hémolyse, hémoglobinurie** |
+| **Anophèle** | **Sexuée** | |
+! Piège : l'**hôte définitif est l'anophèle**, pas l'homme. ★
+# Paludisme : physiopathologie et clinique | p. 6-9
+| Signe | Mécanisme |
+| **Fièvre** | Éclatement des globules rouges, pigment malarique, cytokines |
+| **Anémie hémolytique**, donc régénérative ★★ | Haptoglobine basse, LDH et bilirubine hautes |
+| **Thrombopénie** ★ | Plaquettes retenues dans la rate : anomalie la plus fréquente |
+| **Splénomégalie** | La rate retire les globules rouges parasités |
+| **Neuropaludisme** | Les globules parasités **collent aux capillaires** du cerveau (PfEMP1) et forment des **rosettes** |
+
+| Tableau | Description |
+| **Primo-invasion** | Voyageur ; fièvre **irrégulière**, céphalées, courbatures, **troubles digestifs** : simule une gastro-entérite |
+| **Accès périodique** | **Frissons, chaleur, sueurs**, toutes les 48 ou 72 h |
+| **Neuropaludisme** | Conscience altérée, coma, convulsions ; mortel en **2 à 3 jours** |
+
+| Critère de gravité (un seul suffit) | Repère |
+| **Neurologique** | **Confusion** ★, coma, convulsions |
+| **Respiratoire, circulatoire** | Détresse, choc |
+| **Acidose, lactates** | Bicarbonates < 15 mmol/L ; lactates > 2 mmol/L |
+| **Rein** | Créatinine > 265 µmol/L |
+| **Hémorragie, ictère** | Clinique |
+| **Anémie, hypoglycémie** | Hémoglobine < 7 g/dL ; glycémie < 2,2 mmol/L |
+| **Parasitémie** | **> 4 %** |
+! Piège : la **thrombopénie** est très fréquente mais **n'est pas** un critère de gravité.
+# Paludisme : diagnostic | p. 9-11
+= Toute **fièvre au retour d'une zone d'endémie** est un paludisme jusqu'à preuve du contraire ★★, même sous traitement préventif. Résultat en **moins de 2 heures**.
+| Examen | Apport |
+| **Frottis mince** ★★ | **Espèce** et **parasitémie** |
+| **Goutte épaisse** ★★ | **Plus sensible**, espèce difficile |
+| **PCR rapide / LAMP** | Très sensible, mais seulement positif ou négatif |
+| **Test rapide** (HRP2) | Appoint ; ne sert pas au suivi |
+| **Sérologie** | **Inutile en urgence** ★ |
+- **P. falciparum** : hématies de **taille normale**, anneaux **fins**, parfois plusieurs par hématie.
+# Paludisme : traiter et prévenir | p. 11-12
+| Situation | Traitement |
+| **Accès simple** | **Combinaison à base d'artémisinine** par la bouche, **3 jours** |
+| **Forme grave** | **Artésunate intraveineux**, en réanimation |
+| **Vivax, ovale** | Puis **primaquine** contre les hypnozoïtes (vérifier le **G6PD**) |
+- Suivi à **J3, J7 et J28**. Pas de traitement à domicile en cas de **vomissements** ou de critère de gravité.
+| Prévention | À savoir |
+| **Moustiquaire imprégnée** | Mesure la plus efficace : l'anophèle pique la **nuit** |
+| **Répulsif, vêtements longs** | Dès le coucher du soleil |
+| **Atovaquone-proguanil** | Jusqu'à **7 jours** après le retour |
+| **Doxycycline** | Jusqu'à **4 semaines** après ; interdite < 8 ans et grossesse |
+- Les médicaments préventifs **n'éloignent pas** les moustiques. ★
+# Éosinophilie et courbe de Lavier | p. 16-17
+- Les **helminthes** donnent une hyperéosinophilie (> 500/mm³) ★★ ; les **protozoaires, non**.
+| | **Phase d'invasion** | **Phase d'état** |
+| Parasite | **Larves** dans les tissus | **Adultes** dans l'intestin ou les veines |
+| Éosinophiles ★★ | **Maximum** | Diminuent |
+| Examen des selles | **Négatif** | **Positif** |
+| Examen utile | **Sérologie** | **Selles ou urines** |
+# Amoebose | p. 14-16
+| Forme ★ | **Intestinale** | **Hépatique** |
+| Signes | **Dysenterie** (glaires et sang) | **Abcès du foie**, douleur à droite |
+| Fièvre | **Non** | **Oui**, élevée ★ |
+| Diagnostic | **Selles fraîches**, 3 fois ; PCR | **Échographie et sérologie** ★ ; selles souvent négatives |
+- **Kyste** : contamine. **Forme végétative hématophage** ★ : envahit le côlon. L'abcès arrive souvent **des mois après**, par la **veine porte**, parfois **sans diarrhée** connue. ★
+! Piège : **Entamoeba dispar** a les mêmes kystes mais n'est **pas pathogène** : on distingue par la **PCR** ou les globules rouges avalés.
+- On traite aussi le **porteur sain**. Pus de l'abcès : couleur **chocolat** ; la ponction n'est pas nécessaire au diagnostic.
+# Anguillulose | p. 18-20
+>> Larve du sol traverse la peau > Sang et poumons > Trachée, déglutition > Duodénum : femelle > Larves dans les selles
+- **Auto-infestation** : elle dure des **décennies**. Dans les selles, on voit des **larves**, jamais d'œufs. Zone **chaude et humide**. ★
+- Signes : **larva currens** (ligne qui se déplace vite sous la peau), **syndrome de Löffler** ★, douleurs d'estomac, **diarrhée** ★, éosinophilie **en dents de scie**.
+- Diagnostic : à **demander expressément** : technique de **Baermann**, PCR, sérologie.
+! Danger : sous **corticoïdes**, l'anguillulose devient **maligne** (larves partout, sepsis). On la cherche ou on la traite par **ivermectine avant** toute corticothérapie.
+# Schistosomose | p. 20-24
+>> Œuf dans l'eau > Miracidium > Mollusque > Furcocercaire > Peau de l'homme > Adultes dans les veines
+| | **S. haematobium** | **S. mansoni** |
+| Veines | **Vessie** | **Intestin** |
+| Mollusque | Bulin | Planorbe |
+| Signes | **Hématurie** terminale | Diarrhée, **sang dans les selles** ★ |
+| Œuf | Éperon **terminal**, **urines** | Éperon **latéral**, **selles** |
+| Complication | **Cancer de la vessie**, rein | **Fibrose du foie**, hypertension portale ★ |
+
+| Phase | Quand | Signes |
+| **1. Contamination** | Minutes | **Dermatite cercarienne** |
+| **2. Invasion** | Semaines | Fièvre de **Katayama**, éosinophilie |
+| **3. État** | 2 à 3 mois | Signes urinaires ou digestifs ; souvent aucun ★ |
+- Ce sont les **œufs** bloqués, non les vers, qui rendent malade : **granulome** puis **fibrose**. Suivi par la recherche d'**œufs vivants**, pas par la sérologie. Prévention : pas de baignade en **eau douce**.

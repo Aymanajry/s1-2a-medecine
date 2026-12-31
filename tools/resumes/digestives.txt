@@ -1,0 +1,70 @@
+# Les quatre parasitoses du cours | p. 1, 27
+| | **Giardiose** | **Cryptosporidiose** | **Oxyurose** | **Téniasis** |
+| Agent | **Protozoaire flagellé** ★★★ | **Protozoaire**, sporozoaire | **Ver rond** ★ | **Ver plat segmenté** ★★ |
+| Contamination | **Kystes** : eau, mains | **Oocystes** : eau, bovins, soins | **Œufs** : mains, linge | **Viande crue** ★★★ |
+| Signe clé | Diarrhée graisseuse | Diarrhée liquide ★ | **Prurit anal nocturne** ★★★ | **Anneaux** dans le linge |
+| Diagnostic | **Selles × 3** ★, PCR | **Ziehl modifié**, PCR | **Scotch-test** ★★ | Anneaux, **selles** ★★ |
+| Traitement | **Métronidazole** | Pas de traitement fiable | **Flubendazole**, toute la famille | **Praziquantel** |
+| Contrôle | Selles à **1 mois** | | 2e cure à **3 semaines** | Selles à **3 mois** |
+= Les quatre existent **en France** : elles sont **cosmopolites**. ★★★
+# Généralités | p. 2-7
+: Péril fécal : contamination par les **selles** d'un sujet malade ou **porteur sain**, directement (mains) ou par l'eau, les aliments, les insectes. ★★
+| Action du parasite | Exemple |
+| **Spoliatrice** (la principale) | Il prend les nutriments |
+| **Mécanique** | Occlusion par des vers |
+| **Irritative** | Diarrhée |
+| **Toxique** | Enzymes d'__Entamoeba histolytica__ |
+- Les **porteurs asymptomatiques** entretiennent la transmission : **il faut les traiter**.
+- Interrogatoire : voyage, animaux, immunité, alimentation, vie en collectivité.
+| Examen des selles | À savoir |
+| **Recueil** | **3 selles sur 10 jours** : l'élimination est intermittente ; au laboratoire en **moins d'1 heure** |
+| **Direct, Lugol** | Seul moyen de voir les **formes mobiles** |
+| **Concentration** | **Œufs** de vers ; détruit les protozoaires |
+| **PCR** | Sensible, rapide, mais coûteuse ; ne trouve **que ce qu'on cherche** |
+# Giardiose | p. 7-11
+- **Giardia duodenalis** (__intestinalis__) : **1re cause de diarrhée parasitaire** des pays développés. ★ Enfants, crèches ; voie **orale**. ★★★
+| **Kyste** | **Trophozoïte** |
+| Forme de **résistance** ★, avalée | Forme **mobile**, fixée au **duodénum** par un **disque ventral** |
+| 2 à 4 noyaux | **2 noyaux**, 8 flagelles : cerf-volant |
+- Il **n'envahit pas** la muqueuse : **pas de fièvre**, pas de sang, **pas d'hyperéosinophilie**. ★★★
+- Signes : souvent aucun ; douleurs d'estomac, **diarrhée** puis selles **pâteuses, graisseuses, décolorées**. ★★★ Forme chronique : **malabsorption**, **cassure de la courbe de poids** chez l'enfant ★★ ; favorisée par un **déficit en IgA**.
+- Échec du traitement : surtout **recontamination** ou mauvaise prise. On teste l'entourage.
+! Piège : la **sérologie est inutile** ★ ; le **scotch-test** ne sert pas à la giardiose ★ : il sert à l'**oxyurose**.
+# Cryptosporidiose | p. 11-15
+- **C. hominis** et **C. parvum** (veaux). Oocystes **résistants au chlore** : piscines, **pic l'été**, épidémies par l'eau.
+| Oocyste | Rôle |
+| À paroi **épaisse** | Contamine l'**environnement** |
+| À paroi **fine** | **Auto-infestation** |
+
+| | **Immunocompétent** | **Immunodéprimé (CD4 < 100)** |
+| Signes | Souvent aucun ; diarrhée **liquide** ★, fièvre modérée | Diarrhée **chronique, massive** ; déshydratation, amaigrissement |
+| Évolution | Guérit seul en **10 jours** | Peut être **mortelle** |
+| Traitement | Aucun | **Restaurer l'immunité** |
+- Diagnostic à **demander expressément** : oocystes de 5-8 µm, **rouges** au **Ziehl-Neelsen modifié** ; PCR.
+# Vers et hyperéosinophilie | p. 16-17
+: Hyperéosinophilie : plus de **500** polynucléaires éosinophiles par mm³. ★
+| Niveau | Vers |
+| **Discret** | **Oxyure, ténia** : adaptés à l'homme, pas de passage dans les tissus ★ |
+| **Très élevé** | **Trichine, douve** : larves dans les tissus |
+- Plus le ver est **mal adapté** à l'homme, plus l'éosinophilie est **forte**. ★ **Courbe de Lavier** : maximum vers **J20**, pendant la **migration des larves** ★★, puis baisse.
+- La première cause d'hyperéosinophilie en général reste l'**allergie**, pas un parasite. ★
+# Oxyurose | p. 17-21
+- **Enterobius vermicularis** : petit ver **rond et blanc** ★, **homme seul** (pas d'animal ★★). Très **contagieuse**, très fréquente chez l'**enfant**. ★
+>> Œuf avalé > Larve : grêle > Adultes : cæcum > La femelle pond la nuit à l'anus > Grattage : auto-infestation
+- Les œufs sont **infestants d'emblée**. ★ Cycle d'environ **3 semaines**. Reproduction **sexuée**. ★
+- Signes : **prurit anal du soir et de la nuit** ★★★, irritabilité, cauchemars, douleurs simulant une appendicite, vulvo-vaginite. Souvent aucun signe. ★
+- **Scotch-test** le **matin, avant la toilette** : la femelle pond sur la peau, pas dans les selles. ★★
+- Traitement de **toute la famille le même jour**, **renouvelé à 3 semaines** (inactif sur les œufs) ; ongles courts, linge lavé.
+# Téniasis et cysticercose | p. 21-26
+| | **Taenia saginata** | **Taenia solium** |
+| Animal | **Bœuf** ★★★ | **Porc** |
+| Tête (scolex) | 4 ventouses, **sans crochets** | Ventouses **et crochets** |
+| Où | **France** | Disparu de France ★★ ; Amérique du Sud, Afrique, Asie ★ |
+| Anneaux | Sortent **activement** : dans le linge | Dans les **selles** |
+- Ver de **4 à 10 mètres**, **hermaphrodite**, dans l'**intestin grêle** ★ ; un seul en général. Actions **irritative et spoliatrice**. ★
+- Signes : souvent aucun ; boulimie ou anorexie, **alternance diarrhée-constipation** ★, prurit anal, urticaire. **Pas de sang** dans les selles. ★
+| L'homme avale | Il développe |
+| Un **cysticerque** (larve, **viande crue**) | **Téniasis** : ver adulte |
+| Des **embryophores** (œufs) de **T. solium** | **Cysticercose** : larves dans **cerveau, œil, muscles** |
+- **Neurocysticercose** : **1re cause infectieuse d'épilepsie** au monde. Diagnostic : **imagerie et sérologie**. La sérologie est inutile pour le téniasis simple. ★
+- Prévention : **viande bien cuite** (65 °C à cœur) ou congelée, contrôle vétérinaire, lutte contre le péril fécal.

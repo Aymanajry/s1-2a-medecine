@@ -1,0 +1,93 @@
+# Le parasitisme | p. 1-10
+: Parasite : être vivant qui vit **aux dépens** d'un hôte, durablement, **sans chercher à le détruire**.
+| Relation | Hôte | Exemple |
+| **Saprophytisme** | Pas d'hôte : matière en décomposition | Moisissures, __Aspergillus__ |
+| **Commensalisme** | **Ni bénéfice ni dommage** (0) | Flore de la peau, __Entamoeba coli__ |
+| **Symbiose** | Bénéfice **réciproque** (+) | Flore utile |
+| **Parasitisme** | **Dommage** (−) | Ténia, paludisme |
+- Tailles : virus en **nm** ; bactéries **0,2-2 µm** ; champignons **2-300 µm** ; parasites, du µm à **plusieurs mètres**. La taille ne prédit pas la gravité.
+- Portage ou maladie : cela dépend de la **localisation**, de la **charge** en parasites et des **défenses** de l'hôte.
+# Les quatre groupes de parasites | p. 3-12
+| Groupe | Cellules | Formes | Exemples |
+| **Protozoaires** | **Une seule** | Végétative (trophozoïte), **kyste** | Voir tableau suivant |
+| **Helminthes** (vers) | Plusieurs | **Œuf, larve, adulte** | Voir plus bas |
+| **Ectoparasites** | Plusieurs | À la **surface** du corps | **Insectes** (poux, 6 pattes), **acariens** (sarcopte, 8 pattes) |
+| **Micromycètes** | Une ou plusieurs | Levures, filaments | __Candida__, __Aspergillus__ |
+
+| Protozoaires | Se déplacent par | Exemples |
+| **Amibes** | Pseudopodes | __Entamoeba histolytica__ (pathogène) |
+| **Flagellés** | Flagelles | __Giardia__, __Trichomonas__, __Leishmania__, __Trypanosoma__ |
+| **Cilié** | Cils | __Balantidium coli__ |
+| **Sporozoaires** | **Envahissent les cellules** ; reproduction asexuée **et** sexuée | __Plasmodium__, __Toxoplasma__, __Cryptosporidium__ |
+
+| Helminthes | Forme | Exemples |
+| **Nématodes** | **Ronds** | Oxyure, ascaris, trichocéphale, anguillule, trichine, filaires |
+| **Trématodes** | **Plats, non segmentés** | **Schistosomes**, douve |
+| **Cestodes** | **Plats, segmentés** | **Ténias**, échinocoque |
+! Pièges de noms : **Toxoplasma** est un protozoaire, **Toxocara** un ver rond. __Entamoeba coli__ et __Balantidium coli__ ne sont pas des bactéries. Le **sarcopte** est un acarien, pas un insecte. **Pneumocystis** est un champignon.
+# Deux exemples | p. 5-6
+| __Entamoeba histolytica__ | **Forme végétative** | **Kyste** |
+| Rôle | Pénètre la muqueuse du côlon, **lésions**, mange les globules rouges ★ | **Résistance et dissémination** (mains, eau, crudités) |
+| Hors du corps | Survit 1-2 h | Résiste longtemps |
+- __Schistosoma mansoni__ : adultes en couple dans les **vaisseaux** ; œuf à **éperon latéral**, dans les **selles**.
+# Le cycle parasitaire | p. 12-17
+: Hôte définitif : porte la forme **adulte**, **sexuée**.
+: Hôte intermédiaire : porte la forme **larvaire**, **asexuée**.
+: Monoxène / hétéroxène : **un seul** hôte (cycle direct) / **plusieurs** hôtes (cycle indirect).
+| Parasite | Cycle | À retenir |
+| **Oxyure** (__Enterobius__) | Direct, **court** | Ponte sur la **marge anale** ★ ; prurit ; **auto-infestation** par les ongles |
+| **Trichocéphale** (__Trichuris__) | Direct, **long** | L'œuf doit **mûrir au sol** : pas d'auto-infestation |
+| **Ténia** | Indirect | Homme = définitif ; **bœuf** (__T. saginata__) ou **porc** (__T. solium__) = intermédiaire |
+| **Schistosomes** | Indirect | **Mollusque** d'eau douce ; la **furcocercaire** traverse la peau |
+| **Loa loa** | Indirect | Piqûre du taon **Chrysops** ; microfilaires sanguines le **jour** |
+| **Toxocara** | Du chien | L'homme est une **impasse** : larves égarées |
+>> Œuf dans l'eau > Miracidium > Mollusque > Furcocercaire > Peau de l'homme
+! Ténia : avaler un **cysticerque** (viande crue) donne le **ver adulte** ; avaler des **œufs** de __T. solium__ donne des larves dans les tissus, la **cysticercose**.
+- **Diagnostic** : d'abord **direct** (selles, sang, urines, biopsie). **Sérologie** pendant la migration dans les tissus. **PCR** si les parasites sont peu nombreux.
+- __S. haematobium__ : œufs dans les **urines**, **hématurie terminale**. ★
+# Les champignons | p. 17-20
+- Règne des **Fungi**, eucaryotes, sans chlorophylle, plus proches des animaux que des plantes. Paroi de **glucanes, chitine, mannanes** ; membrane à **ergostérol**.
+| Type | Exemples | Maladie |
+| **Levures** : une cellule, **bourgeonnent** ★ | **Candida** | Muqueuses, sang ; très fréquent à l'hôpital |
+| | **Cryptococcus neoformans** | **Méningite** |
+| | **Malassezia** | **Pityriasis versicolor** |
+| | __Trichosporon__, __Geotrichum__ | Tube digestif |
+| **Dermatophytes** | __Trichophyton__, __Microsporum__, __Epidermophyton__ | Peau, cheveux, ongles |
+| **Moisissures** | **Aspergillus**, __Fusarium__, __Scedosporium__ | Immunodéprimé |
+| | **Mucorales** | Forme **rhino-cérébrale** du **diabétique** |
+- La **paroi** sert à **adhérer**, à **envahir** et à **moduler l'immunité** (bêta-glucanes). Elle manque aux cellules humaines : bonne cible de traitement.
+# Reconnaître un champignon : le thalle | p. 21-22
+| Thalle ★ | Aspect | Exemple |
+| **Levuriforme** | Cellule unique qui bourgeonne | __Candida__, __Cryptococcus__ |
+| **Siphonné** | Filaments **sans cloison**, noyaux libres | **Mucorales** |
+| **Cloisonné** | Filaments avec **septa** | **Aspergillus** |
+: Hyphe / mycélium / thalle : **un filament** / l'**ensemble** des filaments / tout l'appareil végétatif.
+# Reproduction et classification | p. 23-24
+| | **Asexuée** | **Sexuée** |
+| Fréquence | **Quotidienne** | Rare |
+| Résultat | **Clones** | Gènes remélangés |
+| Utilité | **Identifier** au laboratoire | **Classer** les champignons |
+
+| Groupe | Spore sexuée | Exemples |
+| **Ascomycètes** | **Ascospores**, dans un asque | __Aspergillus__, __Fusarium__, __Scedosporium__ |
+| **Zygomycètes** | **Zygospore** | Mucorales : __Mucor__, __Rhizopus__ |
+| **Basidiomycètes** | **Basidiospores** | __Cryptococcus__ |
+| **Deutéromycètes** (imparfaits) | **Inconnue** | Les autres, triés par leur aspect |
+>> Plasmogamie (n + n) > Caryogamie (2n) > Méiose > Ascospores (n)
+# Identifier par les spores | p. 25-28
+| Spore | Champignon |
+| **Blastoconidies** (bourgeonnement) | **Levures** |
+| **Arthroconidies** (le filament se fragmente) | __Geotrichum__, __Trichosporon__ |
+| **Chlamydospores** ★ | **Candida albicans** ; en citron chez __Microsporum audouinii__ |
+| **Macroconidies** ★ et microconidies | **Dermatophytes** |
+| **Phialides** (tête aspergillaire, pinceau) | __Aspergillus__, __Penicillium__ |
+| Annellospores | __Scopulariopsis__ |
+| Aleuriospores | __Scedosporium__ |
+| Porospores | __Alternaria__ |
+| **Sporange** : spores à l'**intérieur** | **Mucorales** |
+
+| Dermatophyte | Macroconidies |
+| **Microsporum** | En **navette**, épaisses, **échinulées** ★ |
+| **Trichophyton** | En **saucisse**, lisses |
+| **Epidermophyton** | En **massue**, en régime de bananes |
+= **Conidie** : à l'extérieur, asexuée. **Sporangiospore** : dans un sac, asexuée. **Ascospore** : dans un asque, sexuée.
