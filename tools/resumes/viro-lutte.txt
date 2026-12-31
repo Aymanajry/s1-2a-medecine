@@ -171,6 +171,8 @@
 | Doses | 3 | 2 |
 | Bilan | Formes **graves** chez les séronégatifs : arrêté | Utilisé |
 ! Pourquoi c'est difficile : il existe **4 sérotypes** ★★ et les **anticorps facilitants** ★ aggravent une infection par un autre sérotype. Un bon vaccin doit protéger contre les quatre à la fois.
+
+- **Vaccin contre la dengue** ★★★ : **vivant atténué, chimérique, tétravalent**. Ni inactivé, ni protéine recombinante, ni vecteur non réplicatif.
 # VZV et Herpesviridae | p. 45-49
 | | **Varicelle** | **Zona** |
 | Moment | **Primo-infection** | **Réactivation** |

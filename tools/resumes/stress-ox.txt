@@ -16,6 +16,8 @@
 | **Excès d'O₂** (effort violent, oxygénothérapie, caisson hyperbare) | Loi d'action de masse |
 | **Excès de NADH** (trop manger, peu bouger) ★ | L'ADP manque : engorgement |
 - Le sport **régulier** renforce les défenses ; c'est l'effort brutal sans entraînement qui nuit.
+
+- **UCP1**, dans la **graisse brune**, laisse revenir les protons sans faire d'ATP : l'énergie part en **chaleur**, et la fuite d'électrons diminue. ★★
 # Les espèces réactives de l'oxygène | p. 6-9
 | | **Radicalaires** | **Non radicalaires** |
 | Exemples | **O₂•⁻**, **•OH** | **H₂O₂**, oxygène singulet, ozone |

@@ -27,6 +27,9 @@
 | **INK4** | p15, **p16**, p18, p19 | **CDK4/6** | Empêche la cycline D de se lier |
 | **CIP/KIP** | **p21, p27**, p57 | **CDK2, CDK1** | Complexe **ternaire** inactif |
 - Souris sans p27 : plus grande, thymus plus gros (plus de cellules).
+
+- **Découverte des CDK** ★★ : levures mutantes **thermosensibles**. Elles vivent à 23 °C et s'arrêtent à **36 °C**, à l'étape où le gène est nécessaire. La protéine humaine peut **remplacer** celle de la levure. ★
+- La **cycline B** doit être **détruite** pour sortir de mitose : sinon, arrêt en **télophase**. ★★
 # La voie pRb, schéma clé du cours | p. 8-9
 >> Facteurs de croissance > **CDK4/6–cycline D** puis **CDK2–cycline E** > **pRb hyperphosphorylée** ★★ > **E2F libéré** > Gènes de la phase **S**
 - pRb **hypophosphorylée** retient E2F : cycle bloqué. **Hyperphosphorylée** : frein lâché.

@@ -14,6 +14,8 @@
 - **Adénovirus** : 51 sérotypes ; fièvre **adéno-pharyngo-conjonctivale**. ★★★ **Coxsackie A** : **herpangine**. ★
 - **VRS** : bronchiolite du **nourrisson**, 600 000 cas par an. Prévention : anticorps monoclonaux (palivizumab, **nirsévimab** à longue demi-vie), **vaccin de la mère au 8e mois** ★★, vaccin des sujets âgés (Arexvy).
 - Diagnostic **direct** sur prélèvement rhinopharyngé (immunofluorescence, **PCR**, culture). La sérologie est inutile : l'incubation est trop courte.
+
+- **Para-influenza** : surtout la **laryngite de l'enfant**. ★★ Les épidémies hivernales de **bronchiolite** sont dues au **VRS**. ★★★
 # Grippe | p. 6-9
 - **Orthomyxoviridae**, **ARN (−) segmenté en 8**, enveloppé. ★★★ Types A, B, C. Réservoir : **oiseaux** (A), **phoques** (B). ★★
 - **HA** (16 types) s'attache à l'**acide sialique** ★ ; **NA** (9 types) libère les virions. Réplication dans le **noyau**.
@@ -85,6 +87,9 @@
 | **16, 18** (haut risque) | Cancers du **col**, anus, vulve, gland, oropharynx ; génome **intégré**, plus de virion |
 | **13, 32** | **Hyperplasie épithéliale focale** ★★ |
 - **HHV-8** : maladie de **Kaposi** (Afrique, immunodéprimé). ★★
+
+- **HPV** : il touche aussi la **bouche** et la **langue**, pas seulement la peau et le col. ★★★
+- **Mpox** : infection **générale**, transportée par le sang, et non une simple lésion locale. ★★★
 # Arbovirus | p. 25-28
 : Arbovirus : groupe **écologique** (transmis par un arthropode qui se nourrit de sang), pas une famille. ★★
 - ARN, **enveloppés**, **sauf les Reoviridae** (nus, ARN double brin segmenté). ★★ Le virus met environ **8 jours** à gagner les glandes salivaires. Il ne rend malade **ni le vecteur ni le réservoir**. ★
@@ -100,6 +105,8 @@
 | Réservoir | **Singe** ★★ | Homme, singe |
 | Gravité | Hépatite, **facteur V** effondré | 2e infection par un **autre des 4 sérotypes** : forme **hémorragique** ★ |
 - Dengue grave : des **anticorps facilitants** font entrer le virus dans les macrophages. __Aedes albopictus__ (moustique tigre) explique les cas **autochtones** en France depuis 2010.
+
+- **Dengue** ★★★ : réservoir surtout **humain**. En Polynésie, il n'y a pas de singe et la dengue circule. Lutte : **eaux stagnantes**, protection contre les piqûres.
 # Fièvres hémorragiques sans arthropode | p. 28-30
 | Virus ★★ | Réservoir | Maladie |
 | **Hantavirus** | **Rongeurs** | Rénale ou pulmonaire (Andes) |

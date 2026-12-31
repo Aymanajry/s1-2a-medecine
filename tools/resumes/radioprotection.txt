@@ -53,3 +53,6 @@
 - **Temps, distance, écran** ★★ : doubler la distance **divise la dose par 4**. ★ Plomb pour X et γ, plexiglas pour β.
 - **NRD** : niveau d'alerte auquel un service compare ses doses moyennes ; ce n'est pas une limite. ★ **CTDI** (mGy) : dose d'une coupe. **PDL** (mGy·cm) = CTDI × longueur : dose de l'examen.
 - **Radiothérapie interne vectorisée** (β−) : iode 131 (thyroïde), lutétium 177 (tumeurs neuroendocrines, prostate). Le patient est **temporairement radioactif** : dormir seul, éviter enfants et femmes enceintes, uriner assis, tirer deux fois la chasse, se laver les mains.
+
+- **Signalisation** : un **trèfle**, dont la couleur indique la zone. ★★
+! Piège : la gélule d'**iode stable** ne protège que la **thyroïde**, après un **accident nucléaire**. Ce n'est pas une mesure quotidienne. ★★★

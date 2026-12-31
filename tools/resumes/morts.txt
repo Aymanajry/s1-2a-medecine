@@ -32,6 +32,12 @@
 - **Anti-apoptotiques** : Bcl-2, Bcl-xL, Mcl-1. **Pro-apoptotiques** : Bax, Bak, BH3-only.
 - Voie **extrinsèque** (complément) : FasL ou TNF → récepteur de mort → FADD → **caspase 8** ★★ → caspase 3.
 ! Chez le ver : Le protecteur CED-9 n'a que ce rôle, et la **mitochondrie n'intervient pas**. La famille Bcl-2 de l'homme contient des protecteurs **et** des tueurs.
+
+| Cellules dépendantes de l'**IL-3** (annales) ★★ | Résultat |
+| **Avec** IL-3 | Elles se **multiplient** |
+| **Sans** IL-3 | **Apoptose** : ni sénescence, ni multiplication |
+| **Sans** IL-3, avec **Bcl-2** en excès | Elles **survivent**, mais ne se multiplient **pas** |
+- **Caspases** : protéases qui coupent après un acide **aspartique**. ★ **AIF** vient de la mitochondrie mais **n'est pas** une caspase. ★
 # De la découverte au médicament | p. 13-16
 | But | Moyen | Bilan |
 | **Détecter** | **Annexine V – ⁹⁹ᵐTc** (scintigraphie) | Possible, inutilisée en pratique |
@@ -51,6 +57,9 @@
 - **Rôles** : contrôle de qualité (**mitophagie**) ★★, **survie** au stress métabolique (acides aminés, acides gras, ATP) ★, mort **seulement par excès** ★.
 - **Cancer** : elle l'empêche ou le favorise selon le type et l'environnement.
 = L'autophagie n'est **pas égale à la mort** : c'est plutôt de la **survie**. ★★★
+
+- **Bcl-2** retient aussi la **bécline 1** (Atg6) par son domaine **BH3** : il freine à la fois l'apoptose et l'autophagie. ★★★
+- Les gènes de l'autophagie ont été trouvés chez la **levure** ; ceux de l'apoptose, chez le **ver**. ★★★
 # La sénescence | p. 22-27
 - Vieillissement de la cellule : elle est **vivante** mais ne se divise plus. Carrel la croyait immortelle ; **Hayflick** a montré la limite de **50 divisions** (fibroblaste). ★★★ C'est un **compteur** de divisions, pas de temps.
 | Reconnaître | Signe |
@@ -63,6 +72,11 @@
 - **Sénescence prématurée** : **stress oxydant** (ROS). ★★★ 3 % d'O₂ : environ 70 divisions ; 20 % : 50 ; au-delà : moins de 40.
 - **Progéria** de Hutchinson-Gilford : autosomique dominante, gène **LMNA** (**lamine A**), **progérine** → noyau déformé et fragile. ★★★ Décès vers 13 ans, insuffisance cardiaque, pas de cancer.
 - Lien avec l'âge de l'organisme : une **corrélation**, pas une causalité absolue. ★★
+
+| Oxygène de culture ★★★ | Doublements |
+| **3 %** (proche de nos tissus) | Environ **70** |
+| **20 %** (air) | Environ **50** : limite de Hayflick |
+| **Plus de 20 %** | Moins de 40 : stress oxydant |
 # Tout comparer | p. 28-29
 | | Nécrose | Apoptose | Nécroptose | Autophagie | Sénescence |
 | Mort ? | Oui | Oui | Oui | Par excès | **Non** |

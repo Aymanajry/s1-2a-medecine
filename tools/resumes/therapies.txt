@@ -23,6 +23,12 @@
 - On ne traite plus un organe mais une **anomalie moléculaire**.
 - La spécificité est **relative** : ces voies existent dans les cellules normales, mais y sont moins actives.
 ! RAS : Ce n'est **pas une kinase** mais une petite protéine G (GTPase). Mutée, elle reste bloquée sous forme **RAS-GTP**.
+
+| Cellules Ba/F3, dépendantes de l'IL-3 | Résultat |
+| Sans IL-3 | **Apoptose** |
+| Sans IL-3 + **BCR-ABL** | **Se multiplient** : la cible remplace l'IL-3 |
+| Sans IL-3 + BCR-ABL + **imatinib** | **Apoptose** : efficace |
+| IL-3 + **imatinib**, sans BCR-ABL | Se multiplient : **pas toxique** pour les autres |
 # L'exemple fondateur : l'imatinib dans la LMC | p. 7-11
 | Étape | Preuve dans la LMC |
 | **Potentielle** | **t(9;22)** → **chromosome Philadelphie** (1960) → protéine de fusion **BCR-ABL**, absente du sujet sain |
