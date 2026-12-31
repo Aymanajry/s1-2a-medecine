@@ -1,0 +1,73 @@
+# Chimiothérapie ou thérapie ciblée | p. 2-5
+| | **Chimiothérapie** | **Thérapie ciblée** |
+| Cible | **Toute cellule qui se divise** | **Une protéine** de la tumeur, souvent une **kinase** ★★ |
+| Découverte | **Empirique** (gaz moutarde, Ypres 1917) | **Rationnelle**, depuis 1998 |
+| Structure | Souvent naturelle : pervenche (vincristine), Streptomyces (doxorubicine) | **-mab** ou **-nib** |
+| Biomarqueur | Aucun | **Indispensable** |
+| Toxicité | Vomissements, diarrhée, alopécie, aplasie | Moindre, propre à chaque cible |
+- La chimiothérapie agit sur l'**ADN** (alkylants, antimétabolites, anti-topo-isomérases) ou sur le **fuseau** (taxanes, vinca-alcaloïdes).
+- Dommage modéré → p53 arrête le cycle : **cytostatique**. Dommage majeur → apoptose : **cytotoxique**.
+| | **Anticorps (-mab)** | **Inhibiteur de kinase (-nib)** |
+| Taille | Grosse molécule | Petite molécule |
+| Où ? | **Extracellulaire** | **Intracellulaire**, domaine kinase |
+| Compétition | Avec le **ligand** ; empêche la dimérisation | Avec l'**ATP**, dans sa poche |
+| Voie | **Injectable**, demi-vie longue | **Orale**, prise quotidienne |
+| Exemples | Rituximab (CD20), trastuzumab, cétuximab | Imatinib, nilotinib, erlotinib |
+# Trouver la cible : quatre étapes | p. 5-6
+> Question d'examen annoncée par le professeur : expliquer chaque étape **en un mot**.
+| Étape | Question | Mot |
+| **1. Potentielle** | La protéine est-elle **exprimée** dans le cancer (spécifique ou en excès) ? | **Expression** |
+| **2. Prometteuse** | Est-elle activée, et cela fait-il **proliférer** ? | **Activation** |
+| **3. Validée** | Par quel **mécanisme** : ligand ou autophosphorylation ? ★★ | **Mécanisme** |
+| **4. Thérapie ciblée** | Quelle molécule la bloque ? | **Inhibiteur** |
+- On ne traite plus un organe mais une **anomalie moléculaire**.
+- La spécificité est **relative** : ces voies existent dans les cellules normales, mais y sont moins actives.
+! RAS : Ce n'est **pas une kinase** mais une petite protéine G (GTPase). Mutée, elle reste bloquée sous forme **RAS-GTP**.
+# L'exemple fondateur : l'imatinib dans la LMC | p. 7-11
+| Étape | Preuve dans la LMC |
+| **Potentielle** | **t(9;22)** → **chromosome Philadelphie** (1960) → protéine de fusion **BCR-ABL**, absente du sujet sain |
+| **Prometteuse** | Dans des lymphocytes de souris, BCR-ABL **remplace l'IL-3** et fait proliférer ★ |
+| **Validée** | **Autophosphorylation** permanente, sans récepteur |
+| **Inhibiteur** | **Imatinib** (Glivec), dans la **poche à ATP** |
+>> Imatinib dans la poche > Pas d'ATP > Substrat **non phosphorylé** > Signal éteint > Apoptose
+- Survie à 6 ans : **20 % → 88 %**. Traitement **oral**. Premier essai en 1998, autorisation en 2001.
+- **Sérendipité** : la molécule était étudiée pour un autre usage, puis repositionnée.
+# Les limites de l'imatinib | p. 11-14
+| Limite | Mécanisme | Réponse |
+| **Persistance** | Les **cellules souches leucémiques** ne sont pas tuées ★ : rechute à l'**arrêt** | Au moins **5 ans** de traitement, arrêt surveillé |
+| **Résistance** ★ | **Mutations de la poche** (T315I, E255K) : rechute **sous traitement** | Dasatinib, nilotinib ; **ponatinib** si T315I |
+| **Spécificité relative** | Touche aussi **c-KIT** et **PDGFR** | Effets secondaires (thrombopénie), mais traite le **GIST** |
+- **GIST** : tumeur stromale gastro-intestinale à c-KIT ou PDGFR muté. La **TEP** s'éteint en quelques semaines.
+! Le médicament ne crée pas la mutation : Il **sélectionne** un clone déjà résistant, comme un antibiotique.
+# La voie des MAP kinases : EGFR et HER2 | p. 14-19
+>> **Récepteur** (EGFR, HER2) > **RAS** > **RAF** > **MEK** > **ERK** > Noyau : prolifération
+| Cible | Médicament | Cancer | À vérifier avant |
+| **EGFR**, dehors | **Cétuximab** | Côlon, tête et cou | EGFR exprimé et **absence de mutation RAS** ★★ |
+| **EGFR**, dedans | **Géfitinib, erlotinib** | Poumon non à petites cellules | **Présence** d'une mutation de l'**EGFR** |
+| **HER2**, dehors | **Trastuzumab** | Sein, estomac | **Surexpression** de HER2 (IHC, FISH) |
+- **KRAS** muté (40 % des cancers colorectaux) : il est **en aval** et reste allumé ; le cétuximab ne sert à rien.
+- **EGFR muté** : géfitinib environ **100 fois** plus efficace.
+- **Rash cutané** sous anti-EGFR : **80 %** des patients, **corrélé à l'efficacité**. ★★★ La peau normale exprime aussi l'EGFR.
+- **Trastuzumab** : toxicité **cardiaque** ; échocardiographie avant et pendant.
+= Mutation **sur la cible** : tumeur **sensible**. Mutation **en aval** : tumeur **résistante**.
+# Le mélanome : pourquoi associer | p. 19-21
+- **BRAF V600E** : **50 %** des mélanomes ★ ; BRAF est constamment actif et stimule MEK puis ERK.
+| Traitement | Résultat |
+| **Dacarbazine** (chimiothérapie) | Peu d'effet |
+| **Vémurafénib seul** | Réponse spectaculaire, **rechute vers 6 mois** |
+| **Anti-BRAF + anti-MEK** d'emblée | Résistance **retardée**, pas supprimée |
+- Survie sans progression : dabrafénib seul 5,8 mois ; avec **tramétinib** 9,4 mois.
+# Les biomarqueurs et le bilan | p. 22-24
+| Moment | On cherche | Exemple |
+| **Avant** | La **présence** de la cible | HER2, EGFR muté, BRAF V600E |
+| **Avant** | L'**absence** de résistance en aval | RAS non muté (côlon) |
+| **Pendant et après** | La **maladie résiduelle** | **PCR BCR-ABL** (LMC) |
+- **PCR quantitative** : plus la courbe est **tardive**, moins il y a de maladie. 10 cycles d'écart = environ 1 000 fois moins.
+- **Particularités** : connaissances récentes, **spectre étroit**, cible à évaluer, activité parfois faible seule (on associe), **résistance quasi inéluctable**, **coût élevé**.
+| Cancer | Anomalie | Médicament |
+| **LMC** | BCR-ABL | **Imatinib** |
+| **GIST** | c-KIT, PDGFR | **Imatinib** |
+| **Côlon** | EGFR + RAS sauvage | **Cétuximab** |
+| **Poumon** | EGFR muté | **Géfitinib, erlotinib** |
+| **Sein** | HER2 surexprimé | **Trastuzumab** |
+| **Mélanome** | BRAF V600E | **Anti-BRAF + anti-MEK** |

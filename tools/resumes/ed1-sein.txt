@@ -1,0 +1,50 @@
+# La démarche diagnostique | p. 1-3
+>> **Nodule** palpé > **Mammographie** (ACR) > **Biopsie** > **Ki-67** > **RE, RP, HER2** (± FISH) > **TEP au FDG**
+- **Mme Octobre, 50 ans** : nodule du sein gauche, mère décédée d'un cancer de l'ovaire, sœur atteinte d'un cancer du sein à 40 ans.
+- **Facteurs de risque** : **âge** (principal), antécédents personnels et familiaux, mastopathies, génétique, **exposition aux œstrogènes** (puberté précoce, ménopause tardive), tabac, alcool, irradiation, surpoids.
+| ACR | Signification | Conduite |
+| **0** | Examen incomplet | Compléter |
+| **1-2** | Normal ; anomalie **bénigne** | Rien |
+| **3** | Probablement bénin | Surveiller |
+| **4-5** | Suspect ; **évocateur de cancer** | **Biopsie** |
+! ACR 5 n'est pas une preuve : Seule l'**histologie** de la biopsie prouve le cancer.
+- **Trois objectifs de la biopsie** : **confirmer** le diagnostic, mesurer la **prolifération** (Ki-67), définir le **phénotype moléculaire** (RE, RP, HER2).
+# Pourquoi une cellule devient tumorale | p. 3-5
+- **Homéostasie** : prolifération = apoptose. **Tumeur** : prolifération > apoptose.
+| Voie en aval du récepteur | Étapes | Frein |
+| **MAP kinases** | GRB2 → Sos1 → **RAS-GTP → RAF → MEK → ERK** | GAP |
+| **PI3 kinase** | PI3K (PIP2 → PIP3) → PDK → **AKT → mTOR** | **PTEN** ★★ |
+- Résultat : prolifération et cycle augmentés, **apoptose diminuée**.
+- **Chimiothérapie** : cible le cycle (**taxanes** = poisons du fuseau), non ciblée → alopécie, troubles digestifs. **Thérapie ciblée** : exige de **connaître la cible**.
+# Mesurer la prolifération | p. 5-9
+- ADN : **2N** en G0/G1 → **4N** en G2/M → 2N après la cytodiérèse. Index élevé = tumeur **plus agressive**, mais plus sensible à la chimiothérapie.
+| | **Iodure de propidium** | **Ki-67** |
+| Se fixe sur | L'**ADN** (quantité) | Une **protéine nucléaire** |
+| Dit | Dans quelle **phase** est la cellule | Si la cellule est **en cycle** (G1 à M, **absent en G0**) |
+| Limite | Ne sépare pas G0 de G1 | Ne donne pas la phase |
+| Technique | Matériel | Résultat |
+| **Cytométrie en flux** | Cellules **en suspension** : cancers du sang | % de positives, intensité par cellule |
+| **Immunohistochimie** | **Coupe de tissu** : tumeurs solides | Noyaux **marron** / total |
+- % de cellules dans une phase = **durée de la phase / durée du cycle**. Exemple : 2 h sur 20 h = 10 %.
+- **Figure 1** (leucémie lymphoïde aiguë) : plus de Ki-67+ et plus de cellules en S que chez les sujets sains. Pic **sub-G1** = apoptose.
+- **Figure 2** : Ki-67 élevé = **survie plus courte**. Mme Octobre : environ **65 %**.
+= **Lire une figure** : technique → matériel → question → **contrôles d'abord**, puis résultats et statistiques → conclusion → transition. Uniquement les données. Significatif si p < 0,05.
+# Le phénotype moléculaire | p. 9-12
+| Groupe | RE / RP | HER2 | Cible |
+| **Luminale A** | **+** | − | Récepteurs hormonaux ; peu proliférative |
+| **Luminale B** | **+** | **+** | Récepteurs hormonaux et HER2 ; très proliférative |
+| **HER2** | − | **+** | HER2 (**Mme Octobre**) |
+| **Triple négative** | − | − | **Aucune** : la moins traitable |
+- **HER2** (ErbB2, neu) : récepteur à **tyrosine kinase**, famille de l'EGFR ★, **sans ligand**, partenaire préféré de dimérisation.
+>> **Amplification** du gène > **Surexpression** (20 000 → 2 millions de récepteurs) > **Dimérisation** facilitée > Signal augmenté > **Prolifération et survie**
+- Surexprimé dans environ **25 %** des cancers du sein (cours), **mauvais pronostic**. Cible du **trastuzumab**. ★
+- En aval, AKT inhibe FKHR (moins de **p27**), GSK3 (plus de **cycline D1**) et Bad (survie).
+- **Récepteur aux œstrogènes** : voie **génomique** (dimère sur les **ERE** de l'ADN) ou non génomique (PI3K-AKT, Src-MAPK).
+| | **IHC** | **FISH** |
+| Détecte | La **protéine** | Le **gène** |
+| Positif | HER2 : **membrane** marron ; RE, RP : **noyau** marron | Ratio **HER2/CEP17** élevé (Mme Octobre : 10) |
+| Montre | **Surexpression** | **Amplification** |
+# Le bilan d'extension | p. 12-13
+- **TEP au ¹⁸F-FDG** ★ : montre les zones qui **consomment du glucose**. Cherche adénopathies et métastases.
+- Fixent normalement : **cerveau, cœur**, reins, vessie. Une **infection** fixe aussi.
+- En cas de métastases, la chirurgie du foyer primitif n'est **pas systématique**.

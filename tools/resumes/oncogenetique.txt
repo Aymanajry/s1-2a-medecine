@@ -1,0 +1,90 @@
+# Deux champs à distinguer | p. 1-3
+| | **Génétique somatique** | **Oncogénétique** |
+| Prélèvement | **Tumeur** (bloc), parfois ADN tumoral circulant | **Sang** (leucocytes) |
+| Où est la mutation ? | Dans les cellules tumorales | Dans **toutes** les cellules (constitutionnelle) |
+| Transmissible ? | **Non** | **Oui** |
+| Question posée | Quel **traitement** pour cette tumeur ? | Ce patient est-il **prédisposé** ? Et sa famille ? |
+| Conséquence | **Thérapie ciblée** | Traitement adapté, surveillance, test des apparentés |
+: Médecine personnalisée : utiliser le **profil génétique** pour guider le traitement et la prévention.
+# Comment les mutations font un cancer | p. 3-6
+- **Instabilité génétique** : plusieurs centaines de mutations par cellule cancéreuse.
+| **Mutations pilotes** (driver) | **Mutations passagères** (passenger) |
+| Moins de **10 à 15** | Toutes les autres |
+| Contribuent au cancer | Sans effet, reflet de l'instabilité |
+| **Cibles** des thérapies | Aucun intérêt thérapeutique en général |
+| | **Oncogène** | **Gène suppresseur de tumeur** |
+| Rôle normal | Stimule la prolifération (proto-oncogène) | La freine ou protège le génome |
+| Copies altérées | **1 suffit** | **2 nécessaires** |
+| Effet | **Gain de fonction** | **Perte de fonction** |
+| Exemples | ABL, RET, MYC, **EGFR** ★ | RB, **TP53**, APC, **BRCA** |
+- Un proto-oncogène s'active par **mutation** (BRAF V600E), **amplification** (HER2) ou **translocation** (BCR-ABL). ★
+>> **Initiation** : première mutation pilote > **Promotion** : expansion clonale, **réversible** au début > **Progression** : **irréversible**, de plus en plus agressive
+- Les voies altérées sont **interconnectées** : cela explique l'efficacité des thérapies ciblées et leurs échecs.
+# La thérapie ciblée : la bonne cible | p. 6-8
+- Les cytotoxiques donnent des réponses **variables** et abîment les **tissus sains**.
+- Bonne cible : **spécifique** de la tumeur **et déterminante** pour sa survie. Ce sont surtout les **oncoprotéines**.
+: Addiction oncogénique : la tumeur **dépend** d'une altération pour survivre ; c'est son « talon d'Achille ».
+| | **-mab** (anticorps) | **-nib** (petite molécule) |
+| Lieu d'action | **Extracellulaire** | **Intracellulaire** (kinase) |
+| Contre le ligand | **Bévacizumab** (VEGF) ★ | |
+| Contre le récepteur | **Trastuzumab** (HER2), **cétuximab** (EGFR) | **Lapatinib** (HER2), **erlotinib** (EGFR), imatinib (KIT) |
+| Contre une kinase du cytoplasme | Impossible | **Vémurafénib** (BRAF V600), **imatinib** (ABL) |
+| Contre un point de contrôle | **Pembrolizumab** (PD-1) | |
+# Le bon patient : le test compagnon | p. 8-10
+: Biomarqueur prédictif : caractéristique de la tumeur qui prédit la **réponse ou la non-réponse** au traitement. **Test compagnon** : test **indissociable** d'une thérapie ciblée ; il conditionne son utilisation (AMM). ★
+- Fait **avant** le traitement, sur la **tumeur** : ADN le plus souvent, parfois ARN ou protéine. Sans tissu : ADN tumoral circulant.
+- **28 plateformes** de l'INCa depuis 2006 : clinicien, pathologiste et biologiste.
+| Cancer | Biomarqueur | Médicament |
+| **Sein, estomac** | Amplification **HER2** | Trastuzumab |
+| **Mélanome** | **BRAF V600** | Vémurafénib, dabrafénib |
+| **Poumon** | **EGFR** ; ALK, ROS1 | Géfitinib, erlotinib ; crizotinib |
+| **GIST** | **KIT**, PDGFRA | Imatinib |
+| **LMC** | **BCR-ABL** | Imatinib |
+| **Ovaire** | **BRCA** | Olaparib |
+| **Côlon-rectum** | **KRAS, NRAS** | Cétuximab, **seulement si non muté** |
+! Feu vert ou feu rouge : Une mutation HER2, EGFR ou BRAF **ouvre** l'accès. Une mutation **RAS** dans le cancer colorectal l'**interdit** : RAS est en aval de l'EGFR et reste allumé.
+# HER2 et cancer du sein | p. 11-14
+- **HER2** : récepteur à **tyrosine kinase**, active RAS-MAPK et PI3K-AKT. **Amplifié** dans **15 à 20 %** des cancers du sein : **mauvais pronostic**.
+- **Trastuzumab** : anticorps contre la partie **extracellulaire**, réservé aux tumeurs HER2 positives.
+| Test | Ce qu'il voit | Quand ? |
+| **IHC** | **Surexpression** de la **protéine** | En premier |
+| **FISH** | **Amplification** du **gène** (sonde rouge) comparée au chromosome 17 (verte) | Si l'IHC est insuffisante |
+- **Résistance** : environ **50 %**. L'activation est maintenue **en aval**.
+| Mécanisme | Parade |
+| Perte du **domaine extracellulaire** | **Lapatinib**, qui agit dedans |
+| **PI3K** ou AKT muté, **PTEN** perdu | Agir en aval ou combiner |
+# BRAF et mélanome | p. 14-20
+- **BRAF** : **sérine-thréonine kinase** cytoplasmique. **50 %** des mélanomes sont mutés au codon **600**.
+- **V600E** : valine → acide glutamique (c.1799T>A). BRAF est actif **en permanence**. Autres : V600K, V600D, V600M.
+- **Vémurafénib, dabrafénib** : ne se donnent **que si V600 est muté**. La chimiothérapie ne donnait que 10 % de réponses.
+| Technique | Limite |
+| **PCR ciblée** | Ne voit que le codon 600 |
+| **NGS** | Plusieurs gènes à la fois (NRAS, KIT) |
+| **IHC** | Ne voit **que V600E** : une IHC négative ne suffit pas |
+| | Résistance **primaire** | Résistance **secondaire** |
+| Quand ? | D'emblée | Après une réponse initiale |
+| Exemple | Perte de **PTEN** : PI3K-AKT reste actif | Mutation de **MEK1**, en aval ★★★ |
+= On associe **d'emblée un anti-BRAF et un anti-MEK** (vémurafénib + cobimétinib, dabrafénib + tramétinib).
+- **Sans mutation V600** : **immunothérapie** ★★. NRAS muté : anti-MEK. **KIT** muté (mélanome muqueux) : **imatinib**. Impasse : séquençage à très haut débit.
+# Les cancers héréditaires | p. 20-22
+- Environ **5 %** des cancers. Mutation **constitutionnelle** d'un gène de **forte pénétrance** : risque de **30 à 100 %**.
+| Syndrome | Gènes | Cancers |
+| **Sein-ovaire** (1/300) | **BRCA1, BRCA2** | Sein, ovaire |
+| **Lynch** (1/300) | **MLH1, MSH2, MSH6, PMS2** (réparation des mésappariements) | **Côlon, endomètre** |
+| **Polypose adénomateuse familiale** | **APC** | Côlon : 100 % sans traitement |
+| Rétinoblastome | **RB1** | Rétine |
+| Néoplasies endocriniennes multiples | **RET**, MEN1 | Thyroïde, parathyroïdes |
+| Li-Fraumeni | **TP53** | Sarcome, sein, cerveau |
+- Presque toujours un **gène suppresseur** (exception : **RET**, oncogène).
+- On transmet la **susceptibilité**, pas le cancer : il faut encore des mutations **somatiques** dans l'organe.
+- À évoquer devant des cancers **précoces, multiples**, dans la **même branche** familiale.
+! Dominant ou récessif ? : **Dominant dans la famille** (un allèle hérité suffit à être à risque, 1 enfant sur 2), **récessif dans la cellule** (il faut perdre le second allèle).
+# La démarche d'oncogénétique | p. 22-24
+>> **Repérer** la famille > **Cas index** : tester d'abord un **malade** ★, sur son sang > **Apparentés** non malades : chercher **cette seule mutation** > **Surveillance**, chirurgie prophylactique
+- Consultation individuelle, **consentement éclairé signé**, laboratoire autorisé.
+| Résultat chez l'apparenté | Conduite |
+| **Mutation présente** | Risque élevé, **pas malade** : surveillance adaptée |
+| **Mutation absente** | Risque de la **population générale**, pas nul |
+| Syndrome | Surveillance | Chirurgie prophylactique |
+| **BRCA** | **Mammographie et IRM** des seins | **Annexectomie** après le projet parental |
+| **Lynch** | **Coloscopie dès 20 ans, tous les 2 ans** ; suivi gynécologique | Au cas par cas |

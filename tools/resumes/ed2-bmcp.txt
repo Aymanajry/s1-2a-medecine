@@ -1,0 +1,54 @@
+# Du bilan à la décision | p. 1-4 et 7-9
+| Donnée chez Mme Octobre | Signification | Décision |
+| **Ki67 élevé** | Tumeur agressive | **Chimiothérapie** (chimiosensible) |
+| **HER2 +++** | Oncogène, mauvais pronostic | **Anti-HER2** : trastuzumab |
+| **RE − / RP −** | Pas de cible hormonale | **Pas d'hormonothérapie** |
+| **Métastases** à la TEP | Maladie à distance | **Pas de chirurgie** |
+| **BRCA2** muté | Prédisposition | Surveillance, famille, **inhibiteur de PARP** |
+- Décision prise en **RCP** (réunion de concertation pluridisciplinaire).
+: Néoadjuvant : **avant** la chirurgie. **Adjuvant** : **après** la chirurgie, pour réduire les récidives.
+- **Métastase cérébrale** : la TEP n'est pas adaptée, car le cerveau fixe déjà ; on fait une **IRM**.
+# HER2, oncogènes et suppresseurs | p. 5-7
+>> **Amplification** ★ > Surexpression (× 100) > **Dimérisation** spontanée > **Trans-phosphorylation** > **PI3K/AKT** et **Ras/MAPK** > Cycle, survie
+- **AKT** phosphorylée (Ser473 ★, Thr308) = **active**. **GSK3** phosphorylée par AKT = **inactive**. **PTEN** freine la voie. ★
+| **Oncogène** | **Gène suppresseur** |
+| **Gain de fonction**, **dominant** : 1 allèle ★★ | **Perte de fonction**, **récessif** : 2 allèles |
+| HER2 | Rb, p53, BRCA1/2, ATM |
+| **Gatekeepers** | **Caretakers** |
+| Contrôlent la **prolifération** | Maintiennent l'**intégrité du génome** |
+| Rb, p53 | ATM, BRCA1, MMR |
+| Gène réintroduit : **réversion** | **Pas de réversion** |
+- **Récepteurs aux œstrogènes** : récepteurs **nucléaires**, agissent sur les ERE ou par une cascade.
+# Les traitements | p. 7-9
+| | **Chimiothérapie** | **Thérapie ciblée** |
+| Cible | Toutes les cellules **en division** (ADN, microtubules) | Un oncogène ou un récepteur de la tumeur |
+| Effet | Cytostatique ou cytotoxique | Arrêt de la voie |
+| Exemples | **5-FU** (antimétabolite, analogue de l'uracile), taxanes, vinca-alcaloïdes, alkylants | Trastuzumab, lapatinib, imatinib |
+| **-mab** | **-nib** |
+| **Dehors** ; bloque ligand et dimérisation | **Dedans** ; compétition avec l'**ATP** |
+| Injectable | Orale |
+- **Trastuzumab** : bloque la **dimérisation** de HER2 et **active l'immunité**. Réduit d'environ **50 %** les récidives.
+- **Triple négative** : pire pronostic, faute de cible.
+# Comment agit le trastuzumab, pourquoi il échoue | p. 10-12
+| Figure | Ce qu'elle montre |
+| **1. Western blot** | Le trastuzumab fait baisser **P-AKT** et **P-GSK3** (effet temps- et dose-dépendant) ; les quantités **totales** ne changent pas |
+| **2. AKT toujours active** | Les cellules **continuent de proliférer** : on bloque en amont une voie allumée en aval |
+- **Lire un western blot** : contrôle de charge (**actine**), protéine totale, puis forme phosphorylée.
+- **Résistance** : environ **50 %** des patientes. Causes : perte du **domaine extracellulaire** ; altérations **en aval** (PI3K, AKT, PTEN).
+- On ne bloque pas AKT d'emblée : elle est présente **dans toutes les cellules**, et les voies se compensent. D'où les **associations**.
+# BRCA et létalité synthétique | p. 12-16
+- **Oncogénétique** : environ **5 %** des cancers sont héréditaires. ★★★ BRCA1 : cancer du sein avant 70 ans **51 à 75 %**, ovaire **22 à 51 %**.
+| Réparation | Lésion |
+| **PARP** | Cassures **simple brin** |
+| **BRCA** (recombinaison homologue) | Cassures **double brin** |
+: Létalité synthétique : la perte de **deux** gènes ou fonctions tue la cellule, alors que la perte d'**une seule** est supportée.
+| Cellule | PARP | BRCA | Devenir |
+| Normale sous olaparib | Inhibée | Fonctionne | **Viable** |
+| Tumeur BRCA mutée | Fonctionne | Absente | Viable, accumule des mutations |
+| **Tumeur BRCA mutée sous olaparib** | **Inhibée** | **Absente** | **Mort** |
+| Figure | Conclusion |
+| **3. shRNA** contre BRCA1 ou 2 | La perte de BRCA rend sensible à l'**olaparib** |
+| **4. Caspase 3 clivée** | L'olaparib provoque l'**apoptose** des seules cellules BRCA2 mutées |
+| **5. Souris** | Seule l'**association olaparib + trastuzumab** fait régresser la tumeur HER2+ BRCA2 mutée |
+- **shRNA** : éteint un gène au niveau de son **ARN messager**.
+= Ce qui est activé **sous** le blocage échappe au traitement : on **associe** plusieurs cibles.
