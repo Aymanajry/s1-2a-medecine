@@ -169,3 +169,5 @@ html[data-theme=light] svg.sv :is([stroke="#8a8fa8"],[stroke="#b9b2e6"],[stroke=
 html[data-theme=light] svg.sv :is([stroke="#eceaf8"]){stroke:var(--p1)}
 html[data-theme=light] svg.sv.sg [fill="#3d3a8c"]{fill:var(--ac)}
 html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#2c231b}
+
+.c:has([data-et]){overflow:visible}
