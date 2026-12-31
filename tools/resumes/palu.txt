@@ -13,6 +13,9 @@
 | **P. ovale** | Tierce (48 h) | **Hypnozoïtes** : rechutes ; Afrique |
 | **P. malariae** | **Quarte (72 h)** | Recrudescences des années après, sans hypnozoïte |
 | **P. knowlesi** | Toutes les 24 h | Singe, Asie du Sud-Est |
+
+- En France, environ **2 500 cas par an**, **importés**. Transmission rare : **mère-enfant**, transfusion, greffe, piqûre accidentelle, moustique d'**aéroport**.
+! Rechute et recrudescence : la **rechute** vient du **foie** (hypnozoïtes : vivax, ovale) ; la **recrudescence** vient de parasites restés dans le **sang**.
 # Paludisme : le cycle | p. 5-6
 >> Anophèle : sporozoïtes > Foie : schizonte, silencieux > Mérozoïtes dans le sang > Globule rouge : éclatement, fièvre > Gamétocytes > Anophèle
 | Lieu | Reproduction | Signes |
@@ -20,6 +23,12 @@
 | **Globules rouges** ★ | Asexuée, devient **synchrone** | **Fièvre, hémolyse, hémoglobinurie** |
 | **Anophèle** | **Sexuée** | |
 ! Piège : l'**hôte définitif est l'anophèle**, pas l'homme. ★
+
+| Stade | Où |
+| **Sporozoïte** | Injecté par l'anophèle |
+| **Mérozoïte** | Sort du foie, entre dans l'hématie |
+| **Trophozoïte, schizonte** | Dans l'hématie ; le schizonte **éclate** |
+| **Gamétocyte** | Repris par l'anophèle ; **ne rend pas malade** |
 # Paludisme : physiopathologie et clinique | p. 6-9
 | Signe | Mécanisme |
 | **Fièvre** | Éclatement des globules rouges, pigment malarique, cytokines |
@@ -63,6 +72,8 @@
 | **Atovaquone-proguanil** | Jusqu'à **7 jours** après le retour |
 | **Doxycycline** | Jusqu'à **4 semaines** après ; interdite < 8 ans et grossesse |
 - Les médicaments préventifs **n'éloignent pas** les moustiques. ★
+
+- **À domicile** seulement si : pas de gravité, pas de vomissements, entourage, contrôle possible. Prise avec un **repas gras** ; vérifier le **QT** à l'électrocardiogramme.
 # Éosinophilie et courbe de Lavier | p. 16-17
 - Les **helminthes** donnent une hyperéosinophilie (> 500/mm³) ★★ ; les **protozoaires, non**.
 | | **Phase d'invasion** | **Phase d'état** |
@@ -78,12 +89,18 @@
 - **Kyste** : contamine. **Forme végétative hématophage** ★ : envahit le côlon. L'abcès arrive souvent **des mois après**, par la **veine porte**, parfois **sans diarrhée** connue. ★
 ! Piège : **Entamoeba dispar** a les mêmes kystes mais n'est **pas pathogène** : on distingue par la **PCR** ou les globules rouges avalés.
 - On traite aussi le **porteur sain**. Pus de l'abcès : couleur **chocolat** ; la ponction n'est pas nécessaire au diagnostic.
+
+| Syndrome | Selles |
+| **Dysentérique** | Glaires et sang, douleurs, **faux besoins** |
+| **Cholériforme** | Eau en abondance |
 # Anguillulose | p. 18-20
 >> Larve du sol traverse la peau > Sang et poumons > Trachée, déglutition > Duodénum : femelle > Larves dans les selles
 - **Auto-infestation** : elle dure des **décennies**. Dans les selles, on voit des **larves**, jamais d'œufs. Zone **chaude et humide**. ★
 - Signes : **larva currens** (ligne qui se déplace vite sous la peau), **syndrome de Löffler** ★, douleurs d'estomac, **diarrhée** ★, éosinophilie **en dents de scie**.
 - Diagnostic : à **demander expressément** : technique de **Baermann**, PCR, sérologie.
 ! Danger : sous **corticoïdes**, l'anguillulose devient **maligne** (larves partout, sepsis). On la cherche ou on la traite par **ivermectine avant** toute corticothérapie.
+
+- **Baermann** : les larves vivantes migrent vers l'**eau tiède**. Contrôle des selles environ **1 mois** après le traitement.
 # Schistosomose | p. 20-24
 >> Œuf dans l'eau > Miracidium > Mollusque > Furcocercaire > Peau de l'homme > Adultes dans les veines
 | | **S. haematobium** | **S. mansoni** |
@@ -98,3 +115,6 @@
 | **2. Invasion** | Semaines | Fièvre de **Katayama**, éosinophilie |
 | **3. État** | 2 à 3 mois | Signes urinaires ou digestifs ; souvent aucun ★ |
 - Ce sont les **œufs** bloqués, non les vers, qui rendent malade : **granulome** puis **fibrose**. Suivi par la recherche d'**œufs vivants**, pas par la sérologie. Prévention : pas de baignade en **eau douce**.
+
+- Cas acquis en **France** : **Corse** (rivière Cavu), S. haematobium.
+- **Péril fécal** : latrines, eau potable, lavage des mains et des crudités.

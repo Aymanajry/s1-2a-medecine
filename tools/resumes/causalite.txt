@@ -6,12 +6,16 @@
 | **Hume** | On voit des **successions** ; la cause est une **habitude de l'esprit** |
 | **Russell** | Notion à **abandonner** |
 | **Fin du XXe siècle** | Grand **retour** de la causalité |
+
+- **Hume** : on voit le soleil **puis** la pierre chaude, jamais la « force » qui les relie. **Russell** : la cause est « la relique d'un âge disparu ».
 # Nécessaire, suffisante | p. 3-5
 | | **Nécessaire** | **Suffisante** |
 | Sens | **Pas d'effet sans** la cause | La cause **produit toujours** l'effet |
 | Exemple | **HPV** et cancer du col | **Carence sévère en iode** et hypothyroïdie |
 | Limite | La plupart des HPV ne donnent pas de cancer | Il existe d'autres hypothyroïdies |
 = Une cause **précède** son effet et lui est liée par une **nécessité**.
+
+! La relation causale : elle n'est **pas réversible** (l'effet ne produit pas la cause) et **pas transitive** ★.
 # Trois conceptions | p. 5-7
 | Une cause, c'est | Exemple | Problème |
 | Une condition **suffisante** | La pluie me mouille | Impossible de décrire tout le contexte |
@@ -24,6 +28,12 @@
 | **Schizophrénie** ★ | **Cannabis** intensif | Vulnérabilités, antécédents familiaux | Sans cannabis |
 - **Rothman** : chaque **tarte** entière est une cause **suffisante** ; chaque **part**, une cause **composante** ; une part présente dans **toutes** les tartes est **nécessaire**. **Retirer une seule part** empêche la maladie.
 ! Viande transformée et cancer : une **corrélation** ne suffit pas. Un **troisième facteur** (mode de vie, tabac) peut expliquer les deux. ★
+
+| | **INUS** (Mackie) | **Rothman** |
+| Le mot « cause » désigne | L'**élément** : l'étincelle | La **tarte entière**, cause suffisante |
+| Cause nécessaire | Dans **son** ensemble | Présente dans **toutes** les tartes |
+: Facteur de confusion : troisième variable liée **à la fois** à la cause supposée et à l'effet.
+- Une **corrélation** peut aussi venir du **hasard**, d'un **biais** ou d'un lien **en sens inverse**. ★
 # Une cause ou plusieurs ? | p. 7-9
 | | **Monocausal** | **Multifactoriel** |
 | Époque | XIXe siècle | XXe siècle |
@@ -37,6 +47,11 @@
 | **3. Inoculation** | Redonne la maladie : cause **suffisante** |
 | **4. Ré-isolement** | Même microbe retrouvé |
 - **Limites** ★ : la lèpre **ne se cultive pas** ; le choléra n'a **pas de modèle animal** ; il existe des **porteurs sains** (5 à 10 % seulement des porteurs du bacille de Koch sont malades).
+
+| Multifactoriel | Sens |
+| **Conception faible** | Des facteurs sont **liés** à la maladie, sans qu'on sache leur rôle |
+| **Conception forte** | Chaque facteur est une **vraie cause**, avec un rôle connu |
+- **Tuberculose** : un quart de l'humanité porte le bacille, **5 à 10 %** des porteurs tombent malades. Le microbe est **nécessaire, non suffisant** : terrain et conditions de vie comptent. ★
 # Trouver la cause : les difficultés | p. 9-12
 | Difficulté | Exemple |
 | **Chaîne longue** | **Amiante** et mésothéliome : des dizaines d'années |
@@ -46,12 +61,18 @@
 : Non-transitivité : si A cause B et B cause C, on **ne peut pas conclure** que A cause C. ★
 >> VIH > Immunodépression > Expression d'un herpès > Sarcome de Kaposi
 - On ne peut donc pas dire que le VIH **cause directement** le sarcome de Kaposi. ★
+
+- **Semmelweis** (Vienne, 1847) : la mortalité est de **98,4 ‰** dans le service des étudiants, qui viennent de disséquer, contre **36,2 ‰** chez les sages-femmes. Il accuse des **particules cadavériques** ; le lavage des mains fait chuter la mortalité, mais on ne le croit pas, faute de **mécanisme** connu.
 # Quelle preuve suffit ? | p. 13-15
 | | **Boîte noire** ★ | **Thèse mécaniste** ★ | **Thèse intermédiaire** |
 | Preuve | **Statistique** | **Mécanisme** compris | **Les deux** ensemble |
 | Exemple | **Lind** : agrumes et scorbut | Expliquer **pourquoi** A cause B | Tabac et cancer |
 | Limite | On ignore le mécanisme | On peut se passer d'un remède qui marche | La plus utilisée **aujourd'hui** |
 - **Fisher** : tabac et cancer pourraient avoir une **cause commune** génétique.
+
+- **Lind** (1747) : il compare des groupes de marins ; ceux qui reçoivent des **agrumes** guérissent. Il ignore la vitamine C : **boîte noire**.
+- **Danger du mécanisme seul** : coucher les bébés sur le **ventre** semblait logique ; cela augmentait la **mort subite**.
+- Pour le **tabac**, un essai randomisé est **impossible** : contraire à l'éthique. D'où les critères de Hill.
 # Les neuf critères de Bradford Hill | p. 16-17
 | Critère | Question |
 | **1. Force** | L'association est-elle forte ? |
@@ -65,5 +86,8 @@
 | **9. Analogie** | Ressemble à un lien déjà connu ? |
 - **Plausibilité et cohérence sont liées** : les deux dépendent de l'**état du savoir** à un moment donné. ★
 ! Piège : seule la **temporalité** tranche à elle seule, et seulement pour **exclure**.
+
+- Ce sont des **guides**, pas une liste à cocher : **aucun ne suffit**, et l'absence de l'un (sauf la temporalité) **ne réfute pas** le lien.
+- **Plausibilité** : un mécanisme **inconnu aujourd'hui** peut être découvert demain. Son absence ne prouve rien. ★
 # Ouverture éthique | p. 17-18
 - **Dilemme du tramway** (Foot, puis Thomson) : tuer **une** personne pour en sauver **cinq** ? La plupart des gens tirent le levier.

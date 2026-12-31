@@ -8,12 +8,21 @@
 | **26 mai 2026** | Soins palliatifs | Accès pour **tous**, plus tôt |
 | **18 août 2026** | **Aide à mourir** | Nouveau droit, sous conditions |
 - **Souffrance** remplace **douleur** : on inclut le **psychique**. Elle doit être **prévenue, prise en compte, évaluée et traitée**, en toutes circonstances.
+
+- **Dignité** : notion sans définition fixe, mais fondement du droit : Déclaration universelle (**1948**), Conseil constitutionnel (**1994**), article **16** du Code civil.
+- On passe du **paternalisme** à la **décision partagée**.
 # Fin de vie : arrêter les traitements | p. 6-8
 : Obstination déraisonnable : traitements **inutiles**, **disproportionnés**, ou qui ne font que **maintenir artificiellement** la vie.
 - La **limitation ou l'arrêt des traitements** est une **décision médicale**, prise après **procédure collégiale**, sur des éléments **médicaux et non médicaux**.
 >> Directives anticipées > Personne de confiance > Famille, proches
 - Cet ordre sert à retrouver la **volonté** du patient qui ne peut plus s'exprimer (affaire **Vincent Lambert**).
 ! Piège : le patient peut **refuser** un traitement, mais **ne peut pas exiger** un traitement déraisonnable.
+
+| Pourquoi l'obstination existe | |
+| **Le soignant** | Vit la mort comme un **échec** |
+| **La formation** | Les soins palliatifs sont peu enseignés |
+| **La demande** | Le patient ou la famille exigent « tout » |
+- **Deux portes** vers l'arrêt : le **médecin** (obstination déraisonnable) ou le **patient** (refus).
 # Trois dispositifs à distinguer | p. 8-13
 | | **Sédation profonde et continue** | **Soins palliatifs** | **Aide à mourir** |
 | But | **Soulager** : dormir jusqu'au décès | **Accompagner** | **Provoquer la mort** à la demande |
@@ -32,6 +41,17 @@
 | **5. Volonté** | **Libre et éclairée**, jusqu'au dernier moment |
 - La personne **s'administre** le produit ; un médecin ou un infirmier le fait si elle en est **physiquement incapable**.
 - Un soignant peut **refuser**, mais il **informe sans délai** et donne le nom de professionnels disponibles.
+
+- **Court terme** pour la sédation : quelques **heures à quelques jours**.
+| Soins palliatifs | |
+| **Nature** | **Actifs, continus**, par une équipe **interdisciplinaire** |
+| **Cibles** | Souffrance **physique, psychique, sociale, spirituelle** |
+| **Quand** | **Tôt**, en parallèle du traitement curatif |
+| **Où** | Unité (**USP**), lits identifiés (**LISP**), équipe mobile (**EMSP**), domicile (**HAD**) |
+: Plan personnalisé d'accompagnement (PPA) : proposé à l'**annonce** d'une maladie grave, lors d'une **aggravation**, ou au début d'une **perte d'autonomie**.
+>> Demande en présence du médecin > Information, soins palliatifs proposés > Avis collégial > Délai, volonté réitérée > Administration
+- Le collège réunit un médecin **spécialiste** qui ne suit pas le patient et un **soignant paramédical**.
+! Piège : l'aide à mourir **ne peut pas** être demandée par **directives anticipées** : la volonté doit être libre et éclairée **jusqu'au bout**.
 # Information et dossier | p. 13-15
 - Information **loyale, claire, appropriée**, à l'**oral**, en entretien **individuel**.
 - Elle porte sur les risques **fréquents ou graves** normalement prévisibles, les alternatives et les **frais**.
@@ -46,6 +66,9 @@
 | Réponse | **8 jours** |
 | Informations de plus de **5 ans** | **2 mois** |
 - **Ayants droit** d'un patient décédé, trois motifs : **causes de la mort**, **mémoire** du défunt, **faire valoir ses droits**.
+
+- Accès au dossier : **direct**, après vérification de l'**identité**. Les informations données par un **tiers** ne sont pas communiquées.
+- **Arrêt Hédreul** (1997) : c'est lui qui fait peser la **preuve** sur le médecin ; confirmé par la loi de 2002. ★
 # Consentement | p. 15-18
 = **Aucun acte** sans consentement **libre et éclairé**, **retirable à tout moment**. ★
 - **Refus de soins** : informer des conséquences, faire **réitérer** la demande si la vie est en danger, puis **respecter**. Depuis 2016, on n'a plus à « convaincre ».
@@ -57,9 +80,15 @@
 | **Mineur** | Les **parents** consentent ; on cherche aussi son accord |
 | **Mineur** qui veut le secret | Soins possibles s'il est **accompagné d'un majeur** de son choix |
 ! Don d'organes : on demande aux proches **ce que voulait le défunt**, pas leur propre avis. ★
+
+- **Refus de soins** ★ : on **respecte**, on note dans le dossier, et on **continue à soigner** autrement (soins palliatifs).
+- **Refus de don d'organes** ★ : registre national, écrit remis aux proches, ou parole rapportée ; il peut être **partiel**.
 # Prévoir sa volonté | p. 18-20
 | | **Directives anticipées** | **Personne de confiance** |
 | Qui | Toute personne **majeure** | Désignée **par écrit** |
 | Durée | **Sans limite**, modifiables | Révocable |
 | Force | **S'imposent** au médecin | Donne un **avis**, qui **prime** sur celui des proches |
 | Limite | **Urgence vitale**, ou directives **manifestement inappropriées** | **Ne consent jamais** à la place du patient |
+
+- La personne de confiance **n'a pas accès au dossier** à la place du patient ; elle l'accompagne aux entretiens s'il le veut.
+- **Majeur protégé** : il peut écrire des directives avec l'**autorisation du juge**.

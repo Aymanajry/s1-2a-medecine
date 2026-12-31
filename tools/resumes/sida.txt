@@ -9,11 +9,22 @@
 - On est surpris car le **Kaposi** touchait surtout des **hommes âgés**.
 - **Lien avec le cancer** ★ : le Kaposi est un **cancer** rare, d'où l'expression « **cancer gay** ». C'est une erreur : le sida est un **déficit immunitaire** qui **permet** ce cancer.
 ! Non-transitivité : VIH → immunodépression → herpès → Kaposi. On **ne peut pas conclure** que le VIH cause directement le Kaposi. ★
+
+>> Cancer gay > GRID : déficit lié à l'homosexualité > AIDS / SIDA : 1982
+- « **On ne trouve que ce que l'on cherche** » : la maladie existait déjà en **Afrique** et chez les **héroïnomanes**, sans être repérée.
+- **Susan Sontag** : la maladie sert de **métaphore** (punition, invasion), qui fait souffrir en plus du mal.
 # 1983-1984 : l'effet sida | p. 6-9
 - Le virus est découvert : rivalité **Pasteur (Montagnier)** contre **Gallo**, mise en scène par la presse.
 >> Facteur de risque : outil statistique > Groupe à risque : presse > Groupe dangereux : stigmatisation
 : Les 4 H : **homosexuels, héroïnomanes, hémophiles, Haïtiens**.
 - On sépare des victimes « **innocentes** » et des « **coupables** ».
+
+| Les 4 H | Pourquoi ils sont désignés |
+| **Homosexuels** | Premiers cas décrits |
+| **Héroïnomanes** | Seringues partagées |
+| **Hémophiles** | Produits sanguins : vus comme « innocents » |
+| **Haïtiens** | Origine supposée : une **nationalité** devient un risque |
+- **Vocabulaire de l'exclusion** : « lépreux du XXe siècle », « **sidaïques** » (Le Pen), **châtiment divin**.
 # 1984-1987 : la politique | p. 9-11
 | Repère | Portée |
 | **Principes de Denver** (1983) | Ni victimes, ni patients passifs : « **personnes atteintes** » |
@@ -24,6 +35,8 @@
 | **Porteur sain** | Infecté sans symptôme, contagieux | Peur de tout le monde |
 | **Patient zéro** | Hypothèse, **réfutée en 2016** | Un coupable : Gaëtan Dugas |
 - **Exceptionnalisme** : on choisit le dépistage **volontaire** et le consentement, pas la contrainte ni l'isolement.
+
+- Le malade devient visible : marches, rubans, témoignages. Le principe **GIPA** demande la participation des personnes atteintes aux décisions.
 # Vivre avec le VIH | p. 11-14
 | Date | Traitement |
 | **1987** | **AZT** : espoir, puis déception |
@@ -41,6 +54,14 @@
 - Act Up obtient l'**usage compassionnel** (accès avant la fin des essais) et critique le **placebo**.
 >> 1985 : le CNTS distribue des produits contaminés > 1991 : scandale > 1996 : usagers dans les hôpitaux > 4 mars 2002 : loi Kouchner
 - **Lascoumes** : les usagers sont au **centre**, mais les professionnels sont au **milieu**.
+
+| | **Modèle traditionnel** | **Modèle du sida** |
+| Le malade | Reçoit | **Agit**, décide, évalue |
+| Relation au médecin | Confiance, obéissance | **Négociation** |
+| Le savoir | Celui du médecin | **Partagé** |
+- **Avant le sida** : malades du diabète qui se traitent eux-mêmes (« **travail du malade** »), Association des paralysés de France, **Téléthon 1987**.
+- **Act Up** occupe la FDA en **1988** ; AIDES naît en **1984**, Act Up-Paris en **1989** ★. **CISS** (1996) et **États généraux de la santé** (1998-1999) préparent la loi de 2002.
+- La loi crée des droits **individuels** (information, dossier) **et collectifs** (représentation des usagers).
 # Une construction sociale ? | p. 17-19
 | Grmek : une maladie est « nouvelle » si | Sida |
 | **1.** Elle existait sans être **conçue** | Oui |
@@ -54,3 +75,8 @@
 | **Progrès médicaux** ★ | **Seringues** partagées, **produits sanguins** mélangés |
 | **Écologie du virus** | Plus d'hôtes : les souches virulentes survivent |
 - **Hacking** ★ : X paraît **inévitable** (0) mais il est **contingent** (1). Ces deux conditions suffisent : le sida est une **construction sociale**.
+
+- **Origine** : virus du **chimpanzé**, présent à **Kinshasa** dès les années **1920**.
+- **Virulence** : dans un groupe isolé, un virus trop meurtrier s'éteint ; si les contacts se multiplient, il **peut** tuer et continuer à circuler.
+! Phénomène social et construction sociale : le premier dit que la maladie a des **effets** sur la société ; la seconde, que sa **définition** même dépend de choix humains.
+- **Aujourd'hui** : le traitement empêche aussi la transmission ; la **PrEP** protège les personnes non infectées.

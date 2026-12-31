@@ -6,6 +6,8 @@
 | Les faits sont-ils **inventés** ? | **Non** : histoire vécue |
 | Le récit est-il **fabriqué** ? | **Oui** : fingo, « je **façonne** » |
 - **Pas de prix Goncourt** : ce n'est pas une œuvre d'**imagination** (Bernard Pivot).
+
+- « **Rien de ce qui est, n'est** » (Shakespeare) annonce le livre : la réalité elle-même paraît **irréelle**. **Soumission**, le roman de Houellebecq discuté ce matin-là, est aussitôt **dépassé par la réalité**.
 # La médecine narrative | p. 4-6
 : Médecine narrative (Rita Charon, Columbia) : utiliser les compétences de la **lecture** et de l'**écriture** pour mieux **écouter** le patient.
 - Le patient parle en **images** et met sa maladie **en intrigue**. Le médecin **catégorise** et garde la **singularité** de la personne.
@@ -25,10 +27,14 @@
 : Solution de continuité : **rupture** entre l'avant et l'après.
 : Intertextualité : **dialogue entre des textes**. Chez Lançon : **Proust, Thomas Mann, Kafka**.
 = **Double suture** : la chirurgienne recoud les **tissus**, l'écrivain recoud les **textes**. La cicatrice reste visible.
+
+- **Clivage** : l'homme d'avant et le blessé cohabitent. La **colère** est rare dans le récit ; elle revient avec le **goût**.
 # Le patient écrivain | p. 12-13
 - Il ne peut plus **parler** : écrire l'aide à rester un **sujet**.
 >> Tablette Velleda > Chroniques > Trame du récit > Le Lambeau
 : Injonction paradoxale : deux ordres **incompatibles**. Il **doit témoigner**, mais témoigner, c'est **trahir** un peu.
+
+- Le **témoin** parle pour ceux qui sont morts, mais aucun mot n'est exact : d'où l'injonction paradoxale.
 # L'hôpital, un pays étranger | p. 14-16
 : Acculturation : s'**adapter** à une culture nouvelle, ici la **langue** et les **rites** de l'hôpital.
 : Interculturalité : échange dans les **deux sens** entre patient et soignant.
@@ -39,6 +45,13 @@
 | **Proust** | Relu **avant chaque opération** |
 - « **À elle l'action, à moi le récit** » : chacun son rôle, une guérison commune.
 - **Limite** : l'échange peut s'épuiser ; il faut savoir **quitter** l'hôpital.
+
+- Le patient ressemble à un **migrant** : il apprend une langue, des règles, un territoire. Le soignant, lui, découvre la culture du patient : **Chloé** cite **Ajax** de Sophocle dans sa thèse.
+| Autre texte | Usage |
+| **Racine** | __Athalie__ : le mot **lambeau** ; __Phèdre__ : la **victime** |
+| **Dante** | Le bloc comme **descente aux Enfers** |
+| **Shakespeare** | La veille ; ce qui est et n'est pas |
+| **Proust**, la sonate de Vinteuil | Une **petite phrase** musicale qui ramène au passé |
 # La citation et la fiction | p. 17-19
 - Une citation est déjà un **lambeau** : un morceau **détaché** d'un tout. Elle protège (**objet transitionnel** de Winnicott), puis **relie** l'avant et l'après.
 | Facteur de poétisation | Ce que fait Lançon |

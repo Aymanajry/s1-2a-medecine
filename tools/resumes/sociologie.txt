@@ -6,6 +6,14 @@
 | Exemple | **Durkheim**, Le Suicide (1897) | Typologie, journal de terrain |
 - Exemple du **refus vaccinal** : ce n'est pas un simple manque d'information. **Quatre groupes** : femmes en contestation, hommes populaires distants, refus politisé diplômé, méfiance envers l'État.
 >> Construction des corps > Rencontre avec les soins > Prise en charge
+
+| Quatre groupes de **non-vaccinés** | Trait |
+| **Femmes en contestation** | Informées, attentives à leur santé, elles **doutent** des autorités |
+| **Hommes populaires distants** | Éloignés des soins et de l'information |
+| **Refus politisé diplômé** | Argumenté, au nom de la liberté |
+| **Méfiance envers l'État** | Le rejet vise d'abord les **institutions** |
+! À ne pas confondre : **refus** et **hésitation** vaccinale ; **accès** aux soins (possible ou non) et **recours** (y aller ou non).
+- **Entretien semi-directif** : une **grille** de thèmes, des **relances**, la personne parle librement. **Ethnographie** : on observe sur place et on tient un **journal**. En réanimation néonatale, elle montre que les décisions se préparent dans des **moments informels**.
 # Classe sociale et santé | p. 6-10
 : Inégalités sociales de santé : états de santé qui varient selon la **position sociale**. Ce n'est pas un hasard.
 : Gradient social de santé ★★ : à **chaque** position un peu plus haute, une santé **un peu meilleure**. C'est un **escalier continu**.
@@ -17,6 +25,14 @@
 | Nourriture | Plaisir, donne de la force | Façonne le corps |
 | Après un **AVC** | Moins bonne récupération : la rééducation ressemble à l'**école** | Exercices familiers |
 | Après un **cancer** de la gorge | On **tourne la page** : rechute vue tard | Suivi respecté : rechute vue tôt |
+
+| Capital | Contenu |
+| **Économique** | Revenus, patrimoine |
+| **Culturel** | Diplôme, langage, savoirs, habitudes |
+- **Espérance de vie des hommes** ★ : environ **13 ans** d'écart entre les 5 % les plus riches et les 5 % les plus pauvres ; environ **6 ans** entre cadres et ouvriers.
+- **Avant** : l'**hypertension**, silencieuse, est le premier facteur d'AVC ; sans consultation préventive, elle n'est pas vue.
+- **Rééducation** : exercices, listes, notes : la « **forme scolaire** » réveille chez certains le sentiment d'être un **mauvais élève**.
+- **Cancer de la gorge** : une **morale de l'endurance** (ne pas se plaindre) retarde le diagnostic.
 # Genre et santé | p. 10-13
 : Genre ★ : **construction sociale** du féminin et du masculin, et leur **hiérarchie**.
 | Processus | Exemple |
@@ -29,3 +45,11 @@
 | Elles consultent davantage | Elles se déclarent **plus malades** |
 | **Moins d'infarctus** | Infarctus **plus graves**, pris en charge tard |
 = Le genre n'agit **pas seulement** par les stéréotypes et les biais des soignants : il façonne aussi les **corps** et les **habitudes de santé**. ★
+
+! Genre et sexe : le **sexe** est biologique, le **genre** est social. Le genre n'est pas non plus l'**identité de genre** (ce que la personne ressent être).
+| **Infarctus** | **Femmes** | **Hommes** |
+| Récit | Malaise, foule de sensations | **Douleur** d'emblée |
+| Entourage | **Rassure** : le stress, la fatigue | La conjointe **appelle le 15** |
+| Conséquence | Secours tardifs | Secours rapides |
+- Dire que les symptômes des femmes sont « **atypiques** » est un biais : la norme choisie est **masculine**.
+- Classe et genre se **croisent** : une **ouvrière** vit à peu près aussi longtemps qu'un **homme cadre**. L'avantage des femmes **se réduit**.

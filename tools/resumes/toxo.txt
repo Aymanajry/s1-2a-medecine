@@ -11,6 +11,8 @@
 | **Bradyzoïte** (lent), en **kyste** | **Cerveau, muscles, rétine** ★ | **Latence à vie**, réactivation, viande | **Non** |
 | **Oocyste** | Intestin du **chat**, puis sol | **Contamination** du milieu | |
 - L'oocyste mûr contient **2 sporocystes × 4 sporozoïtes**, soit **8 sporozoïtes**. Le tachyzoïte se multiplie par **endodyogénie** (asexuée), dans une **vacuole parasitophore**.
+
+- Découvert en **1908** à **Tunis** chez un rongeur, le **gondi** (Nicolle et Manceaux). L'**interféron gamma** maintient les kystes endormis.
 # Cycle et contamination | p. 5-6
 >> Chat : oocystes dans les selles > Maturation dans le sol > Proie ou homme : tachyzoïtes > Kystes à vie > Le chat mange la proie
 - **Hôte définitif** : **chat et félidés** ★★★ (reproduction sexuée). **Hôtes intermédiaires** : mammifères, **homme**, oiseaux. ★★★
@@ -30,6 +32,8 @@
 | + | + | Récente ou non : **avidité** des IgG |
 - **IgM** : dès 7-10 jours, parfois jusqu'à **1 ou 2 ans**. **IgG** : vers 3 semaines, **à vie**.
 ! Piège : ici, des **IgM ne prouvent pas** une infection récente. Une **avidité forte** exclut une infection de moins de 4 mois ; une avidité faible ne permet pas de conclure.
+
+! IgM isolées : si les **IgG n'apparaissent pas** au contrôle, les IgM étaient **non spécifiques** : pas d'infection.
 # Immunodéprimé | p. 9-11
 - Terrain : **VIH avec CD4 < 100/mm³** ★, greffe (cœur, moelle), corticoïdes, maladie de Hodgkin.
 | Forme | Signes |
@@ -48,6 +52,8 @@
 | Forme | Grave : avortement, atteinte cérébrale | Latente (**90 %** des cas en France) |
 - Forme grave ★ : **macrocéphalie** par hydrocéphalie, **calcifications intracrâniennes**, **choriorétinite pigmentaire**, convulsions, avortement.
 - La **choriorétinite** est l'atteinte la plus fréquente ★ ; elle peut apparaître **à tout âge** : fond d'œil **annuel**.
+
+- La période la plus dangereuse est le **2e trimestre** : la transmission est déjà notable et le fœtus encore fragile. Environ **100 à 150 cas** par an en France.
 # Suivre une grossesse | p. 16-19
 >> Sérologie dès la 1re consultation > Non immunisée : contrôle mensuel > Séroconversion : spiramycine > Amniocentèse et PCR
 - Sérologie **dès le début de la grossesse** ★ ; si négative, **tous les mois** jusqu'à 3 semaines après l'accouchement environ. ★★★
@@ -59,6 +65,10 @@
 | **IgM** de l'enfant | Elles **ne passent pas** le placenta : infection de l'enfant |
 | **Western blot comparé** | Des **bandes propres à l'enfant** |
 | **IgG** | Celles de la mère disparaissent avant **1 an** ; si elles persistent, l'enfant est infecté |
+
+| Séroconversion datée à | Amniocentèse au plus tôt |
+| **10 SA** | **18 SA** (minimum absolu) |
+| **20 SA** | **24 SA** (4 semaines après) |
 # Traitement | p. 20-21
 | Situation | Traitement |
 | Immunocompétent | Aucun ; spiramycine si asthénie profonde |
@@ -68,3 +78,10 @@
 | **Immunodéprimé** ★ | Les mêmes, **3 à 6 semaines**, puis **demi-dose** tant que dure l'immunodépression |
 - Toujours **acide folinique** avec la pyriméthamine : il protège la **moelle osseuse**. Surveillance de la numération sanguine.
 = Tous ces médicaments n'agissent que sur les **tachyzoïtes** : les **kystes restent** toute la vie.
+
+| Médicament | Action | Effet indésirable |
+| **Pyriméthamine** | Bloque la **DHFR** (folates) | **Anémie**, neutropénie, thrombopénie |
+| **Sulfadiazine** | Bloque l'étape **d'avant** : synergie | **Allergie** grave, cristaux urinaires |
+| **Spiramycine** | Se concentre dans le **placenta** | Passe **peu** chez le fœtus |
+! Folinique, pas folique : l'acide **folinique** est déjà réduit ; il sauve nos cellules sans aider le parasite.
+- **Alternatives** en cas d'allergie : pyriméthamine + **clindamycine**, **atovaquone**.

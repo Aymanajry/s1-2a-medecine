@@ -21,6 +21,13 @@
 | **Contexte** | La situation politique change |
 | **Méthode** | Un cadavre renseigne-t-il sur le vivant ? |
 | **Utilité** | Aucun bénéfice pour les **soins** |
+
+| Pourquoi Alexandrie ? | |
+| **Politique** | Les Ptolémées financent le savoir |
+| **Société** | Des savants **étrangers**, plus libres vis-à-vis des interdits |
+| **Culture** | L'**embaumement** : on ouvre déjà les corps |
+- **Hérophile** : le **pouls** ; artères et veines contiennent **toutes deux du sang**. **Érasistrate** : les **nerfs** du crâne et de la moelle.
+- **Celse** rapporte le débat : ouvrir un **mort** montre un corps déjà modifié ; ouvrir un **vivant** change ce qu'on observe. Les vivisections humaines ne sont **pas prouvées**.
 # Galien : trois organes, trois réseaux | p. 6-10
 | Organe ★ | Ce qui part | Fonction |
 | **Foie** | **Sang veineux**, sombre | **Nutrition** |
@@ -32,6 +39,9 @@
 | **Pores du septum** | Exigés par sa **théorie** : il faut un passage |
 | **Rete mirabile** chez l'homme | **Analogie** : il existe chez des animaux qu'il dissèque |
 ! Vocabulaire : on nommait les vaisseaux selon leur **contenu et leur paroi**, pas selon le sens du sang. **Veine artérieuse** = **artère pulmonaire** ; **artère veineuse** = **veines pulmonaires**. ★
+
+- Médecin des **gladiateurs** : les plaies lui ouvrent une fenêtre sur le corps. Il dissèque singes et porcs, et fait des **démonstrations publiques** : il coupe les **nerfs récurrents**, l'animal perd la **voix**.
+- Anatomie **finaliste** : chaque structure existe **pour une fonction**.
 # Du Moyen Âge à la Renaissance | p. 10-13
 : Obstacle épistémologique (Bachelard) : **connaissance déjà acquise** et trop familière, qui **empêche** la connaissance d'avancer. Ce n'est pas une ignorance. Exemple : le système de Galien. ★★
 | Auteur | Ce qu'il apporte | Ce qui reste de Galien |
@@ -41,6 +51,10 @@
 | **Servet, Colombo** ★ | Passage par les **poumons** | Le foie, source du sang |
 | **Acquapendente** | Décrit les **valvules veineuses** | Il y voit des **écluses** qui ralentissent le sang ★ |
 ! Idée reçue : l'**Église n'a pas interdit** la dissection.
+
+- Le pape **Sixte IV** autorise la dissection. Le mythe de l'interdit vient d'une bulle de **Boniface VIII** mal lue.
+- On dissèque aussi pour la **justice** (médecine légale) et pour la **chirurgie**.
+- **La Fabrica** : environ 700 pages et 200 planches. « Autopsie » veut dire **voir par soi-même**.
 # Harvey, 1628 | p. 13-18
 | Argument | Ce qu'il montre |
 | **Le cœur est une pompe** | Il agit en se **contractant** (systole) |
@@ -52,6 +66,13 @@
 - **Harvey reste galéniste** : il veut corriger Galien, et continue la **saignée**. Sa découverte ne change pas les soins.
 - La saignée est mise en doute au XIXe siècle par **Louis**, avec des **chiffres**.
 - **Santorio** pèse ce qu'il mange et rejette : compter ne suffit pas, c'est le **cadre** qui donne son sens au chiffre.
+
+| | **Galien** | **Harvey** |
+| Origine du sang | Le **foie**, à partir des aliments | Le **même sang** repasse |
+| Devenir | **Consommé** par les organes | **Revient** au cœur |
+| Modèle | **Irrigation** d'un champ | **Circuit fermé** |
+- Harvey fut l'**élève d'Acquapendente** à Padoue. Il passe de l'**observation** à l'**expérimentation**. Son chiffre de départ est faux, mais sa conclusion reste solide.
+- **Louis** (1828-1835) compare des malades de **pneumonie** saignés tôt ou tard : début de la **méthode numérique**.
 # Popper et Kuhn | p. 18-22
 | | **Popper** (1934) | **Kuhn** (1962) |
 | Question | Qu'est-ce qui est **scientifique** ? | Comment la science **change**-t-elle ? |
@@ -65,6 +86,12 @@
 | Ce qu'il voit | Des valvules | **Les mêmes** valvules |
 | Ce qu'il comprend | Des **écluses** : l'irrigation est sauvée | Un **sens unique** : circuit |
 | Explication | **Bachelard** : obstacle épistémologique | **Kuhn** : changement de paradigme |
+
+| | **Vision naïve** | **Popper** | **Kuhn** |
+| La science avance | Par **accumulation** | Par **conjectures et réfutations** | Par **ruptures** |
+| Une observation contraire | Se corrige | **Réfute** la théorie | Est d'abord une **anomalie** tolérée |
+- **Asymétrie** (Popper) : mille cas favorables ne **prouvent** pas une loi, un seul contre-exemple la **réfute**. **Critique** : les savants n'abandonnent pas une théorie au premier échec.
+- **Image de Kuhn** : le **canard-lapin**. Le dessin ne change pas, c'est le regard. Les **épicycles** de Ptolémée sauvent un paradigme en le compliquant.
 # Le sida, maladie et histoire | p. 22-26
 >> 1987 : AZT > 1996 : multithérapies > Effet Lazare > Maladie chronique
 | | **Avant** | **Après** |
@@ -82,3 +109,7 @@
 | **(2)** X est mauvais | Facultatif |
 | **(3)** X doit disparaître ou changer | Facultatif |
 ! Piège : « construction sociale » **ne veut pas dire** que le virus n'existe pas.
+
+- **Tuberculose** : très fréquente, elle a **caché** les premiers cas en Afrique.
+- **Accès aux traitements** : génériques (d'environ 12 000 à **350 dollars** par an), **Doha 2001**, **Fonds mondial 2002** ; gel du PEPFAR en **2025**. Environ **40 millions** de personnes vivent avec le virus, 30 millions sont traitées, 42 millions sont mortes.
+= Trois idées à réutiliser : une **connaissance** peut faire obstacle ; une découverte n'est **ni un instant ni un seul homme** ; **savoir** n'est pas encore **soigner**.

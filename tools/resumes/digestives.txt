@@ -21,6 +21,10 @@
 | **Direct, Lugol** | Seul moyen de voir les **formes mobiles** |
 | **Concentration** | **Œufs** de vers ; détruit les protozoaires |
 | **PCR** | Sensible, rapide, mais coûteuse ; ne trouve **que ce qu'on cherche** |
+
+- **Paix armée** (Sergent) : le parasite vit **sans tuer** son hôte, sinon son cycle s'arrête.
+- **Numération sanguine** : éosinophiles = **vers** ; neutrophiles = **amibe** invasive ; **normale** = n'élimine **rien**.
+! Question d'examen : pour les selles, la bonne réponse associe **microscopie + concentration + biologie moléculaire**. Une seule technique est refusée.
 # Giardiose | p. 7-11
 - **Giardia duodenalis** (__intestinalis__) : **1re cause de diarrhée parasitaire** des pays développés. ★ Enfants, crèches ; voie **orale**. ★★★
 | **Kyste** | **Trophozoïte** |
@@ -30,6 +34,10 @@
 - Signes : souvent aucun ; douleurs d'estomac, **diarrhée** puis selles **pâteuses, graisseuses, décolorées**. ★★★ Forme chronique : **malabsorption**, **cassure de la courbe de poids** chez l'enfant ★★ ; favorisée par un **déficit en IgA**.
 - Échec du traitement : surtout **recontamination** ou mauvaise prise. On teste l'entourage.
 ! Piège : la **sérologie est inutile** ★ ; le **scotch-test** ne sert pas à la giardiose ★ : il sert à l'**oxyurose**.
+
+- **Mécanisme** : fixé à la **bordure en brosse**, il l'abîme et prend les nutriments : graisses dans les selles, déficit en **vitamines A et B12**.
+- Début **1 à 3 semaines** après la contamination. À évoquer au **retour de voyage** et en collectivité.
+- Selles **négatives** : la giardiose **reste possible**. Une seule selle suffit pour la **PCR**.
 # Cryptosporidiose | p. 11-15
 - **C. hominis** et **C. parvum** (veaux). Oocystes **résistants au chlore** : piscines, **pic l'été**, épidémies par l'eau.
 | Oocyste | Rôle |
@@ -41,6 +49,9 @@
 | Évolution | Guérit seul en **10 jours** | Peut être **mortelle** |
 | Traitement | Aucun | **Restaurer l'immunité** |
 - Diagnostic à **demander expressément** : oocystes de 5-8 µm, **rouges** au **Ziehl-Neelsen modifié** ; PCR.
+
+- Même groupe que __Plasmodium__ et __Toxoplasma__. Le parasite se loge à l'**apex** de l'entérocyte ; seuls les **CD4** l'éliminent.
+- **Prévention** : lavage des **mains**, gants ; **eau en bouteille** pour l'immunodéprimé.
 # Vers et hyperéosinophilie | p. 16-17
 : Hyperéosinophilie : plus de **500** polynucléaires éosinophiles par mm³. ★
 | Niveau | Vers |
@@ -55,6 +66,9 @@
 - Signes : **prurit anal du soir et de la nuit** ★★★, irritabilité, cauchemars, douleurs simulant une appendicite, vulvo-vaginite. Souvent aucun signe. ★
 - **Scotch-test** le **matin, avant la toilette** : la femelle pond sur la peau, pas dans les selles. ★★
 - Traitement de **toute la famille le même jour**, **renouvelé à 3 semaines** (inactif sur les œufs) ; ongles courts, linge lavé.
+
+- Femelle d'environ **1 cm**, jusqu'à **10 000 œufs**. Œufs de 50-60 µm, **asymétriques** : une face plane.
+- **Éosinophilie** discrète ; **sérologie** et examen des selles peu utiles.
 # Téniasis et cysticercose | p. 21-26
 | | **Taenia saginata** | **Taenia solium** |
 | Animal | **Bœuf** ★★★ | **Porc** |
@@ -68,3 +82,6 @@
 | Des **embryophores** (œufs) de **T. solium** | **Cysticercose** : larves dans **cerveau, œil, muscles** |
 - **Neurocysticercose** : **1re cause infectieuse d'épilepsie** au monde. Diagnostic : **imagerie et sérologie**. La sérologie est inutile pour le téniasis simple. ★
 - Prévention : **viande bien cuite** (65 °C à cœur) ou congelée, contrôle vétérinaire, lutte contre le péril fécal.
+
+- Les **œufs** des deux ténias sont **identiques** au microscope : on distingue par les **anneaux** et la tête.
+- **Crise d'épilepsie** au retour d'une zone d'endémie : penser à la **neurocysticercose**. C'est la **mort** de la larve qui enflamme le cerveau : on associe des **corticoïdes** à l'albendazole.

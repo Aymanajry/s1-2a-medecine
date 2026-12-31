@@ -11,6 +11,9 @@
 | **Géophile** (sol) | Très inflammatoire | __M. gypseum__ |
 | **Zoophile** (animal) | Très inflammatoire | **M. canis** (chat, chien), __T. verrucosum__, __T. mentagrophytes__ |
 | **Anthropophile** (homme) ★ | Peu inflammatoire, chronique | **T. rubrum**, __E. floccosum__, __T. interdigitale__ |
+
+- **Kératinolytiques** : ils digèrent la kératine. Chez l'homme, ils sont toujours **parasites**, jamais commensaux.
+: Anamorphe / téléomorphe : forme **asexuée** / forme **sexuée**.
 # Les teignes | p. 4-6
 : Teigne : atteinte des **cheveux ou des poils** par un dermatophyte. Surtout l'**enfant**.
 | | **Microsporique** | **Trichophytique** | **Favus** | **Kérion** |
@@ -21,6 +24,10 @@
 | Repousse | Oui | Oui | **Non** : cicatrice | En général oui |
 - Teignes microsporique et trichophytique = **tondantes** : le cheveu casse, le **bulbe est respecté**.
 - **Sycosis** : équivalent du kérion sur la **barbe**, souvent pris à tort pour une infection bactérienne.
+
+: Endothrix / endo-ectothrix : spores **dans** le cheveu / **dans et autour** du cheveu.
+- **Favus** : godets, **odeur de souris** ; pas de guérison à la puberté. Les teignes **tondantes** guérissent souvent à la **puberté**.
+- **Pelade** (à ne pas confondre) : maladie **auto-immune**, plaque **lisse, sans squames**.
 # Peau et ongles | p. 6-8
 | Lésion | À reconnaître | Agents |
 | **Herpès circiné** (peau glabre) | **Anneau** à bord rouge et squameux, centre clair ; on prélève **en périphérie** | __M. canis__, __T. rubrum__ |
@@ -38,6 +45,14 @@
 | __T. schoenleinii__ | **Chandeliers** |
 | __E. floccosum__ | **Régime de bananes** |
 - Traitement : **griséofulvine** ou **terbinafine** ; **itraconazole** si forme étendue. **T. indotineae** : émergent, étendu, **résistant à la terbinafine**, transmis entre humains.
+
+| Prélever | Où |
+| **Squames** | Au **bord** : le champignon y est **vivant** |
+| **Cheveux** | Les cheveux **cassés courts**, à la pince |
+| **Ongle** | Bouts d'ongle, aux ciseaux ou à la **meuleuse** |
+- Examen direct à la **potasse** ou au calcofluor. Morphologie pauvre : **spectrométrie de masse** (MALDI-TOF).
+- **Chercher la source** : __M. canis__ → **chat ou chien** à traiter ; __T. rubrum__ → un humain.
+- **Terbinafine** : **fongicide**. **Azolés** : **fongistatiques**.
 # Malassezioses | p. 11-13
 - Levures **commensales** des zones grasses. Facteurs : chaleur, humidité, corps gras, grossesse, corticoïdes, immunodépression.
 | Forme | Aspect |
@@ -48,6 +63,10 @@
 | **Fongémie** | Prématuré ou patient nourri par perfusion de lipides |
 - Diagnostic : lampe de Wood **jaune** ; **scotch-test** : levures **en grappes** et **filaments courts**. Culture sur milieu **enrichi en lipides**.
 - Traitement : **kétoconazole** local ★ ; imidazolés pour la dermite ; voie orale si récidives.
+
+! Lésions du versicolor : **claires** sur peau foncée ou bronzée, **brunes** sur peau claire. Une forme décolorée ressemble au **vitiligo**.
+- **Filaments** seulement dans le **pityriasis versicolor** ; ailleurs, levures seules.
+- **Fongémie à Malassezia** : première mesure, **retirer le cathéter**.
 # Candida : espèces et formes superficielles | p. 13-16
 | Espèce | À retenir |
 | **C. albicans** | La plus fréquente ; tube digestif, muqueuses |
@@ -64,6 +83,10 @@
 | Aspect | Blanches, **lait caillé** | Mousseuses, verdâtres, **malodorantes** |
 | Sexuellement transmise ? | **Non** | **Oui** |
 | Traitement | Antifongique | **Métronidazole**, avec le partenaire |
+
+- **Muguet, vaginite après antibiotique** : les bactéries protectrices ont disparu. **Vulvovaginite** : **75 %** des femmes une fois, brûlures, prurit, douleurs aux rapports.
+- **Milieu chromogène** : __C. albicans__ **violet**, __C. tropicalis__ **bleu** ; il montre les **mélanges** d'espèces.
+- **VIH** : la muqueuse est atteinte (CD4), mais la **dissémination** est rare : les neutrophiles sont intacts.
 # Candidoses invasives | p. 16-21
 >> Colonisation > Invasion (filaments, enzymes) > Candidémie > Œil, peau, foie, rate, rein
 - Portes d'entrée : **tube digestif** d'abord, **cathéter**, site opératoire, greffon.
@@ -77,6 +100,14 @@
 | **PCR** | Utile dans les **tissus** |
 | **MALDI-TOF** | Nomme l'espèce à partir d'une colonie |
 = Le délai compte : **10 % de décès si le diagnostic est fait à 12 h, 37 % à 48 h**. On cherche toujours une atteinte de l'**œil** (fond d'œil).
+
+| Foyer | Signe |
+| **Œil** | Taches **blanches cotonneuses** au fond d'œil |
+| **Foie, rate** | Micro-abcès au **scanner** |
+| **Urines** | Candidurie : sonde contaminée **ou** atteinte du rein |
+- **C. auris** : difficile à identifier, portage cutané tenace. Priorité **critique** de l'OMS avec C. albicans, A. fumigatus et C. neoformans.
+- **Bêta-glucane** : faux positifs par **dialyse, albumine, immunoglobulines, compresses**.
+- **Traitement** : **échinocandine** d'abord, retrait du **cathéter**, **14 jours** après la première hémoculture négative.
 # Cryptococcose | p. 21-25
 - **C. neoformans** : fientes de **pigeon**. Mycose opportuniste majeure du **VIH** (Afrique subsaharienne).
 >> Inhalation > Poumon : dormance dans les macrophages > Immunodépression > Méningo-encéphalite
@@ -88,3 +119,10 @@
 | **Culture** | Confirme ; Sabouraud **sans actidione** |
 | **Hémocultures** ★ | Positives dans la forme disséminée |
 >> Induction 2 semaines : amphotéricine B + 5-FC > Consolidation 8 semaines : fluconazole 400 mg > Maintenance 6 à 12 mois : fluconazole 200 mg
+
+| Espèce | Réservoir | Terrain |
+| **C. neoformans** | Fientes de **pigeon**, sol | **Immunodéprimé** |
+| **C. gattii** | **Eucalyptus**, tropiques | Souvent **immunocompétent** |
+- **Liquide cérébro-spinal** : clair, **lymphocytes**, protéines hautes, **glucose bas**. On mesure la **pression**.
+- **Antigène** : titre **> 1/512** = mauvais pronostic ; sert au **suivi** et au **dépistage** (VIH, CD4 < 100).
+- **Bilan d'extension** : poumon, **peau** (papules au centre ulcéré), urines, sang.

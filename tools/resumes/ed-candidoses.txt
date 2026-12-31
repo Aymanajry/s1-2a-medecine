@@ -11,6 +11,13 @@
 | Défense | Protège surtout | Si elle manque |
 | **Lymphocytes T CD4** | Les **muqueuses** | Muguet, œsophagite (**VIH**) |
 | **Polynucléaires neutrophiles** | Le **sang et les organes** | Candidose **invasive** |
+
+| Espèce | Réservoir, sensibilité |
+| **C. albicans** | Tube digestif, vagin ; **pas** la peau |
+| **C. parapsilosis** | **Peau**, mains, **cathéters** |
+| **C. glabrata** | Sensibilité **diminuée** au fluconazole |
+| **C. auris** | **Multirésistant** |
+: Blastospore : la levure ronde qui **bourgeonne**. **Pseudofilament** : levures allongées, forme qui **envahit**.
 # Candidose cutanéo-muqueuse | p. 5-10
 | Forme | Signes | Terrain |
 | **Cutanée** | **Érythème des plis** + **enduit blanchâtre** | Couches, chaleur, humidité, prématurité |
@@ -19,6 +26,9 @@
 | **Vaginale** | Prurit, pertes en **lait caillé** | Environ **70 %** des femmes au moins une fois |
 - Diagnostic **clinique** ; un écouvillon montre les levures si besoin.
 - Traitement **local** : **éconazole** en crème, et **sécher les plis**. Par la bouche si la lésion persiste.
+
+- **Intertrigo** : fond du pli rouge, bord en **collerette**, petites **pustules satellites**.
+- On prélève **avant** la crème antifongique. Une **culture seule** ne prouve rien : Candida est commensal, il faut des signes.
 # La fongémie | p. 10-13
 : Fongémie / candidémie : **champignon** dans le sang / **Candida** dans le sang.
 - **99 %** des hémocultures positives à champignon sont dues à **Candida**. Environ **un patient sur deux meurt dans le mois**. 4e cause d'infection nosocomiale du sang aux États-Unis.
@@ -27,6 +37,9 @@
 | **Hémocultures** | Bactérie **ou** levure |
 | **Mannane, bêta-D-glucane** | Champignon |
 | **PCR virales** | Virus |
+
+- **Procalcitonine** : augmente avec les **bactéries** et les champignons, pas avec les virus.
+! Mannane et galactomannane : **mannane** = Candida ; **galactomannane** = Aspergillus.
 # L'hémoculture | p. 13-16
 | Bien prélever | |
 | **Avant** tout traitement | Après **antisepsie** de la peau |
@@ -39,6 +52,8 @@
 | **Bêta-D-glucane** | Rapide, **presque tous les champignons** | **Faux positifs** (dialyse, compresses) |
 >> Flacon positif > Examen direct : levures > Appel du clinicien > Culture > Espèce et antifongigramme
 ! Piège : **un seul flacon positif à levure suffit** : on traite, même si les autres sont négatifs. À l'inverse, une hémoculture **négative n'élimine pas** le diagnostic.
+
+- Quand : au **pic de fièvre**, aux frissons ou en **hypothermie**. Où : sang **périphérique et cathéter**. **2 à 3 fois**. Les champignons poussent dans le flacon **aérobie**.
 # Traiter une candidémie | p. 16-18
 | Étape | Action |
 | **1. Dès l'appel du laboratoire** | **Échinocandine** : **caspofungine** ; **micafungine** chez le bébé |
@@ -50,3 +65,11 @@
 | **Échinocandines** | **Paroi** : bêta-glucane | Caspofungine, micafungine |
 | **Azolés** | Synthèse de l'**ergostérol** | Éconazole, fluconazole, voriconazole |
 | **Polyènes** | **Ergostérol** de la membrane | Amphotéricine B, nystatine |
+
+- **Fluconazole** en relais : moins cher, moins toxique, par la bouche. **Amphotéricine B liposomale** : autre choix chez le prématuré.
+: Résistance naturelle / acquise : toute l'**espèce** (krusei et fluconazole) / une **souche**, après traitement.
+| | **Candidémie** | **Aspergillose** | **Pneumocystose** |
+| Origine | Flore du patient, cathéter | Air | Autre humain |
+| Défense perdue | Neutrophiles, barrières | **Neutrophiles** | **CD4** |
+| Examen | **Hémoculture** | Scanner, galactomannane | Lavage, PCR |
+| Traitement | **Échinocandine** | **Voriconazole** | **Cotrimoxazole** |

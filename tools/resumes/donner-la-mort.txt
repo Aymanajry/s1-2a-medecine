@@ -6,6 +6,13 @@
 - L'euthanasie est **intentionnelle, indolore**, devant une situation **insoutenable** et **irrémédiable**.
 - **Deux dignités** : liée à l'**autonomie** (elle peut se perdre) ou propre à l'**être humain** (elle ne se perd pas).
 = La **loi** du 18 août 2026 autorise l'aide à mourir sous **cinq conditions**. Mais la loi **ne clôt pas** la question éthique.
+
+| Définition | |
+| **Validisme** | Juger une vie avec handicap **moins digne** d'être vécue |
+| **Sentience** | Capacité de **ressentir** |
+| **Pétition de principe** | Supposer déjà **ce qu'on veut prouver** |
+- **Pourquoi le débat naît** : la vie passe du **sacré** à l'**autonomie** ; la mort est **médicalisée** ; la population **vieillit**.
+- **À l'étranger** : **Pays-Bas** (2001), **Belgique**, **Canada** (2016, élargi en **2021**, avec la crainte que la **pauvreté** pousse à demander). En France, **Convention citoyenne** en 2023.
 # Le tramway | p. 4-5, 17
 | | **Levier** | **Pont** ★ |
 | Geste | Dévier le tramway | **Pousser** un homme |
@@ -13,18 +20,26 @@
 | La plupart des gens | **Acceptent** | **Refusent** |
 | La mort est | Un **effet prévu**, à côté | Le **moyen** de sauver |
 - **Le chirurgien** qui tuerait un homme sain pour greffer cinq malades ressemble au **pont** : la mort est le **moyen**. ★
+
+- **Robotiser** le geste ou agir **à distance** rend l'acte plus facile : effet **désimpliquant**, sans changer sa valeur morale.
+- **Euthanasie et tramway** : ici il n'y a qu'**une seule personne**. On n'oppose plus une vie à cinq, mais **faire du bien** à **ne pas nuire**.
 # Pour ou contre : les arguments | p. 8-9, 13-15
 | Argument | Contenu | Limite |
 | **Ogien** : éthique minimaliste | « **Crime sans victime** » : on ne nuit à personne | Le choix n'est pas toujours **libre** |
 | **Soignant** | Tuer est un **traumatisme** | À préparer ; ne suffit pas à interdire |
 | **Incertitude** | Erreur de pronostic, geste raté | Elle existe dans **toute** la médecine |
 | **Société validiste** | On pousse les malades à demander | Interdire laisse aussi souffrir |
+
+- **Ogien** ajoute : l'**interdiction** aussi fait des victimes, et elle est **injuste** : les plus aisés vont à l'étranger.
+- **Regret de l'agent** (Williams) : on peut souffrir d'avoir causé une mort **sans être fautif**.
 # Tuer, est-ce différent de laisser mourir ? | p. 9-13
 - **Que supprime-t-on ?** Une **vie** biologique ou une **personne** (conscience, volonté, sentience) ? Cas limite : l'**état végétatif permanent**.
 | Auteur | Idée |
 | **Rachels** (Smith et Jones) | Même intention : **tuer** et **laisser mourir** se valent |
 | **G. Dworkin** | La vraie tentation du médecin est l'**obstination** |
 | **Affaire Lambert** | Nutrition et hydratation artificielles sont des **traitements** : on peut les arrêter |
+
+- **État végétatif permanent** : une personne sans conscience retrouvable est-elle encore une « personne » ? La **mort encéphalique** est exigée avant de **prélever** des organes.
 # La pente glissante | p. 14-15
 : Pente glissante ★★ : accepter un cas **justifiable** conduirait à accepter des cas qui le sont **moins**.
 | Version ★ | Idée |
@@ -32,6 +47,9 @@
 | **Psychologique** | Le **sens moral s'use** (Beauchamp) |
 | **Argumentative** | La **raison** donnée (autonomie, compassion) justifie aussi d'autres cas |
 - **Rôle dans le débat** : garder l'**interdit de tuer**, même si un cas paraît légitime. ★ **Limite** : c'est une **prédiction** ; il faut montrer **comment** la pente se produirait.
+
+: Paradoxe sorite : un grain retiré ne détruit pas le tas ; à partir de quand n'y a-t-il **plus de tas** ? De même, où placer la **limite** ?
+- **Sissela Bok** : l'argument ne vaut que si la limite **actuelle** est la plus facile à tenir **et** si des **forces sociales** poussent vraiment à la franchir.
 # Conséquences ou intentions ? | p. 13-18
 | | **Utilitarisme** | **Déontologie** |
 | On juge | Les **conséquences** | L'**intention** et la **règle** |
@@ -47,3 +65,13 @@
 | La mort est | **Prévue**, non voulue | Le **moyen** |
 | Double effet | Acceptable | Inacceptable |
 - **Philippa Foot** ★ : séparer voulu et prévu est difficile. Mieux vaut distinguer l'obligation **négative** (**ne pas tuer**), plus **forte**, et l'obligation **positive** (**secourir**).
+
+- **Foot appliquée** ★ : au **levier**, on choisit entre deux obligations **négatives** (ne pas tuer un, ne pas tuer cinq) : le **nombre** tranche. Au **pont**, tuer viole une obligation négative pour remplir une obligation **positive** : c'est refusé.
+| Auteur | En un mot |
+| **Thomas d'Aquin** | Double effet |
+| **Foot** | Obligation négative ou positive |
+| **Rachels** | Tuer = laisser mourir |
+| **Ogien** | Crime sans victime |
+| **Beauchamp** | Usure du sens moral |
+| **Bok** | Conditions de la pente glissante |
+| **Williams** | Regret de l'agent |

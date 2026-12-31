@@ -11,6 +11,16 @@
 - **Écrit obligatoire** : chirurgie esthétique, procréation assistée, don d'organes, recherche, tests génétiques.
 - **Secret partagé** : seulement ce qui est **utile** à la prise en charge.
 ! **Preuve de l'information** : elle pèse sur le **médecin**, par **tout moyen** ★ : dossier, nombre de consultations, délai de réflexion, courrier. Un **formulaire signé** ne suffit pas.
+
+| Les soins doivent être ★ | Sens |
+| **Consciencieux** | Tout le soin nécessaire |
+| **Attentifs** | Écouter, examiner, surveiller |
+| **Conformes aux données acquises** | La science **au moment des faits** |
+- **Savoir passer la main** : demander un avis quand on ne sait pas. **Exemple jugé** : une fracture de l'humérus prise pour une **luxation**, faute d'examens suffisants : c'est une faute.
+- **Contenu de l'information** : examens et traitements proposés, utilité, urgence, risques, alternatives, conséquences d'un refus.
+- On peut **ne pas informer** en urgence, ou si le patient veut ignorer, **sauf** maladie **transmissible**.
+- Violer le secret : **1 an** de prison et **15 000 €** d'amende. **Certificat** : jamais sans examen, jamais de complaisance.
+= Plus de **90 %** des litiges naissent d'une **rupture du dialogue**.
 # Les quatre responsabilités | p. 7-9, 11
 | | **Civile** | **Administrative** | **Pénale** | **Disciplinaire** |
 | But ★ | **Réparer** | **Réparer** | **Sanctionner** | **Sanctionner** |
@@ -26,6 +36,13 @@
 >> Chambre disciplinaire de première instance > Chambre disciplinaire nationale > Conseil d'État
 - Ce sont les **juridictions de l'Ordre**, puis la cassation. ★ La responsabilité disciplinaire est **personnelle**, **sans dommage** nécessaire, et **cumulable** avec les autres. ★
 - **Sanctions** : avertissement, blâme, interdiction temporaire, radiation.
+
+| Le médecin est | Qui répond du dommage |
+| **Libéral** | Lui-même, par son **assurance** |
+| **Salarié** d'une clinique | Son **employeur** |
+| **Agent public** | L'**hôpital** |
+- **Erreur** excusable : tous les moyens ont été mis en œuvre. Même alors, la faute se juge en comparant à un médecin **prudent et diligent**. ★
+- **Intelligence artificielle** : c'est une **aide** ; le médecin reste responsable. L'**assurance** professionnelle est obligatoire.
 # Indemniser la victime | p. 9-10
 | Cause | Qui paie |
 | **Faute** | L'**assureur** du responsable |
@@ -36,3 +53,10 @@
 | **Arrêt de travail** | **6 mois** ou plus |
 | **Déficit temporaire** | **50 %** ou plus pendant **6 mois** |
 : Prescription : délai au-delà duquel on **ne peut plus agir** en justice. ★★ Pour la responsabilité médicale : **10 ans** après la **consolidation** (état stabilisé). ★
+
+: ONIAM ★ : Office national d'indemnisation des accidents médicaux, des affections **iatrogènes** et des infections **nosocomiales** ; créé par la loi du **4 mars 2002**.
+| Délai pour agir ★★ | |
+| **Civil, administratif** | **10 ans** après la consolidation |
+| **Pénal** (délits) | **6 ans** |
+| **Ordre** | **Aucune** prescription |
+! Tombé en annales, absent de ce cours : le **médecin expert** ★ est désigné par le **juge**, indépendant et impartial ; le **médecin conseil** d'assurance ★ est payé par l'assureur. Le **déficit fonctionnel permanent** ★ s'évalue **en pourcentage**, à la **consolidation**, avec un **barème** et en tenant compte de l'**état antérieur**.
