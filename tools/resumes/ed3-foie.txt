@@ -1,0 +1,67 @@
+# Les fonctions du foie | p. 1-5
+- Il assure ses fonctions tant qu'il garde **plus d'un tiers de son volume** : un bilan peut rester normal sur un foie très abîmé.
+| Fonction | À savoir | Marqueur |
+| **Glucides** | Glycogénolyse, puis **néoglucogenèse** à jeun. ★ La **glucose-6-phosphatase** libère le glucose ; le **muscle ne l'a pas** ★ | Glycémie : **pas spécifique** |
+| **Lipides** | **Corps cétoniques** ; **seul** organe qui dégrade le **cholestérol** (en acides biliaires) | |
+| **Azote** | **Cycle de l'urée** : ammoniaque (neurotoxique) → urée | **Ammoniémie** |
+| **Synthèse** | 80 % des protéines du sérum : **albumine**, transferrine, facteurs de coagulation | **Albumine, TP** |
+| **Épuration** | Bilirubine, médicaments | **Bilirubine** |
+| **Sécrétion biliaire** | Acides biliaires : **micelles**, absorption des lipides et des vitamines **A, D, E, K** | Acides biliaires |
+- Facteurs **vitamine K-dépendants** : **II, VII, IX, X** (γ-carboxylation, bloquée par les AVK). **Non dépendants** : **I et V**.
+- **Médicaments** : phase 1 (**cytochromes P450**), phase 2 (**conjugaison**), phase 3 (transporteur d'efflux). De lipophile à hydrophile.
+# Le trajet de la bilirubine | p. 3-4
+>> **Hémoglobine** dégradée (rate, foie, moelle) > **Non conjuguée** : insoluble, neurotoxique, portée par l'**albumine** > **Foie** : glucuronyltransférase > **Conjuguée** : soluble, passe dans la bile > **Intestin** : stercobiline, colore les selles
+- Une petite part revient au foie par la veine porte ; une part infime colore l'urine (urobiline).
+# Les quatre syndromes | p. 6-8
+| Syndrome | En une phrase | Causes |
+| **Cholestase** | La bile ne s'écoule plus | Calcul, cancer du pancréas ou des voies biliaires, hépatite, cirrhose |
+| **Cytolyse** | Les cellules éclatent dans le sang | Virus, toxiques, hypoxie |
+| **Insuffisance hépatocellulaire** | Le foie ne travaille plus | **Cirrhose** |
+| **Inflammation** | L'organisme réagit (non spécifique) | Cirrhose, cancer |
+## Expliquer chaque signe de la cholestase
+| Signe | Mécanisme |
+| **Ictère** | La bilirubine **conjuguée** reflue dans le sang |
+| **Urines foncées** | Elle est soluble, donc filtrée par le rein |
+| **Selles décolorées** | Plus de stercobiline dans l'intestin |
+| **Prurit** ★ | Les **acides biliaires** se déposent dans la peau |
+| **Stéatorrhée** | Plus d'acides biliaires dans l'intestin : lipides non absorbés |
+| **TP bas** | Vitamine K non absorbée |
+! Ictère à bilirubine non conjuguée : Hémolyse ou maladie de **Gilbert**. Les urines restent claires et les selles colorées : ce n'est pas une cholestase.
+# Les tests | p. 8-11
+| On cherche | Marqueurs | Pièges |
+| **Cholestase** | Bilirubine conjuguée, **PAL, γGT**, 5'-nucléotidase | PAL : aussi l'os. γGT : aussi l'**alcool** |
+| **Cytolyse** | **ALAT (TGP), ASAT (TGO)**, LDH, ferritine | **TGP/TGO > 1** : foie ; < 1 : cœur, mais aussi alcool et cirrhose |
+| **Insuffisance** | **TP, albumine** et transferrine basses ; ammoniémie haute | Carence en vitamine K |
+| **Inflammation** | γ-globulines, **IgA**, bloc β-γ | |
+- Pour la cause : **Ag HBs** (hépatite B), **AFP** (carcinome hépatocellulaire), **ACE** (métastases).
+## Devant un TP bas : foie ou vitamine K ?
+| | Carence en vitamine K | Insuffisance hépatocellulaire |
+| **Test de Koller** (vitamine K injectable) | **Positif** : le TP se corrige | **Négatif** |
+| **Facteur V** | **Normal** | **Bas** |
+## Premier tableau à savoir par cœur
+| Examen | Cholestase | Cytolyse | Insuffisance |
+| Bilirubine totale | ↑↑ | ↑ | ↑ |
+| **Bilirubine conjuguée** | **↑↑** | N ou ↑ | N ou ↑ |
+| **Acides biliaires** | **↑↑** | N ± | N |
+| **PAL** | **↑↑** | N ou ↑ | N |
+| γGT | ↑ | N ou ↑ | N ou ↑ |
+| **ASAT, ALAT** | ↑ | **↑↑** | N ou ↑ |
+| **TP** | N (baisse si elle dure, Koller +) ★ | N | **↓ (Koller −)** |
+| **Albumine** | N | N | **↓↓** |
+| Cholestérol | N ou ↑ | N | N ou ↓ ★★ |
+# Des syndromes aux maladies | p. 11-12
+| Maladie | Cytolyse | Cholestase | Insuffisance | Inflammation |
+| **Hépatite** | **+++** | ++ | + (chronique) | + (chronique) |
+| **Cirrhose** | + | + | **+++** | ++ |
+| **Lithiase** | +/− | **+++** | − | +/− |
+| **Tumeur** | − | **++** | − | **++** |
+= On cherche les quatre syndromes **un par un**, puis on regarde **lequel domine**.
+# Les bilans et dossiers | p. 12-18
+| Bilan | Ce qui oriente | Diagnostic |
+| 1 | TGP à 22 fois la normale, TP normal, γ-globulines hautes, **Ag HBs +** | **Hépatite B** |
+| 2 | Bilirubine à 17 fois, PAL à 3 fois, cholestérol haut, **le reste normal** | **Obstacle : lithiase** |
+| 3 | TP 60 %, albumine basse, **bloc β-γ**, γGT à 6 fois, transaminases normales | **Cirrhose**, probablement alcoolique |
+- **Dossier 1**, ictère sous diurétique (acide tiénilique) : **hépatite médicamenteuse**. Trois arguments : début après la prise, **régression à l'arrêt, récidive à la réintroduction**. Arrêt définitif.
+- **Dossier 2**, voyages : Ag HBs persistant au 6e mois = **hépatite B chronique** (> 6 mois). TP de 65 à 45 % : aggravation. Arrêt de l'alcool.
+- **Dossier 3**, douleur, frissons, prurit : **cholestase extra-hépatique** (calcul ou cancer). TP 70 % par manque de **vitamine K**, Koller +. Cholestérol haut car il n'est plus éliminé.
+! Transaminases normales : Elles n'excluent pas une maladie grave. Dans la cirrhose, il reste **peu de cellules à détruire**. La gravité se lit sur le **TP** : < 50 % = hépatite sévère ; avec encéphalopathie = fulminante.

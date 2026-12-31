@@ -34,7 +34,11 @@ def conv(src):
             out.append(u if k=='-' else f'<div class="bx def"><div class="h">Définitions</div>{u}</div>');continue
         elif l.startswith('|'):
             b=[]
-            while i<len(L) and L[i].strip().startswith('|'):b.append([x.strip() for x in L[i].strip().strip('|').split('|')]);i+=1
+            while i<len(L) and L[i].strip().startswith('|'):
+                r=[x.strip() for x in L[i].strip()[1:].rstrip('|').split('|')]
+                if L[i].rstrip().endswith('| |'):r=[x.strip() for x in L[i].strip()[1:-1].split('|')]
+                if b and len(r)!=len(b[0]):break  # autre nombre de colonnes : nouveau tableau
+                b.append(r);i+=1
             n=len(b[0]);assert all(len(x)==n for x in b),b
             out.append('<table><tr>'+''.join(f'<th>{il(x)}</th>' for x in b[0])+'</tr>'+''.join('<tr>'+''.join(f'<td>{"<b>"+il(x)+"</b>" if j==0 and "**" not in x else il(x)}</td>' for j,x in enumerate(r))+'</tr>' for r in b[1:])+'</table>');continue
         elif l.startswith('>> '):out.append('<div class="eta">'+'<b>→</b>'.join(f'<div><span>{il(x)}</span></div>' for x in l[3:].split(' > '))+'</div>')

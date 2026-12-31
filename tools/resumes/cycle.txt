@@ -1,0 +1,76 @@
+# Le cycle cellulaire | p. 2-4
+| Phase | Ce qui s'y passe | ADN |
+| **G0** | **Quiescence**, hors du cycle | 2C |
+| **G1** | Croissance, organites, préparation | 2C |
+| **S** | **Réplication** | 2C → 4C |
+| **G2** | Vérification, réparation | 4C |
+| **M** | Mitose + cytodiérèse | 4C → 2 × 2C |
+>> **Prophase** : condensation > **Métaphase** : alignement > **Anaphase** : séparation > **Télophase** : deux noyaux > **Cytodiérèse**
+- Les **signaux mitogènes** sont entendus en **G1**, jusqu'au **point R** (restriction). Après, la cellule termine forcément son cycle.
+| Point de contrôle | Question posée |
+| **G1 tardif** (G1/S) | Organites, facteurs de croissance, ADN intact ? |
+| **G2 tardif** (G2/M) | ADN répliqué et intact ? |
+| **Métaphase-anaphase** (fuseau) | Chromosomes attachés et alignés ? Sinon : **aneuploïdie** |
+! Point R : Il n'est **pas** le point de contrôle G1 tardif. Le point R = **hyperphosphorylation de pRb**.
+# Moteurs et freins | p. 4-8
+- **CDK** : sous-unité **catalytique** (sérine/thréonine kinase) ★ ; **cycline** : sous-unité **régulatrice**, dont la quantité varie. ★★ Inactive l'une sans l'autre.
+- **PSTAIRE** : séquence des CDK qui se lie à la cycline ; la cycline change la conformation du site actif. ★
+- Une phosphorylation peut être **activatrice** (CAK) ou **inhibitrice** (Wee1, Myt1) ; **Cdc25** retire l'inhibitrice.
+- Levures mutantes haploïdes : **wee1** → mitose trop tôt, petites cellules ; **cdc25** → mitose retardée, cellules allongées.
+| Phase | Complexe actif |
+| **G1** | **CDK4/6 – cycline D** |
+| **Fin de G1** | **CDK2 – cycline E** |
+| **S** | CDK2 – cycline A |
+| **G2** | CDK1 – cycline A |
+| **M** | **CDK1 – cycline B** |
+| Famille de CKI | Membres | Cible | Mécanisme |
+| **INK4** | p15, **p16**, p18, p19 | **CDK4/6** | Empêche la cycline D de se lier |
+| **CIP/KIP** | **p21, p27**, p57 | **CDK2, CDK1** | Complexe **ternaire** inactif |
+- Souris sans p27 : plus grande, thymus plus gros (plus de cellules).
+# La voie pRb, schéma clé du cours | p. 8-9
+>> Facteurs de croissance > **CDK4/6–cycline D** puis **CDK2–cycline E** > **pRb hyperphosphorylée** ★★ > **E2F libéré** > Gènes de la phase **S**
+- pRb **hypophosphorylée** retient E2F : cycle bloqué. **Hyperphosphorylée** : frein lâché.
+- **E2F** : facteur de transcription des gènes de la réplication, des cyclines E et A. **Rétrocontrôle négatif** : p16 augmente et freine CDK4/6. ★★
+- Point R défaillant : prolifération incontrôlée ; cancer possible, **pas obligatoire**.
+# RB et le rétinoblastome | p. 10-12
+- **RB** est un **gène suppresseur de tumeur** : il faut perdre **les deux allèles**. Théorie de **Knudson** (double événement). ★
+| | **Forme familiale** | **Forme sporadique** |
+| Premier événement | Présent dès la naissance, partout | Acquis dans la rétine |
+| Second événement | Un seul suffit | Dans la même cellule |
+| Tumeur | **Bilatérale, précoce** | **Unilatérale, tardive** |
+- Une seconde mutation est très improbable (**10⁻¹¹ à 10⁻¹²** dans le cours). Mécanisme plus fréquent : **LOH** (perte d'hétérozygotie) par **recombinaison mitotique**.
+# Dérégulations de la voie pRb | p. 12-17
+| Mécanisme | Exemple |
+| pRb perdue | **Rétinoblastome** |
+| pRb neutralisée par **E7** de **HPV** (E6 vise **p53**) | **Cancer du col** |
+| **Cycline D1** (CCND1) en excès : translocation, amplification | **Lymphome du manteau t(11;14)**, cancers ORL, adénome parathyroïdien |
+| **K-cycline** de **HHV-8**, qui imite la cycline D | **Sarcome de Kaposi** |
+| **p16** perdue (mutation, délétion, méthylation) | **Mélanome familial** |
+- **Kaposi** : macules et papules violacées chez un patient VIH. Cancer **vasculaire** (endothélium). Traitement : corriger l'immunodépression, antiviral.
+# p53, gardien du génome | p. 17-20
+>> **Lésion de l'ADN** > **ATM → CHK2** ★ (cassures double brin, rayons X) ou **ATR → CHK1** (fourches bloquées, UV) > **p53** stabilisée (MDM2 ne la détruit plus)
+| Réponse de p53 | Par | Cible |
+| **Arrêt en G1/S** | **p21** | CDK2–cycline E : pRb reste active |
+| **Arrêt en G2/M** | **14-3-3σ** | **Cdc25C** séquestrée dans le cytoplasme : CDK1–cycline B inactive |
+| **Apoptose** | **Bax, Noxa, Fas** | Si les dégâts sont trop importants ★ |
+- **Western blot** après rayons X : p53 monte dès 8 h, p21 à 24 h. L'**actine** est le contrôle de charge.
+- **TP53** : suppresseur muté dans de très nombreux cancers. ★ p53 n'intervient **pas** au contrôle du fuseau.
+# Le contrôle du fuseau | p. 20-22
+>> Chromosomes alignés > **APC/C–Cdc20** active > Dégrade la **sécurine** > Libère la **séparase** > Coupe les **cohésines** : anaphase
+- **Kinétochore non attaché** : **BUB1, BUB3, MAD1, MAD2, MPS1** inhibent Cdc20 → APC/C inactive → pause.
+- **Poisons du fuseau** : taxanes (figent), vinca-alcaloïdes (empêchent la formation) → blocage → **mort mitotique**. Le 5-FU n'en est pas un.
+- **BUB1 muté** : APC/C active malgré le taxane → division, aneuploïdie, **résistance**.
+# Oncogènes et gènes suppresseurs | p. 22-25
+| | **Oncogène** | **Gène suppresseur** |
+| Gène normal ★★ | **Proto-oncogène** : stimule le cycle | Freine le cycle ou protège l'ADN |
+| Altération | **Gain de fonction** : mutation, amplification, translocation | **Perte de fonction** : mutation, délétion, méthylation, LOH |
+| Allèles | **Un seul** suffit, dominant | **Les deux**, récessif ★★ |
+| Exemples | Cyclines, CDK, E2F, **HER2, ABL, SRC** | **RB, TP53, p16, BRCA1/2, ATM, PTEN, BUB1** |
+- Premier oncogène : **src** (1976). **c-src** = cellulaire, **v-src** = viral.
+| **Gatekeepers** (gardiens) | **Caretakers** (réparateurs) |
+| Contrôlent la prolifération | Protègent le génome |
+| **RB, TP53, PTEN** | **ATM, BRCA1, MMR** |
+| Gène réintroduit : **réversion** | **Pas de réversion** : mutations déjà faites |
+- **LMC** : t(9;22), **chromosome Philadelphie**, fusion **BCR-ABL** : tyrosine kinase cytoplasmique toujours active. ★★★
+- **HER2** : récepteur à tyrosine kinase **amplifié** dans environ 25 % (cours) des cancers du sein, mauvais pronostic.
+= La protéine touchée **freine**-t-elle ou **stimule**-t-elle le cycle ? Si elle freine, sa **perte** est dangereuse ; si elle stimule, son **excès**.

@@ -1,0 +1,68 @@
+# L'eau et ses compartiments | p. 2-4
+- Eau = environ **60 % du poids** : **intracellulaire 40 %** ★, **extracellulaire 20 %** (interstitiel 15 %, plasma 5 %). Moins chez le sujet obèse ou âgé.
+- **Natrémie** : 135 à 145 mmol/L. Le **sodium**, cation extracellulaire, attire l'eau (« éponge à eau »). Dans la cellule, c'est surtout le potassium.
+: Osmose : mouvement passif de l'eau du milieu **le moins concentré** vers **le plus concentré**. L'osmolarité est la même des deux côtés.
+- **Osmolarité plasmatique ≈ 2 × natrémie** (+ glycémie) ≈ **285 mOsm/L**.
+| Milieu | Effet sur l'hématie |
+| **Hypertonique** | L'eau sort, elle se ratatine |
+| **Isotonique** | Pas de changement |
+| **Hypotonique** | L'eau entre, elle gonfle et peut éclater |
+! Interdit : Jamais d'**eau pure par voie intraveineuse** : hémolyse. Le glucosé à 5 % est sans danger dans la veine, puis il ne laisse que de l'eau.
+# Le contrôle par le rein et les hormones | p. 5-7
+| Segment | Part du sodium réabsorbée | Ce qui se passe | Commande |
+| **Tube proximal** | 65 % | Sel et eau couplés | |
+| **Anse de Henle** | 25 % | Sel et eau couplés | |
+| **Tube distal** | 6-8 % | Sodium seul, imperméable à l'eau | Aldostérone |
+| **Collecteur** | 1-3 % | Sel et eau séparément : réglage fin | **Aldostérone** et **ADH** |
+- **Diurétiques** : ils empêchent la réabsorption du sel, donc de l'eau qui le suit.
+>> Baisse de la perfusion rénale > **Rénine** (rein) > Angiotensinogène (foie) → **angiotensine I** > **Enzyme de conversion** : **angiotensine II** > Aldostérone, ADH, vasoconstriction
+| | **Aldostérone** | **ADH** (vasopressine) |
+| Origine | Corticosurrénale | Hypothalamus, libérée par la **posthypophyse** |
+| Réabsorbe | **Sodium et eau** | **Eau pure** |
+| Règle le volume | **Extracellulaire** | **Intracellulaire** |
+| Natrémie | Inchangée | **Baisse** |
+# Deux bilans indépendants | p. 7-8
+| Trouble | Bilan | Natrémie | Diagnostic |
+| **DEC** : déshydratation extracellulaire | − sel (et eau) | Normale | **Clinique** |
+| **HEC** : hyperhydratation extracellulaire | + sel (et eau) | Normale | **Clinique** |
+| **DIC** : déshydratation intracellulaire | **− eau** | **Haute** | **Biologique** |
+| **HIC** : hyperhydratation intracellulaire ★ | **+ eau** | **Basse** | **Biologique** |
+= Le **sel** commande le volume **extracellulaire** : on **examine** le patient. L'**eau** commande le volume **intracellulaire** : on lit la **natrémie**.
+! Natrémie basse : Elle ne veut pas dire « manque de sel ». C'est un **rapport** entre le sel et l'eau : un patient œdémateux a trop de sel et une natrémie basse.
+# Les troubles du sel | p. 8-12
+| | **DEC** | **HEC** |
+| Signes | Perte de poids, **pli cutané**, hypotension, tachycardie, veines aplaties, soif | Prise de poids, **œdèmes blancs, mous, indolores**, **godet** ★, épanchements, hypertension |
+| Danger | **Choc hypovolémique** | **Œdème aigu du poumon** |
+| Protidémie, hématocrite | Hauts | Bas |
+| Causes | **Rénales** : diurétiques, diabète, insuffisance surrénalienne. **Extrarénales** : diarrhée, sueur, brûlure | **Insuffisance cardiaque, cirrhose, syndrome néphrotique**, dénutrition, grossesse |
+| Traitement | **NaCl 9 g/L** + cause | **Régime sans sel, diurétiques** + cause |
+- **Natriurèse** devant une DEC : **basse** = origine extrarénale (le rein retient) ; **élevée** = origine rénale (il laisse fuir).
+: Hypovolémie efficace : trop d'eau au total, mais pas assez de sang qui irrigue les organes. Le rein réagit comme si l'on manquait d'eau, ce qui aggrave les œdèmes.
+# L'hyponatrémie (HIC) | p. 12-15
+- L'eau **entre dans les cellules**, d'où un risque d'**œdème cérébral**. ★ Signes : nausées, confusion, céphalées ; **graves** : vomissements, somnolence, convulsions, coma. Tout dépend de la **vitesse d'installation**.
+>> **1. Osmolarité plasmatique** : est-elle basse ? > **2. Volume extracellulaire** : bas, normal, haut ? > **3. Osmolarité urinaire**, si le volume est normal
+| Osmolarité plasmatique | Sens |
+| Normale | **Pseudo-hyponatrémie** : artéfact (lipides ou protéines très élevés) |
+| Élevée | **Hyperglycémie majeure** : le glucose attire l'eau, il y a en fait une **DIC** |
+| **Basse** | **HIC vraie** |
+| Volume | Cause | Traitement |
+| **Bas** (HIC + DEC) | Diarrhée, diurétiques, canicule ★ : ADH **appropriée** | **NaCl isotonique** |
+| **Normal** (HIC pure) | Urines **diluées** : **potomanie**. Urines **concentrées** : **SIADH** (ADH **inappropriée**) | **Restriction hydrique** |
+| **Haut** (HIC + HEC) | Cœur, cirrhose, syndrome néphrotique ★ | Restriction hydrique + **diurétique de l'anse** |
+- **SIADH** : tumeur (**cancer bronchique**), atteinte du système nerveux, pneumopathie, médicaments.
+! Correction : Trop rapide, elle détruit la myéline (**démyélinisation osmotique**).
+# L'hypernatrémie (DIC) | p. 15-16
+- L'eau **sort des cellules**. Signes : **soif**, troubles neurologiques (gravité).
+- Causes **rénales** : diabète sucré (polyurie osmotique), **diabète insipide** (ADH absente ou sans effet). **Extrarénales** : coup de chaleur, polypnée, diarrhée osmotique.
+- **Défaut d'apport** : nourrisson, personne âgée, coma.
+| Situation | Traitement |
+| DIC pure | **Eau par la bouche** |
+| DIC + DEC (déshydratation **globale**) | **G5 % 1 000 mL + 4 g de NaCl** |
+| DIC + HEC | Eau ou G5 % + diurétique de l'anse |
+# Les trois patients | p. 17-19
+| | Cas 1 : 86 ans, diarrhée en été | Cas 2 : insuffisant cardiaque | Cas 3 : fumeur, bilan fortuit |
+| Volume extracellulaire | Bas : **DEC** | Haut : **HEC** | **Normal** |
+| Natrémie | 155 : **DIC** | 125 : **HIC** | 125 : **HIC** |
+| Conclusion | **Déshydratation globale** | **Hyperhydratation globale** | **SIADH** (cancer bronchique) |
+| Traitement | G5 % + 4 g NaCl | Diurétique de l'anse + restriction hydrique | Restriction hydrique + cause |
+= Même natrémie dans les cas 2 et 3, traitements différents : la natrémie ne s'interprète **jamais sans l'examen clinique**.

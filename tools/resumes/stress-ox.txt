@@ -1,0 +1,68 @@
+# L'oxygène, accepteur d'électrons | p. 2-4
+: Oxydant : **gagne** des électrons (il se réduit). Réducteur : en **donne** (il s'oxyde).
+: Radical libre : porte un ou plusieurs **électrons célibataires**, notés par un point (•OH).
+| | Métabolisme énergétique | Non énergétique |
+| Part de l'O₂ | **80 %** | **20 %** |
+| Lieu | Mitochondrie | Tous les compartiments |
+| Réduction | **Tétravalente** : 4 électrons d'un coup | **Monovalente** : un par un |
+| Produit | **Eau + ATP** | **ROS** |
+- **Complexe IV** : O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O, dans une poche fermée, donc sans dégât.
+- Chaîne respiratoire : complexes I à IV (oxydoréduction), **ATP synthase** = complexe V (phosphorylation). ★ **I, III et IV pompent** les protons ; pas le II. Les protons reviennent par **Fo**, **F1** fabrique l'ATP.
+- L'énergie (− 220 kJ/mol par NADH) est libérée **par étapes**, pour être captée.
+# Quand la chaîne fuit | p. 4-6
+- Au repos, environ **1 %** de l'O₂ mitochondrial devient des ROS, surtout aux complexes **I et III** : O₂ + e⁻ → **O₂•⁻** (superoxyde, premier formé). ★
+| La fuite augmente si | Mécanisme |
+| **Phosphorylation bloquée** (oligomycine) | Les électrons attendent, NADH et FADH₂ s'accumulent |
+| **Excès d'O₂** (effort violent, oxygénothérapie, caisson hyperbare) | Loi d'action de masse |
+| **Excès de NADH** (trop manger, peu bouger) ★ | L'ADP manque : engorgement |
+- Le sport **régulier** renforce les défenses ; c'est l'effort brutal sans entraînement qui nuit.
+# Les espèces réactives de l'oxygène | p. 6-9
+| | **Radicalaires** | **Non radicalaires** |
+| Exemples | **O₂•⁻**, **•OH** | **H₂O₂**, oxygène singulet, ozone |
+| Réactivité | **Extrême** | Plus variable |
+| Durée de vie | Très courte | Plus longue |
+| Dégâts | **Sur place** | **À distance**, traversent les membranes |
+>> **O₂•⁻** > **SOD** ★★ : H₂O₂ > **Fenton**, avec Fe²⁺ ou Cu⁺ ★ : **•OH**, le plus réactif
+- **Réaction de Fenton** : **non enzymatique**, H₂O₂ + Fe²⁺ → •OH + OH⁻ + Fe³⁺.
+- Autre origine : **radiolyse de l'eau** par les rayonnements ionisants.
+| ROS secondaire | Origine | Effet |
+| **HOCl** (acide hypochloreux) | H₂O₂ + Cl⁻, par la **myéloperoxydase** du phagocyte | **Tue les bactéries** |
+| **Peroxynitrite** | O₂•⁻ + **NO** | Prive le vaisseau de NO |
+| Radicaux lipidiques | •OH + lipide | **Peroxydation** en chaîne |
+- Producteurs : mitochondrie, **NADPH oxydases** (NOX, membrane), peroxysome, cytochromes P450, xanthine oxydase.
+- **Bénéfiques** : signalisation, défense immunitaire, apoptose. **Néfastes** : **protéines** (cystéine, méthionine), **ADN** (mutations), **lipides** des membranes.
+! H₂O₂ : Peu réactif mais dangereux : il **voyage**, puis donne •OH s'il rencontre du fer ou du cuivre réduit.
+# Les défenses antioxydantes | p. 9-13
+| Enzyme | Réaction | Cofacteur | Lieu |
+| **SOD** | 2 O₂•⁻ → **H₂O₂** + O₂ (dismutation) | Cu/Zn ou **Mn** | **SOD2 (Mn)** : matrice ; SOD1 : cytosol ; SOD3 : extracellulaire |
+| **Catalase** | 2 H₂O₂ → 2 H₂O + O₂ | Hème | **Peroxysome** ★ |
+| **Glutathion peroxydase** | H₂O₂ + 2 GSH → GSSG + 2 H₂O | **Sélénium**, glutathion | Protège aussi les membranes |
+| **Glutathion réductase** ★ | GSSG → 2 GSH | **NADPH** | Recycle le glutathion |
+- **Glutathion** : tripeptide (glutamate, cystéine, glycine). **GSH** réduit ; **GSSG** oxydé, avec pont disulfure.
+- **Déficit en G6PD** : pas de NADPH, le globule rouge éclate.
+| Non enzymatique | Rôle |
+| **Vitamine E** | Antioxydant majeur des **membranes** : stoppe la peroxydation |
+| **Vitamine C** ★ | **Régénère** la vitamine E et le glutathion |
+| **Ferritine, transferrine, céruloplasmine** | Cachent le métal : empêchent Fenton (effet **indirect**) |
+| **N-acétylcystéine** | Aide à régénérer le glutathion |
+! Vitamine C : Antioxydante à **petite dose**, **pro-oxydante à forte dose** : elle refait Fe²⁺ et Cu⁺, donc relance Fenton. ★
+# Le stress oxydant | p. 13-14
+: Stress oxydant : **déséquilibre** entre la production de ROS et la capacité de l'organisme à les neutraliser. Ce n'est pas la simple présence de ROS.
+- **Production excessive** : chaîne respiratoire défaillante, irradiation, effort brutal, oxygénothérapie, suralimentation.
+- **Défenses diminuées ou saturées** : tabac, pollution, métaux lourds, inflammation, excès de vitamine C, déficits en antioxydants.
+# Cinq groupes de maladies | p. 14-21
+| Maladie | Source | Mécanisme | Conséquence |
+| **Vieillissement** | Mitochondrie | Mutations de l'**ADN mitochondrial** → chaîne moins efficace → ROS : **cercle vicieux** ; télomères raccourcis | Sénescence, « inflammaging » |
+| **Cardiovasculaire** | NOX, mitochondries | **LDL oxydées** → macrophages → **cellules spumeuses** ; **NO inactivé** | Athérome, perte de la vasodilatation : infarctus, AVC |
+| **Cancer** | Tumeur ou **traitement** | Dose modérée : mutations. Dose massive : **apoptose** | Croissance ou régression |
+| **Neurodégénératif** | **Complexe I**, Fe²⁺ | Peroxydation, **agrégats protéiques** | Mort neuronale ★★ |
+| **Métabolique** (diabète, obésité) | NOX, mitochondries | **Glycation** → **AGE** → RAGE → **NF-κB** → TNF-α, IL-6 | Rein, rétine, artères |
+- **ADN mitochondrial** fragile : proche de la chaîne, mal réparé.
+- **Radiothérapie et chimiothérapie** utilisent les ROS contre la tumeur ★ ; la voie **Nrf2** l'aide à résister.
+- **Parkinson** : α-synucléine, neurones dopaminergiques. **Alzheimer** : peptide amyloïde-β et tau.
+- **Cerveau** vulnérable : grosse consommation d'O₂, peu de défenses, beaucoup de lipides.
+- **Ischémie-reperfusion** : le retour brutal d'O₂ provoque un pic de ROS.
+# L'hormèse | p. 22
+: Hormèse : une **faible dose** d'un agent toxique est **bénéfique**, une forte dose est néfaste. Appliquée aux ROS : **mitohormèse**.
+- Une supplémentation antioxydante n'est donc **pas systématiquement bénéfique**.
+= Pour chaque maladie, trois questions : **quelle source** de ROS, **quelle cible** (ADN, protéines, lipides), **quelle conséquence** dans le tissu ?

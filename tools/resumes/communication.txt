@@ -1,0 +1,67 @@
+# Messagers et modes de communication | p. 2-5
+: Homéostasie : maintien des variables de l'organisme dans des limites compatibles avec la vie, par **rétrocontrôles**.
+: Premier messager : hormone, cytokine, facteur de croissance ou neurotransmetteur, **hors de la cellule**. **Second messager** : AMPc, GMPc, IP3, DAG, Ca²⁺, **dans la cellule** ; il relaie et amplifie.
+| Mode | Principe |
+| **Endocrine** | Par le sang, à distance (hormones) |
+| **Paracrine** | Cellules voisines |
+| **Juxtacrine** | Contact par des molécules d'adhérence |
+| **Synaptique** | Neurotransmetteur dans la fente |
+| **Autocrine** | La cellule répond à ses propres messagers |
+| **Jonctions gap** | Canaux de **connexines** entre cytoplasmes |
+| Messager | Récepteur ★ | Exemples |
+| **Hydrophile** | **Membranaire** | Peptides, cytokines, facteurs de croissance, neurotransmetteurs ★ |
+| **Hydrophobe** | **Intracellulaire (nucléaire)** | Stéroïdes : cortisol, hormones sexuelles |
+! Prostaglandines : Lipidiques, mais elles agissent surtout sur des **RCPG membranaires**.
+# Les cinq familles de récepteurs | p. 4
+| Famille | Structure | Transduction | Vitesse |
+| **Ionotrope** | Pentamère, **pore** | Flux d'ions | **Millisecondes** |
+| **RCPG** | **7 domaines transmembranaires** | Protéine G → second messager ★ | Secondes |
+| **RTK** | **1 domaine transmembranaire**, kinase | Autophosphorylation, cascades | Secondes à minutes |
+| **Intégrine** | Hétérodimère **α/β** | Matrice ↔ cytosquelette, **deux sens** ★ | Variable |
+| **Nucléaire** | LBD, DBD, NLS | **Transcription** | **Minutes à heures**, durable |
+# Récepteurs ionotropes | p. 5-6
+- Fermés au repos, ouverts par le ligand (**canaux chimio-dépendants**). ★
+| Récepteur | Ce qu'il fait passer |
+| **Nicotinique** (acétylcholine, jonction neuromusculaire) | **Cations** (surtout Na⁺) : excitateur |
+| **GABA-A** | **Cl⁻** : inhibiteur |
+| **5-HT3** | Seul récepteur ionotrope de la sérotonine |
+| **NMDA, AMPA** (glutamate) ; **P2X** (ATP) ★ | Cations |
+: Agoniste : se fixe et **active**. **Antagoniste** : se fixe sans activer. **Modulateur allostérique** : se fixe **ailleurs** et modifie la réponse (benzodiazépines sur GABA-A).
+# Récepteurs couplés aux protéines G | p. 7-10
+- Plus de 800 gènes, **pas de pore**. Protéine G **hétérotrimérique** : α, β, γ. ★★★
+>> Repos : **α-GDP** liée à βγ > Ligand : **GTP remplace GDP** > **α-GTP** se sépare de βγ et active l'effecteur ★ > **GTPase** de α : retour à α-GDP
+| Gα | Effecteur | Second messager | Suite |
+| **Gαs** | Adénylate cyclase ↑ | **AMPc ↑** | **PKA** |
+| **Gαi** | Adénylate cyclase ↓ | **AMPc ↓** | PKA ↓ |
+| **Gαq** | **Phospholipase C** | **IP3 + DAG** | IP3 : **Ca²⁺** du réticulum ; DAG : **PKC** |
+- **Arrêt** : **GRK** puis **β-arrestine** (désensibilisation du récepteur) ; **phosphodiestérases** (dégradent l'AMPc).
+- **Adrénaline** : même hormone, réponses différentes selon le tissu. Foie : glycogénolyse et hyperglycémie ; muscle : glycogénolyse pour lui ; cœur : chronotrope et inotrope positifs ; graisse : lipolyse.
+- **Glucagon** (foie) : Gαs → AMPc → PKA → phosphorylase kinase → glycogène phosphorylase → **glucose libre**.
+! Acétylcholine : **Nicotinique = canal** (ms) ; **muscarinique M1-M5 = RCPG** (s). ★ C'est le récepteur qui fixe la vitesse.
+# Récepteurs à activité tyrosine kinase | p. 10-13
+>> **Ligand** > **Dimérisation** > **Trans-autophosphorylation** sur des **tyrosines** ★★★ > Adaptateurs à domaine **SH2** (Grb2) > Cascades
+- Exception : le récepteur de l'**insuline** est un **dimère préformé**. Arrêt : tyrosine phosphatases, internalisation.
+| Voie | Étapes | Effet |
+| **Ras-MAPK** | Grb2 → SOS → **Ras** → **Raf → MEK → ERK** | **Prolifération** |
+| **PLCγ** | IP3 (Ca²⁺) + DAG (PKC) | Rejoint les MAPK |
+| **PI3K-Akt** | | **Survie**, anti-apoptose ★ |
+- **Ras-GTP = active**, **Ras-GDP = inactive**. SOS (GEF) l'allume, GAP l'éteint. Mutée et bloquée en GTP : oncogène.
+- Exemples : EGFR, HER2, récepteurs de l'insuline, IGF, PDGF, **VEGF**, FGF, NGF. Mutations **gain de fonction** : cancers.
+| Inhibiteur | Où ? | Exemple |
+| **-mab** (anticorps) | **Dehors**, domaine extracellulaire | **Trastuzumab** (HER2) |
+| **-nib** (petite molécule) | **Dedans**, domaine kinase | **Lapatinib** (EGFR/HER2) ★, **imatinib** (BCR-ABL) ★★★ |
+# Intégrines | p. 13-15
+- Récepteurs de la **matrice** (collagène, fibronectine, laminine). **18 α et 8 β → 24** intégrines. Besoin de **cations divalents**. Liées à l'actine par la **taline**, la vinculine et l'α-actinine.
+- Familles : motif **RGD** (α5β1, fibronectine), **leucocytaires** (β2), laminine, collagène. Fléchie = inactive ; **redressée = active**.
+| Sens | Mécanisme | Effet |
+| **Inside-out** | La **taline** redresse l'intégrine | Affinité et **adhérence** augmentent |
+| **Outside-in** | Le ligand **regroupe** les intégrines | Polarité, survie, prolifération |
+>> **Diapédèse** : roulement (**sélectines**) > Activation (chimiokines) > Adhérence ferme (**intégrines** sur ICAM-1, VCAM-1) > Polarisation > Transmigration
+- **Natalizumab** : anticorps qui bloque la transmigration des lymphocytes.
+# Récepteurs nucléaires | p. 15-16
+- Ligands **lipophiles** : stéroïdes, acide rétinoïque, dérivés d'acides gras. Domaines : **LBD** (ligand), **DBD** (ADN), **NLS** (entrée dans le noyau), **AF-1 et AF-2**. ★
+>> Le ligand traverse la membrane > Se fixe au récepteur > **Élément de réponse** du promoteur > **Co-activateurs** ou **co-répresseurs**
+| Type | Au repos | Exemples |
+| **I** | **Cytoplasme**, avec HSP90 | Glucocorticoïdes, minéralocorticoïdes, androgènes, progestérone |
+| **II** | **Déjà dans le noyau**, avec RXR | Hormones thyroïdiennes, RAR, vitamine D, **PPAR** ★ |
+= Chimie du messager → place du récepteur → vitesse de la réponse. Un récepteur n'équivaut pas à une seule voie : les signaux **convergent**.
