@@ -95,6 +95,7 @@
 | Fréquence | 1 pour 1 000 | 1 par million |
 | Délai | **5-7 jours** | **Des années** |
 | Virus dans le cerveau | **Absent** | **Présent** |
+| Mécanisme | Réaction **immunitaire** | **Virus lent**, défectif (gène M) |
 | Issue | 10-20 % de décès | **Toujours mortelle** |
 - Après contact : **vaccin avant 3 jours**, dès 6 mois ; **immunoglobulines avant 6 jours** chez la femme enceinte ★, l'immunodéprimé et le nourrisson de moins de 6 mois.
 # Infections de la mère à l'enfant | p. 24-28
