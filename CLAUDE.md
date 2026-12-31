@@ -90,3 +90,7 @@ En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-têt
 - Accueil : vignettes de matière avec anneau d'avancement. Vérifier toute nouvelle page dans les quatre thèmes.
 - Les PDF gardent les anciennes couleurs (demande de l'utilisateur) tant qu'ils ne sont pas régénérés.
 - Mise en page : après conversion d'un cours, chercher les grands vides sous un bloc à deux colonnes ; `<style id="serre">` (toxo, ed-candidoses) remonte ce qui est dessous.
+
+## Schémas adaptés au thème (demande permanente)
+
+Tout schéma, tableau ou figure **doit prendre les couleurs du thème actif** dès que c'est possible : l'écrire en HTML ou SVG avec des variables de couleur, **jamais en image PNG** à fond blanc. Vérifier dans les quatre thèmes. Modèle : style `id="fig"` des fiches `pre-*` du dépôt S2 (`tools/schemas.py`). Seules les vraies photos et les figures d'auteurs gardent leurs couleurs.
