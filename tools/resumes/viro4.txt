@@ -1,0 +1,192 @@
+# Trois mots à ne pas confondre | p. 2-3
+: Syndrome : ensemble de signes ; plusieurs virus peuvent donner le même.
+: Maladie : ce que donne **un** virus chez **un** hôte.
+: Tropisme : organe ou cellule que le virus sait infecter.
+- Trois évolutions : **aiguë** ; **persistante réplicative** (VIH, VHB, VHC) ; **latente** (Herpesviridae, polyomavirus BK et JC).
+# Infections respiratoires | p. 3-6
+- Environ **50 %** des consultations. Transmission par aérosols, gouttelettes et contact. Le virus **nécrose l'épithélium** : fièvre, toux, dyspnée, puis surinfection bactérienne.
+| Étage | Virus principaux |
+| Rhinite | **Rhinovirus** (environ 100 sérotypes), coronavirus |
+| Pharyngite | **Adénovirus**, EBV, VIH, HSV, coxsackie A |
+| Laryngite | **Para-influenza** (4 types) |
+| Bronchite | **Influenza** |
+| Bronchiolite | **VRS** (A et B) |
+- **Adénovirus** : 51 sérotypes ; fièvre **adéno-pharyngo-conjonctivale**. ★★★ **Coxsackie A** : **herpangine**. ★
+- **VRS** : bronchiolite du **nourrisson**, 600 000 cas par an. Prévention : anticorps monoclonaux (palivizumab, **nirsévimab** à longue demi-vie), **vaccin de la mère au 8e mois** ★★, vaccin des sujets âgés (Arexvy).
+- Diagnostic **direct** sur prélèvement rhinopharyngé (immunofluorescence, **PCR**, culture). La sérologie est inutile : l'incubation est trop courte.
+# Grippe | p. 6-9
+- **Orthomyxoviridae**, **ARN (−) segmenté en 8**, enveloppé. ★★★ Types A, B, C. Réservoir : **oiseaux** (A), **phoques** (B). ★★
+- **HA** (16 types) s'attache à l'**acide sialique** ★ ; **NA** (9 types) libère les virions. Réplication dans le **noyau**.
+- Acide sialique **α2,6** : voies aériennes hautes de l'homme. **α2,3** : oiseaux et voies basses. Le **porc** a les deux : **hôte intermédiaire** des réassortiments. ★
+| | **Glissement** | **Cassure** |
+| Mécanisme | **Mutations** ponctuelles | **Réassortiment** de segments |
+| Types | A et B | **A seulement** |
+| Résultat | Épidémie annuelle | **Pandémie** : 1918 (H1N1), 1957 (H2N2), 1968 (H3N2), 2009 (H1N1) |
+- Diagnostic : test rapide, immunofluorescence, **PCR** (sous-type), culture (souche pour le vaccin).
+- Traitement : **inhibiteurs de neuraminidase** (libération). ★ L'**amantadine** (M2) est abandonnée pour cause de **résistances**. ★★
+- Vaccin : **tétravalent, 2 souches A et 2 souches B** ★★★ ; il existe aussi un **vivant atténué** nasal. ★★★
+# Coronavirus | p. 9-11
+- **ARN (+)**, **enveloppé** ★, le plus grand génome à ARN (**30 000 bases**). Réservoir : la **chauve-souris**.
+| Virus | Hôte intermédiaire | Repère |
+| Alpha (et certains bêta) | | Rhumes bénins |
+| **SRAS** (2002) | **Civette** | Mortalité autour de 10 % |
+| **MERS** (2012) | **Dromadaire** | Transmission interhumaine limitée |
+| **SARS-CoV-2** (2019) | Non établi | Pandémie Covid-19 |
+# Gastro-entérites | p. 11-15
+- Incubation **24-72 h** (calicivirus : moins de 12 h), durée 1-7 jours. Danger : la **déshydratation**. Transmission **féco-orale**, par des virus **nus** surtout.
+| Virus | Génome | Terrain |
+| **Rotavirus** | ARN double brin, **11 segments** | **Moins de 3 ans, l'hiver** |
+| **Calicivirus** (norovirus 80 %, sapovirus 20 %) | ARN (+) | **Adulte**, épidémies explosives, vomissements |
+| **Astrovirus** | ARN (+) | Enfant, sujet âgé |
+| **Adénovirus 40 et 41** ★★★ | ADN | Toute l'année |
+| Coronavirus, **virus Aichi** ★★ | ARN (+) | |
+- Sur terrain immunodéprimé : **CMV** (colite), adénovirus, VIH, HSV.
+! Piège : **entérovirus, VHA et réovirus** se trouvent dans les selles mais **ne donnent pas** de gastro-entérite. ★★★
+- **Rotavirus** : **VP7** = type G ; **VP4** = type P ; **VP6** = antigène commun, cible du test ; **NSP4** = **entérotoxine**. ★★★
+- **Trois mécanismes** de diarrhée ★★★ : **osmotique** (malabsorption), **sécrétoire** (NSP4 : Ca²⁺ puis Cl⁻), **nerveux entérique**.
+- Atteinte des **entérocytes matures** : malabsorption ; atteinte des **cryptes** : plus grave. ★★
+- Diagnostic : **antigènes** dans les selles (ELISA, immunochromatographie). ★
+# Éruptions : le tableau à savoir | p. 15-18
+| | **Maculo-papules** | **Vésicules** |
+| Mécanisme | **Complexes immuns** | **Multiplication du virus** dans la peau |
+| Virus dans la lésion | **Non** | **Oui** : on fait la **PCR** ★★★ |
+| Lésion contagieuse | Non | **Oui** |
+| Immunodéprimé | Éruption **absente** ★ | Éruption présente, plus grave |
+: Exanthème / énanthème : éruption de la **peau** / des **muqueuses**.
+: Macule, papule, vésicule, pustule : **plane** ; **en relief** ; **liquide clair** ; **pus**.
+# Maladies éruptives maculo-papuleuses | p. 18-20
+| Maladie | Virus | À reconnaître |
+| **Rougeole** | Morbillivirus | Catarrhe, signe de **Koplik**, éruption **descendante** ; IgM ou RT-PCR salivaire ; déclaration obligatoire |
+| **Rubéole** | Matonaviridae | Incubation 16 jours, macules **pâles et fugaces**, **adénopathies cervico-occipitales** ; malformations au **1er trimestre** ★★★ |
+| **Mégalérythème** | Parvovirus **B19** | 5-10 ans, **joues souffletées** ; **arthralgies** chez l'adulte ★ |
+| **Exanthème subit** ★★★ | **HHV-6** | 6 mois-2 ans, 3 jours à 39-40 °C, **puis** éruption du tronc |
+- Rubéole : contagieuse une semaine avant et après l'éruption. Vaccin vivant, à faire **après l'accouchement**.
+- **B19** détruit les **érythroblastes** : sans signe chez le sujet sain ; **crise aplasique** si anémie hémolytique ; **anémie chronique** chez l'immunodéprimé ; **anasarque** chez le fœtus.
+# Éruptions vésiculeuses et lésions cutanées | p. 20-25
+- **Entérovirus** : syndrome **pied-main-bouche** (coxsackie **A16**, A10, A6, **EV71**) ★★★ ; **EV70** : conjonctivite hémorragique.
+| Herpesviridae | Virus | Latence |
+| **Alpha** | HSV-1, HSV-2, VZV | **Ganglions sensitifs** |
+| **Bêta** | CMV, HHV-6, HHV-7 | Sang, tissu lymphoïde, glandes, rein ★ |
+| **Gamma** | EBV, HHV-8 | **Lymphocytes** ★ |
+- **HSV-1** : haut du corps (gingivostomatite, bouton de fièvre) ; **HSV-2** : génital. ★★ En latence : ADN en **épisome**, seul l'**ARN LAT** est exprimé, **aucune protéine**.
+- Réactivation : stress, fièvre, traumatisme, règles, UV. La récurrence est **limitée** ★. Le virus peut être excrété **sans lésion**. L'**herpès néonatal** est grave. ★★★
+- **VZV** : **varicelle** à 2-8 ans, incubation 15 jours, **poussées successives**, contagieuse **avant** l'éruption ★★ ; **zona** : un métamère, douleurs post-zostériennes.
+! Piège : au contact d'un **zona**, un sujet non immunisé fait une **varicelle, jamais un zona**. ★★★
+
+| Poxvirus | Source | Lésion |
+| **Cowpox** | Rongeurs (chat) | Nodule |
+| **Orf** | Mouton, chèvre | Nodule |
+| **Nodule des trayeurs** | Bovins | Nodule |
+| **Molluscum contagiosum** ★★★ | **Homme**, enfant | Papules ombiliquées |
+| **Mpox** | Rongeurs, puis homme | Une **seule poussée** ; contacts rapprochés |
+- Poxvirus : **ADN double brin**, environ 250 gènes, multiplication dans le **cytoplasme**, très résistant. ★ Le mpox revient depuis l'arrêt du vaccin antivariolique (**1980**).
+| HPV ★★ | Lésion |
+| **6, 11** (bas risque) | **Condylomes**, avec virus présent ★★★ |
+| **16, 18** (haut risque) | Cancers du **col**, anus, vulve, gland, oropharynx ; génome **intégré**, plus de virion |
+| **13, 32** | **Hyperplasie épithéliale focale** ★★ |
+- **HHV-8** : maladie de **Kaposi** (Afrique, immunodéprimé). ★★
+# Arbovirus | p. 25-28
+: Arbovirus : groupe **écologique** (transmis par un arthropode qui se nourrit de sang), pas une famille. ★★
+- ARN, **enveloppés**, **sauf les Reoviridae** (nus, ARN double brin segmenté). ★★ Le virus met environ **8 jours** à gagner les glandes salivaires. Il ne rend malade **ni le vecteur ni le réservoir**. ★
+| Famille | Virus |
+| **Togaviridae** | **Chikungunya**, O'nyong-nyong, Ross River, Sindbis, encéphalites équines |
+| **Flaviviridae** ★★ | **Fièvre jaune, dengue**, West Nile, encéphalites **japonaise** et **à tiques** |
+| **Bunyaviridae** ★ | Vallée du **Rift**, **Crimée-Congo** |
+| **Reoviridae** | Fièvre à tiques du Colorado |
+- **Quatre tableaux** : pseudo-grippal, **hémorragique**, **encéphalo-méningé** ★, **polyarthrite** (chikungunya).
+| | **Fièvre jaune** | **Dengue** |
+| Zone | **Afrique, Amérique du Sud ; pas l'Asie** ★★★ | Toute la zone tropicale |
+| Vecteur | __Aedes aegypti__ | __Aedes aegypti__ **et** __albopictus__ ★★ |
+| Réservoir | **Singe** ★★ | Homme, singe |
+| Gravité | Hépatite, **facteur V** effondré | 2e infection par un **autre des 4 sérotypes** : forme **hémorragique** ★ |
+- Dengue grave : des **anticorps facilitants** font entrer le virus dans les macrophages. __Aedes albopictus__ (moustique tigre) explique les cas **autochtones** en France depuis 2010.
+# Fièvres hémorragiques sans arthropode | p. 28-30
+| Virus ★★ | Réservoir | Maladie |
+| **Hantavirus** | **Rongeurs** | Rénale ou pulmonaire (Andes) |
+| **Arénavirus** | **Rongeurs** ★ | **Lassa**, Machupo, Argentine ; aspect en grains de sable |
+| **Filovirus** | **Chauves-souris** ★ | **Ebola** (1976), **Marburg** (1967) ; par les **fluides** |
+- **Bunyaviridae** : 3 segments, ambisens ; Rift par les moustiques, Crimée-Congo par les tiques ou le sang.
+= Incubation maximale : **2 semaines** pour les arbovirus, **3 semaines** pour les fièvres hémorragiques.
+# Système nerveux | p. 30-32
+| Voie d'accès | Virus |
+| **Sanguine** : barrière hémato-encéphalique, plexus choroïdes ★★★ | Entérovirus, arbovirus |
+| **Nerveuse** ★★ | **Rage, HSV-1** |
+
+| Atteinte | Virus |
+| **Méningite** | **Entérovirus** ★ (PCR sur le liquide cérébro-spinal ★★), oreillons |
+| **Encéphalite aiguë** ★★★ | **HSV, rage, arbovirus** |
+| **Encéphalite post-infectieuse** ★★★ | Rougeole, rubéole, oreillons, vaccine : virus **absent**, démyélinisation |
+| **Encéphalite chronique** | **JC** : LEMP, oligodendrocytes ★★ ; rougeole : **PESS** ★★★ |
+| **Myélopathie** | **HTLV-1** |
+| **Paralysie flasque** ★★ | **Poliovirus** : corne antérieure de la moelle |
+- **Polio** : type 1 encore présent en **Afghanistan et au Pakistan** ★★ ; type 2 éradiqué.
+- **Rage** ★★★ : morsure, nerfs, cerveau, puis retour vers la **cornée**, les **glandes salivaires** et les **follicules pileux de la nuque** (prélèvement).
+! Urgence : devant une encéphalite, on donne l'**aciclovir** sans attendre. Et ne pas confondre **polio**virus (entérovirus) et **polyo**mavirus (BK, JC).
+# Prions (ATNC) | p. 32-36
+: Prion : agent **protéique, sans acide nucléique**. ★★★
+| | **PrPc** (normale) | **PrPsc** (pathologique) |
+| Structure | **Hélices α** | **Feuillets β** ★ |
+| Protéinase K | Dégradée | **Résistante** ★ |
+- La PrPsc convertit la PrPc : réaction **autocatalytique** (Prusiner). Lésions : **apoptose**, aspect **spongiforme**, **sans inflammation**. ★★★
+- **Creutzfeldt-Jakob** : 100-150 cas par an en France ★★★, **sporadique à 85 %**. **Variant** : sujets **jeunes**, lié à l'encéphalopathie bovine (farines animales). ★★★ **Kuru** : cannibalisme rituel. Iatrogène : hormone de croissance hypophysaire, dure-mère.
+- Diagnostic : protéine **14-3-3** dans le liquide cérébro-spinal, codon 129 du gène __PRNP__, **biopsie d'amygdale** (variant). ★★
+- Décontamination : **134 °C plus de 18 min**, **soude 1 N 1 h** ou **javel 2 % 1 h**. Déclaration obligatoire.
+# Mère et enfant | p. 35-37
+| Temps | Mécanisme | Virus |
+| **Congénitale** ★★★ | **Primo-infection** de la mère, virémie, placenta | **CMV, rubéole, VZV, B19**, VIH (⅓) |
+| **Périnatale** ★★ | Accouchement (± 2 jours) | **HSV**, VHB, VIH (⅔), VHC, VZV, coxsackie, échovirus |
+| **Postnatale** ★★★ | Entourage, **allaitement** | **VIH, HTLV, CMV** |
+- **1er trimestre** : avortement ou embryopathie. **À partir du 4e mois** : fœtopathie. Les **IgG maternelles** persistent jusqu'à 6 mois : elles ne prouvent pas l'infection de l'enfant.
+# Greffé et immunodéprimé | p. 37-39
+- Surtout des **réactivations** : Herpesviridae, **BK** et **JC**. ★
+- **CMV**, premier en fréquence : fièvre, colite, rétinite, pneumopathie ★ ; suivi par **PCR quantitative** ; **ganciclovir**, foscarnet, cidofovir. Risque maximal : **donneur + / receveur −**.
+- **JC** : LEMP. **BK** : **cystite hémorragique**.
+= **Avant** la greffe : sérologies. **Après** : la sérologie ne sert plus, on cherche **le virus**.
+# Hépatites : comparaison | p. 39-45
+- Signes : ictère, prurit, selles décolorées, urines brunes, **transaminases** ; gravité jugée sur le **facteur V**.
+| | **VHA** | **VHE** | **VHB** | **VHD** | **VHC** |
+| Génome | ARN (+) | ARN (+) | **ADN** circulaire partiel ★★★ | ARN (−) **défectif** | ARN (+) |
+| Voie ★★★ | **Entérale** | **Entérale** | Parentérale | Parentérale | Parentérale |
+| Chronique | **Jamais** | Immunodéprimé | Oui | Oui | **70-80 %** |
+| Fulminante | 1/1 000 | **Femme enceinte** | Oui | **Co-infection** ★ | Non |
+| Vaccin | **Oui** | Non en France | **Oui** | Celui du **VHB** | **Non** ★★ |
+- **VHE** : **endémique** par l'eau (Inde, Asie du Sud-Est, Afrique, Mexique) ou **autochtone** (génotype 3, sud de la France, charcuterie et gibier).
+- Risque après piqûre : **VHB 30 %, VHC 3 %, VIH 0,3 %**.
+# Hépatite B et D | p. 41-44
+- **Hepadnaviridae**. Transmission : sang, **sexe**, **mère-enfant**, objets. ★★ Environ 300 000 porteurs en France. ★★★ Ce sont les **lymphocytes T** qui détruisent les cellules du foie.
+>> ADNccc dans le noyau > ARN > Rétrotranscription dans la capside > Virion à ADN
+| Marqueur | Il signifie |
+| **Ag HBs** | Virus présent ; plus de **6 mois** = **chronique** ★ |
+| **Ag HBe, ADN** | **Réplication** |
+| **IgM anti-HBc** | Infection **récente** ; **seules** pendant la **fenêtre** |
+| **Anti-HBs + anti-HBc** ★★★ | **Guérison** |
+| **Anti-HBs seuls** | **Vaccination** |
+! Piège : l'**Ag HBc** n'est **jamais** dans le sang ; seul l'anticorps anti-HBc se dose. ★★
+- Cancer du foie : **intégration**, protéine **HBX**, régénération permanente. Une infection guérie peut se **réactiver** si l'immunité baisse.
+- Traitement : **interféron α, ténofovir**. Dépistage de l'Ag HBs au **6e mois** de grossesse, puis **sérovaccination** du nouveau-né. ★★★
+- **VHD** : prend l'**enveloppe du VHB**. **Co-infection** : risque **fulminant**. **Surinfection** : hépatite **chronique active**. ★ Diagnostic : anti-delta et ARN. ★★
+# Hépatite C | p. 44-45
+- **Flaviviridae**, genre __Hepacivirus__ ★, multiplication dans le **cytoplasme**. Toxicomanie, transfusion ancienne, tatouage ; cause inconnue dans 20 % des cas.
+- **90 % sans signe**. Chronicité 70-80 %, puis **cirrhose** (25 %), puis **cancer** (5 % par an).
+= Seul critère de chronicité : l'**ARN viral pendant plus de 6 mois**. Les transaminases peuvent tromper. ★★★
+- Traitement : hier interféron pégylé et ribavirine (environ 50 % de succès), aujourd'hui **antiviraux directs** ★★ contre **NS3, NS5A** et NS5B.
+# VIH | p. 45-49
+- Enveloppe **gp120 / gp41**, capside **p24** en cône, **2 ARN**, 3 enzymes. ★★★ **VIH-2** : moins virulent.
+| Gène ★★★ | Rôle |
+| **gag** | Capside, matrice |
+| **pol** | **Transcriptase inverse, intégrase, protéase** |
+| **env** | gp120, gp41 |
+| tat, rev, nef, vif, vpr, vpu ★ | Régulation et échappement |
+>> gp120 + CD4 puis CCR5 ou CXCR4 > Fusion > Rétrotranscription > Intégration > Bourgeonnement > Maturation par la protéase
+- **CCR5** : macrophages ; **CXCR4** : lymphocytes. ★★ Production : 1 à 10 milliards de virions par jour.
+>> ARN : J10 > p24 : J15 > Anticorps : 3 semaines
+- Dépistage : **ELISA combiné** (p24 et anticorps), **puis western blot**. ★★★ Suivi : **charge virale** et **CD4** ; prophylaxie si CD4 < 200.
+- Opportunistes : Kaposi (HHV-8), rétinite à CMV, **leucoplasie chevelue** (EBV), __Candida__, __Pneumocystis__, __Cryptosporidium__, mycobactéries.
+# EBV | p. 49-51
+- **Gammaherpesvirinae**, __Lymphocryptovirus__, transmis par la **salive**. ★★ Latence : **lymphocytes B**. ★★★
+: Syndrome mononucléosique : grands lymphocytes **T CD8 activés** dans le sang ★. **Non spécifique** : EBV, CMV, VIH, rubéole, toxoplasmose. ★★
+| Marqueur ★★ | Sens |
+| **MNI-test** | Anticorps **hétérophiles**, orientation rapide |
+| **IgM anti-VCA** | Primo-infection |
+| **Anti-EBNA** | Apparaît à **2-3 mois** : infection **ancienne** |
+- Cancers ★★★ : lymphome de **Burkitt** (Afrique, paludisme), cancer du **nasopharynx** (Chine, Afrique du Nord), lymphomes B de l'immunodéprimé.

@@ -1,0 +1,92 @@
+# Le génome commande tout | p. 3-8
+- **Le génome est le seul élément commun à tous les virus** : il explique leur variabilité. L'enveloppe n'existe pas chez tous. ★
+| | **Virus à ADN** | **Virus à ARN** |
+| Copie | **Relue et corrigée** | **Sans correction** |
+| Mutations | Rares | Très fréquentes |
+| Conséquence | Vaccin durable, éradication possible | **Réinfections**, résistances, vaccins difficiles |
+| Exemples | **Variole**, VHB, herpèsvirus | VIH, grippe, SARS-CoV-2, rougeole, dengue ★★ |
+- **Variole** (Poxviridae) : mortalité 30 %, **éradiquée en 1980**. ★ Plus personne n'est immunisé : place libre pour le **mpox** (2022).
+- **Rage** : **endémique** chez l'animal, pas épidémique.
+| Génome segmenté | Segments |
+| **Grippe** | **8**, ARN (−) |
+| **Rotavirus** | **11**, ARN double brin |
+- Segments → **réassortiment** → **cassure** (pandémie). Mutations → **glissement** (épidémie saisonnière). Le vaccin rotavirus utilise ce réassortiment.
+| Polarité | ARN polymérase virale | Exemples |
+| **ARN (+)** : lu directement | **Non structurale** : fabriquée dans la cellule | Poliovirus, VHC, SARS-CoV-2 |
+| **ARN (−)** : doit être transcrit | **Structurale** : embarquée dans le virion ★ | Grippe, VRS, rougeole, rage |
+# Les anticorps neutralisants | p. 8-9
+- Ils visent les structures **de surface** qui reconnaissent le récepteur : **glycoprotéines** d'un virus enveloppé, **capside** d'un virus nu. ★
+- **Anti-HBs** : neutralisants, immunité **stérilisante**. ★ **Grippe, Covid-19** : le vaccin protège surtout des formes **graves**. ★
+# Le diagnostic | p. 9-11
+| | **Direct** | **Indirect** |
+| Cherche | Antigène, génome, virus | Anticorps |
+| Prouve | Infection **en cours** | **Contact**, passé ou actuel |
+- **ELISA** : sert aux **deux**. Anticorps au fond du puits → on cherche un **antigène** ; antigène au fond → on cherche des **anticorps**. ★★★
+- **Ag HBs** (VHB) et **Ag p24** (VIH) : diagnostic direct. ★★★
+>> **Dépistage VIH** : ELISA combiné (anticorps + p24), très **sensible** > Positif > **Western blot**, plus **spécifique**
+- **IgM** : précoces, **peu spécifiques**. **IgG** : vers J15, spécifiques. IgM isolées : **contrôle à 15 jours** ou diagnostic direct. ★★
+- **RT-PCR** : virus à **ARN** (VHC, VIH, grippe). **PCR** : virus à **ADN** (VHB, B19, herpèsvirus).
+- **Parvovirus B19** : détruit les **érythroblastes** ; chez la femme enceinte, anémie fœtale et **anasarque**. ★★
+# Vaccins et poliomyélite | p. 11-13
+- **Poliovirus** : entérovirus, ARN (+) ; détruit les **motoneurones** ; paralysie des membres et des muscles respiratoires. Reste au **Pakistan** et en **Afghanistan**.
+| Vaccin polio **oral** (vivant atténué) | |
+| **Avantages** | Immunité **digestive**, immunise l'**entourage** ★, sans injection |
+| **Risque** | **Réversion** vers la virulence, surtout chez l'immunodéprimé ★ |
+
+| Type de vaccin ★★★ | Exemples |
+| **Vivant atténué** | ROR, varicelle, fièvre jaune, rotavirus, polio oral |
+| **Inactivé** | Rage, grippe, VHA, polio injectable |
+| **Recombinant** | VHB |
+| **Pseudo-particules** | HPV |
+| **Vecteur viral, ARN messager** | Covid-19 |
+! Vaccin vivant atténué : **Contre-indiqué** chez la **femme enceinte** et l'**immunodéprimé**. ★★★
+# Herpèsvirus et arbovirus | p. 13-16
+| Virus | Latence | Réactivation |
+| **HSV-1 / HSV-2** | Ganglions sensitifs de la face / sacrés | Bouton de fièvre / herpès génital ★ |
+| **VZV** | Ganglions sensitifs rachidiens | **Zona**, un métamère |
+| **EBV** | **Lymphocytes B** | Souvent sans signe |
+| **CMV** | **Cellules myéloïdes** | Grave si immunodépression |
+- **Connaître le statut VZV** : **femme enceinte** (la plus grave), **immunodéprimé** ou futur greffé, **personne âgée**, et soignants à leur contact.
+- La maladie vient d'une infection **trop tardive** (mononucléose, varicelle de l'adulte) ou **trop précoce** (CMV congénital, herpès néonatal).
+- **Dengue, fièvre jaune et encéphalite japonaise** ne circulent ensemble sur **aucun continent** : pas de fièvre jaune **en Asie** ★★, encéphalite japonaise seulement en Asie.
+# Hépatites C et B | p. 16-20
+>> **Hépatite C** : sérologie (contact ?) > Positive > **RT-PCR** (virus présent ?) ★ > ARN plus de 6 mois = chronique
+- Sérologie + et PCR − : infection **guérie** ou faux positif.
+| Situation VHB ★★★ | Ag HBs | Anti-HBc | Anti-HBs |
+| **Aiguë** | + | + (**IgM**) | − |
+| **Chronique** (> 6 mois) | + | + (IgG) | − |
+| **Guérie** | − | + (IgG) | + |
+| **Vacciné** ★★ | − | **−** | **+** |
+- L'antigène **HBc** n'est **pas détectable** dans le sang, seuls ses anticorps le sont. ★★ Ag HBs et anti-HBs ne se voient pas ensemble : ils se complexent.
+- **Chronicité du VHB** : **90-100 %** nouveau-né, **30 %** de 1 à 5 ans, **5-10 %** adulte.
+- **Vaccin VHB** : **recombinant**, contient seulement l'**Ag HBs**. ★★
+- L'**ADNccc** du VHB persiste dans le noyau : traitement **suspensif**. Le **VHC** se **guérit**.
+# Le VIH | p. 20-22
+| Gène ★★★ | Produit |
+| **gag** | Capside (**p24**), matrice |
+| **pol** | **Transcriptase inverse, intégrase, protéase** |
+| **env** | **gp120, gp41** ★★ |
+| **LTR** (aux deux bouts) | Séquences non codantes, indispensables à l'**intégration** |
+- **INTI** : fausses briques sans 3'-OH → **arrêt de la chaîne**. ★★★ **INNTI** : se fixent à distance du site actif et **déforment** l'enzyme. ★
+- **Zidovudine** : nucléosidique, trois phosphorylations. **Ténofovir** : nucléotidique, une étape de moins.
+- Le **provirus** des cellules au repos échappe aux traitements : traitement **à vie**.
+# EBV et cancers viraux | p. 22-23
+| Sérologie EBV ★ | IgM anti-VCA | Anti-EBNA |
+| **Primo-infection** | **+** | **−** |
+| Infection **ancienne** | − (IgG anti-VCA +) | **+** (protéine de **latence**, tardive) |
+
+| Mécanisme du cancer | Virus | Cancers |
+| **Frein** sur l'immunité | **EBV, HPV** | Lymphome de Burkitt, nasopharynx, Hodgkin ★ ; col de l'utérus |
+| **Destruction et régénération** répétées | **VHB, VHC** | Carcinome hépatocellulaire |
+# Un antiviral par étape | p. 23-24
+| Étape | Molécule | Virus |
+| **Attachement** | **Maraviroc** (bloque CCR5, protéine **cellulaire**) | VIH |
+| **Fusion** | **Enfuvirtide** (gp41) | VIH |
+| **Décapsidation** | **Pléconaril** ★★★ (non commercialisé) | Entérovirus |
+| **ADN polymérase** | **Aciclovir, ganciclovir, foscarnet** | HSV, VZV, CMV |
+| **Transcriptase inverse** | Zidovudine, **ténofovir** ; névirapine | VIH, et VHB pour le ténofovir |
+| **ARN polymérase** | **Sofosbuvir** ; remdésivir | VHC ; SARS-CoV-2 |
+| **Intégrase** | Raltégravir, dolutégravir | VIH |
+| **Protéase** | Darunavir | VIH |
+| **Neuraminidase** | **Oseltamivir**, zanamivir ★ | Grippe |
+= Un antiviral **bloque une étape**, il ne détruit pas le virus et n'agit pas sur un génome **latent**.

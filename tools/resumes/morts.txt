@@ -4,6 +4,7 @@
 | Membrane | **Intacte** | **Rompue** ★★ |
 | ADN sur gel | **Échelle** de 200 pb | **Traînée** (smear) |
 | Fin | Phagocytose, **silencieuse** | **Inflammation** ★★ |
+
 | | **Accidentelle** | **Régulée** |
 | Agression | Massive, déborde la cellule | Intégrée par la cellule |
 | Protéines spécifiques | Non | **Oui** (caspases, Bcl-2) ★ |

@@ -1,0 +1,103 @@
+# Ce que le virus fait à la cellule | p. 2-5
+: Effet cytopathique : modifications de structure ou de fonctionnement de la cellule infectée. **Infecter n'est pas toujours tuer.**
+| Mécanisme | Exemple |
+| **Lyse** à la libération | Virus **nus** (poliovirus), pas toujours |
+| **Bourgeonnement**, cellule vivante | Virus **enveloppés** |
+| **Syncytium** (fusion de cellules) | **VRS** |
+| **Traduction de l'hôte bloquée** | **Poliovirus** : sa protéase coupe **eIF4G** ; son ARN passe par l'**IRES** |
+| **Gène de l'hôte stimulé** | **HTLV-1** : **Tax** → interleukine 2 → prolifération des T CD4 |
+| **Gène de l'hôte diminué** | Virus de la chorioméningite lymphocytaire (souris) : retard de croissance |
+| **Nécrose** | **Ebola** : glycoprotéine GP, lésions de l'endothélium ★ |
+| **Apoptose** ★ | Réovirus (σ1), VIH, dès l'attachement |
+| **Anti-apoptose** | **Adénovirus** : E1A active p53, **E1B bloque p53** ; aussi herpèsvirus, poxvirus |
+# Réservoirs et transmission | p. 5-7
+| Source | Virus |
+| **Sécrétions respiratoires** | Grippe, rougeole, VRS ★★ |
+| **Selles** (féco-orale) | VHA, entérovirus, rotavirus |
+| **Peau** | VZV, HPV, poxvirus ★★★ |
+| **Voie génitale** | VIH, VHB, CMV, HSV, HPV |
+| **Salive** | CMV, EBV, HSV, oreillons |
+| **Arthropodes** : le virus **s'y multiplie** | Dengue, fièvre jaune, encéphalite à tiques |
+| **Morsure** | **Rage** ; virus B du singe ★★ |
+| **Déjections de rongeurs** (aérosols) | **Hantavirus, arénavirus** ★ |
+| **Oiseaux / singes** (réservoirs) | West Nile / fièvre jaune ★★ |
+| **Moutons** | Orf (poxvirus) |
+
+| Situation | Définition |
+| **Sporadique** | Cas isolés, sans lien |
+| **Endémique** | Présence **constante** dans une zone (dengue) |
+| **Épidémique** | Augmentation **rapide** dans une région (rotavirus, VRS l'hiver) |
+| **Pandémique** | **Tous les continents** (VIH, SARS-CoV-2) |
+# Portes d'entrée et trajet | p. 7-12
+| Porte | Infection **localisée** | Infection **systémique** |
+| **Respiratoire** ★ | Rhinovirus, grippe, para-influenza, VRS ★★ | Rubéole, oreillons, rougeole, VZV, parvovirus B19, hantavirus ★★ |
+| **Digestive** : résister à l'acide et à la bile ★ | Rotavirus, adénovirus, astrovirus, calicivirus ★★★ | VHA, entérovirus ★ |
+| **Cutanée** | Verrues (HPV), poxvirus | Piqûre : dengue ; injection : VIH, VHC ; morsure : rage |
+| **Génitale** | HPV, herpès ★★ | VIH, VHB, HTLV, CMV |
+| **Conjonctive** | HSV, adénovirus | Rougeole ★ |
+
+| Mère-enfant | Mécanisme | Virus |
+| **Prénatale** | À travers le placenta (virémie) | **Rubéole, CMV, parvovirus B19, VZV** |
+| **Périnatale** | Accouchement | **HSV, VHB, VIH, CMV, VZV** |
+| **Postnatale** | Allaitement | **HTLV, VIH, VHB, CMV** |
+>> Porte d'entrée > Multiplication locale > Lymphatiques > **Virémie primaire** > Organes relais > **Virémie secondaire** > **Organe cible**
+- **Incubation** : du contage aux premiers signes. **Plus la cible est loin, plus elle est longue** (hépatites > infections respiratoires).
+- Dans le sang : **libre** (VHB, VHC, VIH, B19) ou **associé aux cellules** (CMV, EBV, VIH, HTLV, rougeole, rubéole). ★
+- **Poliomyélite** : tube digestif → ganglions → sang → **corne antérieure** de la moelle → paralysies.
+# Le tropisme : peau et système nerveux | p. 12-20
+- Il faut un **récepteur** et des **facteurs intracellulaires** favorables.
+| Éruption | **Virus dans la lésion ?** | Exemples |
+| Infection **locale** | **Oui** | Verrues (HPV), molluscum (poxvirus), **HSV** (jamais par le sang) ★★ |
+| **Systémique**, vésicules | **Oui**, venu par le sang | **Varicelle** ★★, **pied-main-bouche** (coxsackievirus) ★★ |
+| **Immunologique**, maculopapules | **Non** ★★ | **Rougeole** (signe de Koplik), **rubéole, parvovirus B19, HHV-6** ★ |
+- **HSV-1** : au-dessus de la ceinture ; **HSV-2** : en dessous. **Zona** : un seul territoire, unilatéral.
+- **Parvovirus B19** : mégalérythème, « paires de claques ». ★★★
+! Rougeole sans éruption : Chez l'**immunodéprimé**, elle est la **plus grave** : l'éruption vient de la réponse immunitaire.
+| Voie vers le système nerveux ★★ | Virus |
+| **Sanguine** (méninges, plexus choroïdes) | Entérovirus, **poliovirus** ★★★, HSV, virus JC, rougeole (panencéphalite) ★★★ |
+| **Nerveuse** | **HSV, VZV** (ganglions sensitifs) ; **rage** (muscle → nerfs → encéphale → salive) ★★★ |
+
+| Autre organe | Virus |
+| Articulations | Rubéole, parvovirus B19 |
+| **Cœur** | **Coxsackievirus B** |
+| Foie | Hépatites, fièvre jaune |
+| Poumons | CMV, rougeole |
+| Reins | CMV, virus **BK** et JC |
+# Les modes d'évolution | p. 20-22
+| Évolution | Exemples |
+| **Aiguë** : un pic puis élimination ; **90 % sans signe** | Entérovirus, VHA (fulminante 1/1 000), grippe, rotavirus ; **rage toujours mortelle** |
+| **Persistante réplicative** | **VIH, VHB, VHC** : cirrhose, cancer du foie ★★★ |
+| **Latente**, réactivations | **Herpèsvirus**, polyomavirus ★★ |
+| **Virus lent** | VIH, **panencéphalite** de la rougeole |
+- **Passage à la chronicité** : **VHC 70-80 %** ; **VHB 5-10 %** chez l'adulte, jusqu'à **100 %** à la naissance.
+- **Virus et cancer** : EBV, VHB, VHC, HTLV, HPV. ★
+# Terrain et virulence | p. 22-25
+- L'expression dépend de la **voie d'entrée**, du **terrain** (grossesse, immunodépression), du **génotype** (HLA) et de la **virulence** (VIH-1 > VIH-2). ★
+- **Vaccin vivant atténué** : virus peu virulent qui immunise (polio, fièvre jaune).
+: Virokine : protéine virale qui **imite une cytokine**. **Viroceptor** : faux récepteur qui **capte une cytokine**. Présents chez les grands virus à ADN. ★
+- **Poxvirus** : la protéine **VCP** bloque le **complément**. ★ **HSV** : **gE/gI** retournent les anticorps, les NK ne les reconnaissent plus.
+# Les défenses de l'hôte | p. 25-33
+| Niveau | Acteurs | Exemple |
+| **Barrières** | Peau saine, acidité gastrique, fièvre | Les **rhinovirus** craignent l'acide, pas les entérovirus |
+| **Résistance génétique** | **Pas de récepteur** | **Phénotype p** et parvovirus B19 ★★ ; **CCR5-Δ32** homozygote et VIH ★ |
+| **Restriction cellulaire** ★★ | **TRIM5α** détruit la capside (singe) ; **APOBEC3G** fait muter l'ADN viral | **Vif** du VIH détruit APOBEC3G |
+| **Immunité innée** | Senseurs (**TLR, RIG, MDA5**), **interférons α et β**, NK | Élimine **90 %** des particules |
+| **Immunité cellulaire** | **T CD8** (CMH-I) tuent la cellule infectée ★ ; **T CD4** (CMH-II) dirigent | **Essentielle** en primo-infection |
+| **Immunité humorale** | Anticorps : neutralisation, complément, ADCC | Surtout contre les **réinfections** |
+>> ARN double brin > **MDA5** > **NF-κB** (cytokines) et **IRF3** (interférons I) > Cellules voisines en **état antiviral**
+- **Interféron α** : augmente le **CMH-I**, donc la cellule est mieux vue par les T CD8.
+- **Hépatite B** : ce sont les **lymphocytes T cytotoxiques** qui détruisent les hépatocytes, pas le virus.
+- **IgG** : passent le placenta. **IgA** : muqueuses. **IgM** : infection récente.
+- **Pas de vaccin** contre le **VIH, l'herpès, le VHC**. ★ **Séroprophylaxie** : anticorps donnés directement (VRS, hépatite B).
+# Les cinq tactiques d'échappement | p. 33-39
+| Tactique | Mécanisme | Virus |
+| **1. Bloquer le CMH-I** | La cellule devient invisible aux T CD8 (**Nef** du VIH) | Adénovirus, VIH, CMV, HSV |
+| **2. Rester caché** | **Latence**, sites peu accessibles ★ | HSV et VZV (neurones), **EBV** (lymphocytes B), VIH (T CD4 au repos), HPV |
+| **3. Changer d'apparence** | **Variation antigénique** ★★ | Grippe, VIH, VHC, VHB |
+| **4. Tromper** | **Tolérance** in utero ; fausse IL-10 (**BCRF1**) ; récepteurs leurres | CMV, rubéole, VHB ; **EBV** ; poxvirus |
+| **5. Envahir l'immunité** | Infection des cellules immunitaires | VIH, EBV, rougeole |
+
+| Grippe | **Glissement** | **Cassure** |
+| Mécanisme | **Mutations ponctuelles** de HA et NA ★ | **Échange de segments** avec un virus animal ★★★ |
+| Virus | Légèrement différent | **Entièrement nouveau** |
+| Conséquence | **Épidémie** annuelle | **Pandémie** |

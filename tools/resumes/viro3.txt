@@ -1,0 +1,86 @@
+# Pourquoi un diagnostic virologique ? | p. 2-4
+- Il existe des **antiviraux** et des **résistances** à tester ; il faut suivre les **immunodéprimés** ; les formes atypiques sont fréquentes. Prouver l'origine virale permet d'**arrêter les antibiotiques**.
+| Objectif | Exemple |
+| Relier une maladie à un virus | Éruption, méningite, hépatite chronique ★ |
+| Connaître un **statut** | Femme enceinte (varicelle, rubéole), **donneur**, **patient-source** après exposition au sang ★ |
+| Fœtus ou nouveau-né | Liquide amniotique, sang fœtal |
+| **Suivre** un patient infecté | **Charge virale**, résistance |
+| Évaluer un **vaccin** | Titrage des anticorps protecteurs |
+| Étudier une **épidémie** | Comparaison des souches |
+# Direct ou indirect | p. 4-5
+| | **Diagnostic direct** | **Diagnostic indirect** |
+| On cherche | Le **virus ou ses constituants** | Les **anticorps** de l'hôte ★★ |
+| Moyens | Microscopie, culture, antigènes, **PCR** | ELISA, western blot, séroneutralisation |
+| Pris en défaut par | Virus latent, non cultivable, mauvais prélèvement, **infection décapitée** | **Fenêtre sérologique**, immunodéprimé, nouveau-né, réactions croisées |
+| À choisir | Phase aiguë, urgence, immunodéprimé, nouveau-né | Statut immunitaire, diagnostic rétrospectif, dépistage |
+! Sérum n'est pas sérologie : Chercher l'antigène HBs ou p24 **dans le sérum** est un diagnostic **direct**. C'est la cible qui compte, pas le liquide. ★
+: Infection décapitée : l'agent n'est plus retrouvé, souvent à cause d'un **traitement** donné avant le prélèvement.
+# Les prélèvements | p. 5-7
+- **Le plus tôt possible, avant tout traitement, au site infectieux**, avec les **renseignements cliniques**.
+| Site | Prélèvement |
+| **Respiratoire** | Écouvillon nasal, aspiration rhinopharyngée, lavage broncho-alvéolaire |
+| **Neurologique** | Liquide cérébro-spinal |
+| **Digestif / cutané** | Selles, biopsie / **vésicules** |
+
+| Tube | Usage |
+| **Sec** (sans anticoagulant) | **Sérologie** |
+| **Hépariné** (bouchon vert) | **Culture** |
+| **EDTA** | **Biologie moléculaire** ; transport réfrigéré et rapide |
+# Voir le virus : microscopie et culture | p. 7-10
+- **Microscopie électronique** : virus non cultivables, comme les **astrovirus** des selles. Longue et coûteuse.
+| Culture : avantages | Culture : inconvénients |
+| Virus **infectieux** : **méthode de référence** | Beaucoup de virus **non cultivables** : papillomavirus, hépatites, parvovirus B19, rotavirus |
+| Diagnostic **non orienté** | **Lente**, jusqu'à plusieurs semaines |
+| Fournit la **souche** (résistance, épidémiologie) | Matériel coûteux, personnel entraîné, L2/L3 |
+- Il n'existe **pas de cellule permissive à tous les virus**.
+| Effet cytopathogène | Virus |
+| **Syncytium** (cellules fusionnées) | **VRS** |
+| Cellules rondes en **grappes de raisin** | **Adénovirus** (le cours l'attribue à l'herpès) |
+| **Ballonisation** | **Herpès** |
+- **Culture rapide** : centrifugation, puis **antigènes précoces** en 24-48 h.
+# Détecter les protéines virales | p. 10-12
+| Technique | Cible | Exemple |
+| **Immunochromatographie** | Antigène soluble, bande colorée | **Rotavirus, adénovirus** dans les selles |
+| **ELISA** (sandwich) ★★ | Antigène soluble, coloration | **Ag HBs, Ag p24** dans le sérum |
+| **Immunofluorescence** | Antigène **dans les cellules** | **VRS** respiratoire |
+- **Moins sensible que la PCR** : il n'y a **pas d'amplification**. Immunofluorescence **directe** : un seul anticorps marqué ; **indirecte** : second anticorps marqué, signal amplifié.
+# Détecter le génome : la PCR | p. 12-15
+- À privilégier dans les **infections actives** et l'**urgence**. ★★★ **Qualitatif** ou **quantitatif** (charge virale) ; permet aussi le génotypage et la recherche de résistances.
+>> **Dénaturation** 95 °C > **Hybridation** des amorces 50-55 °C > **Élongation** 72 °C > Quantité **doublée** à chaque cycle
+| Variante | Intérêt |
+| **RT-PCR** | Virus à **ARN** : transcription inverse d'abord |
+| **PCR emboîtée** | Deux paires d'amorces : plus **sensible et spécifique** (HSV-1 dans le liquide cérébro-spinal) |
+| **PCR en temps réel** | **Quantifie**, rapide, moins de contamination |
+- **Ct** (cycle seuil) : **plus il est bas, plus il y avait de virus**.
+- Limites : l'ADN **contaminant** est amplifié aussi ; un génome détecté n'est pas forcément un virus infectieux.
+# Interpréter un résultat direct | p. 15-16
+| Virus retrouvé… | Conclusion |
+| **Au site** de la maladie | **Forte présomption** de causalité |
+| **À distance** | Il faut d'autres arguments : pas d'autre agent, sérologie, épidémiologie |
+- Il n'existe **pas de flore virale normale**, mais des **portages asymptomatiques** : **transitoires** (entérovirus des selles) ou **chroniques** (VHB, VHC). Adénovirus dans la gorge : jusqu'à 2 ans.
+# La sérologie : quand et comment | p. 17-19
+| Question | Stratégie |
+| Le patient est-il **immunisé** ? | **IgG** sur **un seul** sérum |
+| L'infection est-elle **en cours** ? | **Séroconversion** ou **séroélévation ≥ × 4** sur deux sérums à **15-21 jours**, ou **IgM** |
+| **Depuis quand** ? | **Avidité** des IgG : **faible = récente**, **élevée = ancienne** |
+| Infection **chronique** ? | IgG (VIH, VHC), contrôlées sur un **second prélèvement** |
+- Les IgM persistent **3 à 6 mois** : elles ne suffisent pas à dater.
+- Les **IgG** maternelles passent le placenta, **pas les IgM** : des IgM chez le nouveau-né sont **les siennes**.
+# Les méthodes de sérologie | p. 19-22
+| Méthode | Ce qu'elle dit | Usage |
+| **ELISA** ★★★ | Anticorps par classe (IgG, IgM) ; très **sensible**, automatisée | **Dépistage** |
+| **Western blot** ★ | Anticorps contre **chaque protéine** (profil de bandes) | **Confirmation** (VIH) |
+| **Séroneutralisation** | Anticorps qui bloquent l'infection | Entérovirus, poliovirus |
+| **Inhibition de l'hémagglutination** | Anticorps présents : hématies **en bouton** | **Grippe** |
+| **Fixation du complément** | Méthode ancienne | En désuétude |
+- **ELISA anticorps** : antigène fixé → sérum du patient → lavage → **anti-Ig humaine + enzyme** → substrat coloré → densité optique.
+- **Western blot** : séparation par taille (SDS-PAGE) → transfert sur membrane → sérum → révélation. **S**outhern = ADN, **N**orthern = ARN, **W**estern = protéines.
+- **Titre** : inverse de la dernière dilution positive (1/160 → titre 160).
+# Les pièges d'une infection récente | p. 23-24
+! Sérologie négative : Elle **n'exclut pas** une infection : c'est la **fenêtre sérologique**. Le diagnostic direct prend le relais.
+| Limite des IgM | Conséquence |
+| Absentes ou tardives (**immunodéprimé**) | IgM négatives n'éliminent rien |
+| Réapparition (**réactivation**) | Pas toujours une primo-infection |
+| **Réactions croisées** | Faux positifs |
+| **Activation polyclonale** des lymphocytes B | Faux positifs : **EBV, CMV**, Mycoplasma pneumoniae |
+= Le **virus** apparaît d'abord, puis les **IgM**, puis les **IgG**. Aucun marqueur ne vaut seul.

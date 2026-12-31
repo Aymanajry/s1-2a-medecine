@@ -14,6 +14,7 @@
 | **Oncogène** | **Gène suppresseur** |
 | **Gain de fonction**, **dominant** : 1 allèle ★★ | **Perte de fonction**, **récessif** : 2 allèles |
 | HER2 | Rb, p53, BRCA1/2, ATM |
+
 | **Gatekeepers** | **Caretakers** |
 | Contrôlent la **prolifération** | Maintiennent l'**intégrité du génome** |
 | Rb, p53 | ATM, BRCA1, MMR |

@@ -1,0 +1,189 @@
+# Détruire ou bloquer un virus | p. 1-3
+| | **Virucide** ★★★ | **Virostatique** (antiviral) ★★★ |
+| Où | **Hors** de la cellule | **Dans** la cellule |
+| Effet | Détruit le virion | Bloque la multiplication, **sans éradiquer** |
+| Exemples | **Antiseptique** (tissu vivant), **désinfectant** (support inerte) | Aciclovir, oseltamivir |
+- La **prédésinfection** retire les souillures ; elle précède toujours la désinfection. ★
+- Un **virus enveloppé** est fragile : l'alcool suffit. Un **virus nu** résiste : **lavage des mains** et **eau de Javel**. ★★★
+# Où agissent les antiviraux | p. 4-13
+| Étape ★★★ | Molécule | Virus |
+| **Attachement** | **Maraviroc** : bloque **CCR5**, protéine de la **cellule** | VIH |
+| **Fusion** | **Enfuvirtide** : mime HR2, se fixe à HR1 de **gp41** ★ ; injectable | VIH |
+| **Acidification** | **Amantadine** : bloque **M2** ; abandonnée | Grippe A |
+| **Décapsidation** | **Pléconaril** : poche de **VP1** ★ ; non commercialisé | Entérovirus, rhinovirus |
+| **ADN polymérase** | Aciclovir, ganciclovir, cidofovir, foscarnet | Herpesviridae |
+| **Transcriptase inverse** | INTI et INNTI | VIH, VHB |
+| **ARN polymérase** | Sofosbuvir, remdésivir, favipiravir, ribavirine | VHC, SARS-CoV-2, virus à ARN |
+| **Intégrase** | **-gravir** : raltégravir, dolutégravir | VIH |
+| **Protéase** ★★ | **-navir** (VIH), **-previr** (VHC, NS3/4A) | VIH, VHC |
+| **Capside** | **Lénacapavir** (p24) | VIH |
+| **Enveloppement** | **Técovirimat** (p37) ★ | Poxvirus |
+| **Libération** | **Oseltamivir, zanamivir** : neuraminidase ★★ | Grippe A et B |
+# Bloquer la polymérase | p. 7-10
+- Règle : sans **3'-OH**, la chaîne d'ADN s'arrête. ★★ Un analogue doit être **triphosphate** pour agir.
+| Famille | Phosphorylations | Molécules |
+| **Nucléosides** | **3** | **Aciclovir** : la 1re par la **thymidine kinase virale** (HSV, VZV) ★★★, donc peu toxique ★ ; **ganciclovir** : par UL97 du CMV |
+| **Nucléotides** | **2** (un phosphate déjà présent) | **Cidofovir** (toxique pour le rein), **adéfovir, ténofovir** ★★ |
+| **Foscarnet (PFA)** | **0**, non incorporé | Occupe le site des phosphates ; HSV résistant à l'aciclovir ; toxique pour le **rein** ★★ |
+
+| INTI du VIH | Toxicité à retenir |
+| **Zidovudine (AZT)** | Moelle osseuse |
+| **Didanosine (ddI)** | Pancréas |
+| **Zalcitabine (ddC)** | Nerfs |
+| **Lamivudine (3TC)** ★ | Bien tolérée |
+
+| | **INTI** | **INNTI** |
+| Site | **Site actif** : compétition | **Autre site** de l'enzyme |
+| Activation | Phosphorylation | **Aucune** |
+| Spectre | VIH-1, VIH-2, certains VHB | **VIH-1 seulement** ★ |
+| Exemples | AZT, 3TC | **Névirapine, éfavirenz** |
+- **ARN polymérase** : **favipiravir** (mutations létales), **remdésivir** (arrêt de la chaîne, SARS-CoV-2) ★, **sofosbuvir** (NS5B du VHC), **molnupiravir** (mutations, non retenu en France). ★
+- **Ribavirine**, trois mécanismes : **coiffe 5'**, **IMPDH** (enzyme de la cellule, d'où la toxicité), **polymérase** virale.
+# Protéase, provirus et résistances | p. 11-14
+: Provirus : ADN viral **intégré** au génome de la cellule. ★★★
+: Provirion : particule **immature**, sortie mais pas encore coupée par la **protéase**.
+- Le **ritonavir** freine le CYP3A4 : il **renforce** l'antiprotéase associée (Paxlovid). ★
+- Toxicités : **INTI** : mitochondries ★ ; **antiprotéases** : **lipodystrophie**, interactions médicamenteuses.
+- **Oseltamivir** (oral) et **zanamivir** (inhalé) visent un site **conservé** de la neuraminidase : ils agissent sur les types A **et** B. ★★
+- Les antiviraux sont **sans effet sur un virus latent**. ★★ Le but est une charge virale **indétectable** ★, par une **association** de molécules. ★★
+| Résistance ★★★ | Exemple |
+| **Préexistante**, sélectionnée par le traitement | HSV **sans thymidine kinase** : résiste à l'aciclovir |
+| **Mutation de la cible** | VIH : mutations de **pol** |
+- Cause fréquente : la **mauvaise observance**. Tests ★★★ : **génotypique** (séquençage, rapide) ou **phénotypique** (culture avec le médicament).
+- **HSP90**, protéine chaperonne de la cellule : autre cible possible. ★★
+| | **PrEP** | **TPE** |
+| Quand | **Avant** l'exposition | **Après** : au mieux < 4 h, au plus **48 h** |
+| Quoi | Ténofovir + emtricitabine ; cabotégravir, lénacapavir | Trithérapie, **28 jours** |
+# Immunothérapies | p. 15
+| Type | Exemples |
+| **Immunoglobulines spécifiques** ★ | VZV, VHB, **rage**, rougeole |
+| **Anticorps monoclonaux** ★★ | Anti-**VRS** (nirsévimab) |
+| **Interférons** | Interféron α |
+| **Cellulaire** ★ | Lymphocytes T cytotoxiques |
+| **Imiquimod** ★ | Active **TLR7** : **condylomes** |
+= Les anticorps protègent **tout de suite** mais **peu de temps** ; le vaccin protège **plus tard** mais **durablement**.
+# Les types de vaccins | p. 15-17, 52-55
+| Type ★★★ | Exemples |
+| **Vivant atténué** | **ROR, varicelle, fièvre jaune, rotavirus**, polio oral, grippe nasale |
+| **Inactivé** ★★ | **Rage, grippe, VHA, polio injectable**, encéphalites à tiques et japonaise |
+| **Protéine recombinante** | **VHB**, zona (gE), VRS (F préfusion) |
+| **Pseudo-particules (VLP)** | **HPV** |
+| **Virus recombinant** (châssis vivant) | Dengue |
+| **Vecteur non réplicatif** ★ | Adénovirus : Covid-19 |
+| **ARN messager** ★ | Covid-19 : ARN en **nanoparticules lipidiques** |
+
+| | **Vivant atténué** ★★★ | **Inactivé** |
+| Réponse | Forte, humorale **et** cellulaire | Surtout **anticorps** |
+| Doses | **1 ou 2** | Plusieurs, **rappels**, adjuvant |
+| Risque | **Réversion** ; chaîne du froid | Pas d'infection possible |
+| **Femme enceinte, immunodéprimé** | **Contre-indiqué** | Possible |
+- Atténuer : **passages** en culture ★, souche **thermosensible**, **réassortiment** ★★★, virus d'une **autre espèce**.
+- **Réplicon** : ARN qui se recopie dans la cellule sans former de virion. ★ **Vecteur adénoviral** : limite, l'**immunité contre le vecteur** lui-même. ★
+- **ARN messager** : la **pseudo-uridine** évite l'inflammation, les **nanoparticules lipidiques** font entrer l'ARN ★, l'ARN reste dans le **cytoplasme**.
+: Adjuvant : substance ajoutée qui **augmente** la réponse immunitaire (sels d'aluminium, squalène).
+- Voie **injectable** : IgG. Voie **muqueuse** : IgA en plus. ★ Vaccin **à froid** (avant contact) ou **à chaud** (après : rage, rougeole). ★★★
+- **Variole** : vaccine de Jenner ★★, éradication déclarée en **1980**. ★★★ Réservoir humain seul, une seule forme stable, vaccin efficace.
+! Piège : pas de vaccin contre le **VIH** ni le **VHC** ★. « Virus recombinant » (vivant) n'est pas « protéine recombinante » (inerte). ★★
+# Rougeole, oreillons, rubéole | p. 17-24
+- **ROR** : **vivant**, à **12 mois** puis **16-18 mois**, **obligatoire** depuis 2018. ★★★ Contre-indiqué : grossesse, immunodépression. ★★ Objectif : **95 %** de couverture.
+| | **Rougeole** | **Oreillons** | **Rubéole** |
+| Virus | Paramyxoviridae | Paramyxoviridae | Matonaviridae, ARN (+) |
+| Signes | Catarrhe, **Koplik**, éruption **descendante** | **Parotidite** | Éruption pâle, adénopathies |
+| Gravité | Pneumonie, encéphalite, **anergie** | **Méningite, orchite, pancréatite, surdité** ★ | **Fœtus** au 1er trimestre |
+- **Rougeole** : incubation 10 jours, contagieuse de la **fin d'incubation au 3e-4e jour d'éruption**. ★★ Éruption **immunologique** ★. Diagnostic : **IgM, RT-PCR**. ★★
+| Encéphalites de la rougeole ★★★ | **Aiguë post-infectieuse** | **PESS** |
+| Fréquence | 1 pour 1 000 | 1 par million |
+| Délai | **5-7 jours** | **Des années** |
+| Virus dans le cerveau | **Absent** | **Présent** |
+| Issue | 10-20 % de décès | **Toujours mortelle** |
+- Après contact : **vaccin avant 3 jours**, dès 6 mois ; **immunoglobulines avant 6 jours** chez la femme enceinte ★, l'immunodéprimé et le nourrisson de moins de 6 mois.
+# Infections de la mère à l'enfant | p. 24-28
+| Temps | Quand | Exemples |
+| **Congénitale** ★★★ | Pendant la grossesse, par le placenta | Rubéole, CMV, B19, VZV |
+| **Périnatale** ★ | À l'accouchement | HSV, VHB, VIH |
+| **Postnatale** | Après, par l'allaitement ou l'entourage | VIH, CMV, HTLV |
+
+
+| Virus | À retenir | Conduite |
+| **CMV** | **1re** cause virale congénitale ; transmission **30-40 %** en primo-infection ; urines ou salive la **1re semaine** | Avidité, amniocentèse, valaciclovir ; hygiène, **pas de vaccin** ★ |
+| **B19** | **ADN simple brin** ★★★, antigène P, **anasarque** | **PCR** ★★, transfusion **in utero** |
+| **VZV** | Avant 19 SA : malformations (< 3 %) ; **autour de l'accouchement : grave** | Immunoglobulines, aciclovir |
+| **HSV** | Formes cutanée, **disséminée** (80 % de décès), neurologique | **Aciclovir IV**, **césarienne** ★ |
+| **Rubéole** | Malformations | Vaccin **hors grossesse**, contraception 2 mois après ★ |
+# Rotavirus | p. 29-30
+- **11 segments** ; **VP7 = G, VP4 = P**, VP6 = sérogroupe, NSP4 = entérotoxine. ★★★ Vaccins **vivants oraux**, qui induisent des **IgA** ★ et protègent des **formes sévères**.
+| **Rotarix** ★ | **RotaTeq** |
+| Souche **humaine** atténuée | **Réassortant** humain-bovin |
+| **2 doses**, dès 6 semaines | **3 doses** |
+# Rage et grippe | p. 30-34
+>> Morsure > Muscle > Nerfs > Cerveau > Glandes salivaires
+- **Rage** : pas de virémie, incubation 3-18 mois, **corps de Negri**. Vaccin **inactivé**, **avant** exposition (professionnels, voyageurs) ou **après** : lavage, **vaccin et immunoglobulines**.
+- **Grippe** : seuls les anticorps **anti-HA** neutralisent.
+| | **Injectable** | **Nasal** (Fluenz) |
+| Nature | **Inactivé**, fragmenté | **Vivant**, **thermosensible** ★ |
+| Âge | Dès **6 mois** | **2-18 ans** |
+| Immunité | IgG | IgA et IgG |
+- Vaccin injectable : 15 µg de HA par souche ; vaccins **quadrivalents** (2 A et 2 B), refaits **chaque année** car HA et NA mutent.
+# Hépatites et VRS | p. 34-36
+- **VHA** : vaccin **inactivé**, dès 1 an, protection d'environ 20 ans. ★★
+- **VHB** : **Ag HBs recombinant**, **0, 1 et 6 mois** ★, protecteur si anti-HBs **≥ 10 mUI/mL** ★, obligatoire depuis **2018**. Il protège aussi du **VHD** ★★★.
+| Situation ★★★ | Ag HBs | Anti-HBc | Anti-HBs |
+| **Aiguë** | + | IgM | − |
+| **Chronique** | + | IgG | − |
+| **Guérie** | − | IgG | + |
+| **Vaccinée** | − | **−** | + |
+- **VRS** : protéine **F préfusion** ★ ; **Arexvy** (sujets âgés), **Abrysvo** (femme enceinte au 8e mois et sujets âgés). ★
+# HPV | p. 37-38
+- **E6** détruit **p53**, **E7** bloque **pRb**. ★★ La protéine **L1** s'assemble seule en **pseudo-particules vides**. ★★★
+- Vaccin **préventif seulement** : il ne traite pas une lésion installée. Les **IgG** passent du sang à la muqueuse. ★★★
+| Types ★★★ | Lésion |
+| **16, 18** | Cancers |
+| **6, 11** | Condylomes |
+| **13, 32** | Hyperplasie épithéliale focale |
+# Poliomyélite | p. 38-42
+- **Picornaviridae**, entérovirus de l'espèce **C**. Capside **icosaédrique** : 20 faces, 30 arêtes, 12 sommets. ★★★ **ARN (+)** : traduit en une **polyprotéine**, recopié par la **3D polymérase**. ★★★
+| ★★ | **VPI (Salk)** | **VPO (Sabin)** |
+| Nature | **Inactivé** | **Vivant atténué** |
+| Voie | **Injectable** | **Orale** |
+| Immunité intestinale | **Non** | **Oui, IgA** ; immunise l'entourage |
+| Risque | Aucun de paralysie | **Réversion** : environ 2 par million |
+| Usage | **France** ★ | Campagnes d'éradication |
+- Types **2** (2015) et **3** (2019) éradiqués ; le type **1** persiste.
+- Le VPO donne une **paralysie post-vaccinale** surtout en cas de **déficit en anticorps**. Une souche vaccinale qui circule peut redevenir virulente. La **France** n'emploie que le **VPI** depuis 1982.
+| Espèce d'entérovirus | Exemples |
+| **A** | EV71, coxsackie A16 |
+| **B** | Coxsackie B, échovirus |
+| **C** | **Poliovirus** |
+| **D** | EV68, EV70 |
+! Piège : le VPI n'a **aucune contre-indication** liée au terrain ; il protège de la **paralysie** mais laisse le virus se multiplier dans l'intestin.
+# Arbovirus | p. 42-45, 49-51
+| Maladie | Vecteur | Vaccin |
+| **Fièvre jaune** | __Aedes__, __Haemagogus__ | **17D vivant** ★★★, cultivé sur **œuf** ★, **une dose**, carnet international ★ |
+| **Encéphalite à tiques** ★★★ | __Ixodes__, lait cru | **Inactivé**, sujets exposés |
+| **Encéphalite japonaise** ★ | __Culex__, la nuit | **Inactivé** (Ixiaro) ★★ |
+| **Dengue** | __Aedes__ ★ | **Recombinants vivants** |
+- **Fièvre jaune**, trois temps : fièvre ; rémission trompeuse de 24-48 h ; phase **toxique** chez 15 % (ictère, reins, vomissements de sang noir). Le carnet international évite surtout d'**exporter** le virus en Asie, où le moustique existe déjà.
+- **Encéphalite à tiques** : deux phases, séquelles dans 20-30 % des cas ; Alsace, Europe centrale.
+- **Encéphalite japonaise** : 25-50 % de décès parmi les formes symptomatiques.
+- **Encéphalite japonaise** : oiseaux réservoirs, **porc amplificateur**, homme **cul-de-sac épidémiologique** ★★★ : vacciner protège l'individu, pas le groupe.
+| | **Dengvaxia** | **Qdenga** |
+| Châssis | **Fièvre jaune 17D** ★ | **Dengue 2** |
+| Doses | 3 | 2 |
+| Bilan | Formes **graves** chez les séronégatifs : arrêté | Utilisé |
+! Pourquoi c'est difficile : il existe **4 sérotypes** ★★ et les **anticorps facilitants** ★ aggravent une infection par un autre sérotype. Un bon vaccin doit protéger contre les quatre à la fois.
+# VZV et Herpesviridae | p. 45-49
+| | **Varicelle** | **Zona** |
+| Moment | **Primo-infection** | **Réactivation** |
+| Lésions | Diffuses, par poussées | **Un métamère** |
+| Vaccin | **Oka, vivant** ★★★ | **Shingrix** : protéine **gE + adjuvant**, 2 doses ★★★ |
+- **Varicelle** : ni anti-inflammatoire ni talc. Vaccin **avant une immunodépression prévue** ★, ou dans les **3 jours** après contact ; pas systématique en France. ★
+- **Shingrix** : dès **65 ans**, ou **18 ans** si immunodéprimé : il est **inerte**, contrairement à Zostavax (vivant, retiré).
+| Virus ★★★ | Latence |
+| **HSV-1, HSV-2, VZV** | Ganglions sensitifs |
+| **CMV** | Cellules myéloïdes |
+| **EBV, HHV-8** | Lymphocytes B |
+- **HHV-6** : exanthème subit. **HHV-7** : pityriasis rosé probable. **HHV-8** : Kaposi.
+# Virus et cancer | p. 53-55
+- Environ **20 %** des cancers : **HPV**, **EBV** ★★★, HHV-8, **VHB, VHC**, HTLV-1. Deux vaccins préviennent donc un cancer : **VHB** et **HPV**.
+- Vaccin **thérapeutique** contre HPV : à l'étude, il vise **E6 et E7**, seules protéines exprimées par la cellule cancéreuse.
+= Vivant = efficace mais interdit à la femme enceinte et à l'immunodéprimé. Inerte = sûr mais à répéter.

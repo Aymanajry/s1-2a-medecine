@@ -1,0 +1,75 @@
+# Repères et observation des virus | p. 1-5
+: Virion : particule virale complète et **infectieuse**, hors de la cellule. ★★★
+: Tropisme : capacité à infecter un type cellulaire, selon le **récepteur** et les facteurs intracellulaires. **Cellule permissive** : cellule qui permet la multiplication du virus. ★
+- **Jenner** (1796) : vaccine contre la **variole** ; **Pasteur** : rage. Variole **éradiquée** dans les années 1980.
+- Taille : environ **100 nm**, invisible au microscope optique.
+| Technique | Ce qu'elle apporte |
+| **Microscope électronique** (1950) | La morphologie. Premier virus vu : mosaïque du tabac ★ |
+| **Rayons X** | La structure atomique, sur virus purifiés et congelés |
+| **Force atomique (AFM)** | Le **relief** : une pointe déplace un levier, suivi par un **laser** ★ |
+- Le virion **n'est pas figé** : chez l'entérovirus, il « respire » et rend **VP4** accessible aux anticorps.
+# Le génome | p. 6-9
+- **ADN ou ARN, jamais les deux**, en un ou plusieurs segments.
+| Génome | Conséquence | Exemples |
+| **ARN simple brin (+)** | **Traduit directement** par les ribosomes | **Entérovirus** |
+| **ARN simple brin (−)** | Doit être transcrit : le virion **emporte son ARN polymérase** ★★★ | **Rage, grippe** |
+| **ARN double brin** | Transcrit par une polymérase virale | **Reoviridae** (rotavirus) ★ |
+| **ARN ambisens** | Une partie +, une partie − | Bunyavirus |
+| **ARN segmenté** | Réassortiment possible | **Grippe : 8 segments** ★★★ |
+| **2 ARN (+) identiques** | Génome **diploïde**, rétrotranscrit | **VIH** |
+| **ADN double brin** | | Herpès (environ **80 gènes** ★★), adénovirus, poxvirus |
+| **ADN simple brin** | | **Parvoviridae** ★ |
+| **ADN circulaire partiellement double brin** | 3,2 kb, gènes chevauchants S, C, P, X | **VHB** ★★★ |
+- Herpès : la moitié du génome sert à **échapper à l'immunité**, dont les gènes **LAT** de la latence.
+# La capside et l'enveloppe | p. 9-12
+- **Capside** : protéines assemblées en **capsomères**. Elle protège le génome et attache les virus nus. ★★
+| Symétrie | Repères | Exemples |
+| **Hélicoïdale** (tubulaire) | Toujours **enveloppée** pour les virus d'intérêt médical ★ | Grippe, rage |
+| **Icosaédrique** (cubique) | **20 faces, 30 arêtes, 12 sommets** ; hexons, et pentons aux sommets ★ | Herpès (**162** capsomères), adénovirus (**252**), entérovirus (VP1-VP4 × 60) |
+- **Enveloppe** : **bicouche lipidique** prise à une membrane de la cellule ★★★, avec **spicules** (glycoprotéines) et, dessous, la **matrice**.
+| Membrane d'origine | Virus |
+| **Cytoplasmique** | Grippe, rage, VIH |
+| **Nucléaire interne** | **Herpès** |
+| Intracytoplasmique | Rubéole |
+
+| | **Virus enveloppé** | **Virus nu** |
+| Résistance | **Fragile** : solvants, détergents, tube digestif | **Résistant** |
+| Transmission | Contact rapproché, muqueuses, salive | **En plus** : selles, eau, objets |
+| Exemples | Herpès, VIH, grippe, rage | Adénovirus, entérovirus, papillomavirus |
+! L'exception : Le **poxvirus** est enveloppé mais **résistant** : il **fabrique lui-même** son enveloppe, sans bourgeonnement.
+# Classer les virus | p. 12-15
+- **-viridae** : famille ; **-virinae** : sous-famille ; **-virus** : genre. ★
+- **Critères** : **acide nucléique**, **symétrie** de la capside, **enveloppe**, architecture du génome, dimension. ★★★
+- Noms : par description (Pico-rna-viridae : petits virus à ARN) ou par lieu (Bunyamwera, Nairobi, Hantaan).
+- **VIH** : p24 = capside en **cône tronqué**, gp120/gp41 = spicules, trois enzymes embarquées : **transcriptase inverse, intégrase, protéase**. ★★★
+- **Poxvirus** : le plus gros (375 kb), cycle entièrement **cytoplasmique**.
+- **VZV** : un seul virus ; varicelle = primo-infection, zona = réactivation. ★★★
+# Les trois types d'infection | p. 16-17
+| Type | Gènes exprimés | Cellule | Virions |
+| **Productive** | Tous | ± lyse, effet cytopathique | **Oui** |
+| **Abortive** | Interrompue : virus défectif ou cellule non permissive | Normale | **Non** |
+| **Persistante / latente** | Quelques-uns (LAT) | Survit, parfois modifiée | **Non** |
+- **Latence** : aucune protéine exprimée, donc virus **invisible** pour l'immunité. Risque de **transformation maligne**.
+- Le virus est un **parasite absolu** de la cellule. On le cultive sur cellules primaires, lignées, cellules tumorales ou **œuf embryonné** (vaccin de la grippe).
+# Le cycle viral | p. 17-19
+>> **Attachement** > **Entrée** > **Décapsidation** > **Réplication** > **Assemblage** > **Libération** ★
+| Entrée | Virus |
+| **Fusion** des membranes | Enveloppés : **herpès**, VIH |
+| **Endocytose** | **Grippe** |
+| Endocytose en **milieu acide** | Nus : **adénovirus** |
+| **Pore** au sommet de la capside | **Entérovirus** |
+
+| Sortie | Virus |
+| **Lyse** de la cellule | **Nus** |
+| **Bourgeonnement**, cellule peu altérée | **Enveloppés** |
+# Quatre cycles à connaître | p. 19-23
+| Virus | Entrée | Réplication | Particularité |
+| **Herpès** (ADN) | Fusion | **Noyau** | Protéines **pré-précoces → précoces → tardives** ★ ; latence |
+| **Entérovirus** (ARN +) | Pore ou endocytose | **Cytoplasme** ★★ | **Polyprotéine** découpée ; ARN(+) → ARN(−) → ARN(+) ; VP0 → **VP2 + VP4** ★ ; lyse |
+| **VIH** (ARN) | Fusion | ARN → **ADN** dans le cytoplasme ★★★, puis **intégration** | Maturation **hors de la cellule** par la **protéase** ★★★ |
+| **Grippe** (ARN −) | **HA** sur l'**acide sialique**, endocytose | **Noyau** (vole les coiffes des ARNm) | **Neuraminidase** : libère le virion ★ |
+>> **Entrée du VIH** : gp120 sur **CD4** > Corécepteur **CCR5** ou **CXCR4** > **gp41** plante son peptide de fusion ★ > **Fusion** et entrée de la capside
+- VIH dans une cellule **au repos** : l'ADN proviral reste silencieux et passe aux cellules filles ; cellule **activée** : production de virions.
+# Deux applications | p. 23-25
+- **Auto-assemblage** ★ : le gène de la capside suffit à former des **particules vides**, immunogènes et **non infectieuses** : vaccin contre le **papillomavirus**.
+- **Virothérapie** : virus **oncolytiques** qui se multiplient dans les cellules **tumorales** seulement. Lyse directe, puis réponse des lymphocytes T. Idée née de lymphomes de Burkitt guéris après une **rougeole**.

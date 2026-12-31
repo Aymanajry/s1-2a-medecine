@@ -22,6 +22,7 @@
 | Se fixe sur | L'**ADN** (quantité) | Une **protéine nucléaire** |
 | Dit | Dans quelle **phase** est la cellule | Si la cellule est **en cycle** (G1 à M, **absent en G0**) |
 | Limite | Ne sépare pas G0 de G1 | Ne donne pas la phase |
+
 | Technique | Matériel | Résultat |
 | **Cytométrie en flux** | Cellules **en suspension** : cancers du sang | % de positives, intensité par cellule |
 | **Immunohistochimie** | **Coupe de tissu** : tumeurs solides | Noyaux **marron** / total |
