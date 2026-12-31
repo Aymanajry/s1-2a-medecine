@@ -7,7 +7,7 @@
  * Base CSS for pdf2htmlEX
  * Copyright 2012,2013 Lu Wang <coolwanglu@gmail.com> 
  * https://github.com/pdf2htmlEX/pdf2htmlEX/blob/master/share/LICENSE
- */#sidebar{position:absolute;top:0;left:0;bottom:0;width:250px;padding:0;margin:0;overflow:auto}#page-container{position:absolute;top:0;left:0;margin:0;padding:0;border:0}@media screen{#sidebar.opened+#page-container{left:250px}#page-container{bottom:0;right:0;overflow:auto}.loading-indicator{display:none}.loading-indicator.active{display:block;position:absolute;width:64px;height:64px;top:50%;left:50%;margin-top:-32px;margin-left:-32px}.loading-indicator img{position:absolute;top:0;left:0;bottom:0;right:0}}@media print{@page{margin:0}html{margin:0}body{margin:0;-webkit-print-color-adjust:exact}#sidebar{display:none}#page-container{width:auto;height:auto;overflow:visible;background-color:transparent}.d{display:none}}.pf{position:relative;background-color:#f3ede1;overflow:hidden;margin:0;border:0}.pc{position:absolute;border:0;padding:0;margin:0;top:0;left:0;width:100%;height:100%;overflow:hidden;display:block;transform-origin:0 0;-ms-transform-origin:0 0;-webkit-transform-origin:0 0}.pc.opened{display:block}.bf{position:absolute;border:0;margin:0;top:0;bottom:0;width:100%;height:100%;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}.bi{position:absolute;border:0;margin:0;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}@media print{.pf{margin:0;box-shadow:none;page-break-after:always;page-break-inside:avoid}@-moz-document url-prefix(){.pf{overflow:visible;border:1px solid #faf6ec}.pc{overflow:visible}}}.c{position:absolute;border:0;padding:0;margin:0;overflow:hidden;display:block}.t{position:absolute;white-space:pre;font-size:1px;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%;unicode-bidi:bidi-override;-moz-font-feature-settings:"liga" 0}.t:after{content:''}.t:before{content:'';display:inline-block}.t span{position:relative;unicode-bidi:bidi-override}._{display:inline-block;color:transparent;z-index:-1}::selection{background:rgba(127,255,255,0.4)}::-moz-selection{background:rgba(127,255,255,0.4)}.pi{display:none}.d{position:absolute;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%}.it{border:0;background-color:rgba(255,255,255,0.0)}.ir:hover{cursor:pointer}</style>
+ */#sidebar{position:absolute;top:0;left:0;bottom:0;width:250px;padding:0;margin:0;overflow:auto}#page-container{position:absolute;top:0;left:0;margin:0;padding:0;border:0}@media screen{#sidebar.opened+#page-container{left:250px}#page-container{bottom:0;right:0;overflow:auto}.loading-indicator{display:none}.loading-indicator.active{display:block;position:absolute;width:64px;height:64px;top:50%;left:50%;margin-top:-32px;margin-left:-32px}.loading-indicator img{position:absolute;top:0;left:0;bottom:0;right:0}}@media print{@page{margin:0}html{margin:0}body{margin:0;-webkit-print-color-adjust:exact}#sidebar{display:none}#page-container{width:auto;height:auto;overflow:visible;background-color:transparent}.d{display:none}}.pf{position:relative;background-color:#f0e8d7;overflow:hidden;margin:0;border:0}.pc{position:absolute;border:0;padding:0;margin:0;top:0;left:0;width:100%;height:100%;overflow:hidden;display:block;transform-origin:0 0;-ms-transform-origin:0 0;-webkit-transform-origin:0 0}.pc.opened{display:block}.bf{position:absolute;border:0;margin:0;top:0;bottom:0;width:100%;height:100%;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}.bi{position:absolute;border:0;margin:0;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}@media print{.pf{margin:0;box-shadow:none;page-break-after:always;page-break-inside:avoid}@-moz-document url-prefix(){.pf{overflow:visible;border:1px solid #f8f3e5}.pc{overflow:visible}}}.c{position:absolute;border:0;padding:0;margin:0;overflow:hidden;display:block}.t{position:absolute;white-space:pre;font-size:1px;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%;unicode-bidi:bidi-override;-moz-font-feature-settings:"liga" 0}.t:after{content:''}.t:before{content:'';display:inline-block}.t span{position:relative;unicode-bidi:bidi-override}._{display:inline-block;color:transparent;z-index:-1}::selection{background:rgba(127,255,255,0.4)}::-moz-selection{background:rgba(127,255,255,0.4)}.pi{display:none}.d{position:absolute;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%}.it{border:0;background-color:rgba(255,255,255,0.0)}.ir:hover{cursor:pointer}</style>
 <style type="text/css">
 /*! 
  * Fancy styles for pdf2htmlEX
@@ -1301,19 +1301,19 @@
 html[data-theme=royal] .pf:not(.clair),html[data-theme=royal] .pf:not(.clair)::before,html[data-theme=royal] .pf:not(.clair)::after{background:#2f0c15}
 html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::before,html[data-theme=dark] .pf:not(.clair)::after{background:#2c231b}
 .z1{fill:var(--z1,#94711f)}
-.z2{fill:var(--z2,#ece0c5)}
+.z2{fill:var(--z2,#e7dabb)}
 .z3{stroke:var(--z3,#94711f)}
 .z4{fill:var(--z4,#94711f)}
 .z5{fill:var(--z5,#fff6e0)}
 .z6{fill:var(--z6,#e0a100)}
-.z7{fill:var(--z7,#ece0c5)}
+.z7{fill:var(--z7,#e7dabb)}
 .z8{fill:var(--z8,#d2bd8c)}
 .z9{stroke:var(--z9,#d2bd8c)}
 .za{fill:var(--za,#16130e)}
 .zb{fill:var(--zb,#16130e)}
-.zc{fill:var(--zc,#faf6ec)}
+.zc{fill:var(--zc,#f8f3e5)}
 .zd{fill:var(--zd,#94711f)}
-.ze{fill:var(--ze,#ece0c5)}
+.ze{fill:var(--ze,#e7dabb)}
 .zf{fill:var(--zf,#fdf6e3)}
 .zg{fill:var(--zg,#e0a526)}
 .zh{fill:var(--zh,#e0a020)}
@@ -1321,7 +1321,7 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .zj{fill:var(--zj,#a89f91)}
 .zk{fill:var(--zk,#e4f4f2)}
 .zl{stroke:var(--zl,#1f9a94)}
-.zm{fill:var(--zm,#ece0c5)}
+.zm{fill:var(--zm,#e7dabb)}
 .zn{fill:var(--zn,#b9b2a6)}
 .zo{stroke:var(--zo,#d64545)}
 .zp{stroke:var(--zp,#2e9e5b)}
@@ -1330,13 +1330,13 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .zs{fill:var(--zs,#2e9e5b)}
 .zt{fill:var(--zt,#94711f)}
 .zu{stroke:var(--zu,#6b6253)}
-.zv{fill:var(--zv,#faf6ec)}
+.zv{fill:var(--zv,#f8f3e5)}
 .zw{fill:var(--zw,#a65f33)}
 .zx{fill:var(--zx,#a65f33)}
 .zy{stroke:var(--zy,#a65f33)}
 .zz{stroke:var(--zz,#a65f33)}
 .z10{stroke:var(--z10,#6b6253)}
-.z11{fill:var(--z11,#ece0c5)}
+.z11{fill:var(--z11,#e7dabb)}
 .z12{stroke:var(--z12,#16130e)}
 .z13{stroke:var(--z13,#e0a224)}
 .z14{fill:var(--z14,#c0392b)}

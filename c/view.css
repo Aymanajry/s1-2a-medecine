@@ -4,7 +4,7 @@ html,body{margin:0;padding:0;background:transparent!important;overflow:hidden}
 #page-container{position:absolute!important;top:0!important;left:0!important;right:auto!important;bottom:auto!important;overflow:visible!important;background:none!important;height:auto!important;transform-origin:0 0}
 .pf{margin:0 0 14px!important;box-shadow:0 1px 8px rgba(0,0,0,.13)!important;border:0!important;border-radius:4px;overflow:hidden!important}
 .pc{display:block!important}
-.pf::before,.pf::after{content:'';position:absolute;left:0;right:0;height:4px;background:#f3ede1;z-index:20}.pf::before{top:0}.pf::after{bottom:0}
+.pf::before,.pf::after{content:'';position:absolute;left:0;right:0;height:4px;background:#f0e8d7;z-index:20}.pf::before{top:0}.pf::after{bottom:0}
 /* thème vert foncé et doré */
 html[data-theme=vert] body{color:#f6ead2}
 html[data-theme=vert] .pf{background:#0d261c}
@@ -82,7 +82,7 @@ html[data-theme=vert] svg.sv{--p1:#184332;--p2:#1f5a43;--ac:#e7c873;--ad:#1c6b4c
 /* fin schémas */
 
 /* annexes illustrées : schémas ajoutés, adaptés aux quatre thèmes */
-html{--a-bg:#f3ede1;--a-card:#faf6ec;--a-ink:#16130e;--a-mute:#6b6253;--a-line:#e0d2b4;--a-gold:#b8892b;--a-gold2:#6e4f0c;--a-goldl:#f2e8d2;
+html{--a-bg:#f0e8d7;--a-card:#f8f3e5;--a-ink:#16130e;--a-mute:#6b6253;--a-line:#e0d2b4;--a-gold:#b8892b;--a-gold2:#6e4f0c;--a-goldl:#f2e8d2;
  --a-ok:#2f8257;--a-ok2:#216d46;--a-okbg:#eaf4ee;--a-no:#c0392b;--a-no2:#a53030;--a-nobg:#fdeeee;--a-ct:#0b0b0b;--a-sc:#f7f1e3;
  --a-blue:#5a400a;--a-red:#d14b4b;--a-redbg:#f3d7d7;--a-grey:#8a95a2;--a-fill1:#ffffff;--a-fill2:#cfd6dd;--a-fill3:#9aa6b2}
 html[data-theme=dark]{--a-bg:#2c231b;--a-card:#372c22;--a-ink:#e9dfd0;--a-mute:#b9aa95;--a-line:#4d3f31;--a-gold:#d3b071;--a-gold2:#dcbf88;--a-goldl:#453828;
@@ -154,7 +154,7 @@ html[data-theme=dark] .addx,html[data-theme=royal] .addx,html[data-theme=vert] .
 html[data-theme=dark] .addx img,html[data-theme=royal] .addx img,html[data-theme=vert] .addx img{filter:invert(1) hue-rotate(180deg)}
 
 /* schémas en thème clair */
-html[data-theme=light] svg.sv{--p1:#ece0c5;--p2:#dfcfa8;--ac:#8a6514;--ad:#171310;--ik:#2b2212;--mu:#6b6253;--pg:#faf6ec}
+html[data-theme=light] svg.sv{--p1:#e7dabb;--p2:#dfcfa8;--ac:#8a6514;--ad:#171310;--ik:#2b2212;--mu:#6b6253;--pg:#f8f3e5}
 html[data-theme=light] svg.sv :is([fill="#eceaf8"],[fill="#cfcaf2"],[fill="#f3f1fc"]){fill:var(--p1)}
 html[data-theme=light] svg.sv :is([fill="#ddd8f5"],[fill="#e4e4ea"]){fill:var(--p2)}
 html[data-theme=light] svg.sv :is([fill="#2c2a6b"],[fill="#23242e"],[fill="#3d3a8c"],[fill="#222"],[fill="#333"]){fill:var(--ik)}

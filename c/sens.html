@@ -7,7 +7,7 @@
  * Base CSS for pdf2htmlEX
  * Copyright 2012,2013 Lu Wang <coolwanglu@gmail.com> 
  * https://github.com/pdf2htmlEX/pdf2htmlEX/blob/master/share/LICENSE
- */#sidebar{position:absolute;top:0;left:0;bottom:0;width:250px;padding:0;margin:0;overflow:auto}#page-container{position:absolute;top:0;left:0;margin:0;padding:0;border:0}@media screen{#sidebar.opened+#page-container{left:250px}#page-container{bottom:0;right:0;overflow:auto}.loading-indicator{display:none}.loading-indicator.active{display:block;position:absolute;width:64px;height:64px;top:50%;left:50%;margin-top:-32px;margin-left:-32px}.loading-indicator img{position:absolute;top:0;left:0;bottom:0;right:0}}@media print{@page{margin:0}html{margin:0}body{margin:0;-webkit-print-color-adjust:exact}#sidebar{display:none}#page-container{width:auto;height:auto;overflow:visible;background-color:transparent}.d{display:none}}.pf{position:relative;background-color:#f3ede1;overflow:hidden;margin:0;border:0}.pc{position:absolute;border:0;padding:0;margin:0;top:0;left:0;width:100%;height:100%;overflow:hidden;display:block;transform-origin:0 0;-ms-transform-origin:0 0;-webkit-transform-origin:0 0}.pc.opened{display:block}.bf{position:absolute;border:0;margin:0;top:0;bottom:0;width:100%;height:100%;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}.bi{position:absolute;border:0;margin:0;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}@media print{.pf{margin:0;box-shadow:none;page-break-after:always;page-break-inside:avoid}@-moz-document url-prefix(){.pf{overflow:visible;border:1px solid #faf6ec}.pc{overflow:visible}}}.c{position:absolute;border:0;padding:0;margin:0;overflow:hidden;display:block}.t{position:absolute;white-space:pre;font-size:1px;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%;unicode-bidi:bidi-override;-moz-font-feature-settings:"liga" 0}.t:after{content:''}.t:before{content:'';display:inline-block}.t span{position:relative;unicode-bidi:bidi-override}._{display:inline-block;color:transparent;z-index:-1}::selection{background:rgba(127,255,255,0.4)}::-moz-selection{background:rgba(127,255,255,0.4)}.pi{display:none}.d{position:absolute;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%}.it{border:0;background-color:rgba(255,255,255,0.0)}.ir:hover{cursor:pointer}</style>
+ */#sidebar{position:absolute;top:0;left:0;bottom:0;width:250px;padding:0;margin:0;overflow:auto}#page-container{position:absolute;top:0;left:0;margin:0;padding:0;border:0}@media screen{#sidebar.opened+#page-container{left:250px}#page-container{bottom:0;right:0;overflow:auto}.loading-indicator{display:none}.loading-indicator.active{display:block;position:absolute;width:64px;height:64px;top:50%;left:50%;margin-top:-32px;margin-left:-32px}.loading-indicator img{position:absolute;top:0;left:0;bottom:0;right:0}}@media print{@page{margin:0}html{margin:0}body{margin:0;-webkit-print-color-adjust:exact}#sidebar{display:none}#page-container{width:auto;height:auto;overflow:visible;background-color:transparent}.d{display:none}}.pf{position:relative;background-color:#f0e8d7;overflow:hidden;margin:0;border:0}.pc{position:absolute;border:0;padding:0;margin:0;top:0;left:0;width:100%;height:100%;overflow:hidden;display:block;transform-origin:0 0;-ms-transform-origin:0 0;-webkit-transform-origin:0 0}.pc.opened{display:block}.bf{position:absolute;border:0;margin:0;top:0;bottom:0;width:100%;height:100%;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}.bi{position:absolute;border:0;margin:0;-ms-user-select:none;-moz-user-select:none;-webkit-user-select:none;user-select:none}@media print{.pf{margin:0;box-shadow:none;page-break-after:always;page-break-inside:avoid}@-moz-document url-prefix(){.pf{overflow:visible;border:1px solid #f8f3e5}.pc{overflow:visible}}}.c{position:absolute;border:0;padding:0;margin:0;overflow:hidden;display:block}.t{position:absolute;white-space:pre;font-size:1px;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%;unicode-bidi:bidi-override;-moz-font-feature-settings:"liga" 0}.t:after{content:''}.t:before{content:'';display:inline-block}.t span{position:relative;unicode-bidi:bidi-override}._{display:inline-block;color:transparent;z-index:-1}::selection{background:rgba(127,255,255,0.4)}::-moz-selection{background:rgba(127,255,255,0.4)}.pi{display:none}.d{position:absolute;transform-origin:0 100%;-ms-transform-origin:0 100%;-webkit-transform-origin:0 100%}.it{border:0;background-color:rgba(255,255,255,0.0)}.ir:hover{cursor:pointer}</style>
 <style type="text/css">
 /*! 
  * Fancy styles for pdf2htmlEX
@@ -2039,7 +2039,7 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .z1{stroke:var(--z1,#d8c79f)}
 .z2{fill:var(--z2,#eef6ee)}
 .z3{fill:var(--z3,#2e7d32)}
-.z4{fill:var(--z4,#ece0c5)}
+.z4{fill:var(--z4,#e7dabb)}
 .z5{fill:var(--z5,#a65f33)}
 .z6{fill:var(--z6,#fff4e5)}
 .z7{fill:var(--z7,#e07b00)}
@@ -2047,10 +2047,10 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .za{fill:var(--za,#1f4e78)}
 .zb{fill:var(--zb,#1f4e79)}
 .zc{fill:var(--zc,#2e75b6)}
-.zd{fill:var(--zd,#ece0c5)}
+.zd{fill:var(--zd,#e7dabb)}
 .ze{fill:var(--ze,#d8c79f)}
 .zf{fill:var(--zf,#16130e)}
-.zg{fill:var(--zg,#faf6ec)}
+.zg{fill:var(--zg,#f8f3e5)}
 .zh{fill:var(--zh,#f3dfca)}
 .zi{stroke:var(--zi,#a65f33)}
 .zj{stroke:var(--zj,#16130e)}
@@ -2063,7 +2063,7 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .zq{stroke:var(--zq,#1f4e79)}
 .zr{stroke:var(--zr,#c0392b)}
 .zs{stroke:var(--zs,#16130e)}
-.zt{fill:var(--zt,#ece0c5)}
+.zt{fill:var(--zt,#e7dabb)}
 .zu{stroke:var(--zu,#9cc3e0)}
 .zv{stroke:var(--zv,#c98a55)}
 .zw{fill:var(--zw,#b8743d)}
@@ -2080,7 +2080,7 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .z17{fill:var(--z17,#6b6253)}
 .z18{stroke:var(--z18,#2e9e6b)}
 .z19{fill:var(--z19,#2e9e6b)}
-.z1a{fill:var(--z1a,#faf6ec)}
+.z1a{fill:var(--z1a,#f8f3e5)}
 .z1b{stroke:var(--z1b,#6b6253)}
 .z1c{fill:var(--z1c,#f3e9d2)}
 .z1d{stroke:var(--z1d,#c9b68a)}
@@ -2094,7 +2094,7 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .z1l{fill:var(--z1l,#cdefdf)}
 .z1m{fill:var(--z1m,#e8f4f6)}
 .z1n{stroke:var(--z1n,#138d90)}
-.z1o{fill:var(--z1o,#faf6ec)}
+.z1o{fill:var(--z1o,#f8f3e5)}
 .z1p{stroke:var(--z1p,#a65f33)}
 .z1q{fill:var(--z1q,#eef6fb)}
 .z1r{stroke:var(--z1r,#8c8577)}
@@ -2116,8 +2116,8 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .z27{fill:var(--z27,#c08400)}
 .z28{fill:var(--z28,#6b6253)}
 .z29{fill:var(--z29,#f3d9d6)}
-.z2a{fill:var(--z2a,#ece0c5)}
-.z2b{fill:var(--z2b,#faf6ec)}
+.z2a{fill:var(--z2a,#e7dabb)}
+.z2b{fill:var(--z2b,#f8f3e5)}
 .z2c{stroke:var(--z2c,#3e2a1c)}
 .z2d{fill:var(--z2d,#d9b99b)}
 .z2e{fill:var(--z2e,#f3dfca)}
@@ -2130,12 +2130,12 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .z2l{fill:var(--z2l,#b8920f)}
 .z2m{fill:var(--z2m,#2e75b6)}
 .z2n{fill:var(--z2n,#16130e)}
-.z2o{fill:var(--z2o,#ece0c5)}
+.z2o{fill:var(--z2o,#e7dabb)}
 .z2p{stroke:var(--z2p,#c9d1e3)}
 .z2q{fill:var(--z2q,#f3dfca)}
 .z2r{stroke:var(--z2r,#dcb596)}
 .z2s{fill:var(--z2s,#fdecea)}
-.z2t{fill:var(--z2t,#faf6ec)}
+.z2t{fill:var(--z2t,#f8f3e5)}
 .z2u{stroke:var(--z2u,#9aa3b5)}
 .z2v{fill:var(--z2v,#fff8e1)}
 .z2w{fill:var(--z2w,#f6efe8)}
@@ -2143,11 +2143,11 @@ html[data-theme=dark] .pf:not(.clair),html[data-theme=dark] .pf:not(.clair)::bef
 .z2y{fill:var(--z2y,#2a8f9d)}
 .z2z{fill:var(--z2z,#fdeeea)}
 .z30{fill:var(--z30,#c2482a)}
-.z31{fill:var(--z31,#faf6ec)}
+.z31{fill:var(--z31,#f8f3e5)}
 .z32{fill:var(--z32,#a65f33)}
-.z33{fill:var(--z33,#faf6ec)}
+.z33{fill:var(--z33,#f8f3e5)}
 .z34{stroke:var(--z34,#6b6253)}
-.z35{fill:var(--z35,#ece0c5)}
+.z35{fill:var(--z35,#e7dabb)}
 .z36{stroke:var(--z36,#d8c79f)}
 .z37{fill:var(--z37,#e9b8b0)}
 .z38{stroke:var(--z38,#16130e)}

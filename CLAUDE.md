@@ -84,7 +84,7 @@ En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-têt
 
 ## Thèmes (mêmes couleurs que l'application du S2)
 
-- **Clair** : page beige `#f3ede1`, cadres `#faf6ec`, bandeaux noirs `#171310`, titres et filets or/brun. **Sombre** : marron mat `#2c231b`, texte crème, or mat. Bordeaux (`royal`) et vert inchangés. Ne pas remettre d'indigo, de violet ni de blanc pur.
+- **Clair** : page beige `#f0e8d7`, cadres `#f8f3e5`, encadrés `#e7dabb`, bandeaux noirs `#171310`, titres et filets or/brun. **Sombre** : marron mat `#2c231b`, texte crème, or mat. Bordeaux (`royal`) et vert inchangés. Ne pas remettre d'indigo, de violet ni de blanc pur.
 - **Encadrés de clarification et de correction en turquoise dans les quatre thèmes** (`.rose`, `.clr`, et les encadrés équivalents des cours convertis depuis un PDF).
 - Dans les figures, un élément qui doit rester rouge porte `rgs` (trait), `rgf` (fond vif), `rgp` (fond pâle) ou `rgt` (texte). Si une légende nomme une couleur, vérifier qu'elle correspond au dessin.
 - Accueil : vignettes de matière avec anneau d'avancement. Vérifier toute nouvelle page dans les quatre thèmes.

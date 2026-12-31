@@ -891,6 +891,10 @@
 [
 "Couverture vaccinale",
 "Proportion de la population vaccinée : en dessous d’un seuil, les épidémies reviennent, même pour une maladie rare."
+],
+[
+"Catarrhe",
+"Inflammation d’une muqueuse qui se met à couler. Dans la rougeole, il touche les yeux, le nez et les bronches (oculo-naso-bronchique) : œil rouge qui pleure, nez qui coule, toux."
 ]
 ],
 "ed-viro": [
@@ -2983,6 +2987,10 @@
 [
 "Anthroponose",
 "Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
+],
+[
+"Catarrhe",
+"Inflammation d’une muqueuse qui se met à couler. Dans la rougeole, il touche les yeux, le nez et les bronches (oculo-naso-bronchique) : œil rouge qui pleure, nez qui coule, toux."
 ]
 ],
 "viro-agents": [
@@ -3001,6 +3009,10 @@
 [
 "Anthroponose",
 "Maladie dont le réservoir est <b>strictement humain</b>. L’éradication y devient possible, puisqu’il suffit d’interrompre la transmission entre humains : c’est ce qui a permis d’éliminer la <b>variole</b>. Rougeole, VIH, <i>Pneumocystis</i>."
+],
+[
+"Catarrhe",
+"Inflammation d’une muqueuse qui se met à couler. Dans la rougeole, il touche les yeux, le nez et les bronches (oculo-naso-bronchique) : œil rouge qui pleure, nez qui coule, toux."
 ]
 ],
 "para-agents": [
