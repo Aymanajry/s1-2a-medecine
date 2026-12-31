@@ -1,0 +1,109 @@
+# Deux sens, une monnaie | p. 2-3
+| | Catabolisme | Anabolisme |
+| But | **Dégrader** le complexe en simple | **Construire** du complexe |
+| Réaction | **Oxydation** (déshydrogénases) | **Réduction** |
+| ATP | Produit | Consommé |
+| Coenzymes | **NAD⁺, FAD** se chargent en NADH, FADH₂ | **NADPH** se décharge |
+- Le **substrat s'oxyde**, le **coenzyme se réduit**. NAD vient de la vitamine B3, FAD de la B2.
+- Jamais les deux sens à la fois : **voies distinctes**, **compartiments** différents, **régulation concertée**.
+- L'**insuline stimule l'anabolisme** (glycogène, triglycérides, protéines) et bloque le catabolisme, surtout la lipolyse.
+# Flexibilité et plasticité | p. 3-4, 7-9
+: Flexibilité : changer de **combustible**. Repose sur un **carrefour** : le cycle de Krebs.
+: Plasticité : orienter un même substrat vers **plusieurs usages** ★★. Repose sur une **bifurcation** : le glucose-6-phosphate.
+| Cellule | Combustible |
+| **Hématie** | **Glucose exclusivement** (pas de mitochondrie) |
+| **Neurone** | Glucose ; **corps cétoniques** au cours du jeûne |
+| **Muscle strié** | « Omnivore » : glucose, acides gras, corps cétoniques, acides aminés |
+| Hépatocyte | Surtout acides gras |
+| Entérocyte, lymphocyte | Surtout glutamine |
+- **Effort long** : la part des acides gras augmente et devient importante après 20 à 30 min. **Dénutrition en réanimation** : le muscle est dégradé pour alimenter Krebs.
+# Le bilan du glucose | p. 4-6
+| Étape (pour 1 glucose) | Lieu | ATP direct | NADH | FADH₂ | Équivalent ATP |
+| **Glycolyse** | Cytosol | 2 | 2 | 0 | 7 |
+| **PDH** (× 2) ★★ | Mitochondrie | 0 | 2 | 0 | 5 |
+| **Krebs** (× 2) ★★★ | Mitochondrie | 2 | 6 | 2 | 20 |
+| **Total** | | **4** | **10** | **2** | **32** ★ |
+- **NADH = 2,5 ATP ; FADH₂ = 1,5 ATP** (valeurs réelles). Avec les anciennes valeurs (3 et 2) : 38. Appliquez celles de l'énoncé.
+- Seuls **4 ATP sur 32** sont produits directement ; les autres viennent des coenzymes.
+- **Sans mitochondrie : 2 ATP nets** seulement. **Maladie mitochondriale** : déficit énergétique, troubles **neurologiques et musculaires**.
+! « Anaérobie » : La glycolyse n'a **pas besoin** d'O₂, mais elle fonctionne aussi en sa présence ★. À l'examen, « la glycolyse se déroule en condition aérobie » est compté **faux**.
+# Le glucose-6-phosphate, bifurcation | p. 7-8
+>> Glucose entre par **GLUT** > **Hexokinase** : G6P, piégé dans la cellule > **Glycolyse** (énergie) ou **pentoses phosphates** (matériaux)
+- **Glycolyse** → pyruvate → **ATP** : le glucose est un carburant. ★★
+- **Voie des pentoses phosphates**, enzyme d'entrée **G6PD** : **ribose-5-phosphate** (ARN, ADN) + **2 NADPH** (acides gras). ★★★ Choisie par la cellule qui se divise.
+- **Déficit en G6PD** : le NADPH manque, l'hématie ne se défend plus contre l'oxydation → **hémolyse** (fèves, médicaments, infection).
+- **Glucokinase** (foie, cellule β) : active seulement si la glycémie est élevée.
+# La glycolyse | p. 9
+| Étape irréversible ★ | Enzyme | ATP |
+| Glucose → glucose-6-P | **Hexokinase** | − 1 |
+| Fructose-6-P → fructose-1,6-bisP | **Phosphofructokinase (PFK)** | − 1 |
+| Phosphoénolpyruvate → pyruvate | **Pyruvate kinase** | + 2 |
+- Bilan : **2 ATP nets + 2 NADH**. Irréversible = qui libère beaucoup d'énergie, et non « qui consomme de l'ATP ».
+# La barrière mitochondriale | p. 10
+- **Ne passent pas** : **oxaloacétate**, **acétyl-CoA**, NADH. **Passent** par transporteur : pyruvate (MPC), malate, citrate (CIC), ATP/ADP. ★★★
+| Problème | Astuce | Pour fabriquer |
+| L'oxaloacétate est bloqué | Il sort sous forme de **malate**, retransformé dans le cytosol (MDH) | **Glucose** |
+| L'acétyl-CoA est bloqué | Il sort sous forme de **citrate**, recoupé par la lyase | **Acides gras, cholestérol** |
+# La néoglucogenèse | p. 11-13
+> Fabriquer du glucose à partir de **lactate**, d'**alanine** ou de **glycérol**. **Foie, rein, intestin.** Coût : **6 équivalents ATP**.
+>> **Lactate** → pyruvate (LDH) > Pyruvate → **oxaloacétate** : **pyruvate carboxylase**, mitochondrie ★★★ > Sortie par la **navette malate** ★ > Oxaloacétate → PEP : **PEPCK**, cytosol > **Fructose-1,6-bisphosphatase** > **Glucose-6-phosphatase**, réticulum
+- Trois compartiments : mitochondrie, cytosol, réticulum. Ce n'est **pas** la glycolyse à l'envers : trois étapes sont contournées. ★★
+- Le **muscle n'a pas** la glucose-6-phosphatase : son glycogène ne sert qu'à lui. ★
+## Le pyruvate à l'aiguillage
+| Enzyme | Produit | Quand ? |
+| **PDH** (mitochondrie) | Acétyl-CoA (2 C) → énergie | Après un repas |
+| **Pyruvate carboxylase** (mitochondrie) | Oxaloacétate (4 C) → glucose | Jeûne |
+| **LDH** (cytosol) | Lactate | Effort intense ★, hématie, tumeur |
+- La **LDH** est réversible ; son rôle est de **régénérer le NAD⁺** pour que la glycolyse continue. ★
+- L'**acétyl-CoA** freine la PDH et active la pyruvate carboxylase.
+# Les acides gras | p. 13-14
+- **Synthèse** : **cytosol**, avec acétyl-CoA (venu du citrate) et NADPH. **Dégradation** : **mitochondrie**. ★★
+>> **Activation**, cytosol : acyl-CoA (coûte 2 ATP) > **Entrée** : **carnitine** + CPT > **β-oxydation** : − 2 carbones par tour > **Acétyl-CoA** → Krebs
+- Un tour = **1 acétyl-CoA + 1 NADH + 1 FADH₂**. ★★ Exige de l'O₂.
+- Pour **n carbones** : **n/2 acétyl-CoA** et **n/2 − 1 tours**. **Palmitate (C16)** : 7 tours, 8 acétyl-CoA, **106 ATP**.
+- Un acide gras à 16 C **ne passe pas** seul la membrane mitochondriale.
+# Les corps cétoniques | p. 14-16
+>> Jeûne ou manque d'insuline > **Lipolyse** ★ > β-oxydation dans le **foie** > **Acétyl-CoA en excès**, Krebs débordé > **Corps cétoniques**
+- **Acétoacétate**, **β-hydroxybutyrate** (combustibles), **acétone** (expirée : haleine de **pomme reinette** ★★).
+- Fabriqués par les **mitochondries du foie**, qui ne sait pas les utiliser ; brûlés par le **neurone**, le muscle, le cœur.
+- Ce sont des **acides** : en excès, **acidose** métabolique (jamais alcalose).
+- **Diabète de type 1** : sans insuline, la lipolyse n'est plus freinée → **acidocétose**.
+# Le cycle de Krebs | p. 17-18
+> Dans la **matrice**. Schéma à savoir refaire. ★★★
+| Étape | Enzyme | Produit |
+| Acétyl-CoA (2 C) + oxaloacétate (4 C) → **citrate** (6 C) | Citrate synthase | |
+| Citrate → **isocitrate** (6 C) | Aconitase | |
+| Isocitrate → **α-cétoglutarate** (5 C) | Isocitrate DH (IDH) | **NADH + CO₂** |
+| α-cétoglutarate → **succinyl-CoA** (4 C) | α-cétoglutarate DH | **NADH + CO₂** |
+| Succinyl-CoA → **succinate** | Succinyl-CoA synthétase | **GTP** |
+| Succinate → **fumarate** | Succinate DH (= complexe II) | **FADH₂** |
+| Fumarate → **malate** | Fumarase | |
+| Malate → **oxaloacétate** | Malate DH | **NADH** |
+- Un tour = **3 NADH + 1 FADH₂ + 1 GTP = 10 ATP**, 2 CO₂.
+- Il est aussi **anabolique** : il fournit l'oxaloacétate (glucose) et le citrate (lipides).
+| Acide aminé glucoformateur ★★ | Enzyme | Entrée |
+| **Alanine** | **ALAT** | Pyruvate |
+| **Aspartate** | **ASAT** | Oxaloacétate |
+| **Glutamine** | Glutaminase | **α-cétoglutarate** ★ |
+! Piège : Les acides gras **ne redonnent pas de glucose** : 2 carbones entrent dans le cycle, 2 sortent en CO₂.
+# La chaîne respiratoire | p. 19-20
+>> **NADH** → complexe **I** ; **FADH₂** → complexe **II** ★ > Les électrons passent, **I, III et IV pompent** les H⁺ > **Complexe IV** : O₂ → **H₂O** > **Complexe V** : les H⁺ redescendent, **ATP**
+- **Membrane interne.** Le FADH₂ évite la pompe I : il donne donc moins d'ATP.
+- Fuite d'électrons : **espèces réactives de l'oxygène**. **Cyanure** : bloque le complexe IV, mortel. ★
+- Le cycle de Krebs n'utilise pas d'O₂, mais s'arrête sans lui : le NAD⁺ n'est plus régénéré.
+# L'AMPK, jauge d'énergie | p. 21-22
+- Une voie dépend de l'activité des enzymes, du **statut redox** (NADH/NAD⁺) et de la **charge énergétique**.
+- **Charge énergétique** = (ATP + ½ ADP) / (ATP + ADP + AMP), normale **0,8 à 0,9**.
+| Charge **basse** (AMP élevé) → **AMPK activée** | |
+| Elle **stimule** ★ | Captation du glucose, glycolyse, β-oxydation, **autophagie** |
+| Elle **freine** ★★ | **mTORC1** : synthèse des protéines et des lipides |
+# La cellule cancéreuse | p. 22-26
+- **Plasticité** exploitée : glucose vers les pentoses phosphates, pour construire.
+- **Effet Warburg** : glycolyse et production de **lactate même en présence d'O₂** (glycolyse aérobie), alors que les mitochondries fonctionnent le plus souvent. ★★ Intérêt : vitesse et matériaux.
+- **Avidité pour la glutamine**, qui alimente Krebs par l'α-cétoglutarate. ★★
+- **Voir** : TEP au **FDG**. **Traiter** (pistes) : 2-désoxyglucose (très toxique), inhibiteurs de glutaminase, inhibiteurs de MCT1/MCT4.
+| Gène muté | Métabolite accumulé | Tumeurs |
+| **IDH1/2** (gain de fonction) | **2-hydroxyglutarate** | Leucémies aiguës myéloïdes, gliomes |
+| **SDH** | Succinate | Phéochromocytomes |
+| **FH** | Fumarate | Léiomyomes et cancer du rein héréditaires |
+= Tout converge vers l'**acétyl-CoA**, puis vers **Krebs** et la **chaîne respiratoire**. Pour ne pas se tromper : compter les carbones et suivre les coenzymes. ★

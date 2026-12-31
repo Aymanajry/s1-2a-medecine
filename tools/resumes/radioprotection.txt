@@ -1,0 +1,55 @@
+# Les rayonnements | p. 1-3
+| Rayonnement | Nature | Pénétration | Danger | Usage médical |
+| α | Noyau d'hélium | Arrêté par une feuille de papier | **Interne** (radon inhalé) | Radium 223 |
+| β | Électron (β−) ou positon (β+) | Quelques mm ; arrêté par le plexiglas | Externe et interne | β− : thérapie ; β+ : TEP |
+| γ | Photon venu du **noyau** | Très pénétrant ; atténué par le plomb | Externe | Scintigraphie |
+| X | Photon venu des **électrons** | Comme γ | Externe | Radiographie, scanner |
+- **Ionisant** : assez d'énergie pour arracher un électron. **Période** : temps pour que la moitié des noyaux se désintègre.
+- **Contamination** : la substance est **sur ou dans** le corps ; toujours involontaire ; dure jusqu'à élimination. **Exposition externe** : la source est **à distance** ; s'arrête quand on s'éloigne.
+# À quoi sommes-nous exposés ? | p. 3-5
+- **≈ 4,5 mSv/an** en moyenne en France. ★★★
+- **2/3 naturel**, sans levier d'action ★ : **radon** en tête (1,5 mSv), tellurique et alimentation (0,6 chacun), cosmique (0,3, augmente avec l'altitude).
+- **1/3 artificiel**, surtout **médical** : c'est là qu'on peut agir. Un seul scanner = plusieurs mSv.
+- **Radon 222** : gaz émetteur **α** des sols granitiques (Bretagne, Massif central, Corse) ; 2e cause de cancer du poumon après le tabac.
+# Histoire et accidents | p. 5-8
+> **1896** Becquerel : radioactivité. **1898** Curie : polonium et radium. **1927** Muller : mutations. **1934** Joliot-Curie : radioactivité artificielle. **1928** : future CIPR.
+| | Tchernobyl (1986) | Fukushima (2011) |
+| Niveau INES (0 à 7) | 7 | 7 |
+| Cause | **Erreurs humaines** et défaut de conception | **Séisme puis tsunami** |
+| Bilan | 134 syndromes aigus, 28 décès précoces ; ≈ 5 000 cancers de la thyroïde de l'enfant | Décès surtout liés au tsunami et à l'évacuation |
+- **Iode 131** : période 8 jours → **thyroïde**. **Césium 137** : 30 ans → **sols**. INES 1 à 3 = incidents, à déclarer.
+# Mesurer la dose | p. 8-9
+>> **Activité** : becquerel (Bq) > **Dose absorbée** : gray (Gy) = J/kg > **Dose équivalente** : sievert (Sv) = D × WR > **Dose efficace** : sievert (Sv) = Σ WT × H
+- **WR** dépend du **rayonnement** : X, γ, β = 1 ; protons = 2 ; **α = 20** ; neutrons 2,5 à 20. **WT** dépend du **tissu**.
+- La **dose équivalente** se rapporte à un tissu ★ ; la **dose efficace** estime le risque **global** : elle est calculée, jamais mesurée. ★
+- La radiosensibilité est une propriété **cellulaire**, et non tissulaire : une cellule qui se divise souvent est plus sensible.
+# Effets biologiques | p. 9-11
+> La cible critique est l'**ADN** (cassures double brin). **Effet direct** : surtout α. **Effet indirect** : majoritaire avec X et γ, par **radiolyse de l'eau** et radicaux libres.
+| | Déterministes | Stochastiques |
+| Mécanisme | **Mort** de nombreuses cellules | **Mutation** d'une cellule qui survit |
+| Seuil | **Oui**, effet obligatoire au-delà | Pas de seuil connu ; démontrés dès ≈ 100 mSv |
+| La dose augmente | La **gravité** | La **probabilité**, pas la gravité |
+| Délai | Heures à mois | Années à décennies |
+| Exemples | Érythème, **cataracte**, aplasie | **Cancers**, effets génétiques |
+- **Seuils** : cristallin 0,5 Gy · sang 1 Gy · peau 3 Gy · **DL 50 ≈ 5 Gy** · digestif 10 Gy · neurologique 20 Gy.
+! Piège : Le cancer de la thyroïde après Tchernobyl est un effet **stochastique**, même s'il est démontré. La cataracte, elle, est **déterministe**.
+# Limites réglementaires | p. 11-12
+| Population | Limite |
+| Public | **1 mSv/an**, hors médical et hors naturel ★ |
+| Patients | **Aucune limite** ★, mais justification et optimisation obligatoires ★★ |
+| Travailleurs | **20 mSv/an** (corps entier et cristallin) ; peau et extrémités : 500 mSv/an |
+- **Catégorie A** : susceptible de recevoir **> 6 mSv/an** ; interdite avant 18 ans et pendant la grossesse. **Catégorie B** : > 1 mSv/an ; possible dès 16 ans. Le classement est une **prévision**, faite par étude de poste.
+= **1** (public) · **6** (catégorie A) · **20** (travailleurs) mSv/an ; patients : pas de limite. ★★★
+# Les quatre principes | p. 12-14
+>> **UNSCEAR** : données > **CIPR** : recommandations > **Euratom** : directive > **Codes français** : loi > **ASNR** : contrôle
+- **Responsabilité** : chacun répond de ce qu'il maîtrise.
+- **Justification** : plus d'avantages que de risques ; principale protection du patient. Le **radiologue ou médecin nucléaire** a la décision finale et peut refuser. ★
+- **Limitation** : empêche les effets déterministes, réduit la probabilité des stochastiques ★ ; **ne concerne pas les patients**.
+- **Optimisation (ALARA)** : dose **aussi basse que raisonnablement possible**. ★★★ Trop basse, l'image est inexploitable et il faut recommencer.
+# En pratique | p. 15-17
+- **PCR** : obligatoire ; étudie les postes, gère la dosimétrie, délimite les zones. ★
+- **Dosimétrie passive** : à la poitrine, lue après coup, chaque mois (A) ou trimestre (B). ★ **Opérationnelle** : électronique, temps réel, alarmes ; obligatoire en **zone contrôlée**.
+- **Zones** : surveillée = **bleue** ; contrôlée = **verte**, puis jaune, orange, rouge.
+- **Temps, distance, écran** ★★ : doubler la distance **divise la dose par 4**. ★ Plomb pour X et γ, plexiglas pour β.
+- **NRD** : niveau d'alerte auquel un service compare ses doses moyennes ; ce n'est pas une limite. ★ **CTDI** (mGy) : dose d'une coupe. **PDL** (mGy·cm) = CTDI × longueur : dose de l'examen.
+- **Radiothérapie interne vectorisée** (β−) : iode 131 (thyroïde), lutétium 177 (tumeurs neuroendocrines, prostate). Le patient est **temporairement radioactif** : dormir seul, éviter enfants et femmes enceintes, uriner assis, tirer deux fois la chasse, se laver les mains.

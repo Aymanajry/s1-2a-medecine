@@ -1,0 +1,105 @@
+# L'énergie : dépenses, apports, réserves | p. 2-3
+- L'organisme ne crée pas d'énergie, il la **transforme**. L'**ATP** assure plus de 85 % des échanges ; il n'a presque aucun stock et se recycle en permanence.
+| Dépense (≈ 2 600 kcal/j) | Part | | Apport | Part |
+| **Métabolisme de base** | **60 %** | | **Glucides** | **50 %** |
+| Thermogenèse | 10 % | | **Lipides** | **35 %** |
+| Activité physique (la plus variable) | 15 à 30 % | | **Protides** | **15 %** |
+
+| Réserve (homme de 70 kg) | Masse | Énergie | Remarque |
+| **Triglycérides** | **12 kg** | ≈ 100 000 kcal | Quasi illimitée |
+| Protéines | 6 kg | ≈ 25 000 kcal | Dernier recours : toutes ont une fonction |
+| **Glycogène** | **0,5 kg** | ≈ 2 000 kcal | Foie 100 g (pour tous), muscle 400 g (pour lui seul) |
+- **Marasme** : carence calorique globale, grande maigreur. **Kwashiorkor** : carence en **protéines**, avec **œdèmes et ascite**.
+# Les carrefours | p. 4-6
+- Tous les nutriments convergent vers le **pyruvate** (3 C) et surtout l'**acétyl-CoA** (2 C), brûlé dans la mitochondrie. Déchets : CO₂, eau, et **urée** pour les seules protéines.
+- **Lactate** = forme réduite du pyruvate (**LDH**). Il **augmente quand l'O₂ manque** : choc, infarctus, effort ; aussi dans les cytopathies mitochondriales. Le rapport **lactate/pyruvate monte**.
+- **Corps cétoniques** : fabriqués par le **foie** au cours du jeûne prolongé, brûlés par le cerveau et les muscles. En excès, ils **acidifient** le sang.
+| | Glycolyse anaérobie | Voie aérobie complète |
+| Vitesse | **Rapide** | Lente |
+| Bilan ★ | **2 ATP + 2 lactates** (≈ 5 %) | **38 ATP** (théorique) ; 30-32 dans les traités récents |
+| Épreuve type | 100 m (avec la créatine phosphate) | Marathon (99 %) |
+# Les glucides : classes | p. 7
+| Classe | Exemples |
+| Monosaccharides | **Glucose**, fructose, galactose |
+| Disaccharides ★★ | **Lactose** = glucose + galactose ; **saccharose** = glucose + fructose |
+| Polysaccharides | **Amidon** (réserve des plantes), **glycogène** (réserve animale), **cellulose** (structure) |
+| Glycoconjugués | Glycoprotéines, glycolipides |
+- Glucose (isomère D = **dextrose**) : carburant principal du cerveau et des globules rouges. ★
+# Les six voies et la glycémie | p. 7-9
+| Après le repas : **insuline** | À jeun : **glucagon** |
+| **Glycolyse** : brûler le glucose | **Glycogénolyse** : le foie libère son glucose |
+| **Glycogénogenèse** : stocker (foie, muscle) | **Néoglucogenèse** : lactate, acides aminés, glycérol → glucose |
+| **Lipogenèse** : l'excès devient triglycérides | **Cétogenèse** : jeûne prolongé |
+- **Insuline** : hypoglycémiante et **anabolisante** ; elle bloque glycogénolyse, néoglucogenèse et protéolyse.
+- Le **muscle garde son glycogène** : il n'a pas la glucose-6-phosphatase. ★ Seul le foie (et un peu le rein) libère du glucose.
+- **Entrée du glucose** : GLUT4 (muscle, tissu adipeux) dépend de l'insuline ; pas les transporteurs du cerveau, du globule rouge et du foie.
+- **Rendement nutritionnel** du glucose : 53 %, soit 2,1 kcal utiles sur 4 kcal/g.
+# Les glucides de l'alimentation | p. 9-13
+- Environ **400 g/j**, surtout de l'amidon. Seuls les **monosaccharides** sont absorbés.
+- **Excès de saccharose** : triglycérides et VLDL augmentés, insulinorésistance, caries.
+## Intolérance au lactose
+- La **lactase** (bordure en brosse) chute après le sevrage : **10 %** de l'activité chez l'adulte. Elle **persiste** en Europe du Nord et chez les peuples pasteurs, par une mutation régulatrice.
+>> **Lactose non absorbé** > Appel d'eau : **diarrhée** > **Fermentation** dans le côlon : gaz, ballonnement, **selles acides** > **H₂ dans l'air expiré** : diagnostic
+! Intolérance ou allergie : L'**intolérance** est un manque d'enzyme, gênant et lié à la dose. L'**allergie** est une réaction immunitaire aux **protéines** du lait, parfois grave.
+## Fibres, FODMAP, index glycémique
+- **Fibres insolubles** (cellulose) : améliorent le transit. **Fibres solubles** (pectines) : nourrissent le microbiote, freinent l'absorption du **glucose et du cholestérol**.
+- **FODMAP** : sucres mal absorbés et fermentés ; éviction de 3 à 4 semaines dans les **troubles fonctionnels intestinaux**, diagnostic d'élimination.
+- **Index glycémique** = aire sous la courbe de l'aliment / celle du glucose × 100. **Faible < 50, moyen 50-70, élevé > 70.** « Sucres lents » et « rapides » selon la taille de la molécule : **faux**. Il ne dit rien de la quantité mangée.
+# Lipides : principes et absorption | p. 14-15
+- Rôles : **énergie, structure, signaux**. On fait de la graisse avec du sucre, mais **pas de sucre avec des acides gras** (PDH irréversible) ; seul le **glycérol** le peut.
+- **Synthèse** : cytosol et réticulum. **Dégradation** : mitochondrie et peroxysome.
+>> **Lipases** > **Micelles** avec les acides biliaires > Entérocyte : **CD36** (acides gras), **NPC1L1** (cholestérol) > **Chylomicrons** (ApoB-48), chargés par la **MTP** ★ > **Lymphe**, puis sang
+| Lipoprotéine | Transporte |
+| **Chylomicron** (ApoB-48) | Graisses du repas, depuis l'**intestin** |
+| **VLDL** (ApoB-100) | Triglycérides faits par le **foie** |
+| **LDL** | Cholestérol vers les tissus |
+| **HDL** | Cholestérol vers le foie |
+# Stocker : triglycérides et lipogenèse | p. 15-17
+- **Triglycéride** = glycérol-3-phosphate (venu de la glycolyse) + 3 **acyl-CoA** ; rangé dans des gouttelettes stabilisées par les **périlipines**.
+>> L'acétyl-CoA sort sous forme de **citrate** > **ACC** : acétyl-CoA → **malonyl-CoA**, étape **limitante** > **Acide gras synthase** : 7 tours, 14 NADPH > **Palmitate** C16:0 ★
+- **ACC** activée par l'**insuline** (déphosphorylation) et le citrate ; inhibée par le **glucagon**, les catécholamines et le palmitoyl-CoA.
+- **Acides gras essentiels** : **linoléique** (C18:2 n-6) et **α-linolénique** (C18:3 n-3). Semi-essentiels : acide arachidonique, **EPA, DHA** (cerveau, rétine ; poisson).
+# Brûler : lipolyse et β-oxydation | p. 17-19
+>> **Lipolyse** : catécholamines, **lipase hormono-sensible** > Sang : acides gras liés à l'**albumine** > **CPT1 + carnitine** : entrée, étape **limitante** > **β-oxydation** ★★ : FADH₂, NADH, acétyl-CoA
+| | Lipogenèse | β-oxydation |
+| Lieu | **Cytosol** | **Matrice mitochondriale** |
+| Transport | Citrate (sortie) | Carnitine (entrée) |
+| Coenzymes | **NADPH** consommé | **NADH, FADH₂** produits |
+| Enzyme limitante | **ACC** | **CPT1** |
+| Hormone | Insuline | Glucagon, catécholamines |
+- **Palmitate : 106 ATP** (7 tours, 8 acétyl-CoA, − 2 pour l'activation). Graisse : 9 kcal/g, rendement 85 %.
+- **Jamais** dans les **neurones** ni les **érythrocytes**. **Déficit en carnitine ou CPT1** : troubles neurologiques, hypoglycémie sans corps cétoniques.
+! Malonyl-CoA : Il **ferme CPT1**. Haut (repas) : on stocke. Bas (jeûne) : on brûle. Les deux voies ne tournent donc pas ensemble.
+# Le cholestérol et les statines | p. 19-21
+- **Jamais énergétique.** Rôles : **membranes**, **hormones stéroïdes**, **acides biliaires**.
+>> 3 acétyl-CoA → **HMG-CoA** > **HMG-CoA réductase** : mévalonate, étape **limitante** > Isoprènes (5 C) > Squalène (30 C) > **Cholestérol** (27 C)
+>> **Statine** : bloque l'HMG-CoA réductase > Cholestérol cellulaire bas > **SREBP2** activé > **Récepteurs aux LDL** augmentés > **LDL sanguin baisse**
+- Effets indésirables : **myopathies**. **Contre-indiquées pendant la grossesse.**
+- **Hypercholestérolémie familiale** : récepteur aux LDL muté, **xanthomes tendineux**.
+# Les protéines | p. 22-23
+- Seuls nutriments à contenir de l'**azote**. Peptide jusqu'à 50 acides aminés, protéine au-delà.
+- **Pool libre : 70 g.** Protéolyse 300 g/j = synthèse 300 g/j ; alimentation 80 g/j = oxydation 80 g/j. Destinée surtout **anabolique**.
+>> Estomac : HCl, **pepsine** > Duodénum : **entérokinase** active la **trypsine**, qui active les autres ★ > Bordure en brosse : peptidases > Absorption active avec le **Na⁺** : acides aminés, di- et tripeptides
+- Besoins : **1 à 1,5 g/kg/j**. **8 acides aminés essentiels** ★ chez l'adulte, dont **lysine** et **méthionine**.
+- **Légumineuses** : riches en lysine, pauvres en méthionine. **Céréales** : l'inverse. On les **associe**.
+# La vitamine B12 | p. 23-25
+- Seulement dans le règne **animal**. Réserve dans le **foie** : la carence met **2 à 3 ans** à s'installer. ★
+- **Causes** : végétalisme, maladie de **Biermer** (facteur intrinsèque), chirurgie digestive, metformine, antiacides, âge.
+- **Anémie mégaloblastique** arégénérative ; **homocystéine élevée** (thromboses) ; **sclérose combinée de la moelle** : cordons postérieurs (ataxie) + faisceau pyramidal.
+- **Protoxyde d'azote** : oxyde la B12, mêmes signes ; le dosage peut être normal.
+! B12 ou folates : Même anémie, mais seule la carence en **B12 abîme la moelle**. Des folates seuls corrigent le sang et laissent la moelle se dégrader.
+# L'azote et le foie | p. 25-26
+- Acides aminés oxydés → **ammoniac**, toxique pour le cerveau → **urée** (cycle **exclusivement hépatique**, coût net **1 ATP**) → urines.
+- **ASAT = TGO, ALAT = TGP** : élevées dans le sang, elles signent une **cytolyse hépatique**. L'ALAT est la plus spécifique du foie.
+- Rendement énergétique des protéines : **30 %** seulement.
+# Renouvellement et dénutrition | p. 26-27
+- **Agression** (sepsis, traumatisme, brûlure) : renouvellement × 3 à 4, mais la **protéolyse l'emporte** : le muscle fond.
+- **Préalbumine** : demi-vie courte (2 jours). **Albumine** : longue (≈ 20 jours). Les deux baissent aussi dans l'inflammation.
+- **Dénutrition** = **1 critère clinique** (perte de poids, IMC < 18,5, masse musculaire) **+ 1 critère de cause**. L'albumine en mesure la **gravité**. Possible chez une personne **obèse**.
+- Conséquences : infections, retard de cicatrisation, mortalité.
+| Acide aminé | Produit |
+| **Tryptophane** | Sérotonine |
+| **Tyrosine** | Hormones thyroïdiennes, catécholamines |
+| **Glycine** | Hème |
+| Aspartate, glycine, glutamine | Nucléotides |
+= Devant un patient : **nourri** (insuline : on range) ou **à jeun** (glucagon : on sort) ? Glycogène d'abord, puis néoglucogenèse, graisses, corps cétoniques. Le **foie** relie tout.

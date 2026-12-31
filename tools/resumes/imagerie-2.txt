@@ -1,0 +1,73 @@
+# Gamma-caméra : les acquisitions | p. 2-6
+> Chaîne : collimateur (direction) → cristal **NaI(Tl)** (lumière) → photomultiplicateurs (signal) → position X, Y et énergie Z. ★
+- **Statique** : fenêtre d'énergie de 140 keV ± 10 % (Tc-99m) pour éliminer les photons diffusés. **Double isotope** : deux énergies, deux images en une fois (perfusion Tc-99m + ventilation Kr-81m).
+- **Corps entier** : compromis entre activité, vitesse et qualité.
+- **Dynamique** : courbes activité/temps. **Seul examen de la fonction séparée de chaque rein.** Sous **furosémide** : les cavités se vident = stase fonctionnelle ; plateau = **obstacle**.
+- **Synchronisée à l'ECG** : hématies marquées, cycle découpé en **16 intervalles** additionnés sur des centaines de battements. **FEVG = (VTD − VTS) / VTD**, normale **50 à 70 %**.
+- **TEMP** : la caméra tourne, reconstruction en coupes. **CZT** : semi-conducteur, plus sensible et mieux résolu, mais cher ; peu adapté aux hautes énergies.
+| Perfusion myocardique | Effort | Repos |
+| Normal | Homogène | Homogène |
+| **Ischémie** | **Défaut** | Homogène |
+| **Infarctus** | **Défaut** | **Défaut** |
+# La TEP | p. 6-8
+>> Émission d'un **positon** (β+) > Parcourt ≈ 1 mm > **Annihilation** avec un électron > **2 photons de 511 keV à 180°** > Détection **en coïncidence** (10 à 20 ns)
+- **Pas de collimateur** : la ligne entre deux détecteurs suffit.
+- Coïncidences **vraies** (utiles), **diffusées** (Compton) et **fortuites** (deux annihilations différentes) : ces deux dernières créent du bruit.
+- **Atténuation** : plus forte en profondeur ; corrigée grâce au **scanner** ★★★, qui sert aussi à la fusion anatomique. Pièges : métal, mouvement.
+- **Temps de vol** : localise une zone de quelques cm sur la ligne, donc meilleur signal sur bruit.
+- **SUV** = concentration dans le tissu / (activité injectée / masse du patient). Répartition homogène : **SUV = 1**.
+- **TEP-IRM** : pas d'irradiation du scanner, mais long, coûteux, sans carte de densité directe.
+# Les radiopharmaceutiques | p. 9-13
+- **Radionucléide**, seul ou sur un **vecteur** qui choisit la cible. Quantités infimes : ni effet pharmacologique, ni allergie (sauf rares anticorps).
+- **Scintigraphie** : émetteurs **γ purs**, les moins irradiants ★★ : **Tc-99m** (140 keV, **6 h**), Kr-81m (13 s). **TEP** : toujours 511 keV, donc pas de double isotope ; **F-18** (**110 min**), Ga-68.
+- **Générateurs** : Mo-99 → Tc-99m ; Rb-81 → Kr-81m ; Ge-68 → Ga-68.
+- **Période effective** : 1/T eff = 1/T physique + 1/T biologique.
+| Traceur | Examen |
+| Diphosphonates-Tc | Os |
+| MIBI-Tc | Myocarde, parathyroïdes |
+| Hématies-Tc | FEVG, saignement digestif |
+| DTPA / DMSA-Tc | Rein : filtration / parenchyme |
+| Macro-agrégats d'albumine-Tc | Perfusion pulmonaire |
+| Krypton 81m, microparticules de carbone-Tc | Ventilation pulmonaire |
+| Iode 123 / iode 131 | Thyroïde : imagerie / thérapie |
+| PSMA (F-18, Ga-68) | Cancer de la prostate |
+| F-DOPA, analogues de la somatostatine | Tumeurs neuroendocrines |
+| Fluorocholine | Parathyroïdes |
+- **Embolie pulmonaire** : zone **ventilée mais non perfusée**.
+## Le FDG
+- Analogue du glucose : entre par **GLUT**, phosphorylé par l'**hexokinase**, puis **piégé** dans la cellule. Exploite l'**effet Warburg**.
+- **Fixation normale** : cerveau, myocarde (variable), foie, rate, moelle, **voies urinaires**.
+- **Préparation** : jeûne de **6 h**, glycémie équilibrée. **Non spécifique** : inflammation et infection fixent aussi.
+- **Usages** : bilan d'extension, réponse au traitement ; à distance d'une chimiothérapie, radiothérapie ou chirurgie.
+! Grossesse : On évite par principe, mais l'examen se fait si le bénéfice est important. Ce n'est **jamais** une indication d'interruption de grossesse.
+# Échographie | p. 13-16
+- Ultrasons de **1 à 20-30 MHz**. **Fréquence plus élevée** : meilleure résolution, mais plus d'atténuation, donc moins de profondeur.
+- Écho à chaque changement d'**impédance acoustique** ; profondeur **d = v × t / 2** (v ≈ 1540 m/s). Os et air bloquent l'onde : **gel**.
+| Mode | Affichage | Usage |
+| **A** | Pics le long d'une ligne | Distances (œil) |
+| **TM** | Une ligne suivie dans le temps | **Mouvement** : valves cardiaques |
+| **B** | Lignes côte à côte | **Coupe** habituelle |
+- **Sondes** : barrette (abdomen), sectorielle (entre les côtes : cœur), endocavitaire (très bonne résolution).
+| Artefact | Cause |
+| **Cône d'ombre** | Calcul ou os : tout est arrêté |
+| **Renforcement postérieur** | Kyste liquide (**anéchogène**) : aucune atténuation |
+| Échos de répétition | Rebonds entre deux interfaces parallèles |
+| Image en miroir | Réflexion sur le diaphragme |
+- Le **gain** amplifie aussi le bruit. **Microbulles** IV : restent dans les vaisseaux, montrent la vascularisation.
+# IRM : les bases | p. 16-21
+>> **B0** : précession, aimantation longitudinale > **B1** : résonance à la fréquence de Larmor, bascule > **Relaxation** : signal (FID)
+- **Fréquence de Larmor** : ν0 = γB0 / 2π (≈ 42,6 MHz/T). Spin parallèle = état le plus stable, très légèrement majoritaire.
+- **π/2** : aimantation dans le plan transversal. **π** : aimantation inversée. Le **module reste constant** pendant B1.
+- **T1** = spin-**réseau**, longitudinal. **T2** = spin-**spin**, transversal (déphasage). **T2* < T2 < T1**. La composante transversale disparaît avant la repousse complète. ★
+- **Gadolinium** : **raccourcit** surtout le **T1** (hypersignal T1) ; élimination urinaire, allergies rares.
+- « Blanc » ne veut pas dire « dense » : tout dépend de la séquence. ★
+- **Localisation** par **gradients** : sélection de coupe (gradient fort = coupe fine), codage de **phase**, codage de **fréquence**. Répéter pour chaque ligne explique la durée.
+- **TR et TE courts : T1** (LCS noir). **TR et TE longs : T2** (LCS blanc). ★★★ **Spin écho** (π/2 puis π) : T2 vrai. **Écho de gradient** : rapide, T2*.
+- **Contre-indications absolues** : pacemaker et stimulateurs, implants cochléaires, corps ferromagnétiques de l'œil ou du cerveau. Une **prothèse de hanche** n'en est pas une : elle crée des artefacts.
+# Comparer | p. 22
+| | Signal | Information | Irradiation | Limite |
+| Radio, scanner | RX transmis | Morphologie | Oui, instantanée | Dose |
+| Scintigraphie | γ émis | **Fonction** | Oui, prolongée | Résolution |
+| TEP | 2 γ de 511 keV | **Fonction**, quantitative | Oui, plus scanner | Coût, FDG non spécifique |
+| Échographie | Ultrasons réfléchis | Morphologie, flux | **Non** | Os, air, opérateur |
+| IRM | Protons | Tissus mous, fonction | **Non** | Durée, métal |

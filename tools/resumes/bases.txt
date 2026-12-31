@@ -1,0 +1,67 @@
+# L'idée du cours | p. 2
+> Ce qu'une technique montre découle de son **principe physique**.
+| Technique | Principe | Conséquence |
+| Radiographie | **Projette** un volume sur un plan | Superpose ; 4 densités seulement |
+| Scanner | **Coupe** avec des rayons X | Plus de superposition ; densités très fines |
+| Échographie | **Réfléchit** les ultrasons (sonar) | Excellente en surface, aveugle derrière l'os et l'air |
+| IRM | **Caractérise** les tissus (protons) | Sépare deux tissus de même densité |
+# Radiographie standard | p. 3-7
+- Chaque point est la **sommation** de tout ce que le rayon a traversé. ★ Première image : la main de Mme Röntgen.
+- **4 densités**, du noir au blanc : air < graisse < eau (tissus mous) < calcium.
+- **2 incidences orthogonales** au minimum (face et profil). Une fracture n'est visible que si le faisceau est **tangent** au trait : sinon, incidences obliques.
+- **Excellente** pour l'os cortical. **Aveugle** pour la moelle osseuse ★, le cartilage, les ménisques, les ligaments ★ et les nerfs.
+- Une ostéolyse n'est visible qu'après **≈ 30 %** de perte osseuse. ★ Lésion lente : liseré de condensation ; lésion agressive : ostéolyse sans liseré.
+- **Thorax** : il y a du poumon derrière le cœur et dans les récessus. Un mamelon peut imiter un nodule : on refait le cliché avec un repère métallique.
+| Pincement de l'interligne | Focal | Global |
+| Cause | Usure de la zone de contrainte | Inflammation de tout le cartilage |
+| Diagnostic | **Arthrose** | **Arthrite** inflammatoire ou infectieuse |
+| Signes associés | Ostéophytes, géodes, condensation sous-chondrale | Érosions, déminéralisation |
+! Attention au mot « moelle » : Ici, moelle **osseuse** : rouge (hématopoïétique) ou jaune (graisseuse). La moelle **spinale** est dans le canal rachidien.
+# Produits de contraste | p. 7-10
+- On remplit une cavité pour la mouler. **Soustraction** = lacune : quelque chose occupe la place (tumeur, corps étranger). **Addition** = le produit sort (ulcère, fuite).
+- **Iode** : artériographie (artère), arthrographie (articulation : cartilage, ménisques, corps étrangers ★★★), saccoradiculographie (racines nerveuses), tube digestif.
+- **Baryte** : digestif, contre-indiquée si on suspecte une perforation. ★
+- L'artériographie reste indispensable pour **traiter** : dilatation, stent, embolisation.
+- **Risques de l'iode** : allergie (jusqu'au choc mortel), insuffisance rénale, myélome, biguanides (metformine : accumulation et acidose lactique si le rein lâche). Irradiation : prudence chez l'enfant et au 1er trimestre.
+# Scanner | p. 10-13
+- Le tube tourne autour du patient. **Spiralé** : la table avance en continu, on acquiert un **volume**, reconstruit dans tous les plans et en 3D (VRT).
+- Échelle de **−1000 (air) à +1000 UH** (os) ; **eau = 0**. ★★ Blanc = hyperdense, noir = hypodense.
+- L'œil ne voit que **16 à 32 gris** sur ≈ 2 000 : d'où le **fenêtrage**, réglage d'affichage sans nouvelle acquisition. ★
+- Coupes fines (≈ 1 mm) : peu d'effet de volume partiel ; lésions de 1 à 2 mm visibles. ★
+- **Référence pour l'os cortical et le bilan traumatique.** ★ Aveugle à la moelle osseuse ; cartilage invisible sans contraste.
+- **Arthroscanner** : cartilage et fissures. **Angioscanner** : iode dans une veine, artères opacifiées en ≈ 20 s, puis temps veineux et tardif. Une tumeur, « petite armée » à nourrir, est très vascularisée.
+# Échographie | p. 13-15
+- La sonde **émet et reçoit**. Temps de retour = **profondeur** ; onde modifiée = **nature** du tissu.
+- **Os** : tout est réfléchi → **cône d'ombre**. **Air** : arrête les ultrasons → gel obligatoire, abdomen météorisé difficile.
+- **Doppler** : vitesse des globules rouges, sténoses.
+- Meilleure indication : muscles, tendons (examen **dynamique**), **nerfs** (aspect en **nid d'abeilles**), épanchements (guide la ponction).
+- Sans irradiation, peu coûteuse, au lit du patient, mais **opérateur-dépendante**.
+# IRM | p. 15-18
+> Les protons (noyaux d'**hydrogène**) se comportent comme des aimants ; on mesure leur vitesse de retour à l'équilibre. On parle d'**intensité**, jamais de densité.
+| | T1 | T2 |
+| Eau, œdème, LCS | **Hypo** (noir) | **Hyper** (blanc) |
+| Graisse, moelle jaune | Hyper | Hyper |
+| Gadolinium | **Hyper** ★★★ | Inutile |
+| Os cortical | Noir | Noir |
+- **Fat sat** ★ : on éteint la graisse pour voir l'eau (T2 fat sat) ou le gadolinium (T1 fat sat injecté).
+- **Seule technique de la moelle osseuse** : métastases, myélome, ostéonécrose. Première intention pour **ménisques et ligaments croisés**.
+- **Compression médullaire : IRM en urgence.**
+- **Contre-indications** : pacemaker, défibrillateur, certaines valves mécaniques, **corps étranger métallique intra-oculaire**, implant cochléaire. Relatives : claustrophobie, agitation.
+# Tableau comparatif | p. 19
+| Structure | Radio | Scanner | Échographie | IRM |
+| Os cortical | ++ | **++++** | ± | + |
+| Cartilage, articulation | + (indirect) | + ; arthroscanner ++++ | + (épanchement) | +++ ; arthro-IRM ++++ |
+| Moelle osseuse | 0 | 0 | 0 | **++++** |
+| Vaisseaux | 0 ; artériographie +++ | + ; angioscanner +++ | +++ (Doppler) | +++ |
+| Muscles | ± | ++ | **++++** | +++ |
+| Nerfs | 0 | ± | **+++++** | ++++ |
+| Ionisant ? | Oui | Oui | Non | Non |
+# Que demander ? | p. 20
+| Je cherche | Je demande |
+| Une fracture | Radiographie, puis scanner |
+| Une métastase osseuse, un myélome | IRM |
+| Une lésion de ménisque ou de ligament | IRM |
+| Le cartilage, IRM impossible | Arthroscanner |
+| Un muscle, un tendon superficiel | Échographie |
+| Un petit nerf | Échographie ou IRM |
+| Une embolie pulmonaire, une sténose | Angioscanner |

@@ -1,0 +1,61 @@
+# Reconnaître une séquence | p. 2-6
+> Deux critères, dans cet ordre : **1.** substance grise / substance blanche ; **2.** le LCS des ventricules.
+| Séquence | Substance grise | Substance blanche | LCS | Graisse |
+| **T1** (contraste **anatomique**) | Hypo | Hyper | **Hypo** | Hyper |
+| **T2** (contraste **anti-anatomique**) | Hyper | Hypo | **Hyper** | Hyper |
+| **FLAIR** = T2 sans LCS ★★★ | Hyper | Hypo | **Annulé** | Hyper |
+| **T1 fat sat** = T1 sans graisse | Hypo | Hyper | Hypo | **Annulée** |
+- Vocabulaire : **hypo-, iso-, hypersignal** ; jamais « noir », « blanc » ni « densité ».
+- Repères constants : corticale osseuse en hyposignal partout ; graisse sous-cutanée en hypersignal en T1 et T2. La **myéline** n'a pas le signal de la graisse.
+- **FLAIR** : démasque les petites lésions du parenchyme, sans l'éblouissement du LCS.
+- **ARM TOF** : artères du **polygone de Willis**, **sans injection**. Ce n'est pas une artériographie.
+- **Diffusion** : mouvement de l'eau, image grise et floue. **Perfusion** : carte en couleurs du débit sanguin ; le cortex est plus irrigué que la substance blanche. ★★
+# Fabriquer le signal | p. 7-8
+>> **B0** : les protons s'alignent > **Onde de radiofréquence** : bascule à 90° > **Relaxation** : retour à l'équilibre, mesuré
+- On bascule à **90°** car, dans l'axe de B0, l'aimantation des protons est noyée : on ne mesure que dans le plan **transversal**. ★
+| | T1 | T2 |
+| Relaxation | **Longitudinale** (repousse) | **Transversale** (décroissance) |
+| Définition | Temps pour revenir à **63 %** ★ | Temps pour descendre à **37 %** |
+- Le contraste vient des **vitesses de relaxation** : LCS très lent ★★, graisse très rapide, substances grise et blanche proches l'une de l'autre.
+# TR et TE | p. 8-10
+: TR : intervalle entre deux impulsions ; il règle l'effet **T1**. ★★
+: TE : délai entre l'impulsion et le recueil du signal ; il règle l'effet **T2**. ★★
+| TR | TE | Pondération |
+| Court | Court | **T1** |
+| Long | Long | **T2** |
+| Long | Court | **Densité de protons** (utile en ostéo-articulaire) |
+| Court | Long | Sans intérêt |
+- Le signal est toujours un **mélange** : pondérer, c'est maximiser un effet et minimiser l'autre.
+# Un mécanisme par séquence | p. 11-16
+| Séquence | Mécanisme | Ce qu'elle montre |
+| **Écho de spin** | Impulsion de **180°** qui resynchronise les protons (le lièvre et la tortue) | Anatomie, sans effet des défauts du champ |
+| **T2*** (écho de gradient) | **Ne compense pas** : sensible au **fer** | **Sang en hyposignal** |
+| **FLAIR** | Inversion à 180°, puis départ quand le **LCS passe par zéro** (TI ≈ 2 200 ms) ★ | Lésions du parenchyme |
+| **STIR** | Même principe, réglé sur la **graisse** ★★ | Lésions cachées par la graisse |
+| **Diffusion** ★★ | Gradient de déphasage puis de rephasage : ne marche que si l'eau est **immobile** | **Infarctus en hypersignal** |
+| **TOF** | TR très court ; seuls les protons neufs du sang gardent du signal (**entrée de coupe**) ★ | Artères |
+| **Perfusion** ★★ | Suivi de la chute de signal T2* | Débit sanguin cérébral |
+## Pourquoi l'infarctus brille en diffusion
+>> Artère bouchée : plus d'O₂ > Plus d'ATP > **Pompe Na⁺/K⁺ ATPase** arrêtée > Na⁺ et eau entrent : **œdème cytotoxique** > Eau piégée, immobile : **hypersignal**
+= La diffusion est positive **dès les premières minutes**.
+# L'AVC | p. 17-20
+- **140 000 par an** en France ; 1re cause de handicap physique, 2e de démence, 3e de décès. **80 % ischémiques**, **20 % hémorragiques**.
+- La clinique **ne permet pas** de les distinguer et les traitements sont opposés : **IRM**, en moins de 10 min (« time is brain »).
+| Séquence | Question | Réponse |
+| **Diffusion** | Un infarctus ? Où ? | Hypersignal d'emblée |
+| **FLAIR** | Depuis quand ? | Normal : **moins de 3 h**. Se positive entre **3 h et 4 h 30** |
+| **ARM TOF** | Quelle artère ? ★ | Artère manquante ; occlusion proximale ou distale |
+| **T2*** | Du sang ? | Hémorragie, ou **thrombus** (petit point en hyposignal) |
+| **Perfusion** (option) | Quelle étendue ? | Zone hypoperfusée |
+- **Caillot proximal** : **thrombectomie mécanique**. **Caillot distal** : **fibrinolyse** (risque hémorragique). Association possible.
+- Hématome : pas de traitement spécifique ; contrôle de la pression artérielle.
+! Latéralité : La droite de l'image est la **gauche du patient**, et l'hémisphère gauche commande le **côté droit** du corps. Dans le cas du cours : artère cérébrale moyenne **gauche**, déficit de l'hémicorps **droit**.
+# Sécurité | p. 20-21
+- **L'aimant est toujours actif**, même sans image. IRM courantes : 1,5 à 3 T ; Lille : 7 T ; record : 11,7 T (Iseult).
+- **Effet missile** : tout objet ferromagnétique est projeté vers l'aimant. On vide ses poches ; téléphone et cartes hors service.
+| Matériel implanté | Risque |
+| Pacemaker, défibrillateur | Arrêt du dispositif, arrêt cardiaque |
+| Neurostimulateur | **Brûlure** cérébrale (effet antenne) |
+| Pompe à insuline | Dose déréglée : hypoglycémie sévère |
+| Corps étranger métallique de l'œil | Échauffement, déplacement |
+| Clous actuels en titane | Faible : non ferromagnétiques |

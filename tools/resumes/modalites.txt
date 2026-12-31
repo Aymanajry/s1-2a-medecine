@@ -1,0 +1,108 @@
+# De la demande au compte rendu | p. 1-5
+- **Transmission** : rayons X. **Émission** : médecine nucléaire. **Réflexion** : ultrasons. ★ **Résonance** : IRM. Radio, échographie, IRM = surtout **forme** ; médecine nucléaire = **fonction**.
+- **Imagerie en coupes** plutôt que planaire, **numérique** plutôt qu'analogique. ★
+>> **Clinicien** : demande écrite, question précise > **Imageur** : justifie, optimise, peut refuser ou changer > **Examen** > **Compte rendu** : obligatoire, adressé au demandeur
+- **Demande** : identité, motif et question, urgence, contre-indications, antécédents, gestes prévus, téléphone.
+- Un examen qui **ne change pas la prise en charge** n'est pas justifié.
+- **Le motif change tout.** Ganglions du thorax : la TEP ne sait pas dire s'il s'agit d'un lymphome, d'une tuberculose ou d'une sarcoïdose (tous fixent), mais elle peut désigner le ganglion le plus facile à **biopsier**.
+- Radiologie et médecine nucléaire sont **deux spécialités distinctes** ; l'échographie est partagée (cardiologues, gynécologues).
+- **Compte rendu** : identité, motif, technique et **dosimétrie** (PDS en radio ; CTDI et PDL au scanner ; activité en médecine nucléaire), résultats, conclusion.
+- **Annonce** : ni mensonge, ni brutalité ; dire ce qui reste à confirmer.
+# Produire les rayons X | p. 5-6
+- **Röntgen, 1895.** **Tube de Coolidge** : cathode chauffée → électrons accélérés par la tension → anode en **tungstène (Z = 74)**.
+- **Freinage** par les noyaux : spectre **continu**. **Fluorescence** (réarrangement électronique) : spectre de **raies**.
+- **≈ 98 % de l'énergie part en chaleur** : anode tournante. **Φ = K · I · U² · Z**.
+- Des **filtres** retirent les photons de très basse énergie, qui irradieraient la peau sans participer à l'image.
+| Réglage | Agit sur |
+| **mAs** (intensité × temps) | **Quantité** de photons |
+| **kV** (tension) | **Énergie** : pénétration, contraste |
+- À quantité égale, on préfère **monter les mA et raccourcir le temps** : moins de flou de mouvement.
+# Atténuation et contraste | p. 6-11
+- **N = N₀ · e^(−μx)** : μ dépend du tissu et de l'énergie.
+- **Contraste** : C = (X1 − X2) / (X1 + X2). Nul si les deux signaux sont égaux.
+- Pour une tension de 100 kV, l'énergie **moyenne** des photons n'est que de 30 à 35 keV ; 100 keV est le maximum.
+- **Basse énergie** : meilleur contraste, mais **plus de dose** → **mammographie (20-30 keV)**. Haute énergie : tout traverse, peu de contraste.
+- **Mammographie** : sein comprimé, deux incidences ; distingue graisse, glande et **microcalcifications**. Très bonne résolution spatiale.
+- **Contrastes naturels** : air / tissus mous (poumon) ; os / tissus mous. **Opacité** = blanc ; **clarté** = noir.
+| Produit | Usage | Précautions |
+| **Baryte** | Tube digestif seulement, jamais injectée | **Interdite si risque de perforation** ★ ; fécalome |
+| **Iode** | Vaisseaux ★, urines, articulations, scanner | **Allergie, rein, thyroïde, metformine** |
+| Iodés hydrosolubles | Voie orale | À choisir si perforation suspectée |
+- **Double contraste** : la baryte tapisse la paroi, l'air la dilate ; les lésions de la muqueuse deviennent visibles.
+- **Examens à l'iode** : phlébographie (veines), artériographie et coronarographie (artères), urographie intraveineuse, cystographie rétrograde, arthrographie.
+## Effets indésirables de l'iode
+- **Allergie** : immédiate (choc parfois mortel) ou tardive (urticaire, peu grave). On change de produit ou on prémédique.
+- **Rein** : vérifier la fonction rénale **avant** toute injection ; hydrater si elle est limitée. **Metformine** : suspendue autour de l'injection.
+- **Chaleur et goût métallique** : normaux, liés à l'osmolarité. L'allergie vise le **produit**, pas l'iode.
+- L'iode **sature la thyroïde** : fausse une scintigraphie ou un traitement par iode 131 pendant des semaines. ★
+- **Reflux vésico-urétéral** : à la cystographie, le produit remonte vers le rein ; infections, puis perte de fonction rénale.
+# Former l'image | p. 11-17
+- **Grille anti-diffusante** : arrête les photons diffusés (flou, bruit).
+- **Atténuation = absorption + diffusion.** Un photon diffusé a changé de direction : son information est fausse.
+- **Film argentique** (historique) : cristaux de bromure d'argent ; l'**écran renforçateur** réduit la dose mais étale le point. Fidèle seulement dans sa zone linéaire.
+- **Amplificateur de brillance** : image en direct, bien moins irradiante que la **radioscopie directe, interdite**. Bloc, stent.
+>> **RX** → lumière faible > Lumière → **électrons** > Électrons **accélérés et concentrés** > Électrons → **lumière intense**
+- **Détecteur numérique** : le photon X crée des **paires électron-trou**, en nombre proportionnel à son énergie.
+- Signal d'un pixel = **nombre de photons × énergie** de chacun.
+- **Système EOS** (Charpak) : debout, face et profil ensemble, très faible dose, squelette en 3D ; étude de la statique du dos.
+- **Pixel** = 2D ; **voxel** = volume (valeur moyenne). Matrice plus grande : image plus fine. 256 gris suffisent. **DICOM** : norme d'image ; **PACS** : archivage.
+- **Agrandissement** : augmente quand l'objet est loin du film. Parades : coller l'organe, **téléradiographie** (tube éloigné).
+- **Déformation** : hors de l'axe du faisceau, un objet rond devient une **ellipse**.
+- **Signe de la silhouette** : le contour commun s'efface si les deux structures ont **la même densité** et sont **dans le même plan**.
+| Flou | Parade |
+| Géométrique (foyer non ponctuel) | Foyer petit, objet près du film |
+| Cinétique (mouvement) | Apnée, temps court |
+| Diffusés | Grille |
+| Détection (écran, cristaux) | Cristaux et pixels petits |
+- **Bilan de la radiographie** : disponible, peu chère, excellente résolution ; mais irradiante, structures superposées, tissus mous mal distingués. Pour le digestif, l'**endoscopie** l'a remplacée (biopsies possibles).
+# Le scanner | p. 18-27
+- **Hounsfield**, Nobel 1979. Tube et détecteurs tournent ; chaque angle donne un **profil de densité**.
+- Ancêtre : la **tomographie conventionnelle**. Source et détecteur bougent en sens opposés ; seul le plan choisi reste net. Abandonnée.
+- **Problème inverse** (Radon). **Rétroprojection filtrée** : on étale les sommes, puis on filtre ; artéfacts en étoile. **Itérative** : essais corrigés en boucle ; meilleure image, **moins de dose**.
+## L'exemple chiffré du cours
+>> Sommes par ligne et colonne : **45, 90, 45** > **Épandage** sur 3 cases : 15, 30, 15 > On **additionne** : coins 30, côtés 45, centre 60 > **Filtrage** (− 20) : 10, 25, **40** = l'objet réel
+## Les évolutions
+- **Contacts glissants** (rotation continue) → **hélicoïdal** → multibarrettes ; ≈ ¼ s par tour.
+- **Pas (pitch)** élevé : plus rapide, moins irradiant, moins détaillé. Il ne règle **pas** l'épaisseur de coupe. ★
+- **UH** : air **−1000**, eau **0** ★★★, graisse ≈ −100, tissus mous +15 à +60, os ≈ **+1000**. ★
+- **Lecture depuis les pieds** : la droite du patient est à gauche de l'image. **Fenêtre** = affichage, sans nouvelle dose.
+- **Topogramme** : repérage à plat ; fixe la zone et adapte la dose au morphotype.
+## Déroulement d'un scanner
+>> Justification > Rein, allergie, grossesse > Voie veineuse > Topogramme > Acquisitions, moins d'une minute > Reconstructions
+- **Temps** artériel (aorte très blanche), veineux, tardif : l'injection est toujours **intraveineuse**. **Filtre mou** : tissus mous ; **filtre dur** : os, poumon.
+| Artéfact | Cause | Parade |
+| **Durcissement** | Photons de basse énergie arrêtés d'abord | Bras levés |
+| **Métal** | Prothèse : traînées en étoile | Logiciel |
+| **Mouvement** | Respiration, cœur | Apnée |
+| **Volume partiel** | Moyenne dans le voxel | Coupes fines |
+- **Coupes fines, pas faible, mAs élevés** : meilleure image, mais plus de dose. Le scanner couplé à la médecine nucléaire est moins dosé (÷ 4) : insuffisant pour un diagnostic radiologique.
+
+| Examen | Dose du cours |
+| Radiographie du thorax | **0,1 mSv** |
+| Scanner du crâne | 2,4 mSv |
+| Scanner du thorax ou de l'abdomen | **10 mSv** |
+- **Première source d'irradiation médicale.** Repère du professeur : 2,5 mSv par an d'irradiation naturelle. ★
+# La médecine nucléaire | p. 27-36
+- **Radiopharmaceutique** = **molécule** (choisit la cible) + **radionucléide** (permet de voir ou de traiter). Même F-18, molécules différentes : images différentes.
+- **Bon traceur** : **indiscernable** de la molécule tracée et **sans effet** sur la fonction (quelques nanogrammes).
+- **Thyroïde** : nodule **froid** = risque de cancer plus élevé ; nodule **chaud** = hyperthyroïdie possible. Fixation globale faible : hypothyroïdie ou saturation par l'iode.
+| Émission | Rôle | Exemples |
+| **α** | Thérapie | Radium 223 (métastases osseuses de la prostate) |
+| **β−** | Thérapie | Iode 131, lutétium 177, yttrium 90 (β− pur : ambulatoire) |
+| **β+** | Diagnostic (TEP) | Fluor 18, gallium 68 |
+| **γ** | Diagnostic (gamma-caméra) | Technétium 99m |
+- **Entourage** : un β− pur n'irradie que le patient (ambulatoire). Avec un γ associé (iode 131), hospitalisation possible de quelques jours en chambre radioprotégée.
+- **Lecture** : l'**hyperfixation** se voit facilement, l'**hypofixation** moins bien. Il faut connaître la biodistribution normale.
+- **Théranostique** : même vecteur pour voir, puis traiter. **Prostate** : PSMA-Ga-68 puis **PSMA-Lu-177** (6 cures, toutes les 6 semaines). **Neuroendocrine** : analogues de la somatostatine (4 cures, toutes les 8 semaines).
+- **Métastases osseuses** : diphosphonates-technétium pour voir, **samarium** (β−) pour **soulager la douleur**. On vérifie toujours la fixation avant de traiter.
+- **Scintigraphie osseuse** plutôt que TEP au fluorure : image moins fine, mais moins chère et plus disponible.
+## La gamma-caméra
+>> **Collimateur** : direction ★ > **NaI(Tl)** : γ en lumière ★ > **Photocathode** : lumière en électrons > **Dynodes** : × 6 à 8 chacune > **X, Y** = barycentre ; **Z** = énergie ★
+- **Trous parallèles** : usage général. **Sténopéique (pin-hole)** : agrandit, petits organes (thyroïde) ★. Trous fins et longs : résolution ; larges : sensibilité.
+- **Z n'est pas une profondeur** : c'est l'énergie absorbée, qui permet de séparer deux isotopes.
+- **TEP** : meilleure résolution et sensibilité ★★★, mais plus chère. **Hybrides** (TEMP-TDM, TEP-TDM) : fonction + localisation.
+- **Réglementation** : c'est un **médicament** (AMM, **ANSM**) **radioactif** (**ASNR**).
+- **Sonde peropératoire** : retrouve le **ganglion sentinelle** pendant l'opération.
+# Choisir l'examen | p. 37-38
+>> Anatomie ou **fonction** ? > Un examen **non irradiant** suffit-il ? > Le résultat **changera-t-il** la prise en charge ?
+= Le bon examen n'est pas le plus performant : c'est celui qui **répond à la question avec le moindre risque**.

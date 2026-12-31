@@ -425,13 +425,13 @@ function startSession(ids, mode, title){
 /* ---------- vues ---------- */
 const done = id => (P[id]?.lu || !byId[id]?.n) && P[id]?.qcm;
 const pl = (n,m) => `${n} ${m}${n>1?'s':''}`;
-const cnt2 = cs => { const f = cs.filter(c=>c.n), a = cs.length - f.length; return [f.length ? pl(f.length,'fiche')+' · '+pl(f.reduce((x,c)=>x+c.n,0),'page') : '', a ? pl(a,'sujet')+' d’annales' : ''].filter(Boolean).join(' · '); };
+const cnt2 = cs => { const f = cs.filter(c=>c.n && !/^res-/.test(c.id)), a = cs.filter(c=>!c.n).length; return [f.length ? pl(f.length,'fiche')+' · '+pl(f.reduce((x,c)=>x+c.n,0),'page') : '', a ? pl(a,'sujet')+' d’annales' : ''].filter(Boolean).join(' · '); };
 function subjCourses(s){ return C.filter(c => c.s === s); }
 
 function home(){
-  const total = C.reduce((a,c)=>a+c.n,0);
+  const CF = C.filter(c=>!/^res-/.test(c.id)), total = CF.reduce((a,c)=>a+c.n,0);
   const last = P._last && byId[P._last];
-  const fini = C.filter(c=>done(c.id)).length;
+  const fini = CF.filter(c=>done(c.id)).length;
   const due = dueToday().length, ne = errCount();
   $('#view').innerHTML = `
   <section class="hero"><div class="wrap">
@@ -439,10 +439,10 @@ function home(){
     <p>Lis la fiche, fais ses QCM, puis laisse le planning te rappeler de la relire à J+1, J+7 et J+30. La banque de QCM mélange toutes les matières pour tes examens blancs.</p>
     <div class="stats">
       <div><b>${Object.keys(SUBJ).length}</b><span>matières</span></div>
-      <div><b>${C.filter(c=>c.n).length}</b><span>fiches de cours</span></div>
+      <div><b>${CF.filter(c=>c.n).length}</b><span>fiches de cours</span></div>
       <div><b>${total}</b><span>pages</span></div>
       <div><b id="nbq">…</b><span>QCM dans la banque</span></div>
-      <div><b>${fini}/${C.length}</b><span>fiches lues + QCM faits</span></div>
+      <div><b>${fini}/${CF.length}</b><span>fiches lues + QCM faits</span></div>
     </div>
     ${last ? `<a class="resume" href="#c-${last.id}${P[last.id]?.page>1?'-p'+P[last.id].page:''}">Reprendre : ${esc(last.t)} →</a>` : ''}
   </div></section>
@@ -452,7 +452,7 @@ function home(){
     <a class="tool ${ne?'hot':''}" href="#banque" data-err="1"><b>${ne}</b><span>question${ne>1?'s':''} ratée${ne>1?'s':''} à refaire</span><em>Revoir mes erreurs →</em></a>
   </div>
   <div class="wrap grid">${Object.entries(SUBJ).map(([k,s])=>{
-    const cs = subjCourses(k), d = cs.filter(c=>done(c.id)).length, rv = cs.filter(c=>P[c.id]?.revoir).length;
+    const cs = subjCourses(k).filter(c=>!/^res-/.test(c.id)), d = cs.filter(c=>done(c.id)).length, rv = cs.filter(c=>P[c.id]?.revoir).length;
     const pc = cs.length ? Math.round(d/cs.length*100) : 0;
     return `<a class="subj" href="#m-${k}">
       <div class="ring" style="--p:${pc}%"><b>${pc} %</b></div>
@@ -470,13 +470,13 @@ function chips(c){
   return `<div class="chips">${c.n?`<span class="chip ${p.lu?'on':''}">Fiche lue</span>`:''}<span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
 }
 const ANV=['viro','parasito','ssh','bmcp']; // matières avec une section Annales, même vide
-const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
-function ckind(c){return /^fa-/.test(c.id)?'fa':/^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
+const KGR=[['cours','Cours'],['ed','ED'],['res','Résumés par chapitre'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
+function ckind(c){return /^res-/.test(c.id)?'res':/^fa-/.test(c.id)?'fa':/^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
 function subject(k){
   const s = SUBJ[k]; if(!s) return home();
   const cs = subjCourses(k);
   $('#view').innerHTML = `<section class="shead"><div class="wrap">
-    <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.some(c=>c.n)?cs.filter(c=>c.n).length+' fiches de cours':'Biochimie, biologie cellulaire et imagerie · '+pl(cs.length,'sujet')+' d’annales'}</span>
+    <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.some(c=>c.n)?cs.filter(c=>c.n&&!/^res-/.test(c.id)).length+' fiches de cours':'Biochimie, biologie cellulaire et imagerie · '+pl(cs.length,'sujet')+' d’annales'}</span>
     <div style="margin-top:12px"><button class="btn q" id="subjq">S’entraîner sur toute la matière</button></div></div></section>
     ${KGR.map(([kk,lab])=>{const g=cs.filter(c=>ckind(c)===kk);if(!g.length&&kk==='annales'&&ANV.includes(k))return `<h2 class="kgr">Annales <span>(0)</span></h2><div class="wrap list"><p class="empty">Section prête : les sujets arrivent bientôt.</p></div>`;return g.length?`<h2 class="kgr">${lab} <span>(${g.length})</span></h2><div class="wrap list">${g.map((c,i)=>`
       <div class="row"><div class="num">${i+1}</div>
@@ -726,7 +726,7 @@ function plan(){
   const soon = rows.filter(x => x.d != null && x.d > t0 && x.d <= t0 + 14*DAY).sort((a,b)=>a.d-b.d);
   const later = rows.filter(x => x.d != null && x.d > t0 + 14*DAY).sort((a,b)=>a.d-b.d);
   const fin = rows.filter(x => x.d == null);
-  const notRead = C.filter(c => c.n && !P[c.id]?.lu).length;
+  const notRead = C.filter(c => c.n && !/^res-/.test(c.id) && !P[c.id]?.lu).length;
   const line = (x, isDue) => {
     const late = isDue ? Math.round((t0 - x.d)/DAY) : 0;
     return `<div class="row"><div class="num">J+${STEPS[x.p.rev||0]}</div>

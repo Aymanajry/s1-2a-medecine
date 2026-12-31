@@ -1,0 +1,55 @@
+# Le scanner en pratique | p. 2-3
+- Source de rayons X et détecteurs, à 180°, tournent autour du patient pendant que la table avance : **acquisition volumique**.
+- Coupes natives **axiales** très fines (0,25 à 0,6 mm) ; les plans coronal et sagittal sont calculés ensuite.
+- Thorax-abdomen-pelvis en **moins de 10 s** : peu d'artéfacts, possible chez un patient agité (impossible en IRM).
+- Examen indolore mais **irradiant** : scanner abdominal ≈ **5 ans** d'irradiation naturelle.
+# Réflexe 1 : scanner ou IRM ? | p. 3
+| Corticales osseuses | Technique | Pourquoi |
+| **Blanches** | Scanner | Le calcium arrête les rayons X |
+| **Noires** | IRM | Ni eau ni graisse, donc pas de signal |
+> L'air est noir dans les deux cas : il ne permet pas de conclure. **Seul l'os répond.**
+# Les unités Hounsfield | p. 4, 7-8
+> **UH = 1000 × (atténuation du tissu − atténuation de l'eau) / atténuation de l'eau** ★★
+| Air | Graisse | Eau | Foie | Os cortical |
+| −1000 | ≈ −80 | 0 | ≈ +50 | ≈ +1000 et plus |
+- Eau et air sont fixés **par définition** : l'échelle est la même sur tous les scanners calibrés. L'IRM n'a pas d'équivalent.
+- **Hyperdense / hypodense** : toujours **par rapport à l'organe normal** qui contient la lésion. ★★
+- **Stéatose** : la graisse abaisse la densité du foie, qui devient **moins dense que la rate**. ★
+# Le fenêtrage | p. 4-7
+- ≈ 2 000 densités acquises, **16 à 32 gris** visibles : on choisit la plage affichée, à la souris, sans réirradier.
+- **Centre** : densité du gris moyen. **Largeur** : nombre total d'UH entre noir et blanc.
+>> **Noir** en dessous de C − L/2 > **Gris** entre les deux > **Blanc** au-dessus de C + L/2
+| Fenêtre | Effet | Usage |
+| **Étroite** | Amplifie les petits écarts ★ | Foie, cerveau, tissus mous |
+| **Large** | Montre tout, écrase les écarts | Os, poumon ★, recherche d'air |
+! Exercice type : Centre 110, largeur 350 : noir en dessous de 110 − 175 = **−65 UH**. Graisse (−80) et air (−1000) sont noirs tous les deux ★★ : ce réglage ferait **manquer un pneumopéritoine**.
+# Sans injection | p. 9-11
+> Possible quand le **contraste spontané** suffit.
+| Indication | Ce qui se voit |
+| **Nodule pulmonaire** | Tissu sur fond d'air. S'il se prolonge sur les coupes voisines, c'est un vaisseau |
+| **Fracture** | Interruption de la corticale blanche |
+| **Hématome cérébral récent** ★ | Sang frais **hyperdense** (l'eau est résorbée, les cellules restent) |
+| **Pneumopéritoine** | Air derrière la paroi antérieure et le lobe gauche du foie = **perforation** ; **élargir la fenêtre** |
+| **Colique néphrétique** | Calcul calcifié hyperdense |
+| **Hernie discale lombaire** | Visible, mais l'IRM est meilleure |
+- Même coupe de crâne : fenêtre étroite → l'hématome ; fenêtre large → la fracture. ★
+# Le produit de contraste iodé | p. 11-12
+- Une cellule tumorale atténue **comme** une cellule normale : sans injection, on ne la voit presque pas. ★★
+- Voie veineuse, **100 à 200 ml à 3 ml/s** ★ ; iode fixé sur une macromolécule. Il diffuse dans l'interstitium, **sauf dans l'encéphale**. Élimination **rénale**, presque complète en 30 min.
+>> **0 s** : veine du bras > **15 s** : cœur droit > **25 s** : cœur gauche > **30 s** : aorte > **35 s** : temps **artériel** > **60-120 s** : temps **portal** > **2-20 min** : temps **tardif**
+# Réflexe 2 : injecté ou non ? | p. 12-13
+> On compare l'**aorte aux muscles**. Même densité : **non injecté**. Aorte nettement plus blanche : **injecté**.
+# Quand injecter ? | p. 13-14
+- **Toute pathologie vasculaire** : un thrombus a la densité du sang. L'**angioscanner thoracique** est la référence de l'**embolie pulmonaire** (lacune dans l'artère).
+- **Presque toute pathologie tumorale**, dont la recherche de métastases hépatiques.
+- **Complications post-opératoires** : abcès, collections.
+- **Encéphale** : la **barrière hémato-encéphalique** normale bloque le produit. Une lésion la rompt et se rehausse ; acquisition **≈ 10 min** après l'injection.
+# Le foie | p. 15-16
+> Le foie reçoit la **veine porte (2/3)** et l'**artère hépatique (1/3)** ; ses tumeurs, **l'artère seulement**.
+| Tumeur | Quand la voir ? | Aspect | Exemple |
+| **Hypervasculaire** | Temps **artériel** ★ | **Hyperdense** | **Hépatocarcinome** sur cirrhose, HNF |
+| **Hypovasculaire** | Temps **portal** : le foie est au maximum ★ | **Hypodense** | **Métastases** |
+# Dangers et bonnes pratiques | p. 16-18
+- **Rayons X** : risque de cancer radio-induit, surtout si les scanners se répètent ; éviter chez la femme enceinte.
+- **Iode** : allergie rare mais parfois mortelle ; aggravation d'une **insuffisance rénale** (« tout ou rien »).
+- Toujours décrire la **technique** et le **plan de coupe** ; toujours préciser l'**indication** : une colique néphrétique se cherche sans injection, une métastase avec.
