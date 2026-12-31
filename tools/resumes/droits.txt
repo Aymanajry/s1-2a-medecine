@@ -1,0 +1,65 @@
+# L'idée du cours | p. 2-5
+= Un **droit du patient** est le miroir d'une **obligation du médecin**. Tous ces droits reposent sur la **dignité**.
+| Date | Texte | Apport |
+| **1936** | Arrêt **Mercier** | La relation de soins est un **contrat** |
+| **4 mars 2002** | Loi **Kouchner** | **Droits des malades** : information, consentement, dossier |
+| **2005** | Loi **Leonetti** | Refus de l'**obstination déraisonnable** |
+| **2016** | Loi **Claeys-Leonetti** | **Sédation profonde** ; directives anticipées **contraignantes** |
+| **26 mai 2026** | Soins palliatifs | Accès pour **tous**, plus tôt |
+| **18 août 2026** | **Aide à mourir** | Nouveau droit, sous conditions |
+- **Souffrance** remplace **douleur** : on inclut le **psychique**. Elle doit être **prévenue, prise en compte, évaluée et traitée**, en toutes circonstances.
+# Fin de vie : arrêter les traitements | p. 6-8
+: Obstination déraisonnable : traitements **inutiles**, **disproportionnés**, ou qui ne font que **maintenir artificiellement** la vie.
+- La **limitation ou l'arrêt des traitements** est une **décision médicale**, prise après **procédure collégiale**, sur des éléments **médicaux et non médicaux**.
+>> Directives anticipées > Personne de confiance > Famille, proches
+- Cet ordre sert à retrouver la **volonté** du patient qui ne peut plus s'exprimer (affaire **Vincent Lambert**).
+! Piège : le patient peut **refuser** un traitement, mais **ne peut pas exiger** un traitement déraisonnable.
+# Trois dispositifs à distinguer | p. 8-13
+| | **Sédation profonde et continue** | **Soins palliatifs** | **Aide à mourir** |
+| But | **Soulager** : dormir jusqu'au décès | **Accompagner** | **Provoquer la mort** à la demande |
+| Loi | 2016 | 26 mai 2026 | 18 août 2026 |
+| Clause de conscience | Non | Non | **Oui** |
+
+| Sédation : deux hypothèses | |
+| **1.** Décès proche à court terme | **et** souffrance **réfractaire** |
+| **2.** Le patient **arrête** un traitement | **et** risque une souffrance **insupportable** |
+
+| Aide à mourir : **cinq conditions**, toutes nécessaires | |
+| **1. Âge** | 18 ans ou plus |
+| **2. Lien avec la France** | Français, ou résidence **stable et régulière** |
+| **3. Maladie** | **Grave et incurable**, pronostic vital engagé, phase **avancée ou terminale** |
+| **4. Souffrance** | **Réfractaire** ou **insupportable** |
+| **5. Volonté** | **Libre et éclairée**, jusqu'au dernier moment |
+- La personne **s'administre** le produit ; un médecin ou un infirmier le fait si elle en est **physiquement incapable**.
+- Un soignant peut **refuser**, mais il **informe sans délai** et donne le nom de professionnels disponibles.
+# Information et dossier | p. 13-15
+- Information **loyale, claire, appropriée**, à l'**oral**, en entretien **individuel**.
+- Elle porte sur les risques **fréquents ou graves** normalement prévisibles, les alternatives et les **frais**.
+- **C'est au médecin de prouver** qu'il a informé, **par tout moyen** : il écrit tout dans le **dossier**. ★
+| Limite | Exemple |
+| **Urgence** | Il faut agir vite |
+| **Impossibilité matérielle** | Coma |
+| **Impossibilité psychologique** | Le patient refuse de savoir |
+
+| Dossier médical | Délai |
+| Avant toute communication | **48 heures** au minimum |
+| Réponse | **8 jours** |
+| Informations de plus de **5 ans** | **2 mois** |
+- **Ayants droit** d'un patient décédé, trois motifs : **causes de la mort**, **mémoire** du défunt, **faire valoir ses droits**.
+# Consentement | p. 15-18
+= **Aucun acte** sans consentement **libre et éclairé**, **retirable à tout moment**. ★
+- **Refus de soins** : informer des conséquences, faire **réitérer** la demande si la vie est en danger, puis **respecter**. Depuis 2016, on n'a plus à « convaincre ».
+| Cas particulier | Règle |
+| **Don d'organes** ★ | Consentement **présumé** ; refus par **tout moyen**. Don **gratuit** et **anonyme** |
+| **Majeur protégé** sans représentation | Il consent **seul** |
+| **Majeur protégé** représenté, apte | On cherche **son** consentement, avec aide |
+| **Majeur protégé** représenté, inapte | Le **protecteur** autorise ; en cas de conflit, le **juge** |
+| **Mineur** | Les **parents** consentent ; on cherche aussi son accord |
+| **Mineur** qui veut le secret | Soins possibles s'il est **accompagné d'un majeur** de son choix |
+! Don d'organes : on demande aux proches **ce que voulait le défunt**, pas leur propre avis. ★
+# Prévoir sa volonté | p. 18-20
+| | **Directives anticipées** | **Personne de confiance** |
+| Qui | Toute personne **majeure** | Désignée **par écrit** |
+| Durée | **Sans limite**, modifiables | Révocable |
+| Force | **S'imposent** au médecin | Donne un **avis**, qui **prime** sur celui des proches |
+| Limite | **Urgence vitale**, ou directives **manifestement inappropriées** | **Ne consent jamais** à la place du patient |

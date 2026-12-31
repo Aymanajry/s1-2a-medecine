@@ -1,0 +1,84 @@
+# L'idée du cours | p. 1-3
+= Une connaissance médicale ne change **pas d'un seul coup**. L'exemple est la **circulation du sang**, de Galien à **Harvey (1628)**.
+| Repère | Ce qui se passe |
+| **Ve-IVe siècle av. J.-C.** | **Hippocrate** : on soigne sans ouvrir les corps |
+| **IIIe siècle av. J.-C.** | **Alexandrie** : première dissection humaine |
+| **IIe siècle** | **Galien** : un système qui domine plus de mille ans |
+| **1543** | **Vésale** : la Fabrica |
+| **1628** | **Harvey** : le sang circule |
+| **1962** | **Kuhn** : les révolutions scientifiques |
+| **2002** | **Loi Kouchner** : droits des malades |
+- **Canguilhem** : les ruptures sont **partielles**. Une théorie est un tissu où des fils neufs se mêlent à des fils anciens.
+# L'Antiquité avant Galien | p. 3-6
+| | **Hippocratiques** | **Aristote, Dioclès** | **Hérophile, Érasistrate** |
+| Dissection | **Aucune** chez l'homme | **Animale** | **Humaine**, à Alexandrie ★ |
+| But | Soigner par le **régime** | Connaître | Connaître pour soigner |
+| Cœur | Organe **respiratoire** | Source de **chaleur** | Étudié avec le **pouls** |
+| Artères et veines | Non classées | Non séparées | **Distinguées** |
+- Avant la dissection, on raisonnait par **analogie** avec l'animal (boucherie) ou avec des objets. ★
+- **Théorie des humeurs** : elle explique le **visible** (les signes) par l'**invisible** (les liquides du corps). ★
+| Pourquoi la dissection humaine s'arrête | |
+| **Contexte** | La situation politique change |
+| **Méthode** | Un cadavre renseigne-t-il sur le vivant ? |
+| **Utilité** | Aucun bénéfice pour les **soins** |
+# Galien : trois organes, trois réseaux | p. 6-10
+| Organe ★ | Ce qui part | Fonction |
+| **Foie** | **Sang veineux**, sombre | **Nutrition** |
+| **Cœur gauche** | **Sang artériel**, clair, mêlé au **pneuma** | **Chaleur, vie** |
+| **Cerveau** | **Pneuma psychique**, par les nerfs | **Sensation, mouvement** |
+- **Liens** : le sang passe du cœur droit au cœur gauche par les **pores du septum**, puis au cerveau par le **rete mirabile**. ★
+- Modèle de l'**irrigation** : le sang est **fabriqué, distribué, consommé**. Il ne revient pas.
+| Erreur de Galien | Explication ★ |
+| **Pores du septum** | Exigés par sa **théorie** : il faut un passage |
+| **Rete mirabile** chez l'homme | **Analogie** : il existe chez des animaux qu'il dissèque |
+! Vocabulaire : on nommait les vaisseaux selon leur **contenu et leur paroi**, pas selon le sens du sang. **Veine artérieuse** = **artère pulmonaire** ; **artère veineuse** = **veines pulmonaires**. ★
+# Du Moyen Âge à la Renaissance | p. 10-13
+: Obstacle épistémologique (Bachelard) : **connaissance déjà acquise** et trop familière, qui **empêche** la connaissance d'avancer. Ce n'est pas une ignorance. Exemple : le système de Galien. ★★
+| Auteur | Ce qu'il apporte | Ce qui reste de Galien |
+| **Ibn an-Nafis** (XIIIe siècle) ★ | **Pas de pores** : passage par les **poumons** | Texte sans effet en Occident |
+| **Mondino** (vers 1315) | Dissections publiques à Bologne | Le corps **illustre** le livre |
+| **Vésale** (1543) | Dissèque lui-même ; images ; **300 erreurs** relevées | La physiologie |
+| **Servet, Colombo** ★ | Passage par les **poumons** | Le foie, source du sang |
+| **Acquapendente** | Décrit les **valvules veineuses** | Il y voit des **écluses** qui ralentissent le sang ★ |
+! Idée reçue : l'**Église n'a pas interdit** la dissection.
+# Harvey, 1628 | p. 13-18
+| Argument | Ce qu'il montre |
+| **Le cœur est une pompe** | Il agit en se **contractant** (systole) |
+| **Les artères sont passives** | Elles gonflent sous la pression du sang |
+| **Les valvules** | Le sang veineux va **vers le cœur** : sens unique (garrot) |
+| **Le calcul** ★ | Environ **250 L par heure** : ni l'alimentation ni le foie ne peuvent en produire autant |
+= Pompe + sens unique + quantité = le **même sang** repasse : **circuit fermé**.
+- **Ce qui manque** : les **capillaires**, vus par **Malpighi en 1661**.
+- **Harvey reste galéniste** : il veut corriger Galien, et continue la **saignée**. Sa découverte ne change pas les soins.
+- La saignée est mise en doute au XIXe siècle par **Louis**, avec des **chiffres**.
+- **Santorio** pèse ce qu'il mange et rejette : compter ne suffit pas, c'est le **cadre** qui donne son sens au chiffre.
+# Popper et Kuhn | p. 18-22
+| | **Popper** (1934) | **Kuhn** (1962) |
+| Question | Qu'est-ce qui est **scientifique** ? | Comment la science **change**-t-elle ? |
+| Réponse | Ce qui peut être **réfuté** | Par **paradigmes** successifs |
+| Exemple | Relativité : oui. Psychanalyse : non | De Ptolémée à Kepler |
+>> Paradigme > Science normale > Anomalies > Crise > Révolution
+: Paradigme : théories, instruments et techniques **partagés**, qu'on ne discute pas.
+: Crise : les **anomalies s'accumulent** et ne se laissent plus résoudre. Issues : l'ancien cadre **absorbe** l'anomalie, on la **met de côté**, ou un **nouveau paradigme** s'impose. ★
+: Incommensurabilité : deux paradigmes n'ont **pas de mesure commune**. Le progrès existe **à l'intérieur** d'un paradigme.
+| Les valvules veineuses ★ | Acquapendente | Harvey |
+| Ce qu'il voit | Des valvules | **Les mêmes** valvules |
+| Ce qu'il comprend | Des **écluses** : l'irrigation est sauvée | Un **sens unique** : circuit |
+| Explication | **Bachelard** : obstacle épistémologique | **Kuhn** : changement de paradigme |
+# Le sida, maladie et histoire | p. 22-26
+>> 1987 : AZT > 1996 : multithérapies > Effet Lazare > Maladie chronique
+| | **Avant** | **Après** |
+| Malade | **Objet** de soins (paternalisme) | **Acteur**, malade expert |
+| Associations | Dirigées par des **notables** | Dirigées par les **malades** (Act Up) ★ |
+| Règles | Déontologie | **Droits** : loi du **4 mars 2002** ★ |
+: Savoir profane : savoir tiré de l'**expérience** de la maladie. Il complète le savoir médical.
+: Malade expert (Epstein) : vécu **et** connaissances biomédicales acquises.
+: Démocratie sanitaire : les usagers ont des **droits** et **participent** aux décisions. ★
+: Pathocénose (Grmek) : la fréquence d'une maladie **dépend des autres maladies** de la population. **Rupture** : cet équilibre change. ★
+- **Progrès médicaux qui ont aidé le sida** ★ : recul des maladies bactériennes grâce aux **antibiotiques**, **produits sanguins mélangés**, **seringues** réutilisées.
+| Hacking : X est une construction sociale si ★ | Statut |
+| **(0)** X paraît **inévitable** | **Nécessaire** |
+| **(1)** X est pourtant **contingent** | **Nécessaire** |
+| **(2)** X est mauvais | Facultatif |
+| **(3)** X doit disparaître ou changer | Facultatif |
+! Piège : « construction sociale » **ne veut pas dire** que le virus n'existe pas.

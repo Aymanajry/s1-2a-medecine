@@ -1,0 +1,38 @@
+# Les obligations du médecin | p. 2-6
+: Déontologie : règles **propres à la profession**, élaborées par l'**Ordre**, intégrées au **Code de la santé publique**. ★
+: Obligation de moyens : le médecin doit **tout mettre en œuvre**, il **n'est pas tenu de guérir**. On juge selon les **connaissances de l'époque**.
+| Obligation | L'essentiel |
+| **Informer** | **Loyale, claire, appropriée** ; **orale** ; même d'un risque **grave exceptionnel** |
+| **Recueillir le consentement** | Libre et éclairé |
+| **Garder le secret** ★ | Tout ce qui est **confié, vu, entendu ou compris** ; s'étend à toute l'**équipe** |
+| **Ne pas discriminer** | Soigner chacun avec la même conscience |
+| **Porter assistance** | Sinon : non-assistance à personne en danger |
+| **Honoraires** | Avec **tact et mesure** |
+- **Écrit obligatoire** : chirurgie esthétique, procréation assistée, don d'organes, recherche, tests génétiques.
+- **Secret partagé** : seulement ce qui est **utile** à la prise en charge.
+! **Preuve de l'information** : elle pèse sur le **médecin**, par **tout moyen** ★ : dossier, nombre de consultations, délai de réflexion, courrier. Un **formulaire signé** ne suffit pas.
+# Les quatre responsabilités | p. 7-9, 11
+| | **Civile** | **Administrative** | **Pénale** | **Disciplinaire** |
+| But ★ | **Réparer** | **Réparer** | **Sanctionner** | **Sanctionner** |
+| Exercice | **Libéral** | **Hôpital public** | Tous | Tous |
+| Qui répond | Le médecin, son assureur | L'**établissement** | Le **médecin** | Le **médecin** |
+| Dommage | **Nécessaire** | **Nécessaire** | Non | Non |
+| Juge | Tribunal judiciaire | Tribunal administratif | Police, correctionnel, assises | **Ordre** |
+| Résultat | Dommages et intérêts | Dommages et intérêts | Amende, prison | Blâme, radiation |
+= Pour être **réparé**, il faut **trois éléments** : une **faute**, un **préjudice**, un **lien de causalité**.
+- **Erreur et faute** ★ : l'erreur n'engage pas toujours la responsabilité ; la **faute** est un **manquement à une obligation**.
+- **Faute de service** : l'hôpital répond. **Faute personnelle** (violence, insulte) : le médecin répond lui-même.
+- **Exemples de délits** ★ : blessures ou homicide **involontaires**, violation du **secret**, **non-assistance**, **faux certificat**.
+>> Chambre disciplinaire de première instance > Chambre disciplinaire nationale > Conseil d'État
+- Ce sont les **juridictions de l'Ordre**, puis la cassation. ★ La responsabilité disciplinaire est **personnelle**, **sans dommage** nécessaire, et **cumulable** avec les autres. ★
+- **Sanctions** : avertissement, blâme, interdiction temporaire, radiation.
+# Indemniser la victime | p. 9-10
+| Cause | Qui paie |
+| **Faute** | L'**assureur** du responsable |
+| **Aléa thérapeutique** : accident **sans faute** | L'**ONIAM**, par la **solidarité nationale** ★ |
+: CCI : commission de conciliation et d'indemnisation. Règlement **amiable, gratuit**, sans juge.
+| Seuil de gravité ★ (un seul suffit) | |
+| **Atteinte permanente** | **> 24 %** |
+| **Arrêt de travail** | **6 mois** ou plus |
+| **Déficit temporaire** | **50 %** ou plus pendant **6 mois** |
+: Prescription : délai au-delà duquel on **ne peut plus agir** en justice. ★★ Pour la responsabilité médicale : **10 ans** après la **consolidation** (état stabilisé). ★

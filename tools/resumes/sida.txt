@@ -1,0 +1,56 @@
+# L'idée du cours | p. 2
+= Le sida est une maladie **biologique et sociale**. Son histoire est celle du virus, mais aussi des **peurs**, des **malades** et des **politiques**.
+>> 1981-1983 : mystère médical > 1983-1984 : effet sida > 1984-1987 : politique > 1996 : maladie chronique
+# 1981-1983 : un mystère | p. 3-6
+| Date | Fait |
+| **5 juin 1981** | **MMWR** (CDC) : **pneumocystoses** chez de jeunes homosexuels de Los Angeles |
+| **3 juillet 1981** | **Sarcomes de Kaposi** à New York et en Californie |
+| **Juillet 1982** | Nom officiel : **SIDA** |
+- On est surpris car le **Kaposi** touchait surtout des **hommes âgés**.
+- **Lien avec le cancer** ★ : le Kaposi est un **cancer** rare, d'où l'expression « **cancer gay** ». C'est une erreur : le sida est un **déficit immunitaire** qui **permet** ce cancer.
+! Non-transitivité : VIH → immunodépression → herpès → Kaposi. On **ne peut pas conclure** que le VIH cause directement le Kaposi. ★
+# 1983-1984 : l'effet sida | p. 6-9
+- Le virus est découvert : rivalité **Pasteur (Montagnier)** contre **Gallo**, mise en scène par la presse.
+>> Facteur de risque : outil statistique > Groupe à risque : presse > Groupe dangereux : stigmatisation
+: Les 4 H : **homosexuels, héroïnomanes, hémophiles, Haïtiens**.
+- On sépare des victimes « **innocentes** » et des « **coupables** ».
+# 1984-1987 : la politique | p. 9-11
+| Repère | Portée |
+| **Principes de Denver** (1983) | Ni victimes, ni patients passifs : « **personnes atteintes** » |
+| **1985** | Panique ; mort de **Rock Hudson** : le sida prend un visage |
+| **1987** | **Grande cause nationale** ; publicité pour le préservatif ; **seringues** en vente libre ; **AZT** |
+
+| Notion | Sens médical | Dérive |
+| **Porteur sain** | Infecté sans symptôme, contagieux | Peur de tout le monde |
+| **Patient zéro** | Hypothèse, **réfutée en 2016** | Un coupable : Gaëtan Dugas |
+- **Exceptionnalisme** : on choisit le dépistage **volontaire** et le consentement, pas la contrainte ni l'isolement.
+# Vivre avec le VIH | p. 11-14
+| Date | Traitement |
+| **1987** | **AZT** : espoir, puis déception |
+| **1996** | **Trithérapies** : virus neutralisé, pas éliminé ; **effet Lazare** |
+- Le sida devient une **maladie chronique** : on vit longtemps, souvent **sans symptôme**, mais avec le **risque** et le traitement.
+- **Inégalité** : les **malades sont au Sud, les médicaments au Nord**. Réponses : **génériques**, Doha (2001), **Fonds mondial**, PEPFAR.
+- Environ **40 millions** de personnes vivent avec le VIH, dont **30 millions** traitées.
+# La place des patients | p. 14-17
+| | **Avant** | **Après** ★ |
+| Modèle | **Paternaliste** | **Démocratie sanitaire** |
+| Associations | **Ligues de notables** (vers 1900) | **Associations de malades** : Act Up |
+| Rôle | Charité, lutte contre un fléau | **Aide** et **revendication** |
+: Savoir profane : savoir issu du **vécu**. À **écouter**, pas à corriger.
+: Malade expert (Epstein) : **double expertise**, vécu et biomédicale.
+- Act Up obtient l'**usage compassionnel** (accès avant la fin des essais) et critique le **placebo**.
+>> 1985 : le CNTS distribue des produits contaminés > 1991 : scandale > 1996 : usagers dans les hôpitaux > 4 mars 2002 : loi Kouchner
+- **Lascoumes** : les usagers sont au **centre**, mais les professionnels sont au **milieu**.
+# Une construction sociale ? | p. 17-19
+| Grmek : une maladie est « nouvelle » si | Sida |
+| **1.** Elle existait sans être **conçue** | Oui |
+| **2.** Un changement l'a rendue **visible** | Oui |
+| **3.** Elle arrive dans une **région** | Oui |
+| **4.** Elle franchit la **barrière d'espèce** | Oui : le virus, début du XXe siècle |
+| **5.** Elle est **entièrement** nouvelle | **Non** |
+: Rupture de la pathocénose ★ : l'**équilibre entre les maladies** change. Les antibiotiques font reculer les bactéries ; les virus prennent la place.
+| Cause de l'émergence | Exemple |
+| **Mondialisation** | Chemins de fer, villes, tourisme |
+| **Progrès médicaux** ★ | **Seringues** partagées, **produits sanguins** mélangés |
+| **Écologie du virus** | Plus d'hôtes : les souches virulentes survivent |
+- **Hacking** ★ : X paraît **inévitable** (0) mais il est **contingent** (1). Ces deux conditions suffisent : le sida est une **construction sociale**.

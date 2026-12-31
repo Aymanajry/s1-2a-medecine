@@ -1,0 +1,69 @@
+# Histoire de la notion | p. 2-3
+| Auteur | Idée |
+| **Présocratiques** | Chercher des causes **naturelles** |
+| **Aristote** | **Quatre causes** : matérielle, formelle, efficiente, **finale** (la plus importante) |
+| **Révolution scientifique** | On garde la cause **efficiente**, mécaniste et mesurée |
+| **Hume** | On voit des **successions** ; la cause est une **habitude de l'esprit** |
+| **Russell** | Notion à **abandonner** |
+| **Fin du XXe siècle** | Grand **retour** de la causalité |
+# Nécessaire, suffisante | p. 3-5
+| | **Nécessaire** | **Suffisante** |
+| Sens | **Pas d'effet sans** la cause | La cause **produit toujours** l'effet |
+| Exemple | **HPV** et cancer du col | **Carence sévère en iode** et hypothyroïdie |
+| Limite | La plupart des HPV ne donnent pas de cancer | Il existe d'autres hypothyroïdies |
+= Une cause **précède** son effet et lui est liée par une **nécessité**.
+# Trois conceptions | p. 5-7
+| Une cause, c'est | Exemple | Problème |
+| Une condition **suffisante** | La pluie me mouille | Impossible de décrire tout le contexte |
+| Ce qui **augmente la probabilité** | Rapport non protégé et VIH | Confusion avec la **corrélation** |
+| Une condition **INUS** (Mackie) | L'étincelle et le feu | Ensemble difficile à connaître en entier |
+: INUS ★★★ : élément **Insuffisant** mais **Nécessaire** d'un ensemble **non nécessaire (Unnecessary)** mais **Suffisant**.
+| Exemple d'annales | Élément INUS | Avec quoi | Autre voie possible |
+| **Feu** ★ | **Allumette** | Combustible, oxygène | Court-circuit, produits chimiques |
+| **Ulcère** ★ | **Helicobacter pylori** | Hyperacidité gastrique | Anti-inflammatoires |
+| **Schizophrénie** ★ | **Cannabis** intensif | Vulnérabilités, antécédents familiaux | Sans cannabis |
+- **Rothman** : chaque **tarte** entière est une cause **suffisante** ; chaque **part**, une cause **composante** ; une part présente dans **toutes** les tartes est **nécessaire**. **Retirer une seule part** empêche la maladie.
+! Viande transformée et cancer : une **corrélation** ne suffit pas. Un **troisième facteur** (mode de vie, tabac) peut expliquer les deux. ★
+# Une cause ou plusieurs ? | p. 7-9
+| | **Monocausal** | **Multifactoriel** |
+| Époque | XIXe siècle | XXe siècle |
+| Cause | **Une**, nécessaire et suffisante | **Plusieurs** |
+| Exemples | Tuberculose, scorbut, diabète de type 1 | **Cancers** |
+| Force | Une **cible** de traitement | Explique les **porteurs sains** |
+
+| Postulat de Henle-Koch (1884) | Sens |
+| **1. Présence** ★ | Chez **tous les malades**, absent chez les autres : cause **nécessaire** |
+| **2. Culture** | Isolé et cultivé hors de l'hôte |
+| **3. Inoculation** | Redonne la maladie : cause **suffisante** |
+| **4. Ré-isolement** | Même microbe retrouvé |
+- **Limites** ★ : la lèpre **ne se cultive pas** ; le choléra n'a **pas de modèle animal** ; il existe des **porteurs sains** (5 à 10 % seulement des porteurs du bacille de Koch sont malades).
+# Trouver la cause : les difficultés | p. 9-12
+| Difficulté | Exemple |
+| **Chaîne longue** | **Amiante** et mésothéliome : des dizaines d'années |
+| **Pistes emmêlées** | **Semmelweis** et la fièvre puerpérale : lavage des mains |
+| **Passer à l'individu** | Un fumeur a un cancer : on ne peut pas toujours affirmer que c'est le tabac |
+: Post hoc, ergo propter hoc : « **après, donc à cause** ». Erreur. Exemple : vaccin contre l'**hépatite B** et sclérose en plaques.
+: Non-transitivité : si A cause B et B cause C, on **ne peut pas conclure** que A cause C. ★
+>> VIH > Immunodépression > Expression d'un herpès > Sarcome de Kaposi
+- On ne peut donc pas dire que le VIH **cause directement** le sarcome de Kaposi. ★
+# Quelle preuve suffit ? | p. 13-15
+| | **Boîte noire** ★ | **Thèse mécaniste** ★ | **Thèse intermédiaire** |
+| Preuve | **Statistique** | **Mécanisme** compris | **Les deux** ensemble |
+| Exemple | **Lind** : agrumes et scorbut | Expliquer **pourquoi** A cause B | Tabac et cancer |
+| Limite | On ignore le mécanisme | On peut se passer d'un remède qui marche | La plus utilisée **aujourd'hui** |
+- **Fisher** : tabac et cancer pourraient avoir une **cause commune** génétique.
+# Les neuf critères de Bradford Hill | p. 16-17
+| Critère | Question |
+| **1. Force** | L'association est-elle forte ? |
+| **2. Stabilité** | La retrouve-t-on ailleurs ? |
+| **3. Spécificité** | Un facteur, un effet ? |
+| **4. Temporalité** | La cause vient-elle **avant** ? |
+| **5. Gradient** | Plus de dose, plus d'effet ? |
+| **6. Plausibilité** ★ | Un **mécanisme biologique** est-il imaginable ? |
+| **7. Cohérence** ★ | Compatible avec les **connaissances actuelles** ? |
+| **8. Expérimentation** | Confirmé par des essais ? |
+| **9. Analogie** | Ressemble à un lien déjà connu ? |
+- **Plausibilité et cohérence sont liées** : les deux dépendent de l'**état du savoir** à un moment donné. ★
+! Piège : seule la **temporalité** tranche à elle seule, et seulement pour **exclure**.
+# Ouverture éthique | p. 17-18
+- **Dilemme du tramway** (Foot, puis Thomson) : tuer **une** personne pour en sauver **cinq** ? La plupart des gens tirent le levier.

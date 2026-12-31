@@ -1,0 +1,31 @@
+# La sociologie | p. 2-5
+: Sociologie : étude **scientifique et empirique** des groupes sociaux et de la façon dont ils **construisent les individus**.
+| | **Quantitatif** | **Qualitatif** |
+| Outil | **Statistiques** | **Entretien, observation** |
+| Montre | **Qu'il y a** des écarts | **Comment** ils se fabriquent |
+| Exemple | **Durkheim**, Le Suicide (1897) | Typologie, journal de terrain |
+- Exemple du **refus vaccinal** : ce n'est pas un simple manque d'information. **Quatre groupes** : femmes en contestation, hommes populaires distants, refus politisé diplômé, méfiance envers l'État.
+>> Construction des corps > Rencontre avec les soins > Prise en charge
+# Classe sociale et santé | p. 6-10
+: Inégalités sociales de santé : états de santé qui varient selon la **position sociale**. Ce n'est pas un hasard.
+: Gradient social de santé ★★ : à **chaque** position un peu plus haute, une santé **un peu meilleure**. C'est un **escalier continu**.
+! Piège : le gradient **n'oppose pas** seulement les pauvres aux riches ★ : il concerne **toutes** les positions. Agir sur les plus pauvres ne suffit donc pas. ★
+- La **classe** ne se réduit pas au revenu : elle comprend aussi le **capital culturel** (diplôme, mode de vie).
+| | **Classes populaires** | **Classes supérieures** |
+| Consultation | **Curative** : quand on ne peut plus travailler | **Préventive** |
+| Corps | Une **force** de travail | Un **capital** à entretenir |
+| Nourriture | Plaisir, donne de la force | Façonne le corps |
+| Après un **AVC** | Moins bonne récupération : la rééducation ressemble à l'**école** | Exercices familiers |
+| Après un **cancer** de la gorge | On **tourne la page** : rechute vue tard | Suivi respecté : rechute vue tôt |
+# Genre et santé | p. 10-13
+: Genre ★ : **construction sociale** du féminin et du masculin, et leur **hiérarchie**.
+| Processus | Exemple |
+| **1. Construction des corps** ★ | On apprend aux filles à **s'écouter** et à soigner les autres |
+| **2. Assignation** (stéréotype) | L'infarctus vu comme une maladie d'**homme** |
+| **3. Hiérarchie** | Prise en charge de **moindre qualité** |
+
+| **Avantage** des femmes | **Désavantage** |
+| Elles vivent **5 à 7 ans** de plus | Plus d'années avec des **incapacités** |
+| Elles consultent davantage | Elles se déclarent **plus malades** |
+| **Moins d'infarctus** | Infarctus **plus graves**, pris en charge tard |
+= Le genre n'agit **pas seulement** par les stéréotypes et les biais des soignants : il façonne aussi les **corps** et les **habitudes de santé**. ★
