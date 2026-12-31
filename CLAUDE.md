@@ -40,6 +40,8 @@ Toujours : photos libres de droits avec auteur et licence, ou photos du cours ; 
 - `data/rappels.json` : `{id: [titre, html]}`.
 - À chaque publication : augmenter `v` dans `files.json`, avec la liste des fichiers changés (`chg`, `changed`) et `bytes`. Indispensable : `sw.js` compare `v` à l'ouverture et ne recharge aussitôt que les fichiers listés dans `chg`.
 
+- Une fiche commune à deux matières : une seule entrée dans `data/courses.json`, avec `"s"` (matière principale) et `"s2"` (seconde matière). Exemple : `synth-mere-enfant` (virologie et parasitologie).
+
 ## Annales
 - Un sujet d'examen = un cours `an-<matière>-<année>` dans `data/courses.json` : l'identifiant en `an-` le place dans le groupe « Annales » de la matière. La fiche donne le sujet, puis la grille, puis le corrigé ; préciser si le corrigé n'est pas officiel. PDF, page `q/` et banque comme pour les autres.
 

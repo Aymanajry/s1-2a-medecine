@@ -426,7 +426,7 @@ function startSession(ids, mode, title){
 const done = id => (P[id]?.lu || !byId[id]?.n) && P[id]?.qcm;
 const pl = (n,m) => `${n} ${m}${n>1?'s':''}`;
 const cnt2 = cs => { const f = cs.filter(c=>c.n && !/^res-/.test(c.id)), a = cs.filter(c=>!c.n).length; return [f.length ? pl(f.length,'fiche')+' · '+pl(f.reduce((x,c)=>x+c.n,0),'page') : '', a ? pl(a,'sujet')+' d’annales' : ''].filter(Boolean).join(' · '); };
-function subjCourses(s){ return C.filter(c => c.s === s); }
+function subjCourses(s){ return C.filter(c => c.s === s || c.s2 === s); }
 
 function home(){
   const CF = C.filter(c=>!/^res-/.test(c.id)), total = CF.reduce((a,c)=>a+c.n,0);
@@ -485,7 +485,7 @@ function subject(k){
         <div class="acts">${c.n?`<a class="btn" href="#c-${c.id}">Fiche</a>`:''}${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
       </div>`).join('')}</div>`:''}).join('')}`;
   subjPdf(k, cs, s.n);
-  $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
+  $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k || byId[q.c]?.s2 === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
 }
 
 function annales(){ // espace Annales : fiches synthèse d’annales puis sujets, par matière
@@ -566,7 +566,7 @@ async function lexique(id, b){
   let herite = false;
   if (!L.length) {   // fiche de synthèse ou d’agents : on réunit les mots de toute la matière
     const vu = new Set();
-    L = C.filter(x => x.s === byId[id].s).flatMap(x => LX[x.id] || [])
+    L = C.filter(x => x.s === byId[id].s || x.s === byId[id].s2).flatMap(x => LX[x.id] || [])
                .filter(([t]) => !vu.has(t) && vu.add(t))
                .sort((x, y) => x[0].localeCompare(y[0], 'fr'));
     herite = L.length > 0;
@@ -755,8 +755,8 @@ async function startErrors(){ await loadBank(); const ids = shuffle(errIds()); i
 async function banque(){
   $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Banque de QCM</h1><span>Chargement des questions…</span></div></section>`;
   try { await loadBank(); } catch { $('#view .shead span').textContent = 'Impossible de charger la banque.'; return; }
-  const pool = () => BANK.filter(q => cfg.subj.includes(byId[q.c]?.s) && (cfg.src === 'all' || (cfg.src === 'new' && !B.q[q.id]) || (cfg.src === 'err' && B.q[q.id]?.s < 1) || (cfg.src === 'rv' && P[q.c]?.revoir)));
-  const cnt = k => BANK.filter(q => byId[q.c]?.s === k).length;
+  const pool = () => BANK.filter(q => (cfg.subj.includes(byId[q.c]?.s) || cfg.subj.includes(byId[q.c]?.s2)) && (cfg.src === 'all' || (cfg.src === 'new' && !B.q[q.id]) || (cfg.src === 'err' && B.q[q.id]?.s < 1) || (cfg.src === 'rv' && P[q.c]?.revoir)));
+  const cnt = k => BANK.filter(q => byId[q.c]?.s === k || byId[q.c]?.s2 === k).length;
   const ne = errIds().length;
   $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Banque de QCM</h1>
     <span>${BANK.length} QCM tirés de toutes tes pages, corrigés item par item et notés au barème EDN (1 · 0,5 · 0,2 · 0).</span></div></section>
