@@ -87,6 +87,7 @@ header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-w
 .cbar h1{font:700 19px/1.2 var(--serif);margin:2px 0 0;color:var(--gold)}
 .tabs{display:flex;border:1px solid var(--gold);border-radius:11px;padding:3px}
 .tabs a{min-height:40px;display:flex;align-items:center;padding:0 16px;border-radius:8px;text-decoration:none;font-weight:700;color:var(--gold2)}
+@media(max-width:480px){.tabs a{padding:0 11px}}
 .tabs a.on{background:var(--black);color:var(--ond)}
 .status{display:flex;gap:6px;flex-wrap:wrap}
 .tg{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mute);font-size:14px;font-weight:600}
@@ -471,6 +472,7 @@ function chips(c){
 }
 const ANV=['viro','parasito','ssh','bmcp']; // matières avec une section Annales, même vide
 const KGR=[['cours','Cours'],['ed','ED'],['res','Résumés par chapitre'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
+const resOf = id => byId['res-'+id]; // fiche résumé du cours
 function ckind(c){return /^res-/.test(c.id)?'res':/^fa-/.test(c.id)?'fa':/^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
 function subject(k){
   const s = SUBJ[k]; if(!s) return home();
@@ -482,7 +484,7 @@ function subject(k){
       <div class="row"><div class="num">${i+1}</div>
         <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
           <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n?`${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}`:c.nq+' questions corrigées'}</div>${chips(c)}</div>
-        <div class="acts">${c.n?`<a class="btn" href="#c-${c.id}">Fiche</a>`:''}${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
+        <div class="acts">${c.n?`<a class="btn" href="#c-${c.id}">Fiche</a>`:''}${resOf(c.id)?`<a class="btn" href="#c-res-${c.id}">Synthèse</a>`:''}${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
       </div>`).join('')}</div>`:''}).join('')}`;
   subjPdf(k, cs, s.n);
   $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k || byId[q.c]?.s2 === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
@@ -601,9 +603,11 @@ function course(id, mode, page){
   P._last = id; P._lt = Date.now(); save();
   const p = st(id);
   const nd = nextDue(p), isDue = nd != null && nd <= today0();
+  const isRes = /^res-/.test(id), m = isRes && byId[id.slice(4)] || c, own = m === c; // m : le cours dont on affiche les onglets
+  const tabs = [m.n && [m.id, 'Fiche', own && mode==='fiche'], resOf(m.id) && ['res-'+m.id, 'Synthèse', !own], m.v && [m.id+'-video', 'Vidéo', own && mode==='video'], m.q.length && [m.id+'-qcm', 'QCM', own && mode==='qcm']].filter(Boolean);
   $('#view').innerHTML = `<div class="cbar"><div class="wrap">
     <div class="ttl"><a href="#m-${c.s}">← ${s.n}</a><h1>${esc(c.t)}</h1></div>
-    <nav class="tabs" aria-label="Affichage">${c.n?`<a href="#c-${id}" class="${mode==='fiche'?'on':''}">Fiche</a>`:''}${c.v?`<a href="#c-${id}-video" class="${mode==='video'?'on':''}">Vidéo</a>`:''}${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
+    <nav class="tabs" aria-label="Affichage">${tabs.map(([h,l,on])=>`<a href="#c-${h}" class="${on?'on':''}">${l}</a>`).join('')}</nav>
     <div class="status">
       ${c.n?`<button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>`:''}
       <button class="tg" data-k="qcm" aria-pressed="${!!p.qcm}">✓ QCM faits</button>
