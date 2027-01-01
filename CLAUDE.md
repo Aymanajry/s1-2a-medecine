@@ -99,7 +99,7 @@ Tout schéma, tableau ou figure **doit prendre les couleurs du thème actif** d�
 
 ## Résumés par chapitre (`res-*`)
 
-Une fiche résumé par chapitre de cours : texte dans `tools/resumes/<id>.txt`, puis `python3 tools/resume.py $PWD <id>` produit `c/res-<id>.html` et met à jour `data/courses.json` et `data/text.json`. Longueur visée : au plus 2 pages pour 10 pages de cours. Si un cours change, corriger aussi son résumé. Deux tableaux qui se suivent avec le même nombre de colonnes doivent être séparés par une ligne vide. Étoiles : même règle que les cours.
+Une fiche résumé par chapitre de cours : texte dans `tools/resumes/<id>.txt`, puis `python3 tools/resume.py $PWD <id>` produit `c/res-<id>.html` et met à jour `data/courses.json` et `data/text.json`. Longueur visée : au plus 2 pages pour 10 pages de cours. Si un cours change, corriger aussi son résumé. Deux tableaux qui se suivent avec le même nombre de colonnes doivent être séparés par une ligne vide. Étoiles : même règle que les cours. **Accès** : uniquement par le bouton « Synthèse » du cours ; ne pas les lister à part dans la page de la matière (trop encombrant).
 
 ## Voix des prochaines vidéos
 

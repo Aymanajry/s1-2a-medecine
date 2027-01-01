@@ -471,7 +471,8 @@ function chips(c){
   return `<div class="chips">${c.n?`<span class="chip ${p.lu?'on':''}">Fiche lue</span>`:''}<span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
 }
 const ANV=['viro','parasito','ssh','bmcp']; // matières avec une section Annales, même vide
-const KGR=[['cours','Cours'],['ed','ED'],['res','Résumés par chapitre'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
+// les résumés (res-*) ne sont pas listés : on les ouvre par le bouton « Synthèse » du cours
+const KGR=[['cours','Cours'],['ed','ED'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
 const resOf = id => byId['res-'+id]; // fiche résumé du cours
 function ckind(c){return /^res-/.test(c.id)?'res':/^fa-/.test(c.id)?'fa':/^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
 function subject(k){
