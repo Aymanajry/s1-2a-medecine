@@ -12,7 +12,7 @@
 # Pourquoi une cellule devient tumorale | p. 3-5
 - **Homéostasie** : prolifération = apoptose. **Tumeur** : prolifération > apoptose.
 | Voie en aval du récepteur | Étapes | Frein |
-| **MAP kinases** | GRB2 → Sos1 → **RAS-GTP → RAF → MEK → ERK** | GAP |
+| **MAP kinases** | GRB2 → Sos1 → **RAS-GTP → RAF → MEK → ERK** ★★ | GAP |
 | **PI3 kinase** | PI3K (PIP2 → PIP3) → PDK → **AKT → mTOR** | **PTEN** ★★ |
 - Résultat : prolifération et cycle augmentés, **apoptose diminuée**.
 - **Chimiothérapie** : cible le cycle (**taxanes** = poisons du fuseau), non ciblée → alopécie, troubles digestifs. **Thérapie ciblée** : exige de **connaître la cible**.
@@ -24,7 +24,7 @@
 | Limite | Ne sépare pas G0 de G1 | Ne donne pas la phase |
 
 | Technique | Matériel | Résultat |
-| **Cytométrie en flux** | Cellules **en suspension** : cancers du sang | % de positives, intensité par cellule |
+| **Cytométrie en flux** ★ | Cellules **en suspension** : cancers du sang | % de positives, intensité par cellule |
 | **Immunohistochimie** | **Coupe de tissu** : tumeurs solides | Noyaux **marron** / total |
 - % de cellules dans une phase = **durée de la phase / durée du cycle**. Exemple : 2 h sur 20 h = 10 %.
 - **Figure 1** (leucémie lymphoïde aiguë) : plus de Ki-67+ et plus de cellules en S que chez les sujets sains. Pic **sub-G1** = apoptose.
@@ -36,7 +36,7 @@
 | **Luminale B** | **+** | **+** | Récepteurs hormonaux et HER2 ; très proliférative |
 | **HER2** | − | **+** | HER2 (**Mme Octobre**) |
 | **Triple négative** | − | − | **Aucune** : la moins traitable |
-- **HER2** (ErbB2, neu) : récepteur à **tyrosine kinase**, famille de l'EGFR ★, **sans ligand**, partenaire préféré de dimérisation.
+- **HER2** (ErbB2, neu) : récepteur à **tyrosine kinase**, famille de l'EGFR ★★★, **sans ligand**, partenaire préféré de dimérisation.
 >> **Amplification** du gène > **Surexpression** (20 000 → 2 millions de récepteurs) > **Dimérisation** facilitée > Signal augmenté > **Prolifération et survie**
 - Surexprimé dans environ **25 %** des cancers du sein (cours), **mauvais pronostic**. Cible du **trastuzumab**. ★
 - En aval, AKT inhibe FKHR (moins de **p27**), GSK3 (plus de **cycline D1**) et Bad (survie).

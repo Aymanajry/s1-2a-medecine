@@ -26,7 +26,7 @@
 | **DEC** : déshydratation extracellulaire | − sel (et eau) | Normale | **Clinique** |
 | **HEC** : hyperhydratation extracellulaire | + sel (et eau) | Normale | **Clinique** |
 | **DIC** : déshydratation intracellulaire | **− eau** | **Haute** | **Biologique** |
-| **HIC** : hyperhydratation intracellulaire ★ | **+ eau** | **Basse** | **Biologique** |
+| **HIC** : hyperhydratation intracellulaire ★★ | **+ eau** | **Basse** | **Biologique** |
 = Le **sel** commande le volume **extracellulaire** : on **examine** le patient. L'**eau** commande le volume **intracellulaire** : on lit la **natrémie**.
 ! Natrémie basse : Elle ne veut pas dire « manque de sel ». C'est un **rapport** entre le sel et l'eau : un patient œdémateux a trop de sel et une natrémie basse.
 # Les troubles du sel | p. 8-12
@@ -47,9 +47,9 @@
 | **Basse** | **HIC vraie** |
 | Volume | Cause | Traitement |
 | **Bas** (HIC + DEC) | Diarrhée, diurétiques, canicule ★ : ADH **appropriée** | **NaCl isotonique** |
-| **Normal** (HIC pure) | Urines **diluées** : **potomanie**. Urines **concentrées** : **SIADH** (ADH **inappropriée**) | **Restriction hydrique** |
+| **Normal** (HIC pure) | Urines **diluées** : **potomanie**. ★★ Urines **concentrées** : **SIADH** (ADH **inappropriée**) ★★ | **Restriction hydrique** |
 | **Haut** (HIC + HEC) | Cœur, cirrhose, syndrome néphrotique ★ | Restriction hydrique + **diurétique de l'anse** |
-- **SIADH** : tumeur (**cancer bronchique**), atteinte du système nerveux, pneumopathie, médicaments.
+- **SIADH** : tumeur (**cancer bronchique**), atteinte du système nerveux, pneumopathie, médicaments. ★★
 ! Correction : Trop rapide, elle détruit la myéline (**démyélinisation osmotique**).
 # L'hypernatrémie (DIC) | p. 15-16
 - L'eau **sort des cellules**. Signes : **soif**, troubles neurologiques (gravité).
@@ -63,6 +63,6 @@
 | | Cas 1 : 86 ans, diarrhée en été | Cas 2 : insuffisant cardiaque | Cas 3 : fumeur, bilan fortuit |
 | Volume extracellulaire | Bas : **DEC** | Haut : **HEC** | **Normal** |
 | Natrémie | 155 : **DIC** | 125 : **HIC** | 125 : **HIC** |
-| Conclusion | **Déshydratation globale** | **Hyperhydratation globale** | **SIADH** (cancer bronchique) |
+| Conclusion | **Déshydratation globale** | **Hyperhydratation globale** | **SIADH** (cancer bronchique) ★★ |
 | Traitement | G5 % + 4 g NaCl | Diurétique de l'anse + restriction hydrique | Restriction hydrique + cause |
 = Même natrémie dans les cas 2 et 3, traitements différents : la natrémie ne s'interprète **jamais sans l'examen clinique**.

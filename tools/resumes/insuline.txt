@@ -1,29 +1,29 @@
 # L'insuline, hormone du stockage | p. 2-5
 > Sécrétée par les **cellules β** des îlots du pancréas. **Seule hormone hypoglycémiante**, surtout **anabolique**.
 | Cible | Ce qui augmente | Ce qui baisse |
-| **Muscle** | **GLUT4** à la membrane, glycolyse, PDH, glycogène | |
+| **Muscle** | **GLUT4** à la membrane, glycolyse, PDH, glycogène ★★★ | |
 | **Tissu adipeux** | **GLUT4**, synthèse des lipides | **Lipolyse** (AMPc/PKA) |
-| **Foie** | Glycogène synthase | Glycogénolyse, **néoglucogenèse** |
+| **Foie** | Glycogène synthase ★★★ | Glycogénolyse, **néoglucogenèse** |
 | Toutes | Prolifération (effet **mitogénique**) | |
-- **GLUT4** est un **transporteur** : au repos dans des vésicules, il migre à la membrane (translocation) sous l'effet de l'insuline. Cerveau, globule rouge et foie captent le glucose **sans** insuline.
+- **GLUT4** est un **transporteur** : au repos dans des vésicules, il migre à la membrane (translocation) sous l'effet de l'insuline. ★★★ Cerveau, globule rouge et foie captent le glucose **sans** insuline. ★★★
 | Enzyme du glycogène | Déphosphorylée (insuline) | Phosphorylée (glucagon) |
 | **Glycogène synthase** | **Active** | Inactive |
 | **Glycogène phosphorylase** | Inactive | **Active** |
-- **Insuline = déphosphorylation = stockage.** Le foie libère du glucose grâce à la glucose-6-phosphatase ; le muscle ne l'a pas.
+- **Insuline = déphosphorylation = stockage.** Le foie libère du glucose grâce à la glucose-6-phosphatase ; le muscle ne l'a pas. ★★★
 >> Plus d'insuline (enfant, **diabète de type 1**) > **Lipolyse** non freinée ★ > β-oxydation : **acétyl-CoA** > **Corps cétoniques** ★ > **Acidocétose**, coma
-- Type 2 : le peu d'insuline restant suffit en général à freiner la lipolyse. ★
+- Type 2 : le peu d'insuline restant suffit en général à freiner la lipolyse. ★★★
 # Le récepteur et ses deux voies | p. 6-10
-- **InsR** : récepteur membranaire à **activité tyrosine kinase** ★, tétramère **α2β2** déjà assemblé au repos (α fixe l'insuline, β porte la kinase).
-| Isoforme | **InsR-A** (courte) | **InsR-B** (longue) |
+- **InsR** : récepteur membranaire à **activité tyrosine kinase** ★★★, tétramère **α2β2** déjà assemblé au repos (α fixe l'insuline, β porte la kinase).
+| Isoforme | **InsR-A** (courte) ★★ | **InsR-B** (longue) ★★ |
 | Effets | **Mitogéniques** | **Métaboliques** |
 | Où | Fœtus, **tumeurs** ; fixe aussi l'IGF2 | Tissus cibles adultes |
 >> Insuline fixée > **Autophosphorylation** sur tyrosines > Phosphorylation d'**IRS-1/2** > **PI3K** : PIP2 → PIP3 > **AKT**
-- **IRS-1** : domaine **PH** (lipides de la membrane), domaine **PTB** (phosphotyrosines du récepteur **actif**).
+- **IRS-1** : domaine **PH** (lipides de la membrane), domaine **PTB** (phosphotyrosines du récepteur **actif**). ★★★
 | Voie | **Métabolique** | **Mitogénique** |
-| Relais | IRS → **PI3K** → **AKT** | SHC → Grb2 → SOS → **RAS** → **MAP kinases** |
+| Relais | IRS → **PI3K** → **AKT** | SHC → Grb2 → SOS → **RAS** → **MAP kinases** ★★ |
 | Effets | Glycogène ★, GLUT4, lipogenèse ★, anti-lipolyse | Prolifération |
 | Insulinorésistance | **Perdue** | **Conservée** |
-! Tyrosine ou sérine : IRS-1 phosphorylée sur une **tyrosine** transmet le signal ; sur une **sérine** (JNK1, S6K), elle le **freine**. Ce frein est exagéré chez le sujet obèse.
+! Tyrosine ou sérine : IRS-1 phosphorylée sur une **tyrosine** transmet le signal ; sur une **sérine** (JNK1, S6K), elle le **freine**. ★★★ Ce frein est exagéré chez le sujet obèse.
 - **Arrêt du signal** : **endocytose** du récepteur (recyclage ou dégradation) et phosphorylation **Ser/Thr** des IRS.
 # L'insulinorésistance | p. 10-12
 : Insulinorésistance : réponse **réduite** du muscle, du tissu adipeux et du foie à une concentration **physiologique** d'insuline.
@@ -37,7 +37,7 @@
 - Signe visible : **acanthosis nigricans** (plis bruns et veloutés).
 # Explorer la glycémie : à savoir par cœur | p. 13-15
 | | Normal | Prédiabète | **Diabète** |
-| **Glycémie à jeun** | < 1,10 g/L | 1,10 à 1,25 | **≥ 1,26 g/L, deux fois** |
+| **Glycémie à jeun** | < 1,10 g/L | 1,10 à 1,25 | **≥ 1,26 g/L, deux fois** ★★★ |
 | **2 h après HPO** (75 g de glucose) ★ | < 1,40 g/L | 1,40 à 1,99 | **≥ 2 g/L** ★ |
 - **HPO** : on dose glycémie **et insulinémie** à T0, T30, T60, T90 et T120.
 | Insulinémie | Sujet contrôle | **Obèse insulinorésistant** ★★★ |
@@ -46,9 +46,9 @@
 | À T120 | Revenue à la normale | **Pas de retour** |
 - Sa **glycémie est normale** : il n'est pas diabétique, mais ses cellules β souffrent. Schéma demandé en QROC.
 - **HOMA** = insulinémie (mUI/L) × glycémie (**mmol/L**) ÷ **22,5**. ★★★ Au-dessus de **2,4** : insulinorésistance. Conversion : 1 g/L = 5,55 mmol/L.
-- **Profil de l'obèse** : triglycérides, IL-6, CRP et **leptine** augmentés ; HDL et **adiponectine** diminués.
+- **Profil de l'obèse** : triglycérides, IL-6, CRP et **leptine** augmentés ; HDL et **adiponectine** diminués. ★★★
 # Situations cliniques | p. 15-18
-- **Obésité** (IMC ≥ 30 ; surpoids ≥ 25), de loin la première cause. **Rares** : mutation constitutionnelle inactivatrice d'**INSR**, **lipodystrophies**.
+- **Obésité** (IMC ≥ 30 ; surpoids ≥ 25), de loin la première cause. ★ **Rares** : mutation constitutionnelle inactivatrice d'**INSR**, **lipodystrophies**.
 | Syndrome métabolique : **3 critères sur 5** ★★★ | Homme | Femme |
 | **Tour de taille** (Europe) | ≥ 94 cm | ≥ 80 cm |
 | **Triglycérides** | ≥ 1,50 g/L | ≥ 1,50 g/L |
@@ -58,18 +58,18 @@
 - Anciens seuils cités aussi : 102 et 88 cm. **Ni le LDL ni l'IMC** n'en font partie. Risque : maladies cardiovasculaires × 2,35, AVC × 2,25.
 >> **Foie** : **stéatose** (réversible) > Fibrose > Cirrhose > **Carcinome hépatocellulaire**
 # Pourquoi devient-on résistant ? | p. 18-22
-- **Défaut principal : distal**, en aval d'AKT : **GLUT4 n'est plus conduit à la membrane** (il n'est ni absent ni muté). L'ancienne hypothèse était proximale (IRS-1 sur sérine).
+- **Défaut principal : distal**, en aval d'AKT : **GLUT4 n'est plus conduit à la membrane** (il n'est ni absent ni muté). ★★★ L'ancienne hypothèse était proximale (IRS-1 sur sérine). ★★★
 | Cause | Cible | Effet |
-| **Acides gras** (palmitate) | **Foie** | Stéatose, production de glucose |
+| **Acides gras** (palmitate) | **Foie** | Stéatose, production de glucose ★ |
 | **Acides gras** | **Cellule β** | **Lipotoxicité** : moins d'insuline |
-| **Adipokines** | Tissus cibles | **Adiponectine** (sensibilisante) baisse ; **TNF-α, IL-6** montent |
+| **Adipokines** | Tissus cibles | **Adiponectine** (sensibilisante) baisse ★★★ ; **TNF-α, IL-6** montent ★★★ |
 | **Stress du réticulum** | **Cellule β** | Surmenage, puis **apoptose** |
-- **Diabète de type 2 = insulinorésistance + défaillance de la cellule β.** Un seuil individuel, en partie génétique, explique que tous les obèses ne soient pas résistants.
+- **Diabète de type 2 = insulinorésistance + défaillance de la cellule β.** Un seuil individuel, en partie génétique, explique que tous les obèses ne soient pas résistants. ★
 >> **Compensation** : glycémie normale, insuline haute > **Prédiabète** > **Diabète** : l'insuline chute
 # Traiter | p. 22-25
 - **Perdre du poids** : le plus efficace, agit sur la cause. Régime (800 kcal/j pendant 8 semaines), **exercice**, **chirurgie bariatrique** en cas d'échec.
-| | **Metformine** | **Analogues du GLP-1** (± GIP) |
-| Mécanisme | Inhibe le **complexe I** → ATP baisse → **AMPK** activée | **Satiété** centrale |
+| | **Metformine** ★★★ | **Analogues du GLP-1** (± GIP) |
+| Mécanisme | Inhibe le **complexe I** → ATP baisse → **AMPK** activée ★★★ | **Satiété** centrale |
 | Effets | Captation du glucose, β-oxydation ; freine la production du foie | Forte perte de poids |
 | Avantages | Orale, peu chère, **pas d'hypoglycémie** | Très efficace |
 | Limites | Troubles digestifs, **acidose lactique** (rare, grave ; arrêt si rein défaillant) ★★ | Injectable, chère, **reprise de poids** à l'arrêt |

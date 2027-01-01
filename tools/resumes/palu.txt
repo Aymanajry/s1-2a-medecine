@@ -1,7 +1,7 @@
 # Les quatre maladies du cours | p. 1, 25
 | | **Paludisme** | **Amoebose** | **Anguillulose** | **Schistosomose** |
 | Agent | **Plasmodium** : protozoaire ★ | **Entamoeba histolytica** : protozoaire | **Strongyloides stercoralis** : ver rond | **Schistosoma** : ver plat non segmenté |
-| Contamination | **Anophèle femelle**, la nuit | **Bouche** : kystes | **Peau** : larves du sol ★★ | **Peau** : eau douce ★ |
+| Contamination | **Anophèle femelle**, la nuit ★★ | **Bouche** : kystes | **Peau** : larves du sol ★★ | **Peau** : eau douce ★ |
 | Éosinophilie | **Non** ★★ | **Non** ★★ | **Oui**, oscillante ★★ | **Oui** ★ |
 | Traitement | Dérivés de l'**artémisinine** | **Métronidazole**, puis amoebicide de contact | **Ivermectine** | **Praziquantel** |
 # Paludisme : l'essentiel | p. 2-4
@@ -32,14 +32,14 @@
 # Paludisme : physiopathologie et clinique | p. 6-9
 | Signe | Mécanisme |
 | **Fièvre** | Éclatement des globules rouges, pigment malarique, cytokines |
-| **Anémie hémolytique**, donc régénérative ★★ | Haptoglobine basse, LDH et bilirubine hautes |
+| **Anémie hémolytique**, donc régénérative ★★★ | Haptoglobine basse, LDH et bilirubine hautes |
 | **Thrombopénie** ★ | Plaquettes retenues dans la rate : anomalie la plus fréquente |
 | **Splénomégalie** | La rate retire les globules rouges parasités |
 | **Neuropaludisme** | Les globules parasités **collent aux capillaires** du cerveau (PfEMP1) et forment des **rosettes** |
 
 | Tableau | Description |
 | **Primo-invasion** | Voyageur ; fièvre **irrégulière**, céphalées, courbatures, **troubles digestifs** : simule une gastro-entérite |
-| **Accès périodique** | **Frissons, chaleur, sueurs**, toutes les 48 ou 72 h |
+| **Accès périodique** | **Frissons, chaleur, sueurs**, toutes les 48 ou 72 h ★ |
 | **Neuropaludisme** | Conscience altérée, coma, convulsions ; mortel en **2 à 3 jours** |
 
 | Critère de gravité (un seul suffit) | Repère |
@@ -50,11 +50,11 @@
 | **Hémorragie, ictère** | Clinique |
 | **Anémie, hypoglycémie** | Hémoglobine < 7 g/dL ; glycémie < 2,2 mmol/L |
 | **Parasitémie** | **> 4 %** |
-! Piège : la **thrombopénie** est très fréquente mais **n'est pas** un critère de gravité.
+! Piège : la **thrombopénie** est très fréquente mais **n'est pas** un critère de gravité. ★
 # Paludisme : diagnostic | p. 9-11
-= Toute **fièvre au retour d'une zone d'endémie** est un paludisme jusqu'à preuve du contraire ★★, même sous traitement préventif. Résultat en **moins de 2 heures**.
+= Toute **fièvre au retour d'une zone d'endémie** est un paludisme jusqu'à preuve du contraire ★★★, même sous traitement préventif. Résultat en **moins de 2 heures**.
 | Examen | Apport |
-| **Frottis mince** ★★ | **Espèce** et **parasitémie** |
+| **Frottis mince** ★★ | **Espèce** et **parasitémie** ★ |
 | **Goutte épaisse** ★★ | **Plus sensible**, espèce difficile |
 | **PCR rapide / LAMP** | Très sensible, mais seulement positif ou négatif |
 | **Test rapide** (HRP2) | Appoint ; ne sert pas au suivi |
@@ -105,14 +105,14 @@
 >> Œuf dans l'eau > Miracidium > Mollusque > Furcocercaire > Peau de l'homme > Adultes dans les veines
 | | **S. haematobium** | **S. mansoni** |
 | Veines | **Vessie** | **Intestin** |
-| Mollusque | Bulin | Planorbe |
-| Signes | **Hématurie** terminale | Diarrhée, **sang dans les selles** ★ |
+| Mollusque ★★★ | Bulin | Planorbe |
+| Signes | **Hématurie** terminale ★ | Diarrhée, **sang dans les selles** ★ |
 | Œuf | Éperon **terminal**, **urines** | Éperon **latéral**, **selles** |
 | Complication | **Cancer de la vessie**, rein | **Fibrose du foie**, hypertension portale ★ |
 
 | Phase | Quand | Signes |
 | **1. Contamination** | Minutes | **Dermatite cercarienne** ★ |
-| **2. Invasion** | Semaines | Fièvre de **Katayama**, éosinophilie |
+| **2. Invasion** | Semaines | Fièvre de **Katayama**, éosinophilie ★★★ |
 | **3. État** | 2 à 3 mois | Signes urinaires ou digestifs ; souvent aucun ★ |
 - Ce sont les **œufs** bloqués, non les vers, qui rendent malade : **granulome** puis **fibrose**. Suivi par la recherche d'**œufs vivants**, pas par la sérologie. Prévention : pas de baignade en **eau douce**.
 

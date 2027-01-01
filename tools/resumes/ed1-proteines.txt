@@ -35,18 +35,18 @@
 | Profil | À demander |
 | Inflammation | CRP, orosomucoïde, haptoglobine |
 | **Hémolyse intravasculaire** | **Orosomucoïde, haptoglobine** |
-| **Pédiatrie** | **CRP, PCT** |
+| **Pédiatrie** | **CRP, PCT** ★ |
 | **Dénutrition** | **Albumine, préalbumine** (+ CRP) |
-| **Martial** | **Ferritine**, puis **CST** si doute |
+| **Martial** | **Ferritine**, puis **CST** si doute ★★★ |
 | Cancer | Inflammation + dénutrition |
-- **PCT** haute (> 2 ng/mL) : **infection bactérienne**, antibiotique sans attendre l'hémoculture. Virus : CRP haute, PCT normale.
+- **PCT** haute (> 2 ng/mL) : **infection bactérienne**, antibiotique sans attendre l'hémoculture. ★ Virus : CRP haute, PCT normale. ★
 - **Dénutrition** : préalbumine = derniers jours ; albumine = dernières semaines. Selon la HAS, l'albumine juge la **sévérité**, pas le diagnostic.
 | Fer | Ferritine | Transferrine | CST |
 | **Carence** | **Basse** | Haute | **Bas** |
 | Inflammation seule | Haute | Basse | Normal ou bas |
 | Inflammation + carence | **Normale ou haute** (piège) | Variable | **Bas** |
 | **Surcharge** (hémochromatose) | Haute | Normale ou basse | **Haut** |
-- **CST** = fer (µmol/L) ÷ [25 × transferrine (g/L)], normale 20 à 40 %. Ferritine **basse = carence certaine**, on arrête là.
+- **CST** = fer (µmol/L) ÷ [25 × transferrine (g/L)], normale 20 à 40 %. ★★★ Ferritine **basse = carence certaine**, on arrête là. ★★
 # L'électrophorèse | p. 11-13
 - Séparation dans un **champ électrique** selon la charge. **Tube sec, sérum** : sur du plasma, le fibrinogène ferait un faux pic entre β et γ.
 | Fraction (de l'anode + vers la cathode −) | Protéines |
@@ -66,7 +66,7 @@
 | **Hyper-γ polyclonale** | Normale | Normale | **Large et haute** | Infection, inflammation chronique |
 | **Gammapathie monoclonale** | Normale ou basse | Normale | **Pic étroit** | Un seul **clone** |
 - **Néphrotique** : tout fuit dans l'urine sauf l'**α2-macroglobuline**, trop grosse (720 kDa).
-- Hypo-γ **physiologique** : nourrisson, grossesse, vieillissement.
+- Hypo-γ **physiologique** : nourrisson, grossesse, vieillissement. ★★
 ! Pic étroit : Une γ au total **normal** peut cacher un pic. Anticorps utiles = γ totales − pic.
 # Suivre un pic monoclonal | p. 17-21
 - Pic + atteinte d'organe : **myélome** ★ (plasmocytes ≥ 10 % au myélogramme). Sans atteinte et pic < 30 g/L : **MGUS**, surveillée.

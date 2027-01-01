@@ -1,21 +1,21 @@
 # Différenciation et cellules souches | p. 1-4
 - Environ **200 types cellulaires**. Toutes les cellules ont **le même ADN** mais n'expriment pas **les mêmes gènes**. ★★★
-- **Médecine régénérative** : soigner avec des cellules du patient. Seules les cellules souches **hématopoïétiques** sont utilisées chaque jour (greffe).
+- **Médecine régénérative** : soigner avec des cellules du patient. Seules les cellules souches **hématopoïétiques** sont utilisées chaque jour (greffe). ★★★
 | Trois propriétés d'une cellule souche | |
-| **Auto-renouvellement** ★★ | Elle maintient son stock |
+| **Auto-renouvellement** ★★★ | Elle maintient son stock |
 | **Absence de spécialisation** | Peu ou pas différenciée |
 | **Donne des cellules spécialisées** ★★★ | Après de multiples étapes |
 >> **Division asymétrique** ★★★ > Fille 1 : reste **souche** > Fille 2 : **engagée**, se multiplie (amplification transitoire) puis se spécialise
 # La puissance diminue avec l'âge | p. 4-5
 | Puissance | Origine | Donne |
 | **Totipotente** | Ovocyte fécondé, **jusqu'à 8 cellules** | **Tout, annexes comprises** ★ |
-| **Pluripotente** | **Masse interne du blastocyste** (ES), iPS | Les **3 feuillets, sans les annexes** ★★★ |
-| **Multipotente** | Adulte | Plusieurs types (cellule souche **hématopoïétique**) |
+| **Pluripotente** | **Masse interne du blastocyste** (ES), iPS ★★★ | Les **3 feuillets, sans les annexes** ★★★ |
+| **Multipotente** | Adulte | Plusieurs types (cellule souche **hématopoïétique**) ★★★ |
 | **Unipotente** | Adulte | Un seul type (**couche basale de l'épiderme**) ★ |
 ! Sang de cordon : Le cours le classe **pluripotent** (réponse attendue). En pratique, on l'utilise pour ses cellules hématopoïétiques, multipotentes.
 # Les cellules souches embryonnaires (ES) | p. 5-11
 - **Blastocyste** (environ 1 semaine) : la **masse interne** donne les ES ; la couronne (trophoblaste) donne le placenta. ★★★
-- **Pluripotentes** et **auto-renouvellement illimité** : on en fait des lignées, que l'on congèle.
+- **Pluripotentes** et **auto-renouvellement illimité** : on en fait des lignées, que l'on congèle. ★★★
 >> Blastocyste sur **cellules nourricières** > Dissociation de la **masse interne** > **Colonies** d'ES > **Facteurs de différenciation** propres au lignage
 - **Corps embryoïdes** : différenciation **spontanée** si l'on retire le **FGF**, les cellules nourricières ou l'adhérence. ★ Ils contiennent les **trois feuillets**.
 | Feuillet | Cellules obtenues |
@@ -37,16 +37,16 @@
 | **Méthylation de l'ADN** | Gène **silencieux**, chromatine fermée |
 >> **Clonage** : noyau d'une cellule adulte > Placé dans un **ovocyte énucléé** > **Blastocyste** > Implanté : **reproductif** ; masse interne cultivée : **thérapeutique**
 - **Dolly** : premier mammifère cloné. En France, les **deux clonages sont interdits** chez l'homme.
-- Le clonage thérapeutique éviterait le **rejet**, mais garde le risque de tératome et crée un embryon.
+- Le clonage thérapeutique éviterait le **rejet**, mais garde le risque de tératome et crée un embryon. ★★
 # Les iPS | p. 15-18
 : iPS : cellules adultes **différenciées** reprogrammées **in vitro** en cellules **pluripotentes** ★★★ par **4 gènes**. **Yamanaka**, 2006 (souris), 2007 (homme), Nobel 2012.
 | Avantages | Limites |
 | **Ni embryon ni ovocyte** ★ | **Tumeurs** : environ 20 % chez la souris (**c-Myc** réactivé) |
 | Cellules **du patient**, pas de rejet | **Mutations** |
-- **Souris drépanocytaire** : peau → iPS → cellules hématopoïétiques → **correction génique** → réinjection → **guérie**.
+- **Souris drépanocytaire** : peau → iPS → cellules hématopoïétiques → **correction génique** → réinjection → **guérie**. ★★★
 - **DMLA** (Japon, 2014) : premier essai humain, arrêté à cause de mutations.
 - Usage actuel : **modéliser une maladie**, tester la **toxicité**, **cribler** des médicaments.
-! Reprogrammer ne répare pas : L'épigénétique est remise à zéro, la **séquence d'ADN reste la même**. L'iPS d'un malade porte toujours sa mutation.
+! Reprogrammer ne répare pas : L'épigénétique est remise à zéro, la **séquence d'ADN reste la même**. L'iPS d'un malade porte toujours sa mutation. ★★★
 # Les cellules souches adultes | p. 18-19
 - **Pour** : pas de problème éthique, pas de tératome. **Contre** : **rares**, difficiles à identifier et à manipuler, différenciation **limitée**.
 - Infarctus : cellules hématopoïétiques injectées dans le cœur, succès limité car **non contractiles**.

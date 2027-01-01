@@ -17,14 +17,14 @@
 | **Glucides** | Glycolyse | **Glycogène** : foie (pour tous), muscle (pour lui) | Glycogénolyse |
 | **Lipides** | **β-oxydation** | **Triglycérides**, tissu adipeux | Lipolyse |
 | **Protéines** ★ | Protéolyse, dégradation des acides aminés | Pas de réserve au sens strict | Protéolyse |
-- Tout converge vers l'**acétyl-CoA** et le **cycle de Krebs**. L'azote des acides aminés part dans le **cycle de l'urée**.
+- Tout converge vers l'**acétyl-CoA** et le **cycle de Krebs**. L'azote des acides aminés part dans le **cycle de l'urée**. ★★★
 - **Compartimentation spatiale** : acides gras synthétisés dans le **cytosol**, dégradés dans la **mitochondrie**. ★ Entre organes : le foie fournit, le cerveau consomme.
 | Compartimentation temporelle | D'où vient l'ATP | Maladie révélée |
 | **Après le repas** | **Glucose** du repas ; le reste est stocké ★ | Déficit en **PDH** |
 | **Jeûne court** | **Glycogène** (donc encore du glucose) ★★★ | |
 | **Jeûne long** | **Acides gras** et **corps cétoniques** ; protéolyse et néoglucogenèse en appoint ★★★ | Déficit de la **β-oxydation** |
 | Catabolisme protéique | Acides aminés | Déficit en **OTC** |
-- Les corps cétoniques nourrissent le cœur, les muscles et le **cerveau**. ★
+- Les corps cétoniques nourrissent le cœur, les muscles et le **cerveau**. ★★★
 - La durée d'un jeûne « long » dépend de l'**âge** : quelques heures suffisent chez un nouveau-né.
 # La démarche diagnostique | p. 8-11
 >> **Métabolites** (sang, urines, LCR) ★ : **orientation** > **Activité de l'enzyme** dans un tissu adéquat : **certitude** > **Génotypage** : variants pathogènes, **certitude**
@@ -35,25 +35,25 @@
 | **3. Confirmation** | Activité enzymatique, biologie moléculaire |
 | Profil | Voie explorée |
 | **Acylcarnitines** | β-oxydation |
-| **Acides aminés**, acide orotique | Cycle de l'urée |
+| **Acides aminés**, acide orotique | Cycle de l'urée ★★★ |
 | **Lactate, pyruvate** (redox) | PDH, chaîne respiratoire |
 # Noa et Sylvie : intoxication par l'ammoniac | p. 11-14
 - **Noa**, nouveau-né : va bien, puis mange mal, convulse à J3, coma à J4. **Troubles digestifs + neurologiques + intervalle libre = intoxication.** Ammoniémie > 15 fois la normale.
 - **Sylvie**, 32 ans, enceinte : troubles psychiatriques, confusion, coma, œdème cérébral. Indice : **dégoût des viandes**. Ammoniémie : 3 fois la normale.
-- Même maladie : **déficit en OTC** (ornithine transcarbamylase), le plus fréquent du **cycle de l'urée**. Enzyme du **foie**.
+- Même maladie : **déficit en OTC** (ornithine transcarbamylase), le plus fréquent du **cycle de l'urée**. ★★★ Enzyme du **foie**.
 - **Lié à l'X** : garçons malades ; une femme **hétérozygote n'est pas indemne** (inactivation de l'X).
 - **Décompensation** : catabolisme protéique (fièvre, jeûne, repas très protéiné), **grossesse, post-partum**.
 - L'ammoniac **se demande** : il ne figure pas dans un bilan de routine.
 # Maya : l'énergie manque à jeun | p. 15-16
 - Nouveau-né de parents **cousins**, mal dès **H15** : **pas d'intervalle libre** = carence énergétique.
-- **Hypoglycémie + absence de corps cétoniques** = anomalie de la **β-oxydation** jusqu'à preuve du contraire. ★
-- **Déficit en CACT** (translocase) : un **transporteur** de la membrane mitochondriale interne, qui fait entrer les acides gras. Profil des **acylcarnitines** caractéristique. **Autosomique récessif** : risque de 1/4.
+- **Hypoglycémie + absence de corps cétoniques** = anomalie de la **β-oxydation** jusqu'à preuve du contraire. ★★★
+- **Déficit en CACT** (translocase) : un **transporteur** de la membrane mitochondriale interne, qui fait entrer les acides gras. Profil des **acylcarnitines** caractéristique. ★ **Autosomique récessif** : risque de 1/4.
 - Précaution : **éviter le jeûne**.
 ! L'autre cause : Un **excès d'insuline** donne aussi une hypoglycémie sans cétones. Acides gras libres **bas** si insuline, **hauts** si défaut d'oxydation.
 # Baptiste : malade après les repas | p. 16-18
 - Retard puis **régression** motrice, **hypotonie axiale**. IRM : **noyaux gris centraux** ; spectroscopie : **pic de lactate**.
 - Bilan redox **avant et après les repas** : lactate **et** pyruvate augmentés après le repas, **rapport L/P normal** (< 20).
-- **Déficit en PDH** (pyruvate → acétyl-CoA), mesuré sur **lymphocytes**. Gène **PDHA1**, lié à l'X, en cause dans 76 à 85 % des cas.
+- **Déficit en PDH** (pyruvate → acétyl-CoA), mesuré sur **lymphocytes**. ★★★ Gène **PDHA1**, lié à l'X, en cause dans 76 à 85 % des cas.
 - **S'aggrave à l'état nourri** : on limite le glucose (régime cétogène).
 - **L/P élevé** : plutôt manque d'O₂ ou panne de la chaîne respiratoire.
 # Comparer les quatre patients | p. 19-20

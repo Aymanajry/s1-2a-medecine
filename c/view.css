@@ -170,4 +170,11 @@ html[data-theme=light] svg.sv :is([stroke="#eceaf8"]){stroke:var(--p1)}
 html[data-theme=light] svg.sv.sg [fill="#3d3a8c"]{fill:var(--ac)}
 html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#2c231b}
 
+/* étoile insérée à la fin exacte de la phrase ; --w resserre les espaces d'une ligne pleine */
+div[data-in]::after{content:none!important}
+i.ep{font-style:normal}
+i.ep::after{margin:0 .1em 0 .3em;font-size:.66em;letter-spacing:0;white-space:nowrap;vertical-align:.12em;color:#d9a81f;font-family:system-ui,sans-serif;font-weight:400}
+i.ep1::after{content:'★'}i.ep2::after{content:'★★'}i.ep3::after{content:'★★★'}
+div[data-w],div[data-w] span{word-spacing:var(--w)!important}
+html[data-theme=dark] i.ep::after,html[data-theme=royal] i.ep::after,html[data-theme=vert] i.ep::after{color:#f0d48a}
 .c:has([data-et]){overflow:visible}

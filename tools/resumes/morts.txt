@@ -10,10 +10,10 @@
 | Protéines spécifiques | Non | **Oui** (caspases, Bcl-2) ★ |
 | Où agir ? | Seulement **en amont** (prévention) | **Dans la cellule** : cibles thérapeutiques |
 - **Mort programmée** : mort régulée survenant pendant le **développement embryonnaire**. ★★
-! Deux classements : Apoptose/nécrose décrit l'**aspect**, accidentelle/régulée décrit le **mécanisme**. Une nécrose peut être régulée (nécroptose).
+! Deux classements : Apoptose/nécrose décrit l'**aspect**, accidentelle/régulée décrit le **mécanisme**. Une nécrose peut être régulée (nécroptose). ★★★
 # L'apoptose : signatures et rôles | p. 5-10
 - **1972** : Kerr, Wyllie et Currie ; mort survenant dans des circonstances **naturelles**. ★
-- **Biochimie** : des endonucléases coupent l'ADN **entre les nucléosomes**, d'où des fragments **multiples de 200 pb**.
+- **Biochimie** : des endonucléases coupent l'ADN **entre les nucléosomes**, d'où des fragments **multiples de 200 pb**. ★★★
 - **Membrane** : les **phosphatidylsérines** passent sur le feuillet **externe** : signal « mangez-moi », reconnu par l'**annexine V**. ★★
 - **Embryon** ★ : séparation des **doigts** (défaut : syndactylie), lumière de l'intestin, tri des **thymocytes** (90 % meurent), neurones en excès.
 - **Adulte** : élimine les cellules **âgées, endommagées, nuisibles ou inutiles**. **Homéostasie** = équilibre mitose/apoptose. ★
@@ -22,14 +22,14 @@
 | **Maladies auto-immunes** (lupus) ★★★ | **Neurodégénérescence** : Alzheimer, Parkinson, SLA |
 | Résistance aux traitements anticancéreux | **VIH** (lymphocytes T), choc septique, hépatite fulminante |
 # Les mécanismes | p. 10-13
-- **C. elegans** : 1 090 cellules − **131** mortes = **959** chez l'adulte. Horvitz, Brenner, Sulston : **Nobel 2002**.
+- **C. elegans** : 1 090 cellules − **131** mortes = **959** chez l'adulte. ★★★ Horvitz, Brenner, Sulston : **Nobel 2002**.
 | Ver | Homme | Rôle | Si inactivé |
-| **EGL-1** | **BH3-only** (Bad, Bid, Bim, Puma, Noxa) | **Émissaires de mort** | Moins de mort |
-| **CED-9** | Famille **Bcl-2** | **Protecteur** | **Plus de mort** |
-| **CED-4** | **Apaf-1** | Adaptateur | Moins de mort |
-| **CED-3** | **Caspases** | **Exécuteurs** (« ciseaux ») | Moins de mort |
+| **EGL-1** | **BH3-only** (Bad, Bid, Bim, Puma, Noxa) ★★★ | **Émissaires de mort** | Moins de mort |
+| **CED-9** ★★★ | Famille **Bcl-2** | **Protecteur** | **Plus de mort** |
+| **CED-4** ★★★ | **Apaf-1** | Adaptateur | Moins de mort |
+| **CED-3** ★★★ | **Caspases** | **Exécuteurs** (« ciseaux ») | Moins de mort |
 >> Stress > **BH3-only** neutralisent Bcl-2 > **Bax, Bak** percent la **membrane mitochondriale externe** > **Cytochrome c** ★ dans le cytosol > **Apoptosome** ★★ avec Apaf-1 > **Caspase 9**, puis **3 et 7** ★★
-- **Anti-apoptotiques** : Bcl-2, Bcl-xL, Mcl-1. **Pro-apoptotiques** : Bax, Bak, BH3-only.
+- **Anti-apoptotiques** : Bcl-2, Bcl-xL, Mcl-1. ★★★ **Pro-apoptotiques** : Bax, Bak, BH3-only. ★★★
 - Voie **extrinsèque** (complément) : FasL ou TNF → récepteur de mort → FADD → **caspase 8** ★★ → caspase 3.
 ! Chez le ver : Le protecteur CED-9 n'a que ce rôle, et la **mitochondrie n'intervient pas**. La famille Bcl-2 de l'homme contient des protecteurs **et** des tueurs.
 
@@ -37,24 +37,24 @@
 | **Avec** IL-3 | Elles se **multiplient** |
 | **Sans** IL-3 | **Apoptose** : ni sénescence, ni multiplication |
 | **Sans** IL-3, avec **Bcl-2** en excès | Elles **survivent**, mais ne se multiplient **pas** |
-- **Caspases** : protéases qui coupent après un acide **aspartique**. ★ **AIF** vient de la mitochondrie mais **n'est pas** une caspase. ★
+- **Caspases** : protéases qui coupent après un acide **aspartique**. ★ **AIF** vient de la mitochondrie mais **n'est pas** une caspase. ★★★
 # De la découverte au médicament | p. 13-16
 | But | Moyen | Bilan |
 | **Détecter** | **Annexine V – ⁹⁹ᵐTc** (scintigraphie) | Possible, inutilisée en pratique |
-| **Trop** d'apoptose | **Inhibiteurs de caspases** | **Échec** : toxicité |
-| **Pas assez** | **Vénétoclax**, **BH3 mimétique**, inhibe **Bcl-2** ★ | **Succès** : leucémie lymphoïde chronique, leucémie aiguë myéloïde |
+| **Trop** d'apoptose | **Inhibiteurs de caspases** ★★ | **Échec** : toxicité |
+| **Pas assez** | **Vénétoclax**, **BH3 mimétique**, inhibe **Bcl-2** ★★★ | **Succès** : leucémie lymphoïde chronique, leucémie aiguë myéloïde |
 # Les nécroses régulées | p. 16-19
 - Un même inducteur donne une **apoptose s'il est faible**, une **nécrose s'il est fort**. Infarctus : zone **anoxique** = nécrose, zone **hypoxique** = apoptose. ★
 | Mort | Acteur | Contexte |
 | **Nécroptose** ★★★ | Kinases **RIPK** ; induite par TNF + **blocage des caspases** | Crohn, rectocolite, psoriasis, infarctus, détresse respiratoire |
 | **Pyroptose** | **Gasdermine D** | Infection |
 | **Ferroptose** | **Fer**, peroxydation des lipides ★ | Parkinson (suspectée) |
-- La nécroptose a l'**aspect d'une nécrose** et enflamme, mais elle est **régulée**, donc accessible à un inhibiteur.
+- La nécroptose a l'**aspect d'une nécrose** et enflamme, mais elle est **régulée**, donc accessible à un inhibiteur. ★★★
 # L'autophagie | p. 19-22
 >> **Phagophore** (double membrane) ★★ > **Autophagosome** : seule vésicule à **double membrane** > **Fusion** avec le **lysosome** ★★ > **Dégradation** à pH acide
 - Noyau peu modifié, **pas d'échelle d'ADN**, **sans caspases**. Gènes **ATG**, découverts chez la **levure** : Ohsumi, **Nobel 2016**. ★★★
 - **Déclencheurs** : **manque de nutriments ou de facteurs de croissance**, **glucagon** (pas l'insuline) ★★★, hypoxie, organites abîmés, microbes, irradiation.
-- **Rôles** : contrôle de qualité (**mitophagie**) ★★, **survie** au stress métabolique (acides aminés, acides gras, ATP) ★, mort **seulement par excès** ★.
+- **Rôles** : contrôle de qualité (**mitophagie**) ★★★, **survie** au stress métabolique (acides aminés, acides gras, ATP) ★, mort **seulement par excès** ★.
 - **Cancer** : elle l'empêche ou le favorise selon le type et l'environnement.
 = L'autophagie n'est **pas égale à la mort** : c'est plutôt de la **survie**. ★★★
 
@@ -64,12 +64,12 @@
 - Vieillissement de la cellule : elle est **vivante** mais ne se divise plus. Carrel la croyait immortelle ; **Hayflick** a montré la limite de **50 divisions** (fibroblaste). ★★★ C'est un **compteur** de divisions, pas de temps.
 | Reconnaître | Signe |
 | Morphologie | **Étalée, aplatie**, volume × 10, lipofuscine |
-| Marqueur | **β-galactosidase** à pH 6 (**bleue**) |
+| Marqueur | **β-galactosidase** à pH 6 (**bleue**) ★★★ |
 | Cycle | **Arrêt irréversible en G1** : p53/p21 et p16/Rb ★★★ |
 | Activité | **Métaboliquement active**, sécrétome propre ★★★ |
 >> **Télomère** raccourci à chaque division > Lu comme une **cassure** de l'ADN > **p53** stabilisée → p21 > **Arrêt en G1** ★★★
-- **Télomérase** : rallonge le télomère. Présente dans les cellules **embryonnaires** ★★, **germinales**, **souches** ★ et **tumorales**.
-- **Sénescence prématurée** : **stress oxydant** (ROS). ★★★ 3 % d'O₂ : environ 70 divisions ; 20 % : 50 ; au-delà : moins de 40.
+- **Télomérase** : rallonge le télomère. ★★★ Présente dans les cellules **embryonnaires** ★★, **germinales**, **souches** ★ et **tumorales**.
+- **Sénescence prématurée** : **stress oxydant** (ROS). ★★★ 3 % d'O₂ : environ 70 divisions ★★★ ; 20 % : 50 ; au-delà : moins de 40.
 - **Progéria** de Hutchinson-Gilford : autosomique dominante, gène **LMNA** (**lamine A**), **progérine** → noyau déformé et fragile. ★★★ Décès vers 13 ans, insuffisance cardiaque, pas de cancer.
 - Lien avec l'âge de l'organisme : une **corrélation**, pas une causalité absolue. ★★
 
@@ -82,4 +82,4 @@
 | Mort ? | Oui | Oui | Oui | Par excès | **Non** |
 | Régulée | **Non** | Oui | Oui | Oui | Oui |
 | Inflammation | Oui | **Non** | Oui | Non | |
-| Signe clé | Membrane rompue | Échelle, annexine V | RIPK | Double membrane | β-gal à pH 6 |
+| Signe clé | Membrane rompue | Échelle, annexine V | RIPK ★★★ | Double membrane | β-gal à pH 6 |

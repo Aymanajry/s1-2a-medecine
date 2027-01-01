@@ -17,21 +17,21 @@
 | Copies altérées | **1 suffit** | **2 nécessaires** |
 | Effet | **Gain de fonction** | **Perte de fonction** |
 | Exemples | ABL, RET, MYC, **EGFR** ★ | RB, **TP53**, APC, **BRCA** |
-- Un proto-oncogène s'active par **mutation** (BRAF V600E), **amplification** (HER2) ou **translocation** (BCR-ABL). ★
+- Un proto-oncogène s'active par **mutation** (BRAF V600E), **amplification** (HER2) ou **translocation** (BCR-ABL). ★★★
 >> **Initiation** : première mutation pilote > **Promotion** : expansion clonale, **réversible** au début > **Progression** : **irréversible**, de plus en plus agressive
-- Les voies altérées sont **interconnectées** : cela explique l'efficacité des thérapies ciblées et leurs échecs.
+- Les voies altérées sont **interconnectées** : cela explique l'efficacité des thérapies ciblées et leurs échecs. ★★
 # La thérapie ciblée : la bonne cible | p. 6-8
 - Les cytotoxiques donnent des réponses **variables** et abîment les **tissus sains**.
 - Bonne cible : **spécifique** de la tumeur **et déterminante** pour sa survie. Ce sont surtout les **oncoprotéines**.
-: Addiction oncogénique : la tumeur **dépend** d'une altération pour survivre ; c'est son « talon d'Achille ».
+: Addiction oncogénique : la tumeur **dépend** d'une altération pour survivre ; c'est son « talon d'Achille ». ★
 | | **-mab** (anticorps) | **-nib** (petite molécule) |
 | Lieu d'action | **Extracellulaire** | **Intracellulaire** (kinase) |
 | Contre le ligand | **Bévacizumab** (VEGF) ★ | |
-| Contre le récepteur | **Trastuzumab** (HER2), **cétuximab** (EGFR) | **Lapatinib** (HER2), **erlotinib** (EGFR), imatinib (KIT) |
-| Contre une kinase du cytoplasme | Impossible | **Vémurafénib** (BRAF V600), **imatinib** (ABL) |
+| Contre le récepteur | **Trastuzumab** (HER2), **cétuximab** (EGFR) ★★★ | **Lapatinib** (HER2), **erlotinib** (EGFR), imatinib (KIT) |
+| Contre une kinase du cytoplasme | Impossible | **Vémurafénib** (BRAF V600), **imatinib** (ABL) ★★★ |
 | Contre un point de contrôle | **Pembrolizumab** (PD-1) | |
 # Le bon patient : le test compagnon | p. 8-10
-: Biomarqueur prédictif : caractéristique de la tumeur qui prédit la **réponse ou la non-réponse** au traitement. **Test compagnon** : test **indissociable** d'une thérapie ciblée ; il conditionne son utilisation (AMM). ★
+: Biomarqueur prédictif : caractéristique de la tumeur qui prédit la **réponse ou la non-réponse** au traitement. **Test compagnon** : test **indissociable** d'une thérapie ciblée ; il conditionne son utilisation (AMM). ★★★
 - Fait **avant** le traitement, sur la **tumeur** : ADN le plus souvent, parfois ARN ou protéine. Sans tissu : ADN tumoral circulant.
 - **28 plateformes** de l'INCa depuis 2006 : clinicien, pathologiste et biologiste.
 | Cancer | Biomarqueur | Médicament |
@@ -45,7 +45,7 @@
 ! Feu vert ou feu rouge : Une mutation HER2, EGFR ou BRAF **ouvre** l'accès. Une mutation **RAS** dans le cancer colorectal l'**interdit** : RAS est en aval de l'EGFR et reste allumé.
 # HER2 et cancer du sein | p. 11-14
 - **HER2** : récepteur à **tyrosine kinase**, active RAS-MAPK et PI3K-AKT. **Amplifié** dans **15 à 20 %** des cancers du sein : **mauvais pronostic**.
-- **Trastuzumab** : anticorps contre la partie **extracellulaire**, réservé aux tumeurs HER2 positives.
+- **Trastuzumab** : anticorps contre la partie **extracellulaire**, réservé aux tumeurs HER2 positives. ★★★
 | Test | Ce qu'il voit | Quand ? |
 | **IHC** | **Surexpression** de la **protéine** | En premier |
 | **FISH** | **Amplification** du **gène** (sonde rouge) comparée au chromosome 17 (verte) | Si l'IHC est insuffisante |
@@ -56,7 +56,7 @@
 # BRAF et mélanome | p. 14-20
 - **BRAF** : **sérine-thréonine kinase** cytoplasmique. **50 %** des mélanomes sont mutés au codon **600**.
 - **V600E** : valine → acide glutamique (c.1799T>A). BRAF est actif **en permanence**. Autres : V600K, V600D, V600M.
-- **Vémurafénib, dabrafénib** : ne se donnent **que si V600 est muté**. La chimiothérapie ne donnait que 10 % de réponses.
+- **Vémurafénib, dabrafénib** : ne se donnent **que si V600 est muté**. ★★★ La chimiothérapie ne donnait que 10 % de réponses.
 | Technique | Limite |
 | **PCR ciblée** | Ne voit que le codon 600 |
 | **NGS** | Plusieurs gènes à la fois (NRAS, KIT) |

@@ -1,6 +1,6 @@
 # Messagers et modes de communication | p. 2-5
 : Homéostasie : maintien des variables de l'organisme dans des limites compatibles avec la vie, par **rétrocontrôles**.
-: Premier messager : hormone, cytokine, facteur de croissance ou neurotransmetteur, **hors de la cellule**. **Second messager** : AMPc, GMPc, IP3, DAG, Ca²⁺, **dans la cellule** ; il relaie et amplifie.
+: Premier messager : hormone, cytokine, facteur de croissance ou neurotransmetteur, **hors de la cellule**. ★★ **Second messager** : AMPc, GMPc, IP3, DAG, Ca²⁺, **dans la cellule** ; il relaie et amplifie. ★
 | Mode | Principe |
 | **Endocrine** | Par le sang, à distance (hormones) |
 | **Paracrine** | Cellules voisines |
@@ -22,9 +22,9 @@
 # Récepteurs ionotropes | p. 5-6
 - Fermés au repos, ouverts par le ligand (**canaux chimio-dépendants**). ★
 | Récepteur | Ce qu'il fait passer |
-| **Nicotinique** (acétylcholine, jonction neuromusculaire) | **Cations** (surtout Na⁺) : excitateur |
+| **Nicotinique** (acétylcholine, jonction neuromusculaire) ★★★ | **Cations** (surtout Na⁺) : excitateur |
 | **GABA-A** | **Cl⁻** : inhibiteur |
-| **5-HT3** | Seul récepteur ionotrope de la sérotonine |
+| **5-HT3** ★★★ | Seul récepteur ionotrope de la sérotonine ★★★ |
 | **NMDA, AMPA** (glutamate) ; **P2X** (ATP) ★ | Cations |
 : Agoniste : se fixe et **active**. **Antagoniste** : se fixe sans activer. **Modulateur allostérique** : se fixe **ailleurs** et modifie la réponse (benzodiazépines sur GABA-A).
 # Récepteurs couplés aux protéines G | p. 7-10
@@ -33,11 +33,11 @@
 | Gα | Effecteur | Second messager | Suite |
 | **Gαs** | Adénylate cyclase ↑ | **AMPc ↑** | **PKA** |
 | **Gαi** | Adénylate cyclase ↓ | **AMPc ↓** | PKA ↓ |
-| **Gαq** | **Phospholipase C** | **IP3 + DAG** | IP3 : **Ca²⁺** du réticulum ; DAG : **PKC** |
-- **Arrêt** : **GRK** puis **β-arrestine** (désensibilisation du récepteur) ; **phosphodiestérases** (dégradent l'AMPc).
+| **Gαq** | **Phospholipase C** | **IP3 + DAG** | IP3 : **Ca²⁺** du réticulum ★ ; DAG : **PKC** ★★ |
+- **Arrêt** : **GRK** puis **β-arrestine** (désensibilisation du récepteur) ; **phosphodiestérases** (dégradent l'AMPc). ★★★
 - **Adrénaline** : même hormone, réponses différentes selon le tissu. Foie : glycogénolyse et hyperglycémie ; muscle : glycogénolyse pour lui ; cœur : chronotrope et inotrope positifs ; graisse : lipolyse.
-- **Glucagon** (foie) : Gαs → AMPc → PKA → phosphorylase kinase → glycogène phosphorylase → **glucose libre**.
-! Acétylcholine : **Nicotinique = canal** (ms) ; **muscarinique M1-M5 = RCPG** (s). ★ C'est le récepteur qui fixe la vitesse.
+- **Glucagon** (foie) : Gαs → AMPc → PKA → phosphorylase kinase → glycogène phosphorylase → **glucose libre**. ★
+! Acétylcholine : **Nicotinique = canal** (ms) ; **muscarinique M1-M5 = RCPG** (s). ★★★ C'est le récepteur qui fixe la vitesse.
 # Récepteurs à activité tyrosine kinase | p. 10-13
 >> **Ligand** > **Dimérisation** > **Trans-autophosphorylation** sur des **tyrosines** ★★★ > Adaptateurs à domaine **SH2** (Grb2) > Cascades
 - Exception : le récepteur de l'**insuline** est un **dimère préformé**. Arrêt : tyrosine phosphatases, internalisation.
@@ -45,7 +45,7 @@
 | **Ras-MAPK** | Grb2 → SOS → **Ras** → **Raf → MEK → ERK** | **Prolifération** |
 | **PLCγ** | IP3 (Ca²⁺) + DAG (PKC) | Rejoint les MAPK |
 | **PI3K-Akt** | | **Survie**, anti-apoptose ★ |
-- **Ras-GTP = active**, **Ras-GDP = inactive**. SOS (GEF) l'allume, GAP l'éteint. Mutée et bloquée en GTP : oncogène.
+- **Ras-GTP = active**, **Ras-GDP = inactive**. ★★ SOS (GEF) l'allume, GAP l'éteint. Mutée et bloquée en GTP : oncogène.
 - Exemples : EGFR, HER2, récepteurs de l'insuline, IGF, PDGF, **VEGF**, FGF, NGF. Mutations **gain de fonction** : cancers.
 | Inhibiteur | Où ? | Exemple |
 | **-mab** (anticorps) | **Dehors**, domaine extracellulaire | **Trastuzumab** (HER2) |
@@ -59,9 +59,9 @@
 >> **Diapédèse** : roulement (**sélectines**) > Activation (chimiokines) > Adhérence ferme (**intégrines** sur ICAM-1, VCAM-1) > Polarisation > Transmigration
 - **Natalizumab** : anticorps qui bloque la transmigration des lymphocytes.
 # Récepteurs nucléaires | p. 15-16
-- Ligands **lipophiles** : stéroïdes, acide rétinoïque, dérivés d'acides gras. Domaines : **LBD** (ligand), **DBD** (ADN), **NLS** (entrée dans le noyau), **AF-1 et AF-2**. ★
+- Ligands **lipophiles** : stéroïdes, acide rétinoïque, dérivés d'acides gras. ★★ Domaines : **LBD** (ligand), **DBD** (ADN), **NLS** (entrée dans le noyau), **AF-1 et AF-2**. ★
 >> Le ligand traverse la membrane > Se fixe au récepteur > **Élément de réponse** du promoteur > **Co-activateurs** ou **co-répresseurs**
 | Type | Au repos | Exemples |
 | **I** | **Cytoplasme**, avec HSP90 | Glucocorticoïdes, minéralocorticoïdes, androgènes, progestérone |
 | **II** | **Déjà dans le noyau**, avec RXR | Hormones thyroïdiennes, RAR, vitamine D, **PPAR** ★ |
-= Chimie du messager → place du récepteur → vitesse de la réponse. Un récepteur n'équivaut pas à une seule voie : les signaux **convergent**.
+= Chimie du messager → place du récepteur → vitesse de la réponse. Un récepteur n'équivaut pas à une seule voie : les signaux **convergent**. ★★

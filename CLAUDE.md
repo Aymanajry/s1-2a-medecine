@@ -71,6 +71,8 @@ Dans les **cours**, marquer d'une **étoile dorée** les notions déjà tombées
 - Méthode : chaque item cite le cours et souvent la page. On cherche dans **cette page d'abord** (deux numérotations : celle imprimée en pied de page et l'ordre des pages), puis dans toute la fiche avec un seuil plus exigeant. Le rapprochement pèse les **mots rares** plus que les mots courants. Les items sans cours cité sont cherchés dans toute leur matière. Les entrées de **sommaire** et les fiches synthèse d'**annales** (`fa-*`) ne sont jamais étoilées.
 - Les fiches synthèse, « par agent » et « par traitement » reçoivent les mêmes étoiles que les cours.
 - **Notions redondantes** : quand une phrase étoilée est reprise dans une **autre** fiche (même notion, autre cours ou synthèse), l'étoile y est propagée, avec le même compte d'années. Les en-têtes et pieds de page répétés sont exclus, et la propagation ne se fait jamais à l'intérieur d'une même fiche.
+- **Même dans une même fiche**, chaque phrase qui énonce une notion tombée porte l'étoile (cours, encadré, tableau, synthèse rédigée), même si la notion se répète.
+- **Fiches issues de PDF** : la ligne garde `data-et` et `class="etN …"`, et reçoit `data-in` avec `<i class="ep epN"></i>` juste après le point de la phrase interrogée, au milieu de la ligne s'il le faut. Si la ligne est pleine, `data-w` et `style="--w:…px"` resserrent ses espaces : jamais d'étoile en marge.
 - Mettre à jour quand une nouvelle annale entre dans l'application.
 
 ## Illustrer les réponses (demande permanente)
