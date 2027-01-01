@@ -100,3 +100,12 @@ Tout schéma, tableau ou figure **doit prendre les couleurs du thème actif** d�
 ## Résumés par chapitre (`res-*`)
 
 Une fiche résumé par chapitre de cours : texte dans `tools/resumes/<id>.txt`, puis `python3 tools/resume.py $PWD <id>` produit `c/res-<id>.html` et met à jour `data/courses.json` et `data/text.json`. Longueur visée : au plus 2 pages pour 10 pages de cours. Si un cours change, corriger aussi son résumé. Deux tableaux qui se suivent avec le même nombre de colonnes doivent être séparés par une ligne vide. Étoiles : même règle que les cours.
+
+## Voix des prochaines vidéos
+
+Choix de l'utilisateur (1er janvier 2027) : les **nouvelles** vidéos sont lues par la **voix d'homme `fr_FR-tom-medium`** (Piper, 44 100 Hz).
+Les vidéos existantes gardent leur voix actuelle (`siwis`) : ne pas les refaire sans demande.
+
+- Modèle : `https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx` (et le même nom suivi de `.json`).
+- Adapter la fréquence d'échantillonnage du montage (44 100 Hz, et non 22 050 Hz comme `siwis`).
+- Voix environ 15 % plus lente que `siwis` ; vérifier la prononciation des noms latins et des sigles.
