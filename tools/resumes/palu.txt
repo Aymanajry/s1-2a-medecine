@@ -111,7 +111,7 @@
 | Complication | **Cancer de la vessie**, rein | **Fibrose du foie**, hypertension portale ★ |
 
 | Phase | Quand | Signes |
-| **1. Contamination** | Minutes | **Dermatite cercarienne** |
+| **1. Contamination** | Minutes | **Dermatite cercarienne** ★ |
 | **2. Invasion** | Semaines | Fièvre de **Katayama**, éosinophilie |
 | **3. État** | 2 à 3 mois | Signes urinaires ou digestifs ; souvent aucun ★ |
 - Ce sont les **œufs** bloqués, non les vers, qui rendent malade : **granulome** puis **fibrose**. Suivi par la recherche d'**œufs vivants**, pas par la sérologie. Prévention : pas de baignade en **eau douce**.
