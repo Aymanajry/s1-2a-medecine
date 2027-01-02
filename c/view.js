@@ -57,10 +57,11 @@ function blayout(anim){
   pc.style.setProperty('height',h+'px','important');pc.style.setProperty('overflow-x','visible','important');pc.style.setProperty('overflow-y','clip','important');   /* sinon la page la plus haute du cours allonge le défilement de toutes les autres */
   pc.style.transformOrigin='0 0';
   pc.style.transform=base;
-  document.body.style.height=(un||z?Math.max(z?H:0,Math.ceil(sh+2*PAD)):H)+'px';
+  document.body.style.height=(un||z?Math.max(z?H:0,Math.ceil(sh+2*PAD+(sh>H-64?64:0))):H)+'px';   /* 64 px de marge : le bas de page passe au-dessus des boutons de taille */
   document.body.style.width=z?Math.max(W,Math.ceil(sw+2*PAD))+'px':'';
-  document.body.style.overflowX=z?'auto':'';document.body.style.touchAction=z?'auto':'';document.body.style.cursor=z?'grab':'';
-  document.body.style.overflowY=un||z?'auto':'hidden';
+  var R=document.documentElement.style;R.overflowX=z?'auto':'hidden';R.overflowY=un||z?'auto':'hidden';   /* c'est <html> qui défile : bloqué par view.css, une page plus haute que l'écran restait coupée au doigt */
+  document.body.style.touchAction=z?'auto':'';document.body.style.cursor=z?'grab':'';
+  document.body.style.overflow=un||z?'visible':'hidden';
   if(un&&!z)scrollTo(0,0);
   /* le glissement : on montre tout le temps du mouvement, puis on remasque les voisines */
   if(anim){pfs.forEach(function(p){p.style.opacity='';p.style.pointerEvents=''});
@@ -92,7 +93,7 @@ fit();
 addEventListener('message',function(e){var d=e.data;if(!d)return;
   if('book' in d){BK=d.book?1:0;PGS=d.pages===1?1:2;if(d.z)ZM=Math.max(1,Math.min(4,d.z));if(d.crop)CR=d.crop;rogne(BK);document.body.classList.toggle('bk',!!BK);zones();
     if(BK){pc.style.width='auto';spreads();cur=where(d.page||1);blayout()}
-    else{pc.style.transform='';['height','overflow-x','overflow-y'].forEach(function(k){pc.style.removeProperty(k)});document.body.style.height='';document.body.style.width='';document.body.style.overflow='';pfs.forEach(function(p){p.style.display='';p.style.opacity='';p.style.pointerEvents=''});fit()}
+    else{pc.style.transform='';['height','overflow-x','overflow-y'].forEach(function(k){pc.style.removeProperty(k)});document.body.style.height='';document.body.style.width='';document.body.style.overflow='';document.documentElement.style.overflow='';pfs.forEach(function(p){p.style.display='';p.style.opacity='';p.style.pointerEvents=''});fit()}
     return}
   if(!BK)return;
   if(d.bz)zoome(d.bz);
